@@ -10064,5 +10064,141 @@
     "trap": "EC 131/2023: outra nacionalidade não retira automaticamente a brasileira. Exige renúncia expressa.",
     "vade": "Vade: Constituição Federal, art. 12, § 4º, II, e § 5º; EC 131/2023.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-17": {
+    "title": "Direitos territoriais dos povos indígenas na Convenção 169 da OIT",
+    "subject": "Direitos Humanos",
+    "correct": "B",
+    "basis": "Convenção 169 da OIT, art. 14; Constituição Federal, arts. 20, XI, e 231, §§ 1º e 2º.",
+    "summary": "A Convenção 169 reconhece direitos de propriedade e posse sobre terras tradicionalmente ocupadas pelos povos indígenas. No Brasil, a Constituição reconhece direitos originários e posse permanente, com usufruto exclusivo das riquezas do solo, rios e lagos.",
+    "correctReason": "O art. 14 da Convenção 169 determina o reconhecimento dos direitos de propriedade e posse dos povos interessados sobre as terras que tradicionalmente ocupam. A alternativa B está correta. No direito brasileiro, as terras são bens da União e os povos indígenas têm posse permanente e usufruto exclusivo nos termos do art. 231.",
+    "alternatives": {
+      "A": "INCORRETA. O usufruto exclusivo não autoriza automaticamente o cultivo de organismos geneticamente modificados; há regras específicas de biossegurança e proteção territorial.",
+      "B": "CORRETA. A Convenção 169 reconhece expressamente direitos de propriedade e posse sobre terras tradicionalmente ocupadas.",
+      "C": "INCORRETA. As terras tradicionalmente ocupadas são inalienáveis e indisponíveis; não podem ser objeto de arrendamento livre nos termos propostos.",
+      "D": "INCORRETA. A Corte Interamericana reconhece a propriedade coletiva indígena, e a Constituição brasileira não determina simplesmente outorga de título privado de propriedade."
+    },
+    "trap": "Convenção 169, art. 14: propriedade e posse tradicionais. CF: terras da União, posse permanente e usufruto exclusivo.",
+    "vade": "Vade: Convenção 169 da OIT, art. 14; CF, arts. 20, XI, e 231.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-18": {
+    "title": "Proteção judicial exige execução efetiva das decisões",
+    "subject": "Direitos Humanos",
+    "correct": "A",
+    "basis": "Convenção Americana sobre Direitos Humanos, art. 25; Corte IDH, jurisprudência sobre efetividade da tutela judicial.",
+    "summary": "O direito à proteção judicial não se limita ao acesso formal ao Judiciário: inclui a execução efetiva das decisões definitivas.",
+    "correctReason": "A Corte Interamericana entende que o art. 25 da Convenção Americana exige recurso efetivo, não apenas formalmente disponível. A proteção judicial inclui a execução das decisões definitivas, pois uma sentença sem cumprimento não oferece tutela efetiva.",
+    "alternatives": {
+      "A": "CORRETA. A proteção judicial inclui os meios necessários à execução efetiva das decisões definitivas.",
+      "B": "INCORRETA. A mera previsão formal de recursos não basta; eles devem ser efetivos na prática.",
+      "C": "INCORRETA. A Corte IDH pode examinar processos judiciais internos para avaliar eventual violação da Convenção, sem atuar como quarta instância.",
+      "D": "INCORRETA. A anistia não é justificativa legítima geral para deixar de investigar e sancionar graves violações de direitos humanos; leis de autoanistia incompatíveis com a Convenção são inadmissíveis."
+    },
+    "trap": "Art. 25: recurso efetivo inclui cumprimento da decisão, não só acesso formal ao juiz.",
+    "vade": "Vade: Convenção Americana sobre Direitos Humanos, art. 25.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-19": {
+    "title": "Uso gratuito de prédio público para convenção partidária",
+    "subject": "Direito Eleitoral",
+    "correct": "C",
+    "basis": "Lei 9.504/1997, art. 73, I.",
+    "summary": "A cessão ou uso de bem público em benefício de partido ou candidato é conduta vedada, mas a lei ressalva expressamente a realização de convenção partidária.",
+    "correctReason": "O art. 73, I, da Lei 9.504/1997 proíbe ceder ou usar bens públicos em benefício de candidato, partido ou coligação, ressalvada a realização de convenção partidária. A escola foi cedida fora do horário de aulas para convenção, hipótese expressamente permitida.",
+    "alternatives": {
+      "A": "INCORRETA. A lei permite a utilização do bem público para convenção partidária, sem exigir aluguel pela exceção legal.",
+      "B": "INCORRETA. A convenção partidária é exceção expressa à vedação de uso de bem público.",
+      "C": "CORRETA. A realização de convenção partidária é ressalvada no art. 73, I, da Lei das Eleições.",
+      "D": "INCORRETA. Não existe dever geral de ceder imóveis públicos a todos os candidatos ou partidos; a exceção é específica para convenções."
+    },
+    "trap": "Bem público em campanha: regra é vedação; exceção expressa para convenção partidária.",
+    "vade": "Vade: Lei 9.504/1997, art. 73, I.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-20": {
+    "title": "Destinação e prestação de contas do Fundo Partidário",
+    "subject": "Direito Eleitoral",
+    "correct": "A",
+    "basis": "Lei 9.096/1995, arts. 38 e 44; Constituição Federal, art. 17, III.",
+    "summary": "Os recursos do Fundo Partidário devem ser aplicados nas finalidades legais e submetidos à prestação de contas perante a Justiça Eleitoral.",
+    "correctReason": "O Fundo Partidário é composto por dotações orçamentárias e outras receitas previstas em lei, incluindo multas e penalidades eleitorais e doações. Os partidos devem aplicar os recursos nas finalidades do art. 44 da Lei 9.096/1995 e prestar contas à Justiça Eleitoral.",
+    "alternatives": {
+      "A": "CORRETA. Os recursos devem ser aplicados nas finalidades legais e as contas são prestadas à Justiça Eleitoral.",
+      "B": "INCORRETA. A prestação de contas não se limita ao órgão nacional do partido; é fiscalizada pela Justiça Eleitoral.",
+      "C": "INCORRETA. A natureza privada do partido não autoriza aplicação livre dos recursos do Fundo Partidário; há destinações legais obrigatórias.",
+      "D": "INCORRETA. A prestação de contas dos recursos partidários é realizada perante a Justiça Eleitoral, não exclusivamente ao TCU."
+    },
+    "trap": "Fundo Partidário: destinação vinculada ao art. 44 e prestação de contas à Justiça Eleitoral.",
+    "vade": "Vade: Lei 9.096/1995, arts. 38 e 44; CF, art. 17, III.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-21": {
+    "title": "Repatriação de estrangeiro impedido de ingressar no Brasil",
+    "subject": "Direito Internacional",
+    "correct": "D",
+    "basis": "Lei 13.445/2017, arts. 49 e 50; Decreto 9.199/2017.",
+    "summary": "A repatriação é medida administrativa de devolução de pessoa em situação de impedimento de ingresso no território nacional ao país de procedência ou nacionalidade.",
+    "correctReason": "Hector chegou ao controle migratório e teve o ingresso impedido porque havia sido expulso com proibição temporária de reingresso. A medida aplicável no ponto de entrada é repatriação, nos termos do art. 49 da Lei de Migração.",
+    "alternatives": {
+      "A": "INCORRETA. Extradição é entrega de pessoa a outro Estado para responder a processo ou cumprir pena, não medida de controle de entrada.",
+      "B": "INCORRETA. Expulsão é retirada compulsória de estrangeiro que já se encontra no território nacional, acompanhada de impedimento de reingresso.",
+      "C": "INCORRETA. Deportação é retirada compulsória por situação migratória irregular após ingresso no país.",
+      "D": "CORRETA. Como o ingresso foi impedido na fronteira, a medida é repatriação."
+    },
+    "trap": "Na fronteira e com entrada impedida = repatriação. Já dentro do país, irregularidade = deportação; expulsão tem fundamento sancionatório.",
+    "vade": "Vade: Lei 13.445/2017, arts. 49 e 50.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-22": {
+    "title": "Visto temporário para atividade religiosa ou serviço voluntário",
+    "subject": "Direito Internacional",
+    "correct": "C",
+    "basis": "Lei 13.445/2017, arts. 14 e 15; Decreto 9.199/2017.",
+    "summary": "O visto temporário pode ser concedido ao imigrante que venha ao Brasil com intenção de residência por tempo determinado para realizar atividade religiosa ou serviço voluntário.",
+    "correctReason": "O art. 14 da Lei de Migração prevê visto temporário para quem vem ao Brasil com intuito de estabelecer residência por tempo determinado, incluindo hipóteses de atividade religiosa e serviço voluntário.",
+    "alternatives": {
+      "A": "INCORRETA. Visto de visita não é destinado a quem pretende estabelecer residência por tempo indeterminado.",
+      "B": "INCORRETA. Se o estrangeiro sair da área de trânsito internacional durante escala ou conexão, pode ser exigido visto conforme as regras aplicáveis.",
+      "C": "CORRETA. Atividade religiosa ou serviço voluntário estão entre as finalidades de visto temporário.",
+      "D": "INCORRETA. O visto diplomático pode ser estendido a dependentes, conforme a Lei de Migração e regulamento."
+    },
+    "trap": "Atividade religiosa e serviço voluntário: hipóteses de visto temporário, não visto de visita.",
+    "vade": "Vade: Lei 13.445/2017, arts. 14 e 15.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-23": {
+    "title": "Estágios da despesa pública: empenho, liquidação e pagamento",
+    "subject": "Direito Financeiro",
+    "correct": "A",
+    "basis": "Lei 4.320/1964, arts. 58 a 65, especialmente arts. 60, 62, 63 e 64.",
+    "summary": "A despesa pública percorre as etapas de empenho, liquidação e pagamento. O pagamento só pode ocorrer após regular liquidação, que verifica o direito do credor.",
+    "correctReason": "A Lei 4.320/1964 proíbe a realização de despesa sem prévio empenho (art. 60). A liquidação verifica o direito adquirido pelo credor com base nos títulos e documentos comprobatórios (art. 63). O pagamento só ocorre após regular liquidação, por ordem de pagamento (arts. 62 e 64).",
+    "alternatives": {
+      "A": "CORRETA. A sequência correta é empenho, liquidação e pagamento, com emissão da nota de empenho conforme a lei.",
+      "B": "INCORRETA. Empenho e liquidação continuam obrigatórios; não podem ser dispensados pela entrega da obra.",
+      "C": "INCORRETA. Reputação da empresa e licitação regular não dispensam empenho, liquidação e pagamento regular.",
+      "D": "INCORRETA. O Tribunal de Contas não realiza empenho nem autoriza previamente cada pagamento; a execução orçamentária é responsabilidade do órgão competente."
+    },
+    "trap": "Decore: empenho reserva a dotação; liquidação verifica o direito do credor; pagamento quita a obrigação.",
+    "vade": "Vade: Lei 4.320/1964, arts. 58 a 65.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-24": {
+    "title": "Limitação de empenho e despesas que não podem ser contingenciadas",
+    "subject": "Direito Financeiro",
+    "correct": "D",
+    "basis": "Lei Complementar 101/2000 (LRF), art. 9º, caput e § 2º.",
+    "summary": "Se a receita não comportar as metas fiscais, o Executivo deve limitar empenho e movimentação financeira, mas não pode contingenciar despesas que constituam obrigações constitucionais ou legais, serviço da dívida e despesas ressalvadas pela LDO.",
+    "correctReason": "O art. 9º da LRF exige limitação de empenho e movimentação financeira quando a receita não comportar as metas. O § 2º exclui da limitação despesas que constituam obrigações constitucionais e legais, inclusive serviço da dívida e ressalvadas pela LDO. A aquisição de material de consumo administrativo é despesa discricionária e pode ser limitada.",
+    "alternatives": {
+      "A": "INCORRETA. Despesas que constituem obrigação legal do ente não podem ser objeto de limitação nos termos do art. 9º, § 2º.",
+      "B": "INCORRETA. O serviço da dívida é expressamente excluído da limitação de empenho.",
+      "C": "INCORRETA. Despesas custeadas por fundos com finalidade específica podem estar protegidas conforme a legislação e a LDO; não é a opção discricionária comum descrita.",
+      "D": "CORRETA. A compra de material de consumo para setores administrativos é despesa discricionária e pode sofrer limitação."
+    },
+    "trap": "Contingenciamento: não atinge obrigação legal/constitucional nem serviço da dívida; despesas administrativas discricionárias podem ser limitadas.",
+    "vade": "Vade: LRF, art. 9º, especialmente § 2º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
