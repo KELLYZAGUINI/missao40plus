@@ -1472,5 +1472,149 @@
     "vade": "Não há artigo a localizar para fins de gabarito, pois a questão foi anulada pela banca.",
     "example": "No simulado, a questão deve aparecer como ANULADA e não contar como erro ou acerto por alternativa.",
     "status": "ANULADA no gabarito definitivo."
+  },
+  "38-1": {
+    "title": "Suspensão preventiva de advogado por repercussão prejudicial à dignidade da advocacia",
+    "subject": "Ética",
+    "correct": "B",
+    "summary": "A suspensão preventiva de advogado exige repercussão prejudicial à dignidade da advocacia. A competência é do Tribunal de Ética e Disciplina do Conselho Seccional em que o advogado tem inscrição principal, após ouvi-lo em sessão especial. Se ele não atender à notificação, o processo disciplinar deve ser concluído em até 90 dias.",
+    "basis": "Lei 8.906/1994 (Estatuto da Advocacia), art. 70, § 3º: o TED do Conselho onde o acusado tenha inscrição principal pode suspendê-lo preventivamente em caso de repercussão prejudicial à dignidade da advocacia, depois de ouvi-lo em sessão especial para a qual deve ser notificado a comparecer; se não atender à notificação, o processo disciplinar deve ser concluído no prazo máximo de 90 dias.",
+    "correctReason": "A notícia de repercussão pública não basta, por si só. A suspensão preventiva exige que o fato tenha repercussão prejudicial à dignidade da advocacia. O art. 70, § 3º, também define o órgão competente, a necessidade de ouvir o advogado em sessão especial e o prazo máximo de 90 dias para conclusão do processo disciplinar se ele não atender à notificação.",
+    "alternatives": {
+      "A": "INCORRETA. A competência não é do TED do local em que a infração ocorreu. O art. 70, § 3º, atribui a competência ao TED do Conselho Seccional onde o advogado tem inscrição principal.",
+      "B": "CORRETA. A suspensão preventiva depende de repercussão prejudicial à dignidade da advocacia, requisito expresso do art. 70, § 3º.",
+      "C": "INCORRETA. O advogado deve ser notificado para comparecer à sessão especial. A exceção ocorre se ele não atender à notificação, não se for impossível notificá-lo.",
+      "D": "INCORRETA. O prazo máximo previsto é de 90 dias, e não 60, para conclusão do processo disciplinar na hipótese legal."
+    },
+    "trap": "A FGV troca três detalhes: Conselho do local da infração x Conselho da inscrição principal; não atendimento à notificação x impossibilidade de notificar; e 60 x 90 dias. O artigo é o 70, § 3º, do Estatuto.",
+    "vade": "Vade Mecum: Estatuto da Advocacia (Lei 8.906/1994) → art. 70, § 3º. A paginação varia conforme a edição.",
+    "example": "Se uma conduta atribuída a advogado prejudica a dignidade da advocacia e tem repercussão relevante, o TED do Conselho em que ele possui inscrição principal pode suspendê-lo preventivamente após ouvi-lo em sessão especial. A medida não é automática por notícia de jornal.",
+    "status": "Fundamentação conferida no art. 70, § 3º, do Estatuto da Advocacia, considerando a redação vigente à época da prova. Gabarito definitivo do caderno Tipo 2: B."
+  },
+  "38-2": {
+    "title": "Patrocínio de congresso jurídico como forma de publicidade profissional",
+    "subject": "Ética",
+    "correct": "C",
+    "summary": "O Código de Ética admite o patrocínio de eventos ou publicações de caráter científico ou cultural como forma de publicidade, desde que o conteúdo seja de interesse dos advogados e a circulação fique restrita a clientes e interessados do meio jurídico. O fato de o congresso ocorrer em hotel do tipo resort não o torna, por si só, proibido, se o local possui área adequada de conferências.",
+    "basis": "Código de Ética e Disciplina da OAB, art. 45: são admissíveis como formas de publicidade o patrocínio de eventos ou publicações de caráter científico ou cultural, bem como a divulgação de boletins sobre matéria cultural de interesse dos advogados, desde que a circulação fique adstrita a clientes e a interessados do meio jurídico. Art. 39: a publicidade profissional deve ter caráter meramente informativo e primar pela discrição e sobriedade, sem captação de clientela ou mercantilização.",
+    "correctReason": "O congresso é evento de caráter jurídico/cultural, realizado em espaço de conferências. O art. 45 permite seu patrocínio, desde que a divulgação e a participação estejam limitadas a clientes e interessados do meio jurídico. Não há proibição automática pelo simples fato de o hotel ser um resort; o ponto decisivo é a natureza do evento e o público a que se destina.",
+    "alternatives": {
+      "A": "INCORRETA. O local de lazer não é, isoladamente, impedimento. O art. 45 admite o patrocínio de eventos científicos ou culturais, desde que respeitados o público e os limites éticos.",
+      "B": "INCORRETA. A alternativa restringe demais o público, pois o art. 45 admite também interessados do meio jurídico, não apenas integrantes da sociedade, funcionários ou clientes.",
+      "C": "CORRETA. O patrocínio é permitido e o público pode incluir clientes e interessados do meio jurídico, nos termos do art. 45 do Código de Ética.",
+      "D": "INCORRETA. Não há vedação absoluta ao patrocínio de congressos jurídicos. A publicidade é admitida quando respeitados os requisitos do art. 45 e os limites de discrição e sobriedade."
+    },
+    "trap": "A FGV testa o público do evento. Não é evento aberto a qualquer pessoa, nem restrito apenas aos funcionários do escritório: pode alcançar clientes e interessados do meio jurídico. O resort não é, sozinho, o fator proibitivo.",
+    "vade": "Vade Mecum: Código de Ética e Disciplina da OAB → arts. 39 e 45; Provimento CFOAB 205/2021, quanto às diretrizes de marketing jurídico. A paginação varia conforme a edição.",
+    "example": "Um escritório pode patrocinar congresso científico sobre Direito em hotel que tenha estrutura de conferências, convidando clientes e profissionais ou interessados do meio jurídico. Não pode transformar o evento em publicidade ostensiva dirigida indistintamente ao público para captar causas.",
+    "status": "Fundamentação conferida no Código de Ética e Disciplina da OAB. Gabarito definitivo do caderno Tipo 2: C."
+  },
+  "38-3": {
+    "title": "Busca e apreensão em escritório de advocacia: acompanhamento e proteção do sigilo",
+    "subject": "Ética",
+    "correct": "D",
+    "summary": "O advogado investigado tem direito de acompanhar, com representante da OAB, a análise dos documentos e dispositivos de armazenamento apreendidos. A autoridade deve comunicar à Seccional, com antecedência mínima de 24 horas, a data, o horário e o local da análise. A exceção para documentos de clientes formalmente investigados como coautores do mesmo crime deve ser observada.",
+    "basis": "Lei 8.906/1994, art. 7º, § 6º: busca e apreensão em escritório deve ser específica e pormenorizada, realizada na presença de representante da OAB, vedada a utilização de documentos de clientes e instrumentos de trabalho protegidos. § 6º-C: o representante da OAB deve impedir a análise, retirada ou apreensão de documentos não relacionados à investigação. § 6º-D: se a separação técnica for inviável pela natureza ou volume, a cadeia de custódia deve preservar o sigilo. § 6º-F: garante acompanhamento do advogado investigado e representante da OAB durante a análise. § 6º-G: comunicação à Seccional com antecedência mínima de 24 horas. § 6º-I: veda colaboração premiada do advogado contra cliente atual ou antigo. § 7º: a proteção não se estende a cliente formalmente investigado como partícipe ou coautor do mesmo crime.",
+    "correctReason": "José tem direito de acompanhar a análise dos documentos apreendidos, juntamente com representante da OAB, conforme art. 7º, § 6º-F. A autoridade deve avisar a Seccional com antecedência mínima de 24 horas, e não 48. Como Oswaldo está formalmente investigado como coautor do mesmo crime, incide a ressalva do § 7º, afastando a proteção específica de documentos desse cliente relacionados à coautoria.",
+    "alternatives": {
+      "A": "INCORRETA. A alternativa desconsidera a ressalva do art. 7º, § 7º: a proteção de documentos de clientes não se estende ao cliente formalmente investigado como partícipe ou coautor do mesmo crime que motivou a busca.",
+      "B": "INCORRETA. O prazo de comunicação à Seccional é de 24 horas, conforme art. 7º, § 6º-G, e não 48 horas.",
+      "C": "INCORRETA. O art. 7º, § 6º-I, veda expressamente ao advogado realizar colaboração premiada contra quem seja ou tenha sido seu cliente.",
+      "D": "CORRETA. O art. 7º, § 6º-F, garante ao advogado investigado o acompanhamento, com representante da OAB, de todos os atos de análise dos documentos e dispositivos apreendidos."
+    },
+    "trap": "Atenção a três pontos: 24 horas, não 48; vedação de colaboração premiada contra cliente; e exceção do § 7º para cliente formalmente investigado como coautor ou partícipe do mesmo crime. O direito de acompanhar a análise está no § 6º-F.",
+    "vade": "Vade Mecum: Estatuto da Advocacia (Lei 8.906/1994) → art. 7º, §§ 6º, 6º-C, 6º-D, 6º-F, 6º-G, 6º-I e 7º. A paginação varia conforme a edição.",
+    "example": "Se a polícia apreende computadores no escritório de advogado investigado, ele e representante da OAB podem acompanhar a análise. A Seccional deve ser avisada com 24 horas de antecedência. Documentos de clientes sem relação com a investigação devem ser preservados, observada a exceção legal para coautor do mesmo crime.",
+    "status": "Fundamentação conferida no Estatuto da Advocacia, com as alterações da Lei 14.365/2022. Gabarito definitivo do caderno Tipo 2: D."
+  },
+  "38-4": {
+    "title": "Advocacia pro bono e proibição de uso para publicidade",
+    "subject": "Ética",
+    "correct": "B",
+    "summary": "A advocacia pro bono é prestação gratuita, eventual e voluntária de serviços jurídicos em favor de instituições sociais sem fins econômicos e de seus assistidos, desde que os beneficiários não tenham recursos para contratar profissional. Não pode ser utilizada como instrumento de publicidade para captação de clientela.",
+    "basis": "Código de Ética e Disciplina da OAB, art. 30, § 1º: define advocacia pro bono como prestação gratuita, eventual e voluntária a instituições sociais sem fins econômicos e seus assistidos sem recursos. § 2º: admite atuação em favor de pessoas naturais sem recursos. § 3º: proíbe utilização para fins político-partidários ou eleitorais, ou como instrumento de publicidade para captação de clientela.",
+    "correctReason": "Luís pode atuar gratuitamente em favor da instituição social e de seus assistidos hipossuficientes, desde que respeitados os requisitos de gratuidade, eventualidade e voluntariedade. Porém, se a finalidade for utilizar a atuação como instrumento de publicidade profissional ou captação de clientela, a conduta viola o art. 30, § 3º, do Código de Ética.",
+    "alternatives": {
+      "A": "INCORRETA. A advocacia pro bono pode abranger os assistidos da instituição social, desde que sejam pessoas naturais sem recursos para contratar advogado, conforme art. 30, §§ 1º e 2º.",
+      "B": "CORRETA. É ilícito utilizar a advocacia pro bono como instrumento de publicidade para captação de clientela, conforme art. 30, § 3º.",
+      "C": "INCORRETA. A eventualidade é requisito expresso da advocacia pro bono. Atuação contínua ou não eventual não se enquadra automaticamente na definição do § 1º.",
+      "D": "INCORRETA. A advocacia pro bono é gratuita. Cobrar preços simbólicos descaracteriza a prestação gratuita exigida pelo art. 30, § 1º."
+    },
+    "trap": "A palavra-chave é “eventual, gratuita e voluntária”. Pro bono não é trabalho com desconto nem estratégia de marketing. A finalidade de captar clientes é expressamente vedada.",
+    "vade": "Vade Mecum: Código de Ética e Disciplina da OAB → art. 30, §§ 1º, 2º e 3º. A paginação varia conforme a edição.",
+    "example": "Uma advogada presta gratuitamente, de forma eventual, orientação jurídica a uma associação beneficente e seus assistidos sem recursos. Isso pode ser pro bono. Se ela usa o trabalho gratuito como campanha para atrair clientes pagantes, viola a vedação ética.",
+    "status": "Fundamentação conferida no Código de Ética e Disciplina da OAB. Gabarito definitivo do caderno Tipo 2: B."
+  },
+  "38-5": {
+    "title": "Direitos da advogada gestante",
+    "subject": "Ética",
+    "correct": "A",
+    "summary": "A advogada gestante tem direito à reserva de vaga em garagens dos fóruns dos tribunais e à entrada sem passar por detectores de metais e aparelhos de raios X. A preferência em audiências e sustentações orais depende de comprovação da condição; a suspensão de prazos após o parto é disciplinada por prazo próprio, não de 60 dias.",
+    "basis": "Lei 8.906/1994 (Estatuto da Advocacia), art. 7º-A, I, a e b: assegura à advogada gestante entrada em tribunais sem submissão a detectores de metais e aparelhos de raios X e reserva de vaga em garagens dos fóruns dos tribunais. Art. 7º-A, III: gestante, lactante, adotante ou advogada que der à luz tem preferência na ordem de sustentações orais e audiências mediante comprovação da condição. Art. 7º-A, IV e § 3º: a suspensão de prazos é direito da adotante ou da advogada que der à luz, quando única patrona, pelo prazo previsto no art. 313, § 6º, do CPC.",
+    "correctReason": "A alternativa A reproduz o art. 7º-A, I, b, do Estatuto: a advogada gestante tem direito à reserva de vaga nas garagens dos fóruns dos tribunais. A preferência em audiências e sustentações exige comprovação da condição; a suspensão de prazos é prevista para a advogada que der à luz ou adotar, quando única patrona, por prazo específico do CPC.",
+    "alternatives": {
+      "A": "CORRETA. A reserva de vaga em garagens dos fóruns dos tribunais é direito expresso da advogada gestante, previsto no art. 7º-A, I, b.",
+      "B": "INCORRETA. A preferência em audiências é assegurada, mas mediante comprovação da condição de gestante, lactante, adotante ou parturiente, conforme art. 7º-A, III.",
+      "C": "INCORRETA. A suspensão dos prazos processuais não é de 60 dias. O direito é da advogada que der à luz ou adotar, quando única patrona, observados os requisitos e o prazo do art. 313, § 6º, do CPC.",
+      "D": "INCORRETA. A preferência em sustentações orais é assegurada mediante comprovação, mas o prazo legal após o parto segue o art. 392 da CLT, e não 90 dias."
+    },
+    "trap": "Memorize os direitos separados: gestante = vaga na garagem e dispensa de detector/raio X; audiência e sustentação = preferência mediante comprovação; após parto/adoção = direitos específicos de licença e suspensão de prazos, com prazos legais próprios.",
+    "vade": "Vade Mecum: Estatuto da Advocacia (Lei 8.906/1994) → art. 7º-A; CPC → art. 313, § 6º; CLT → art. 392. A paginação varia conforme a edição.",
+    "example": "Uma advogada grávida pode solicitar vaga reservada na garagem do fórum e entrar sem passar por detector de metais ou raio X. Para pedir preferência na audiência, deve comprovar a gestação.",
+    "status": "Fundamentação conferida no Estatuto da Advocacia e nas normas processuais aplicáveis. Gabarito definitivo do caderno Tipo 2: A."
+  },
+  "38-46": {
+    "title": "Questão anulada pela banca",
+    "subject": "",
+    "correct": "ANULADA",
+    "summary": "A questão 46 do 38º Exame, caderno Tipo 2, foi anulada no gabarito definitivo da OAB. Não há alternativa correta a ser marcada.",
+    "basis": "Gabarito definitivo oficial da OAB para o XXXVIII Exame, caderno Tipo 2: questão 46 anulada.",
+    "correctReason": "Questão anulada pela banca. A pontuação foi atribuída a todos os examinandos.",
+    "alternatives": {
+      "A": "Não se aplica: questão anulada.",
+      "B": "Não se aplica: questão anulada.",
+      "C": "Não se aplica: questão anulada.",
+      "D": "Não se aplica: questão anulada."
+    },
+    "trap": "Não perca tempo tentando memorizar uma letra como correta: a banca anulou a questão.",
+    "vade": "Não há artigo a localizar para fins de gabarito, pois a questão foi anulada pela banca.",
+    "example": "No simulado, a questão deve aparecer como ANULADA e não contar como erro ou acerto por alternativa.",
+    "status": "ANULADA no gabarito definitivo."
+  },
+  "38-57": {
+    "title": "Questão anulada pela banca",
+    "subject": "",
+    "correct": "ANULADA",
+    "summary": "A questão 57 do 38º Exame, caderno Tipo 2, foi anulada no gabarito definitivo da OAB. Não há alternativa correta a ser marcada.",
+    "basis": "Gabarito definitivo oficial da OAB para o XXXVIII Exame, caderno Tipo 2: questão 57 anulada.",
+    "correctReason": "Questão anulada pela banca. A pontuação foi atribuída a todos os examinandos.",
+    "alternatives": {
+      "A": "Não se aplica: questão anulada.",
+      "B": "Não se aplica: questão anulada.",
+      "C": "Não se aplica: questão anulada.",
+      "D": "Não se aplica: questão anulada."
+    },
+    "trap": "Não perca tempo tentando memorizar uma letra como correta: a banca anulou a questão.",
+    "vade": "Não há artigo a localizar para fins de gabarito, pois a questão foi anulada pela banca.",
+    "example": "No simulado, a questão deve aparecer como ANULADA e não contar como erro ou acerto por alternativa.",
+    "status": "ANULADA no gabarito definitivo."
+  },
+  "38-61": {
+    "title": "Questão anulada pela banca",
+    "subject": "",
+    "correct": "ANULADA",
+    "summary": "A questão 61 do 38º Exame, caderno Tipo 2, foi anulada no gabarito definitivo da OAB. Não há alternativa correta a ser marcada.",
+    "basis": "Gabarito definitivo oficial da OAB para o XXXVIII Exame, caderno Tipo 2: questão 61 anulada.",
+    "correctReason": "Questão anulada pela banca. A pontuação foi atribuída a todos os examinandos.",
+    "alternatives": {
+      "A": "Não se aplica: questão anulada.",
+      "B": "Não se aplica: questão anulada.",
+      "C": "Não se aplica: questão anulada.",
+      "D": "Não se aplica: questão anulada."
+    },
+    "trap": "Não perca tempo tentando memorizar uma letra como correta: a banca anulou a questão.",
+    "vade": "Não há artigo a localizar para fins de gabarito, pois a questão foi anulada pela banca.",
+    "example": "No simulado, a questão deve aparecer como ANULADA e não contar como erro ou acerto por alternativa.",
+    "status": "ANULADA no gabarito definitivo."
   }
 }
