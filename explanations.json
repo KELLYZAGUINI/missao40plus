@@ -3398,5 +3398,95 @@
     "vade": "Vade Mecum: CTN → arts. 34, 123, 134, II, e 174. A paginação varia conforme a edição.",
     "example": "Uma criança herda metade de um imóvel e seu tutor administra o bem. Mesmo que o contrato de locação diga que o inquilino pagará IPTU, o Município pode cobrar do proprietário e, preenchidos os requisitos do art. 134, do tutor responsável. O ajuste privado permite eventual regresso contra o locatário, mas não altera a obrigação perante o Fisco.",
     "status": "Fundamentação conferida no CTN. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "39-26": {
+    "title": "IRPF sobre remuneração renomeada como indenização em convenção coletiva",
+    "subject": "Direito Tributário",
+    "correct": "D",
+    "summary": "A natureza tributária de uma verba decorre de sua realidade econômica e jurídica, não do nome escolhido em convenção coletiva. Se a parcela remunera plantões efetivamente trabalhados, constitui rendimento do trabalho e integra a base do IRPF, ainda que sindicato e empregador a chamem de “indenização de plantões”.",
+    "basis": "Código Tributário Nacional, art. 43, caput e § 1º: o imposto de renda incide sobre a aquisição de disponibilidade econômica ou jurídica de renda, compreendida como produto do capital, do trabalho ou da combinação de ambos; a incidência independe da denominação da receita ou do rendimento, da localização, condição jurídica ou nacionalidade da fonte, da origem e da forma de percepção. CTN, art. 123: convenções particulares relativas à responsabilidade pelo pagamento de tributos não podem ser opostas à Fazenda Pública para modificar a definição legal do sujeito passivo.",
+    "correctReason": "Os plantões de final de semana são trabalho efetivamente prestado e a parcela é contraprestação remuneratória. A convenção coletiva não pode alterar a natureza tributária do rendimento apenas mudando seu nome para “indenização”. O art. 43, § 1º, do CTN determina que a incidência independe da denominação da verba. Portanto, deve haver retenção do IRPF, observadas as regras de apuração.",
+    "alternatives": {
+      "A": "INCORRETA. A simples atribuição de nome indenizatório não transforma remuneração por trabalho em indenização. É necessário analisar a natureza efetiva da verba e se há acréscimo patrimonial.",
+      "B": "INCORRETA. A convenção coletiva não pode afastar a incidência tributária de rendimento remuneratório. A autonomia coletiva não altera o fato gerador do IRPF.",
+      "C": "INCORRETA. Convenção coletiva não é lei tributária instituidora de isenção. A isenção depende de lei específica e a verba continua sendo remuneração pelo trabalho.",
+      "D": "CORRETA. O IRPF incide independentemente da denominação do rendimento, conforme art. 43, § 1º, do CTN."
+    },
+    "trap": "Não caia no rótulo. Salário chamado de “indenização” continua sendo salário se remunera trabalho e gera acréscimo patrimonial. O nome dado pela CCT não altera o fato gerador do IRPF.",
+    "vade": "Vade Mecum: Código Tributário Nacional → art. 43, caput e § 1º; art. 123. A paginação varia conforme a edição.",
+    "example": "Uma empresa paga R$ 500 por plantão trabalhado e a convenção chama a verba de “indenização”. Como o valor remunera o trabalho, continua sendo rendimento tributável; o nome não afasta o IRPF.",
+    "status": "Fundamentação conferida no CTN. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "39-27": {
+    "title": "Imunidade tributária não alcança sindicato patronal",
+    "subject": "Direito Tributário",
+    "correct": "A",
+    "summary": "A imunidade de impostos prevista no art. 150, VI, c, da Constituição alcança entidades sindicais dos trabalhadores, não sindicatos de empregadores. A categoria econômica patronal não está abrangida pelo texto constitucional, ainda que o sindicato não tenha finalidade lucrativa.",
+    "basis": "Constituição Federal, art. 150, VI, c: veda a instituição de impostos sobre patrimônio, renda ou serviços de partidos políticos e suas fundações, entidades sindicais dos trabalhadores, instituições de educação e assistência social sem fins lucrativos, atendidos os requisitos legais. Art. 150, § 4º: a imunidade compreende apenas patrimônio, renda e serviços relacionados às finalidades essenciais das entidades mencionadas.",
+    "correctReason": "O sindicato pretendido representa empregadores do setor têxtil, ou seja, categoria econômica patronal. O art. 150, VI, c, concede imunidade às entidades sindicais dos trabalhadores, não aos sindicatos patronais. A ausência de finalidade lucrativa e a aplicação dos recursos nas finalidades essenciais não ampliam o alcance subjetivo da imunidade.",
+    "alternatives": {
+      "A": "CORRETA. A Constituição menciona expressamente entidades sindicais dos trabalhadores, não sindicatos patronais. Não há imunidade geral de impostos para sindicato de empregadores.",
+      "B": "INCORRETA. A categoria econômica não é o motivo determinante; o ponto é que a imunidade constitucional foi concedida às entidades sindicais dos trabalhadores, independentemente do setor.",
+      "C": "INCORRETA. A ausência de finalidade lucrativa e a não distribuição de patrimônio não bastam para incluir sindicato patronal na imunidade prevista para sindicatos de trabalhadores.",
+      "D": "INCORRETA. A aplicação dos recursos às finalidades essenciais é requisito de alcance da imunidade, mas não transforma sindicato patronal em entidade sindical de trabalhadores."
+    },
+    "trap": "Leia o texto constitucional com precisão: “entidades sindicais dos trabalhadores”. A imunidade não se estende automaticamente ao sindicato patronal, mesmo sem fins lucrativos.",
+    "vade": "Vade Mecum: Constituição Federal → art. 150, VI, c, e § 4º. A paginação varia conforme a edição.",
+    "example": "Um sindicato de empregados pode invocar a imunidade constitucional de impostos sobre patrimônio, renda e serviços vinculados às finalidades essenciais. Um sindicato de empregadores não está incluído nessa hipótese específica.",
+    "status": "Fundamentação conferida no texto constitucional. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "39-28": {
+    "title": "Empréstimo compulsório exige lei complementar",
+    "subject": "Direito Tributário",
+    "correct": "D",
+    "summary": "A União pode instituir empréstimo compulsório para atender a despesas extraordinárias decorrentes de calamidade pública, guerra externa ou sua iminência. Contudo, a instituição exige lei complementar. Lei ordinária federal não é instrumento legislativo suficiente, ainda que haja calamidade e urgência.",
+    "basis": "Constituição Federal, art. 148, caput: a União, mediante lei complementar, poderá instituir empréstimos compulsórios. Inciso I: para atender a despesas extraordinárias decorrentes de calamidade pública, guerra externa ou sua iminência. Parágrafo único: a aplicação dos recursos provenientes do empréstimo compulsório será vinculada à despesa que fundamentou sua instituição. Art. 150, § 1º: o empréstimo compulsório do art. 148, I, é exceção à anterioridade nonagesimal, mas não dispensa a exigência de lei complementar.",
+    "correctReason": "A pandemia foi declarada calamidade pública e as despesas sanitárias extraordinárias se enquadram na hipótese material do art. 148, I. Entretanto, a Constituição exige lei complementar para instituir empréstimo compulsório. Como foi editada lei ordinária, há vício formal de inconstitucionalidade. A urgência não supre a reserva de lei complementar.",
+    "alternatives": {
+      "A": "INCORRETA. A finalidade atende ao art. 148, I, mas isso não basta: o empréstimo compulsório deve ser instituído por lei complementar.",
+      "B": "INCORRETA. A legalidade tributária exige lei, mas a Constituição exige espécie normativa específica: lei complementar, não lei ordinária.",
+      "C": "INCORRETA. O empréstimo compulsório do art. 148, I, está excepcionado da anterioridade nonagesimal pelo art. 150, § 1º. O vício principal é a forma legislativa.",
+      "D": "CORRETA. A Constituição exige lei complementar para instituir empréstimo compulsório, conforme art. 148, caput."
+    },
+    "trap": "Não confunda a hipótese material com a forma legislativa. Calamidade pública autoriza empréstimo compulsório (art. 148, I), mas ele só pode ser instituído por lei complementar. A exceção à noventena não elimina essa exigência.",
+    "vade": "Vade Mecum: Constituição Federal → arts. 148, caput e I, e 150, § 1º. A paginação varia conforme a edição.",
+    "example": "Diante de calamidade pública, a União pode instituir empréstimo compulsório para despesas extraordinárias, mas precisa aprovar lei complementar. Uma lei ordinária, ainda que urgente, não atende à reserva constitucional.",
+    "status": "Fundamentação conferida na Constituição Federal. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "39-29": {
+    "title": "Protesto extrajudicial de Certidão de Dívida Ativa",
+    "subject": "Direito Tributário",
+    "correct": "C",
+    "summary": "O protesto extrajudicial de Certidão de Dívida Ativa é constitucional e legítimo. A Lei 9.492/1997 inclui expressamente as CDAs entre os títulos sujeitos a protesto, e o STF decidiu que essa medida não constitui sanção política desproporcional nem viola, por si só, o sigilo fiscal.",
+    "basis": "Lei 9.492/1997, art. 1º, parágrafo único, incluído pela Lei 12.767/2012: incluem-se entre os títulos sujeitos a protesto as certidões de dívida ativa da União, dos Estados, do Distrito Federal, dos Municípios e das respectivas autarquias e fundações públicas. STF, ADI 5.135: reconheceu a constitucionalidade do protesto de CDA, por ser mecanismo legítimo de cobrança extrajudicial e não configurar sanção política.",
+    "correctReason": "João foi notificado, não pagou nem impugnou a dívida e a CDA foi encaminhada a protesto. A Lei 9.492/1997 autoriza expressamente o protesto de CDA. O STF, na ADI 5.135, declarou constitucional essa prática, entendendo que ela não é sanção política ilegítima. Portanto, o protesto é válido.",
+    "alternatives": {
+      "A": "INCORRETA. O protesto de CDA tem previsão legal e foi reconhecido como constitucional pelo STF. Não representa, por si só, violação ao sigilo fiscal nem dano ilícito à honra.",
+      "B": "INCORRETA. A lei permite expressamente o protesto de dívida ativa tributária e não tributária. Não é restrito a débitos não tributários.",
+      "C": "CORRETA. O protesto tem previsão legal expressa e foi declarado constitucional pelo STF na ADI 5.135.",
+      "D": "INCORRETA. A legislação e a jurisprudência não impedem automaticamente a inscrição do devedor em cadastros de proteção ao crédito, observados os requisitos legais. A validade do protesto não depende dessa distinção."
+    },
+    "trap": "Atenção: CDA pode ser protestada. O STF julgou constitucional o parágrafo único do art. 1º da Lei 9.492/1997 na ADI 5.135. Não confunda protesto legítimo com sanção política proibida.",
+    "vade": "Vade Mecum: Lei 9.492/1997 → art. 1º, parágrafo único; Lei 12.767/2012 → art. 25. Jurisprudência: STF, ADI 5.135. A paginação varia conforme a edição.",
+    "example": "O Estado inscreve crédito de IPVA em dívida ativa e encaminha a CDA ao cartório. O protesto é permitido pela Lei 9.492/1997 e foi considerado constitucional pelo STF, desde que observados os procedimentos legais.",
+    "status": "Fundamentação conferida na Lei 9.492/1997 e na ADI 5.135 do STF."
+  },
+  "39-30": {
+    "title": "Reclamação acolhida por violação de súmula vinculante e dever de adequação administrativa",
+    "subject": "Direito Administrativo",
+    "correct": "D",
+    "summary": "Quando o STF acolhe reclamação fundada em violação de súmula vinculante, a autoridade administrativa que praticou o ato e o órgão competente para julgar o recurso devem adequar futuras decisões administrativas em casos semelhantes. O descumprimento pode gerar responsabilização pessoal nas esferas cível, administrativa e penal.",
+    "basis": "Lei 9.784/1999, art. 64-B, incluído pela Lei 11.417/2006: acolhida pelo STF reclamação fundada em violação de enunciado de súmula vinculante, será dada ciência à autoridade prolatora e ao órgão competente para julgamento do recurso, que deverão adequar futuras decisões administrativas em casos semelhantes, sob pena de responsabilização pessoal nas esferas cível, administrativa e penal. Súmula Vinculante 44 do STF: só por lei se pode sujeitar candidato a cargo público a exame psicotécnico.",
+    "correctReason": "O STF já acolheu reclamação contra o Município por violação da Súmula Vinculante 44 e deu ciência à autoridade prolatora e ao órgão competente. Em novo concurso, o mesmo Secretário repetiu a exigência de exame psicotécnico sem lei. Maria deve formular pedido de reconsideração ao Secretário, apontando o dever de adequação previsto no art. 64-B e o risco de responsabilização pessoal.",
+    "alternatives": {
+      "A": "INCORRETA. O prazo decadencial do mandado de segurança é de 120 dias, e não 180. Além disso, a questão cobra a providência administrativa prevista no art. 64-B da Lei 9.784/1999.",
+      "B": "INCORRETA. A ação popular não é o instrumento específico previsto para fazer cumprir a decisão em reclamação por súmula vinculante, e não cabe pedir condenação criminal nessa via.",
+      "C": "INCORRETA. A Lei 9.784/1999 não prevê afastamento cautelar punitivo do Secretário por um ano nessa hipótese. A consequência legal é o dever de adequar decisões futuras, sob pena de responsabilização pessoal.",
+      "D": "CORRETA. O art. 64-B determina que a autoridade prolatora e o órgão recursal adequem decisões futuras em casos semelhantes, sob pena de responsabilidade pessoal nas esferas cível, administrativa e penal."
+    },
+    "trap": "A FGV cobra o art. 64-B da Lei 9.784/1999, incluído pela Lei 11.417/2006. Depois de reclamação acolhida pelo STF por violação de súmula vinculante, a autoridade deve adequar futuras decisões semelhantes.",
+    "vade": "Vade Mecum: Lei 9.784/1999 → art. 64-B; Lei 11.417/2006 → art. 9º; STF, Súmula Vinculante 44. A paginação varia conforme a edição.",
+    "example": "O STF acolhe reclamação porque um Município exigiu exame psicotécnico sem lei. Em concurso posterior, a mesma autoridade repete a ilegalidade. O candidato pode pedir reconsideração e invocar o art. 64-B, que impõe adequação e prevê responsabilização pessoal.",
+    "status": "Fundamentação conferida na Lei 9.784/1999, Lei 11.417/2006 e Súmula Vinculante 44 do STF. Gabarito definitivo do caderno Tipo 1: D."
   }
 }
