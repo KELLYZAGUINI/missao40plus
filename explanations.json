@@ -3920,5 +3920,95 @@
     "vade": "Vade Mecum: Constituição Federal → art. 105, I, i; Lei 9.307/1996 → arts. 34 a 40; CPC → arts. 960 e 961. A paginação varia conforme a edição.",
     "example": "Uma empresa ganha arbitragem em Londres contra ex-diretor brasileiro que só possui bens no Brasil. Antes de penhorar os bens aqui, deve pedir ao STJ a homologação da sentença arbitral estrangeira.",
     "status": "Fundamentação conferida na Constituição Federal, na Lei de Arbitragem e no CPC. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "39-56": {
+    "title": "Parcelamento do art. 916 do CPC não se aplica ao cumprimento de sentença",
+    "subject": "Processo Civil",
+    "correct": "D",
+    "summary": "O parcelamento previsto no art. 916 do CPC permite ao executado, em execução de título extrajudicial, reconhecer o crédito, depositar 30% e parcelar o restante em até seis vezes. O § 7º exclui expressamente sua aplicação ao cumprimento de sentença. Nessa fase, o devedor só pode parcelar por acordo com o credor.",
+    "basis": "Código de Processo Civil, art. 916, caput: no prazo para embargos, reconhecendo o crédito e depositando 30% do valor em execução, acrescido de custas e honorários, o executado pode requerer o pagamento do restante em até seis parcelas mensais, com correção monetária e juros de 1% ao mês. Art. 916, § 7º: o disposto no artigo não se aplica ao cumprimento da sentença.",
+    "correctReason": "Estevão está na fase de cumprimento definitivo de sentença, não em execução de título extrajudicial. O art. 916, § 7º, exclui expressamente o parcelamento legal nessa fase. O executado pode propor acordo, mas depende da concordância do exequente; não tem direito unilateral de impor o parcelamento.",
+    "alternatives": {
+      "A": "INCORRETA. O parcelamento não é direito do executado no cumprimento de sentença e, mesmo na execução extrajudicial, exige observância dos requisitos legais.",
+      "B": "INCORRETA. Reconhecer o débito e depositar 30% não torna aplicável o art. 916 ao cumprimento de sentença, pois o § 7º o exclui expressamente.",
+      "C": "INCORRETA. O parcelamento do art. 916 não é restrito ao período anterior ao cumprimento; ele é próprio da execução de título extrajudicial. A vedação está no cumprimento de sentença.",
+      "D": "CORRETA. O art. 916, § 7º, determina que o parcelamento legal não se aplica ao cumprimento de sentença."
+    },
+    "trap": "Art. 916 = execução de título extrajudicial. § 7º = não se aplica ao cumprimento de sentença. O devedor pode negociar, mas não impor o parcelamento ao credor.",
+    "vade": "Vade Mecum: CPC → art. 916, caput e § 7º. A paginação varia conforme a edição.",
+    "example": "Uma pessoa é condenada a pagar R$ 60 mil por sentença transitada em julgado. Não pode exigir parcelamento de 30% mais seis parcelas com base no art. 916; precisa de acordo com o credor.",
+    "status": "Fundamentação conferida no Código de Processo Civil. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "39-57": {
+    "title": "Atos infracionais não geram reincidência nem maus antecedentes",
+    "subject": "Direito Penal",
+    "correct": "A",
+    "summary": "Medidas socioeducativas aplicadas por atos infracionais não equivalem a condenações criminais e não podem ser utilizadas para reconhecer reincidência ou maus antecedentes em processo penal posterior. Ato infracional é conduta descrita como crime ou contravenção praticada por adolescente, sujeito ao regime próprio do ECA.",
+    "basis": "Estatuto da Criança e do Adolescente, art. 103: considera-se ato infracional a conduta descrita como crime ou contravenção penal. Art. 104: são penalmente inimputáveis os menores de 18 anos, sujeitos às medidas previstas no ECA. Código Penal, art. 63: reincidência exige que o agente cometa novo crime depois de transitar em julgado sentença que o tenha condenado por crime anterior. Art. 59: circunstâncias judiciais e antecedentes devem ser avaliados a partir de dados juridicamente aptos, não de medidas socioeducativas.",
+    "correctReason": "João tinha 17 anos quando praticou os atos infracionais e recebeu medidas socioeducativas. Por ser penalmente inimputável, não houve condenação criminal. Essas medidas não podem ser consideradas para reincidência nem para maus antecedentes em processo posterior. Como ele nunca respondeu por outros crimes, é tecnicamente primário e possui bons antecedentes.",
+    "alternatives": {
+      "A": "CORRETA. Atos infracionais e medidas socioeducativas não geram reincidência nem maus antecedentes, pois não são condenações criminais de pessoa penalmente imputável.",
+      "B": "INCORRETA. A pluralidade de atos infracionais não configura reincidência. O art. 63 do CP exige condenação criminal transitada em julgado por crime anterior.",
+      "C": "INCORRETA. Atos infracionais não podem ser usados como maus antecedentes. A jurisprudência do STJ afasta essa valoração negativa.",
+      "D": "INCORRETA. A mesma medida socioeducativa não pode ser convertida em reincidência ou maus antecedentes. Não existe dupla valoração possível de atos infracionais como circunstância judicial."
+    },
+    "trap": "Ato infracional não é condenação criminal. Menor de 18 anos é penalmente inimputável (ECA, art. 104); reincidência exige condenação criminal transitada em julgado (CP, art. 63).",
+    "vade": "Vade Mecum: ECA → arts. 103 e 104; Código Penal → arts. 59 e 63. Jurisprudência do STJ: atos infracionais não configuram maus antecedentes nem reincidência.",
+    "example": "Uma pessoa praticou atos infracionais aos 16 anos e recebeu medida socioeducativa. Aos 20, comete novo crime. O juiz não pode usar as medidas da adolescência para reconhecer reincidência ou maus antecedentes.",
+    "status": "Fundamentação conferida no ECA, no Código Penal e na jurisprudência do STJ. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "39-58": {
+    "title": "Prolongamento ilegal de prisão e crime de abuso de autoridade",
+    "subject": "Direito Penal",
+    "correct": "B",
+    "summary": "A autoridade que, sem motivo justo e excepcionalíssimo, deixa de executar imediatamente alvará de soltura ou de promover a libertação quando esgotado o prazo legal ou judicial pratica crime de abuso de autoridade. O diretor da unidade prisional que mantém o preso por cinco dias após o fim da prisão temporária responde pelo art. 12, parágrafo único, IV, da Lei 13.869/2019.",
+    "basis": "Lei 13.869/2019 (Lei de Abuso de Autoridade), art. 12, caput: deixar injustificadamente de comunicar prisão em flagrante à autoridade judiciária no prazo legal. Parágrafo único, IV: incorre na mesma pena quem prolonga a execução de pena privativa de liberdade, prisão temporária, prisão preventiva, medida de segurança ou internação, deixando, sem motivo justo e excepcionalíssimo, de executar o alvará de soltura imediatamente após recebido ou de promover a soltura quando esgotado o prazo judicial ou legal.",
+    "correctReason": "A prisão temporária de Maciel já havia alcançado o prazo legal e o alvará de soltura foi ignorado dolosamente por cinco dias, sem justificativa excepcional. A conduta está expressamente tipificada no art. 12, parágrafo único, IV, da Lei 13.869/2019. O motivo de vingança reforça o dolo, mas a tipificação decorre do prolongamento ilegal da prisão.",
+    "alternatives": {
+      "A": "INCORRETA. Não houve solicitação ou recebimento de vantagem indevida, elemento necessário à corrupção passiva. O fato é prolongamento ilegal da privação de liberdade.",
+      "B": "CORRETA. A conduta se enquadra no art. 12, parágrafo único, IV, da Lei de Abuso de Autoridade.",
+      "C": "INCORRETA. Não se trata de simples desobediência a ordem legal. Há tipo penal específico na Lei 13.869/2019 para prolongar ilegalmente a prisão.",
+      "D": "INCORRETA. O alvará não foi cumprido imediatamente. A manutenção do preso por cinco dias após o prazo legal configura o crime, ainda que a soltura tenha ocorrido depois."
+    },
+    "trap": "O alvará deve ser cumprido imediatamente. A Lei de Abuso de Autoridade tipifica o prolongamento de prisão sem motivo justo e excepcionalíssimo, mesmo que o preso seja solto dias depois.",
+    "vade": "Vade Mecum: Lei 13.869/2019 → art. 12, parágrafo único, IV. A paginação varia conforme a edição.",
+    "example": "A prisão temporária termina na sexta-feira e o diretor recebe alvará de soltura, mas mantém o preso até quarta-feira seguinte sem justificativa. A demora configura abuso de autoridade, conforme art. 12, parágrafo único, IV.",
+    "status": "Fundamentação conferida na Lei 13.869/2019. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "39-59": {
+    "title": "Instigação ao suicídio com vítima menor de 14 anos e lesão gravíssima",
+    "subject": "Direito Penal",
+    "correct": "B",
+    "summary": "Quando a instigação ao suicídio resulta em lesão corporal gravíssima na vítima menor de 14 anos, o art. 122, § 6º, do Código Penal determina que o agente responda pelo crime de lesão corporal gravíssima previsto no art. 129, § 2º. No caso, a tetraplegia configura perda ou inutilização de membros/funções, e Pablo tinha 13 anos.",
+    "basis": "Código Penal, art. 122, caput: induzir ou instigar alguém a suicidar-se ou praticar automutilação. § 1º: se da tentativa de suicídio resulta lesão corporal grave ou gravíssima, prevê pena de reclusão de um a três anos. § 3º, II: a pena é duplicada se a vítima é menor ou tem diminuída a capacidade de resistência. § 6º: se o crime do § 1º resulta em lesão corporal gravíssima e é cometido contra menor de 14 anos ou pessoa sem discernimento/resistência, o agente responde pelo crime descrito no art. 129, § 2º, do CP. Art. 129, § 2º, III: perda ou inutilização de membro, sentido ou função.",
+    "correctReason": "Luís instigou Pablo, de 13 anos, a cometer suicídio. A tentativa resultou em tetraplegia, que constitui lesão corporal gravíssima por perda ou inutilização de função. Como a vítima era menor de 14 anos, incide a regra específica do art. 122, § 6º: Luís responde pelo crime de lesão corporal gravíssima do art. 129, § 2º. Não se aplica perdão judicial, e não se trata de simples tentativa de instigação.",
+    "alternatives": {
+      "A": "INCORRETA. Não houve morte; além disso, o art. 122, § 6º, desloca a responsabilização para lesão corporal gravíssima quando a vítima menor de 14 anos sofre esse resultado.",
+      "B": "CORRETA. A vítima tinha 13 anos e sofreu lesão gravíssima. O art. 122, § 6º, determina a responsabilização pelo crime do art. 129, § 2º, do CP.",
+      "C": "INCORRETA. A instigação foi efetivamente realizada e a vítima tentou o suicídio, com resultado gravíssimo. Não existe “tentativa de instigação” como enquadramento adequado ao caso.",
+      "D": "INCORRETA. O perdão judicial não é automático e não se aplica independentemente da gravidade das consequências. A lei prevê expressamente a responsabilização por lesão gravíssima."
+    },
+    "trap": "A idade da vítima muda o enquadramento: tentativa de suicídio + lesão gravíssima + vítima menor de 14 anos = art. 122, § 6º, combinado com art. 129, § 2º. Tetraplegia = perda/inutilização de função.",
+    "vade": "Vade Mecum: Código Penal → art. 122, §§ 1º, 3º, II, e 6º; art. 129, § 2º, III. A paginação varia conforme a edição.",
+    "example": "Um adulto instiga criança de 13 anos a se suicidar. A criança sobrevive, mas fica tetraplégica. O agente responde por lesão corporal gravíssima, por força do art. 122, § 6º, e não apenas pela forma simples de instigação.",
+    "status": "Fundamentação conferida no Código Penal, com redação da Lei 13.968/2019. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "39-60": {
+    "title": "Desistência voluntária antes da consumação do furto",
+    "subject": "Direito Penal",
+    "correct": "B",
+    "summary": "A desistência voluntária ocorre quando o agente já iniciou a execução do crime, mas, por vontade própria, decide não prosseguir. Ele responde apenas pelos atos já praticados. No caso, Paulo iniciou a execução do furto ao colocar a mão na bolsa e segurar a carteira, mas desistiu espontaneamente antes de subtrair o bem.",
+    "basis": "Código Penal, art. 14, II: crime tentado quando, iniciada a execução, não se consuma por circunstâncias alheias à vontade do agente. Art. 15: o agente que voluntariamente desiste de prosseguir na execução ou impede que o resultado se produza só responde pelos atos já praticados. Art. 16: arrependimento posterior exige crime sem violência ou grave ameaça, reparação do dano ou restituição da coisa até o recebimento da denúncia ou queixa.",
+    "correctReason": "Paulo já havia iniciado atos executórios do furto: colocou a mão na bolsa e segurou a carteira. Contudo, por decisão livre e espontânea, interrompeu a execução antes da subtração. Como a interrupção decorreu de sua vontade, aplica-se a desistência voluntária do art. 15, e não a tentativa, que exige circunstância alheia à vontade do agente.",
+    "alternatives": {
+      "A": "INCORRETA. Arrependimento posterior ocorre depois da consumação, com reparação do dano ou restituição da coisa antes do recebimento da denúncia. O furto não se consumou.",
+      "B": "CORRETA. Paulo iniciou a execução, mas voluntariamente desistiu de prosseguir antes da consumação. Incide o art. 15 do CP.",
+      "C": "INCORRETA. A tentativa exige que a não consumação decorra de circunstâncias alheias à vontade do agente. Aqui, Paulo parou por decisão própria.",
+      "D": "INCORRETA. Arrependimento eficaz ocorre quando o agente já praticou todos os atos executórios, mas impede voluntariamente a produção do resultado. Paulo ainda podia prosseguir e simplesmente desistiu."
+    },
+    "trap": "Desistência voluntária = ainda podia continuar, mas parou por vontade própria. Arrependimento eficaz = já fez tudo, mas impede o resultado. Tentativa = não consumou por circunstância alheia à vontade.",
+    "vade": "Vade Mecum: Código Penal → arts. 14, II, 15 e 16. A paginação varia conforme a edição.",
+    "example": "Uma pessoa começa a retirar uma carteira da bolsa, mas, sem ser descoberta ou impedida, muda de ideia e solta o objeto. Responde apenas pelos atos já praticados, se constituírem outro delito; não responde por tentativa de furto, por desistência voluntária.",
+    "status": "Fundamentação conferida no Código Penal. Gabarito definitivo do caderno Tipo 1: B."
   }
 }
