@@ -1796,5 +1796,95 @@
     "vade": "Vade Mecum: Constituição Federal → arts. 1º, caput; 18; 34; e 35. A paginação varia conforme a edição.",
     "example": "Se um Município declara independência, a conduta é inconstitucional. Mas o Presidente não pode decretar intervenção federal diretamente na Prefeitura. O Estado-membro deverá adotar, se presentes os requisitos, o mecanismo de intervenção municipal previsto no art. 35.",
     "status": "Fundamentação conferida na Constituição Federal. Gabarito definitivo do caderno Tipo 2: C."
+  },
+  "38-16": {
+    "title": "Gratuidade do ensino público básico e impossibilidade de taxa",
+    "subject": "Direito Constitucional",
+    "correct": "A",
+    "summary": "A Constituição assegura a gratuidade do ensino público em estabelecimentos oficiais. Como a educação básica abrange a educação infantil, o ensino fundamental e o ensino médio, o Município não pode instituir taxa cobrada dos estudantes para financiar o acesso aos serviços educacionais oficiais.",
+    "basis": "Constituição Federal, art. 206, IV: gratuidade do ensino público em estabelecimentos oficiais. Art. 208, I: educação básica obrigatória e gratuita dos 4 aos 17 anos, assegurada também a oferta gratuita a todos os que a ela não tiveram acesso na idade própria. Art. 208, II: progressiva universalização do ensino médio gratuito. Art. 211, § 2º: Municípios atuarão prioritariamente no ensino fundamental e na educação infantil.",
+    "correctReason": "O projeto pretende cobrar taxa dos usuários da educação básica municipal. O art. 206, IV, garante a gratuidade do ensino público em estabelecimentos oficiais; o art. 208 assegura a educação básica gratuita. A cobrança de taxa como contraprestação pelo acesso à escola pública violaria diretamente a Constituição. A insuficiência de recursos orçamentários não autoriza afastar a gratuidade.",
+    "alternatives": {
+      "A": "CORRETA. A cobrança violaria a gratuidade do ensino público em estabelecimentos oficiais, assegurada pelo art. 206, IV, e pelo art. 208 da Constituição.",
+      "B": "INCORRETA. O princípio da proporcionalidade não permite cobrar taxa por serviço público que a Constituição determina ser gratuito. A gratuidade não depende do valor cobrado.",
+      "C": "INCORRETA. A gratuidade do ensino público oficial não é reservada apenas aos hipossuficientes. A Constituição assegura o acesso gratuito, sem cobrança de taxa dos estudantes.",
+      "D": "INCORRETA. A gratuidade alcança a educação básica e inclui o ensino médio, conforme art. 208, I e II. Não se limita ao ensino fundamental."
+    },
+    "trap": "Não confunda gratuidade do ensino público com gratuidade apenas para pessoas pobres. O art. 206, IV, assegura ensino público gratuito em estabelecimentos oficiais; a cobrança de taxa de matrícula ou de frequência não pode ser condicionada à renda.",
+    "vade": "Vade Mecum: Constituição Federal → arts. 206, IV; 208, I e II; e 211, § 2º. A paginação varia conforme a edição.",
+    "example": "Uma Prefeitura não pode cobrar taxa mensal para que crianças e adolescentes frequentem escolas públicas municipais. A educação básica em estabelecimento oficial deve ser gratuita, independentemente da renda familiar.",
+    "status": "Fundamentação conferida no texto constitucional. Gabarito definitivo do caderno Tipo 2: A."
+  },
+  "38-17": {
+    "title": "Garantias judiciais não suspensíveis em estado de emergência",
+    "subject": "Direitos Humanos",
+    "correct": "C",
+    "summary": "A Convenção Americana admite, em situações excepcionais, a suspensão de determinadas obrigações, mas não permite suspender garantias judiciais indispensáveis à proteção dos direitos que não podem ser suspensos. O habeas corpus e o amparo são garantias essenciais e devem permanecer disponíveis durante estados de emergência.",
+    "basis": "Convenção Americana sobre Direitos Humanos, art. 27, §§ 1º e 2º: admite suspensão de certas obrigações em guerra, perigo público ou emergência que ameace a independência ou segurança do Estado, mas proíbe suspensão dos direitos enumerados no § 2º e das garantias judiciais indispensáveis à sua proteção. Corte Interamericana de Direitos Humanos, Opinião Consultiva OC-8/87: habeas corpus e amparo são garantias judiciais indispensáveis que não podem ser suspensas. OC-9/87: identifica garantias judiciais essenciais que devem ser preservadas em estados de emergência.",
+    "correctReason": "O Governo invoca o art. 27 da Convenção, mas interpreta-o de forma incompleta. As garantias judiciais essenciais, como habeas corpus e amparo, não podem ser suspensas quando necessárias para proteger direitos inderrogáveis. As Opiniões Consultivas OC-8/87 e OC-9/87 da Corte Interamericana deixam claro que o estado de emergência não autoriza eliminar esses mecanismos de proteção.",
+    "alternatives": {
+      "A": "INCORRETA. A impossibilidade de suspensão não depende apenas de a garantia estar nominalmente listada no art. 27, § 2º. A Corte Interamericana reconhece que garantias judiciais essenciais para proteger direitos inderrogáveis também não podem ser suspensas.",
+      "B": "INCORRETA. O Poder Executivo não pode suspender o habeas corpus e depois obter uma confirmação judicial para legitimar a medida. As garantias judiciais essenciais devem permanecer disponíveis.",
+      "C": "CORRETA. Habeas corpus e amparo são garantias judiciais indispensáveis para proteger direitos não suspensíveis e não podem ser cancelados ou descontinuados durante a emergência.",
+      "D": "INCORRETA. A soberania nacional não autoriza suspender garantias judiciais essenciais. O estado de emergência não elimina a proteção convencional dos direitos inderrogáveis."
+    },
+    "trap": "A pegadinha é pensar que só os direitos expressamente listados no art. 27, § 2º, são protegidos. As garantias judiciais indispensáveis à proteção desses direitos também não podem ser suspensas, conforme OC-8/87 e OC-9/87.",
+    "vade": "Vade Mecum: Convenção Americana sobre Direitos Humanos → art. 27, especialmente § 2º. Consulte Corte IDH, Opiniões Consultivas OC-8/87 e OC-9/87. A paginação varia conforme a edição.",
+    "example": "Mesmo durante estado de emergência, uma pessoa detida deve poder questionar a legalidade da prisão por habeas corpus. O Estado não pode suspender esse mecanismo quando ele é necessário para proteger direitos fundamentais inderrogáveis.",
+    "status": "Fundamentação conferida na Convenção Americana e nas Opiniões Consultivas OC-8/87 e OC-9/87 da Corte Interamericana. Gabarito definitivo do caderno Tipo 2: C."
+  },
+  "38-18": {
+    "title": "Direito de resposta no mesmo órgão de difusão",
+    "subject": "Direitos Humanos",
+    "correct": "C",
+    "summary": "A Convenção Americana sobre Direitos Humanos assegura o direito de resposta ou retificação a quem for atingido por informações inexatas ou ofensivas divulgadas ao público. A resposta deve ocorrer no mesmo órgão de difusão em que foi veiculada a informação, nas condições estabelecidas em lei.",
+    "basis": "Convenção Americana sobre Direitos Humanos, art. 14, § 1º: toda pessoa atingida por informações inexatas ou ofensivas emitidas em seu prejuízo por meios de difusão legalmente regulamentados e dirigidos ao público em geral tem direito de resposta ou retificação no mesmo órgão de difusão, nas condições estabelecidas pela lei.",
+    "correctReason": "O prefeito divulgou informações inexatas e ofensivas pelo site da Prefeitura. O direito de resposta decorre do art. 14 da Convenção Americana e deve ser exercido no mesmo órgão de difusão em que ocorreu a divulgação. Como a informação foi publicada no site institucional, a resposta deve ocorrer nesse mesmo meio, não em rádio escolhido pelo ofendido.",
+    "alternatives": {
+      "A": "INCORRETA. O direito de resposta não permite ao ofendido escolher livremente qualquer órgão de difusão. A Convenção determina que a resposta seja feita no mesmo meio em que a informação foi divulgada.",
+      "B": "INCORRETA. A Convenção não exige o meio de maior audiência. A regra é a utilização do mesmo órgão de difusão da publicação ofensiva ou inexata.",
+      "C": "CORRETA. O art. 14, § 1º, assegura o direito de resposta ou retificação no mesmo órgão de difusão em que ocorreu a publicação.",
+      "D": "INCORRETA. O direito de resposta não depende de encerramento de ação judicial em última instância. É garantia prevista diretamente na Convenção Americana, observadas as condições legais."
+    },
+    "trap": "A palavra-chave é “mesmo”. A resposta deve ocorrer no mesmo órgão de difusão que publicou a informação inexata ou ofensiva. Não é necessariamente o meio escolhido pelo ofendido nem o de maior audiência.",
+    "vade": "Vade Mecum: Convenção Americana sobre Direitos Humanos (Pacto de San José da Costa Rica) → art. 14, § 1º. A paginação varia conforme a edição.",
+    "example": "Se um candidato é ofendido por informação falsa divulgada no site oficial da Prefeitura, o direito de resposta deve ser exercido nesse mesmo órgão de difusão, e não transferido automaticamente para uma rádio.",
+    "status": "Fundamentação conferida na Convenção Americana sobre Direitos Humanos. Gabarito definitivo do caderno Tipo 2: C."
+  },
+  "38-19": {
+    "title": "Honorários advocatícios eleitorais como gasto eleitoral fora do limite",
+    "subject": "Direito Eleitoral",
+    "correct": "B",
+    "summary": "Os honorários advocatícios e os serviços de consultoria e contabilidade relacionados à campanha e à defesa de candidatos são considerados gastos eleitorais, mas não são incluídos no limite de gastos de campanha, conforme exceção legal específica.",
+    "basis": "Lei 9.504/1997, art. 26, caput: enumera gastos eleitorais. Art. 26, § 4º: despesas com consultoria, assessoria e honorários advocatícios e de contabilidade relacionados à prestação de serviços em campanhas eleitorais e em favor destas, bem como em processos judiciais decorrentes de defesa de interesses de candidato ou partido, não estão sujeitas a limites de gastos ou a limites que possam impor dificuldade ao exercício da ampla defesa.",
+    "correctReason": "Helena pergunta se os honorários de serviços advocatícios prestados no curso e em razão da campanha são gastos eleitorais. A lei os reconhece como gastos eleitorais, mas estabelece que não se submetem ao limite de gastos de campanha. Por isso, a alternativa B está correta.",
+    "alternatives": {
+      "A": "INCORRETA. Os honorários são gastos eleitorais, mas a lei os exclui do limite de gastos de campanha, conforme art. 26, § 4º.",
+      "B": "CORRETA. Os honorários advocatícios relacionados à campanha são gastos eleitorais e não se submetem ao limite de gastos, nos termos do art. 26, § 4º.",
+      "C": "INCORRETA. A natureza alimentar dos honorários não os retira da categoria de gastos eleitorais. A lei expressamente os classifica como gastos eleitorais, embora os exclua do limite.",
+      "D": "INCORRETA. A classificação não depende da declaração discricionária do candidato. A lei define os honorários como gastos eleitorais e determina sua exclusão do limite."
+    },
+    "trap": "Não confunda “ser gasto eleitoral” com “entrar no limite de gastos”. Os honorários advocatícios são gastos eleitorais, mas o art. 26, § 4º, os exclui do limite de campanha.",
+    "vade": "Vade Mecum: Lei 9.504/1997 (Lei das Eleições) → art. 26, caput e § 4º. A paginação varia conforme a edição.",
+    "example": "Uma candidata contrata advogado para prestar consultoria jurídica e atuar em questões relacionadas à campanha. O pagamento é gasto eleitoral, mas não entra no limite de gastos de campanha, por força do art. 26, § 4º.",
+    "status": "Fundamentação conferida na Lei 9.504/1997. Gabarito definitivo do caderno Tipo 2: B."
+  },
+  "38-20": {
+    "title": "Federação partidária: permanência mínima de quatro anos",
+    "subject": "Direito Eleitoral",
+    "correct": "D",
+    "summary": "Dois ou mais partidos podem reunir-se em federação, que, após constituída e registrada no TSE, atua como uma única agremiação partidária. Os partidos integrantes devem permanecer filiados à federação por no mínimo quatro anos, e a federação tem abrangência nacional, podendo atuar nas eleições majoritárias e proporcionais.",
+    "basis": "Lei 9.096/1995, art. 11-A, caput: dois ou mais partidos podem reunir-se em federação, que, após constituição e registro perante o TSE, atuará como uma única agremiação partidária. Art. 11-A, § 3º, II: os partidos reunidos devem permanecer filiados à federação por no mínimo quatro anos. Art. 11-A, § 3º, IV: a federação terá abrangência nacional. Art. 11-A, § 8º: aplicam-se à federação as normas eleitorais relativas às eleições majoritárias e proporcionais. Lei 9.504/1997, art. 6º: coligações são permitidas apenas para eleições majoritárias.",
+    "correctReason": "Os partidos pretendem atuar juntos tanto em eleições majoritárias quanto proporcionais. Coligações não podem ser utilizadas nas eleições proporcionais; a federação pode atuar nas duas modalidades e exige permanência mínima de quatro anos dos partidos integrantes, contados do ingresso. A alternativa D corresponde ao art. 11-A, § 3º, II, da Lei 9.096/1995.",
+    "alternatives": {
+      "A": "INCORRETA. Coligações são permitidas apenas para eleições majoritárias e não servem para a finalidade de disputar também eleições proporcionais. Além disso, a alternativa erra o marco de extinção.",
+      "B": "INCORRETA. “Gestão colegiada” não é instituto de aliança partidária previsto na legislação eleitoral com essas características.",
+      "C": "INCORRETA. “Ajuntamento partidário” não é forma legal de aliança partidária prevista na Lei dos Partidos Políticos.",
+      "D": "CORRETA. A federação pode atuar nas eleições majoritárias e proporcionais, e os partidos devem permanecer nela por pelo menos quatro anos, conforme art. 11-A, § 3º, II, da Lei 9.096/1995."
+    },
+    "trap": "A diferença decisiva: coligação só para eleição majoritária; federação atua também nas proporcionais e exige permanência mínima de quatro anos. Não confunda federação com coligação.",
+    "vade": "Vade Mecum: Lei 9.096/1995 → art. 11-A, caput, §§ 3º e 8º; Lei 9.504/1997 → art. 6º. A paginação varia conforme a edição.",
+    "example": "Dois partidos podem formar federação para disputar eleições majoritárias e proporcionais. Depois do registro no TSE, devem permanecer unidos por pelo menos quatro anos, atuando como uma única agremiação nas eleições.",
+    "status": "Fundamentação conferida na Lei 9.096/1995 e na Lei 9.504/1997. Gabarito definitivo do caderno Tipo 2: D."
   }
 }
