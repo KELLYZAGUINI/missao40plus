@@ -8364,5 +8364,73 @@
     "trap": "Duas faltas consecutivas que geram arquivamento = perempção trabalhista por seis meses.",
     "vade": "Vade: CLT, arts. 732 e 844, §§ 2º e 3º.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-77": {
+    "title": "Embargos à execução pela Fazenda Pública na Justiça do Trabalho",
+    "subject": "Direito Processual do Trabalho",
+    "correct": "A",
+    "basis": "CLT, art. 884, § 6º; Decreto-Lei 779/1969, art. 1º, II e III; Lei 9.494/1997, art. 1º-B.",
+    "summary": "A Fazenda Pública não precisa garantir o juízo para opor embargos à execução e dispõe de prazo de 30 dias.",
+    "correctReason": "O ente público executado é dispensado de garantir o juízo para apresentar embargos e tem prazo de 30 dias, conforme a legislação especial aplicável à Fazenda Pública.",
+    "alternatives": {
+      "A": "CORRETA. A Fazenda Pública é dispensada da garantia do juízo e possui prazo de 30 dias para embargos.",
+      "B": "INCORRETA. A exigência de garantia não se aplica à Fazenda Pública, e o prazo não é de oito dias.",
+      "C": "INCORRETA. Embora dispensada da garantia, a Fazenda Pública tem prazo de 30 dias, não oito.",
+      "D": "INCORRETA. O prazo não é de 16 dias; aplica-se o prazo de 30 dias."
+    },
+    "trap": "Fazenda Pública na execução trabalhista: dispensa de garantia e prazo de 30 dias.",
+    "vade": "Vade: CLT, art. 884, § 6º; DL 779/1969, art. 1º; Lei 9.494/1997, art. 1º-B.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-78": {
+    "title": "Protesto contra testemunha que assistiu à instrução e inquirição direta",
+    "subject": "Direito Processual do Trabalho",
+    "correct": "D",
+    "basis": "CLT, arts. 820 e 824; CPC, arts. 456 e 459, aplicados subsidiariamente quando compatíveis.",
+    "summary": "Testemunhas devem permanecer separadas e não assistir aos depoimentos umas das outras. Na Justiça do Trabalho, a inquirição é conduzida pelo juiz; a parte deve registrar protesto na primeira oportunidade.",
+    "correctReason": "A segunda testemunha permaneceu na sala durante o depoimento anterior, comprometendo a incomunicabilidade. Além disso, a inquirição deve observar a condução judicial prevista na CLT. O advogado deve consignar protestos na primeira oportunidade para evitar preclusão.",
+    "alternatives": {
+      "A": "INCORRETA. Reclamação correicional não suspende automaticamente a audiência e não é a providência imediata adequada.",
+      "B": "INCORRETA. Agravo de instrumento não é o recurso cabível contra essa decisão interlocutória na Justiça do Trabalho.",
+      "C": "INCORRETA. Há irregularidade tanto pela permanência da testemunha na sala quanto pela forma de inquirição descrita.",
+      "D": "CORRETA. Devem ser consignados protestos pela contaminação do depoimento e pela inquirição direta, na primeira oportunidade."
+    },
+    "trap": "Na audiência, registre protesto imediatamente. Testemunhas não devem assistir aos depoimentos umas das outras.",
+    "vade": "Vade: CLT, arts. 820 e 824; CPC, arts. 456 e 459.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-79": {
+    "title": "Responsabilidade subsidiária da Administração Pública e rito processual",
+    "subject": "Direito Processual do Trabalho",
+    "correct": "C",
+    "basis": "CLT, arts. 852-A, parágrafo único, e 818; Lei 8.666/1993, art. 71, § 1º; STF, Tema 246 e ADC 16; Súmula 331, V, do TST.",
+    "summary": "A Administração Pública pode responder subsidiariamente quando comprovada sua conduta culposa na fiscalização do contrato. A presença de ente público afasta o rito sumaríssimo.",
+    "correctReason": "O enunciado informa prova de que a autarquia nunca fiscalizou o contrato, configurando culpa na fiscalização. A ação deve ser proposta contra a empregadora e a tomadora, com pedido de responsabilidade subsidiária. Como há ente da Administração Pública no polo passivo, não se aplica o rito sumaríssimo, conforme art. 852-A, parágrafo único, da CLT.",
+    "alternatives": {
+      "A": "INCORRETA. A Administração Pública pode responder subsidiariamente se comprovada culpa na fiscalização, conforme entendimento do STF e do TST.",
+      "B": "INCORRETA. A tomadora pública não substitui a empregadora como única ré; a responsabilidade é subsidiária e exige demonstração de culpa.",
+      "C": "CORRETA. A ação deve incluir empregadora e tomadora pública, com pedido de responsabilidade subsidiária, e tramitar pelo rito ordinário.",
+      "D": "INCORRETA. O rito sumaríssimo não se aplica às demandas em que é parte a Administração Pública direta, autárquica ou fundacional."
+    },
+    "trap": "Tomadora pública pode responder por culpa fiscalizatória comprovada. Se ente público está no polo, não use rito sumaríssimo.",
+    "vade": "Vade: CLT, art. 852-A, parágrafo único; STF, Tema 246 e ADC 16; Súmula 331, V, do TST.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-80": {
+    "title": "Ônus da prova do 13º salário e das horas extras",
+    "subject": "Direito Processual do Trabalho",
+    "correct": "A",
+    "basis": "CLT, art. 818; CPC, art. 373, II; Súmula 338, I e III, do TST.",
+    "summary": "O empregador deve provar o pagamento do 13º salário, fato extintivo da obrigação. Cartões de ponto com horários variáveis são válidos em princípio, cabendo ao empregado provar a jornada extraordinária alegada.",
+    "correctReason": "O pagamento do 13º salário é fato extintivo e deve ser provado pela empregadora. Quanto às horas extras, cartões de ponto com horários variáveis não geram presunção de invalidade; o empregado deve demonstrar que não refletem a jornada real, conforme Súmula 338, III, do TST.",
+    "alternatives": {
+      "A": "CORRETA. O pagamento do 13º é fato extintivo e deve ser provado pela ré; com cartões variáveis, cabe ao autor provar as horas extras que alega.",
+      "B": "INCORRETA. A mera impugnação não transfere automaticamente o ônus da prova das horas extras à empregadora quando os cartões registram horários variáveis.",
+      "C": "INCORRETA. A variação dos horários não gera presunção contra a empregadora; a presunção relativa de invalidade ocorre quando os cartões apresentam horários uniformes.",
+      "D": "INCORRETA. A presunção não é absoluta. Os cartões variáveis são aceitos em princípio, mas podem ser afastados por prova em contrário."
+    },
+    "trap": "Cartão britânico (horários uniformes) gera presunção relativa contra a empresa; horários variáveis, em regra, são válidos. Pagamento do 13º é ônus do empregador.",
+    "vade": "Vade: CLT, art. 818; CPC, art. 373, II; Súmula 338, I e III, do TST.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
