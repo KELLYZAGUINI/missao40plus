@@ -140,5 +140,59 @@
     "vade": "Vade Mecum: Estatuto da Advocacia (Lei 8.906/1994) → art. 15, § 4º, para a distinção entre integração societária e associação; arts. 17-A e 17-B para a associação de advogados. Os arts. 17-A e 17-B foram incluídos pela Lei 14.365/2022. A paginação varia conforme a edição.",
     "example": "Uma advogada pode ser sócia de seu próprio escritório e, em paralelo, celebrar contrato de associação para atuar em causas específicas de outro escritório, participando dos resultados. O contrato deve respeitar o art. 17-B e não pode reunir elementos que caracterizem vínculo de emprego.",
     "status": "Fundamentação conferida na Lei 8.906/1994, com as alterações da Lei 14.365/2022. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "37-8": {
+    "title": "Integrante de comissão da OAB: contratos e aquisição de bens",
+    "subject": "Ética",
+    "correct": "A",
+    "summary": "A advogada que integra comissão da OAB pode firmar contrato gratuito de prestação de serviços com entidade da Ordem. O Código de Ética veda contrato oneroso e determinadas operações com bens imóveis ou móveis infungíveis, mas não proíbe o contrato gratuito descrito no enunciado.",
+    "basis": "Código de Ética e Disciplina da OAB (Resolução CFOAB 02/2015), art. 32: enquanto exercer cargo ou função em órgão da OAB ou representar a classe, o advogado não pode firmar contrato oneroso de prestação de serviços ou fornecimento de produtos com essas entidades, nem adquirir bens imóveis ou móveis infungíveis de órgãos da OAB, ou aliená-los a eles.",
+    "correctReason": "Maria integra uma comissão da Seccional, portanto exerce função em órgão da OAB. A alternativa A fala expressamente em contrato gratuito. O art. 32 proíbe contrato oneroso, não o gratuito. É essa diferença que torna a alternativa A correta.",
+    "alternatives": {
+      "A": "CORRETA. O art. 32 do Código de Ética proíbe contrato oneroso, de modo que o contrato gratuito de prestação de serviços não está abrangido pela vedação.",
+      "B": "INCORRETA. A vedação do art. 32 alcança bens móveis infungíveis, não os fungíveis. A alternativa troca uma palavra decisiva.",
+      "C": "INCORRETA. O art. 32 também proíbe alienar bens imóveis ou móveis infungíveis a órgãos da OAB. A alternativa afirma justamente o contrário.",
+      "D": "INCORRETA. A aquisição de bens imóveis de órgãos da OAB está expressamente vedada pelo art. 32."
+    },
+    "trap": "A pegadinha está em três distinções: contrato gratuito x oneroso; bem móvel fungível x infungível; adquirir x alienar. Na leitura rápida, a FGV tenta fazer você ignorar uma dessas palavras.",
+    "vade": "Vade Mecum: Código de Ética e Disciplina da OAB → Capítulo VI (Exercício de cargos e funções na OAB) → art. 32. Consulte a Resolução CFOAB 02/2015 e a alteração promovida pela Resolução 04/2016. A paginação varia conforme a edição.",
+    "example": "Se uma comissão da OAB contrata gratuitamente uma advogada para ministrar uma palestra, a gratuidade afasta a proibição específica de contrato oneroso. Já a contratação remunerada de serviços pela própria entidade, enquanto durar a função, entra na vedação do art. 32.",
+    "status": "Fundamentação conferida no texto oficial do Código de Ética e Disciplina da OAB. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "37-9": {
+    "title": "Ronald Dworkin: direito como parte da moralidade política",
+    "subject": "Filosofia do Direito",
+    "correct": "D",
+    "summary": "Em Justiça de Toga (Justice in Robes), Ronald Dworkin propõe superar a visão que trata Direito e moral como domínios completamente separados. A teoria jurídica deve ser compreendida como parte especial da moralidade política, com especificidade ligada às instituições jurídicas.",
+    "basis": "Fundamento filosófico: Ronald Dworkin, Justice in Robes (2006), especialmente a Introdução, p. 34–35 na edição original da Harvard University Press. Dworkin sugere compreender o Direito como um departamento da moralidade e a teoria jurídica como parte especial da moralidade política, distinguida pelas estruturas institucionais.",
+    "correctReason": "A alternativa D reproduz a tese central cobrada: o Direito não é um sistema totalmente apartado da moral; a teoria jurídica é uma parte especial da moralidade política. Isso não significa que cada juiz possa decidir conforme sua consciência individual, mas que a interpretação jurídica envolve princípios e argumentos morais dentro de uma prática institucional.",
+    "alternatives": {
+      "A": "INCORRETA. Dworkin não defende que o juiz decida simplesmente segundo sua consciência pessoal ou aquilo que subjetivamente considera correto. A interpretação deve ser argumentativa, coerente e vinculada à prática jurídica.",
+      "B": "INCORRETA. A alternativa apresenta uma separação rígida entre Direito e moral e ainda atribui características subjetivas e objetivas de forma incompatível com a tese de Dworkin.",
+      "C": "INCORRETA. Dworkin não limita a conexão entre Direito e moral aos casos em que o legislador incorpora critérios morais expressos ao texto positivo. A relação é mais profunda e participa da interpretação jurídica.",
+      "D": "CORRETA. Expressa a ideia de que o Direito deve ser visto como segmento da moralidade e a teoria jurídica como parte especial da moralidade política."
+    },
+    "trap": "Não confunda Dworkin com a ideia de que o juiz pode decidir por opinião pessoal. A tese é de integração entre Direito e moralidade política por meio de interpretação e princípios, não de livre subjetivismo judicial.",
+    "vade": "Não há artigo de lei a localizar no Vade Mecum. Para esta questão, consulte Filosofia do Direito: Ronald Dworkin, Justiça de Toga (Justice in Robes), Introdução, especialmente p. 34–35 da edição original. A paginação muda conforme a tradução e a edição.",
+    "example": "Ao interpretar uma norma constitucional sobre igualdade, o julgador não olha apenas para as palavras isoladas: considera princípios de justiça e igualdade que justificam a prática jurídica, respeitando a Constituição, os precedentes e a coerência institucional.",
+    "status": "Fundamentação conferida na obra indicada no enunciado e em literatura acadêmica sobre a tese de Dworkin. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "37-10": {
+    "title": "Kant e o imperativo categórico: humanidade como fim",
+    "subject": "Filosofia do Direito",
+    "correct": "C",
+    "summary": "A alternativa C apresenta a fórmula da humanidade do imperativo categórico de Immanuel Kant: tratar a humanidade, em si mesmo e nos outros, sempre como fim e nunca simplesmente como meio.",
+    "basis": "Fundamento filosófico: Immanuel Kant, Fundamentação da Metafísica dos Costumes, segunda seção, fórmula da humanidade, Akademie-Ausgabe 4:429. A exigência é reconhecer a dignidade racional de cada pessoa, sem instrumentalizá-la como mero objeto.",
+    "correctReason": "A redação da alternativa C corresponde à fórmula kantiana da humanidade. A pessoa deve ser tratada sempre também como fim em si mesma, e não apenas como instrumento para alcançar objetivos alheios.",
+    "alternatives": {
+      "A": "INCORRETA. A frase é associada a Aristóteles, na reflexão sobre o ser humano como animal político e a capacidade de distinguir o justo e o injusto. Não é o imperativo categórico de Kant.",
+      "B": "INCORRETA. A alternativa trata da justiça distributiva e da distribuição proporcional dos bens comuns, ideia associada à tradição aristotélica, não à fórmula da humanidade de Kant.",
+      "C": "CORRETA. É a fórmula da humanidade do imperativo categórico: tratar a humanidade sempre como fim e nunca simplesmente como meio.",
+      "D": "INCORRETA. A passagem é associada à filosofia de Hegel e à relação entre eticidade e Direito abstrato, não ao imperativo categórico kantiano."
+    },
+    "trap": "A FGV colocou frases de filósofos diferentes na mesma questão. Identifique o autor pela ideia-chave: Kant = imperativo categórico e pessoa como fim; Aristóteles = animal político e justiça distributiva; Hegel = eticidade e Direito abstrato.",
+    "vade": "Não há dispositivo legal no Vade Mecum para memorizar. Consulte Filosofia do Direito: Kant, Fundamentação da Metafísica dos Costumes, segunda seção, fórmula da humanidade (Akademie 4:429). Para revisão, diferencie as ideias de Aristóteles e Hegel apresentadas nas demais alternativas.",
+    "example": "Em uma relação profissional, tratar alguém apenas como ferramenta para obter lucro viola a ideia kantiana de dignidade. A pessoa deve ser respeitada como sujeito autônomo, e não usada simplesmente como instrumento.",
+    "status": "Fundamentação conferida na obra filosófica de Kant e na identificação das referências clássicas das demais alternativas. Gabarito definitivo do caderno Tipo 1: C."
   }
 }
