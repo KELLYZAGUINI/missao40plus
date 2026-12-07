@@ -734,5 +734,95 @@
     "vade": "Vade Mecum: Código Civil → arts. 48-A, 59, II, e 60. Confira a inclusão do art. 48-A pela Lei 14.195/2021 e a redação dada pela Lei 14.382/2022. A paginação varia conforme a edição.",
     "example": "Uma associação pode convocar assembleia on-line para aprovar contas e alterar o estatuto. Deve permitir que os associados participem, debatam e manifestem seus votos, respeitando as regras de convocação previstas no próprio estatuto.",
     "status": "Fundamentação conferida no Código Civil e nas alterações das Leis 14.195/2021 e 14.382/2022. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "37-41": {
+    "title": "Solidariedade ativa e perda parcial da coisa por culpa do devedor",
+    "subject": "Direito Civil",
+    "correct": "B",
+    "summary": "Como Márcia, por culpa sua, perdeu parte dos animais antes da entrega, Rodrigo e Juliana podem resolver a obrigação ou aceitar os cinco cavalos restantes com abatimento proporcional do preço. Em qualquer hipótese, podem exigir perdas e danos. A solidariedade ativa foi expressamente prevista no contrato e subsiste mesmo se a prestação for convertida em perdas e danos.",
+    "basis": "Código Civil, art. 265: a solidariedade não se presume e resulta da lei ou da vontade das partes. Art. 267: cada credor solidário pode exigir a prestação por inteiro. Art. 271: convertida a prestação em perdas e danos, subsiste a solidariedade. Art. 236: deteriorada a coisa por culpa do devedor, pode o credor resolver a obrigação ou aceitar a coisa com abatimento do preço, em ambos os casos com direito a perdas e danos.",
+    "correctReason": "O contrato prevê expressamente solidariedade ativa, de modo que ela existe por vontade das partes (art. 265). A perda de quinze animais ocorreu por culpa de Márcia, que não poderá impor aos credores a aceitação dos cinco restantes. Pelo art. 236, Rodrigo e Juliana podem resolver a obrigação ou aceitar os animais remanescentes com abatimento do preço, além das perdas e danos.",
+    "alternatives": {
+      "A": "INCORRETA. A solidariedade ativa não decorre automaticamente da existência de dois credores ou da divisibilidade/indivisibilidade da prestação. Pelo art. 265, ela não se presume: precisa decorrer da lei ou da vontade das partes.",
+      "B": "CORRETA. É a solução do art. 236: resolução ou aceitação da coisa deteriorada com abatimento do preço, em ambos os casos com perdas e danos.",
+      "C": "INCORRETA. O art. 271 determina expressamente que a solidariedade subsiste quando a prestação se converte em perdas e danos.",
+      "D": "INCORRETA. A divisibilidade da prestação não autoriza o devedor culpado a impor o recebimento parcial. O art. 236 confere a escolha aos credores."
+    },
+    "trap": "A questão combina solidariedade ativa e deterioração culposa da coisa. Memorize: solidariedade não se presume (art. 265); convertida a prestação em perdas e danos, ela continua (art. 271); se a coisa deteriora por culpa do devedor, o credor escolhe entre resolver ou aceitar com abatimento (art. 236).",
+    "vade": "Vade Mecum: Código Civil → arts. 236, 264, 265, 267 e 271. A paginação varia conforme a edição.",
+    "example": "Uma pessoa promete entregar um lote de 20 animais e, por negligência, perde 15 antes da entrega. Os credores podem desfazer o negócio ou aceitar os cinco restantes com redução do preço, além de cobrar os prejuízos comprovados.",
+    "status": "Fundamentação conferida no Código Civil. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "37-42": {
+    "title": "Sanções a entidade governamental de atendimento socioeducativo",
+    "subject": "Direito da Criança e do Adolescente",
+    "correct": "B",
+    "summary": "Quando a entidade de atendimento é governamental, o ECA prevê, entre as medidas específicas, o afastamento provisório ou definitivo de seus dirigentes, além de advertência e fechamento de unidade ou interdição de programa. A suspensão de repasses e a cassação de registro são sanções previstas para entidades não governamentais.",
+    "basis": "Estatuto da Criança e do Adolescente (Lei 8.069/1990), art. 94: obrigações das entidades que desenvolvem programas de internação. Art. 97, I: para entidades governamentais, prevê advertência, afastamento provisório ou definitivo dos dirigentes e fechamento de unidade ou interdição de programa. Art. 97, II: para entidades não governamentais, prevê advertência, suspensão de repasses, interdição/suspensão de programa e cassação do registro.",
+    "correctReason": "A Casa dos Anjos é uma entidade governamental que executa programa de internação e descumpre obrigações essenciais de atendimento, especialmente quanto à saúde dos adolescentes. Para entidade governamental, o art. 97, I, b, do ECA prevê expressamente o afastamento provisório dos dirigentes. Essa é a medida da alternativa B.",
+    "alternatives": {
+      "A": "INCORRETA. A suspensão total ou parcial do repasse de verbas públicas está prevista no art. 97, II, b, para entidades não governamentais, não para a entidade governamental descrita.",
+      "B": "CORRETA. O art. 97, I, b, prevê o afastamento provisório dos dirigentes de entidade governamental que descumpre obrigações legais.",
+      "C": "INCORRETA. A cassação do registro é medida prevista para entidades não governamentais, conforme art. 97, II, d.",
+      "D": "INCORRETA. O ECA prevê expressamente medidas sancionatórias específicas para entidades governamentais e não governamentais."
+    },
+    "trap": "A FGV quer que você separe as sanções conforme a natureza da entidade. Governamental: advertência, afastamento de dirigentes e fechamento/interdição. Não governamental: suspensão de repasses, interdição/suspensão e cassação do registro.",
+    "vade": "Vade Mecum: Estatuto da Criança e do Adolescente (Lei 8.069/1990) → arts. 94 e 97, incisos I e II. A paginação varia conforme a edição.",
+    "example": "Se um centro público de internação deixa de oferecer atendimento médico e psicológico adequado, pode haver afastamento provisório dos dirigentes responsáveis, além de outras medidas previstas no ECA.",
+    "status": "Fundamentação conferida no Estatuto da Criança e do Adolescente. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "37-43": {
+    "title": "Obrigação de reparar o dano por adolescente autor de ato infracional",
+    "subject": "Direito da Criança e do Adolescente",
+    "correct": "D",
+    "summary": "Em ato infracional com reflexos patrimoniais, a autoridade pode determinar que o adolescente restitua a coisa, ressarça o dano ou compense o prejuízo da vítima. A medida deve considerar a capacidade do adolescente e não pode configurar trabalho forçado. Se houver impossibilidade manifesta, pode ser substituída por outra medida adequada.",
+    "basis": "Estatuto da Criança e do Adolescente, art. 112, II e § 1º: admite a obrigação de reparar o dano e determina que a medida considere a capacidade de cumprimento, as circunstâncias e a gravidade da infração. Art. 112, § 2º: em hipótese alguma é admitida prestação de trabalho forçado. Art. 116: em ato infracional com reflexos patrimoniais, a autoridade pode determinar restituição, ressarcimento ou outra forma de compensação; o parágrafo único permite substituição por medida adequada em caso de impossibilidade manifesta. Constituição Federal, art. 7º, XXXIII: proíbe trabalho a menores de 16 anos, salvo na condição de aprendiz a partir dos 14.",
+    "correctReason": "A autoridade pode impor a obrigação de reparar o dano, conforme art. 116 do ECA, desde que a medida seja adequada à capacidade do adolescente. Não pode, porém, transformar a reparação em trabalho forçado. A alternativa D expressa esse limite: a compensação é possível, mas não pode impor trabalho forçado.",
+    "alternatives": {
+      "A": "INCORRETA. A medida pode ser dirigida ao adolescente autor do ato infracional. A responsabilidade civil dos pais é questão distinta e não elimina a possibilidade da medida socioeducativa de reparação prevista no art. 116 do ECA.",
+      "B": "INCORRETA. A alternativa impõe trabalho diário de empacotamento e ignora a vedação constitucional ao trabalho infantil e a proibição expressa de trabalho forçado no art. 112, § 2º, do ECA. Wilson tem 13 anos.",
+      "C": "INCORRETA. O art. 116, parágrafo único, prevê expressamente que, havendo manifesta impossibilidade, a medida de reparação poderá ser substituída por outra adequada.",
+      "D": "CORRETA. A autoridade pode determinar a compensação do prejuízo, observando a capacidade do adolescente e a proibição de trabalho forçado."
+    },
+    "trap": "Não confunda obrigação de reparar o dano com prestação de serviços forçada. O art. 116 permite reparação patrimonial; o art. 112, § 2º, proíbe trabalho forçado. Se houver impossibilidade manifesta, a medida pode ser substituída.",
+    "vade": "Vade Mecum: ECA → arts. 112, II e §§ 1º e 2º, e 116; Constituição Federal → art. 7º, XXXIII. A paginação varia conforme a edição.",
+    "example": "Um adolescente causa dano a um comerciante. A autoridade pode determinar restituição ou compensação, desde que a medida seja compatível com sua capacidade. Não pode obrigá-lo a trabalhar em atividade forçada para pagar a dívida; se for impossível reparar, aplica-se outra medida adequada.",
+    "status": "Fundamentação conferida no ECA e na Constituição Federal. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "37-44": {
+    "title": "Informações obrigatórias na oferta de crédito ao consumidor",
+    "subject": "Direito do Consumidor",
+    "correct": "D",
+    "summary": "Na oferta de crédito, o fornecedor ou intermediário deve informar previamente o Custo Efetivo Total (CET), a taxa efetiva mensal de juros, os encargos, as prestações e o prazo de validade da oferta, que deve ser de no mínimo dois dias. As informações podem constar do contrato, da fatura ou de instrumento apartado, desde que estejam claras e sejam de fácil acesso.",
+    "basis": "Código de Defesa do Consumidor, art. 54-B, caput, incisos I a III: exige informação prévia sobre CET, taxa efetiva mensal, juros de mora, encargos, montante das prestações e prazo mínimo de validade de dois dias. Art. 54-B, § 1º: as informações devem constar de forma clara e resumida do próprio contrato, da fatura ou de instrumento apartado, de fácil acesso ao consumidor. Art. 54-B, § 2º: define o CET como taxa percentual anual que compreende todos os valores cobrados.",
+    "correctReason": "A taxa efetiva mensal e o CET devem ser informados prévia e adequadamente no momento da oferta. O art. 54-B, § 1º, permite que as informações estejam no próprio contrato, na fatura ou em instrumento apartado, desde que claro e de fácil acesso. A validade mínima da oferta é de dois dias. Portanto, a alternativa D descreve corretamente o modo de apresentação do CET e o prazo mínimo.",
+    "alternatives": {
+      "A": "INCORRETA. O prazo mínimo de validade da oferta é exigido e não pode ser limitado ao dia da apresentação. O CDC não prevê a exceção descrita para pessoa jurídica/MEI que se enquadre como consumidor.",
+      "B": "INCORRETA. A taxa efetiva mensal não precisa estar exclusivamente no mesmo instrumento da oferta; o art. 54-B, § 1º, admite instrumento apartado, desde que claro e de fácil acesso.",
+      "C": "INCORRETA. As informações podem constar em instrumento apartado de fácil acesso, não sendo obrigatório que todas estejam fisicamente no mesmo documento. A oferta deve, contudo, ter validade mínima de dois dias.",
+      "D": "CORRETA. O CET pode ser apresentado no instrumento da oferta ou em documento apartado, desde que claro e de fácil acesso; o prazo mínimo de validade da oferta é de dois dias."
+    },
+    "trap": "A FGV cobra dois detalhes do art. 54-B: a oferta de crédito deve valer pelo menos dois dias e as informações podem estar em instrumento apartado, desde que sejam claras e de fácil acesso. Não confunda “documento apartado” com informação escondida ou inacessível.",
+    "vade": "Vade Mecum: Código de Defesa do Consumidor → art. 54-B, caput, incisos I a III, e §§ 1º e 2º. A regra foi incluída pela Lei 14.181/2021. A paginação varia conforme a edição.",
+    "example": "Ao oferecer empréstimo a um microempreendedor que se enquadre como consumidor, a instituição deve informar CET, taxa mensal efetiva e prazo mínimo de validade de dois dias. Pode disponibilizar parte das informações em documento separado, desde que o consumidor tenha acesso fácil e claro.",
+    "status": "Fundamentação conferida no CDC, com as alterações da Lei 14.181/2021. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "37-45": {
+    "title": "Venda casada e mera oferta de seguro não solicitado",
+    "subject": "Direito do Consumidor",
+    "correct": "C",
+    "summary": "Condicionar a compra das persianas à aquisição dos tapetes configura venda casada, prática abusiva vedada pelo CDC. Já a simples apresentação de uma proposta de seguro residencial, sem contratação, cobrança ou fornecimento do serviço, não configura por si só a prática do art. 39, III, que proíbe enviar ou entregar produto ou fornecer serviço sem solicitação prévia.",
+    "basis": "Código de Defesa do Consumidor, art. 39, I: veda condicionar o fornecimento de produto ou serviço ao fornecimento de outro produto ou serviço. Art. 39, III: veda enviar ou entregar ao consumidor, sem solicitação prévia, qualquer produto, ou fornecer qualquer serviço. A mera apresentação de proposta comercial não equivale automaticamente à contratação ou ao fornecimento do seguro.",
+    "correctReason": "A loja condicionou a venda das persianas à compra dos tapetes da mesma coleção, vinculando dois produtos e restringindo a liberdade de escolha do consumidor, o que caracteriza venda casada (art. 39, I). Quanto ao seguro, o enunciado informa apenas que foi apresentada uma proposta, não que o serviço foi contratado, cobrado ou fornecido sem solicitação. A mera oferta não se confunde com o fornecimento não solicitado do art. 39, III.",
+    "alternatives": {
+      "A": "INCORRETA. Acerta ao identificar a venda casada, mas erra ao considerar abusiva, por si só, a mera apresentação de proposta de seguro. O art. 39, III, trata do envio/entrega de produto ou fornecimento de serviço sem solicitação.",
+      "B": "INCORRETA. O fato de persianas e tapetes serem da mesma coleção não afasta a venda casada. O consumidor deve poder adquirir um produto sem ser obrigado a comprar outro.",
+      "C": "CORRETA. A exigência de comprar tapetes junto com as persianas é venda casada; a simples oferta do seguro, sem contratação ou fornecimento não solicitado, não configura automaticamente a prática abusiva do art. 39, III.",
+      "D": "INCORRETA. A primeira conduta é ilícita: condicionar a compra de persianas à aquisição de tapetes configura venda casada, mesmo que pertençam à mesma coleção."
+    },
+    "trap": "Diferencie oferta de fornecimento. A loja pode apresentar uma proposta de seguro; não pode contratar, cobrar ou fornecer o serviço sem consentimento. Já obrigar a compra conjunta de produtos distintos é venda casada.",
+    "vade": "Vade Mecum: Código de Defesa do Consumidor → art. 39, incisos I e III. A paginação varia conforme a edição.",
+    "example": "Uma loja pode oferecer ao cliente um seguro residencial opcional. Mas não pode ativá-lo nem cobrar por ele sem consentimento. E não pode obrigar o cliente a comprar tapetes para poder levar as persianas escolhidas.",
+    "status": "Fundamentação conferida no Código de Defesa do Consumidor. Gabarito definitivo do caderno Tipo 1: C."
   }
 }
