@@ -2822,5 +2822,59 @@
     "vade": "Vade Mecum: Lei 6.858/1980 → art. 1º; CLT → art. 477. A paginação varia conforme a edição.",
     "example": "Um empregado falece e deixa saldo de salário, férias e FGTS não recebidos. O empregador paga os valores em quotas iguais aos dependentes habilitados perante o INSS; se não houver dependentes, paga aos sucessores civis mediante alvará judicial.",
     "status": "Fundamentação conferida na Lei 6.858/1980 e na CLT. Gabarito definitivo do caderno Tipo 2: B."
+  },
+  "38-76": {
+    "title": "Litigância de má-fé no processo do trabalho",
+    "subject": "Processo do Trabalho",
+    "correct": "D",
+    "summary": "A parte que altera a verdade dos fatos, apresenta defesa contra fato incontroverso, opõe resistência injustificada ao andamento do processo ou provoca incidentes manifestamente infundados pode ser condenada por litigância de má-fé. A CLT prevê multa superior a 1% e inferior a 10% do valor corrigido da causa, além de indenização pelos prejuízos, honorários e despesas.",
+    "basis": "CLT, art. 793-B, I, II, IV, V e VI: considera litigante de má-fé quem deduz pretensão ou defesa contra texto expresso de lei ou fato incontroverso, altera a verdade, opõe resistência injustificada ao andamento, procede temerariamente ou provoca incidente manifestamente infundado. Art. 793-C: o juízo condenará o litigante de má-fé a multa superior a 1% e inferior a 10% do valor corrigido da causa, indenização pelos prejuízos e pagamento de honorários e despesas. § 2º: se o valor da causa for irrisório ou inestimável, a multa pode ser fixada em até duas vezes o teto dos benefícios do RGPS.",
+    "correctReason": "A parte ré apresentou fatos manifestamente inverídicos, utilizou meios protelatórios, arrolou testemunhas não localizadas e provocou adiamentos desnecessários com intuito de criar nulidades futuras. Essas condutas se enquadram nos incisos do art. 793-B da CLT. A multa é superior a 1% e inferior a 10% do valor corrigido da causa, além de indenização, honorários e despesas. Portanto, a alternativa D está correta.",
+    "alternatives": {
+      "A": "INCORRETA. O direito de defesa não autoriza abuso processual, incidentes infundados ou manobras protelatórias. A CLT tipifica essas condutas como litigância de má-fé.",
+      "B": "INCORRETA. A multa não incide sempre sobre o valor da causa se ele for irrisório ou inestimável. O art. 793-C, § 2º, prevê critério alternativo de até duas vezes o teto dos benefícios do RGPS.",
+      "C": "INCORRETA. Deduzir defesa contra texto expresso de lei ou fato incontroverso é hipótese expressa de litigância de má-fé, conforme art. 793-B, I.",
+      "D": "CORRETA. As condutas descritas se enquadram no art. 793-B e podem gerar multa superior a 1% e inferior a 10% do valor corrigido da causa, além das demais consequências do art. 793-C."
+    },
+    "trap": "Não confunda ampla defesa com abuso do processo. A parte pode defender-se, mas não pode mentir, provocar incidentes infundados ou retardar deliberadamente o andamento. Multa: acima de 1% e abaixo de 10%, com exceção para valor irrisório/inestimável.",
+    "vade": "Vade Mecum: CLT → arts. 793-B e 793-C, especialmente § 2º. A paginação varia conforme a edição.",
+    "example": "Uma empresa inventa fatos, apresenta defesa contrária a documento incontroverso e provoca adiamentos sem justificativa para atrasar a ação. O juiz pode reconhecer litigância de má-fé e aplicar multa, indenização, honorários e despesas.",
+    "status": "Fundamentação conferida na CLT, com redação da Lei 13.467/2017. Gabarito definitivo do caderno Tipo 2: D."
+  },
+  "38-77": {
+    "title": "Preclusão da impugnação aos cálculos na execução trabalhista",
+    "subject": "Processo do Trabalho",
+    "correct": "C",
+    "summary": "Depois de elaborada e liquidada a conta, o juízo deve abrir às partes prazo comum de oito dias para impugnação fundamentada, com indicação dos itens e valores de discordância, sob pena de preclusão. Se a executada foi intimada e permaneceu inerte, não pode rediscutir os cálculos posteriormente em embargos à execução.",
+    "basis": "CLT, art. 879, § 2º: elaborada a conta e tornada líquida, o juízo abre às partes prazo comum de oito dias para impugnação fundamentada, com indicação dos itens e valores objeto da discordância, sob pena de preclusão. Art. 884, caput: garantida a execução ou penhorados os bens, o executado tem cinco dias para apresentar embargos à execução. A garantia abre o prazo dos embargos, mas não reabre matéria já preclusa na fase de liquidação.",
+    "correctReason": "A empresa foi intimada para se manifestar sobre os cálculos de liquidação e não apresentou impugnação no prazo de oito dias do art. 879, § 2º. A homologação posterior não reabre a oportunidade de discutir os itens que poderiam ter sido impugnados. Embora os embargos tenham sido apresentados dentro de cinco dias da garantia, há preclusão quanto aos cálculos, porque a executada deixou passar o prazo específico da liquidação.",
+    "alternatives": {
+      "A": "INCORRETA. O prazo dos embargos à execução é de cinco dias, conforme art. 884 da CLT, e não três dias úteis. O problema não é a intempestividade dos embargos, mas a preclusão da impugnação aos cálculos.",
+      "B": "INCORRETA. O prazo de cinco dias para embargos existe, mas não permite rediscutir cálculos que já se tornaram preclusos pela falta de impugnação no prazo do art. 879, § 2º.",
+      "C": "CORRETA. A executada foi intimada para impugnar a conta e permaneceu inerte. O prazo de oito dias do art. 879, § 2º, gera preclusão, impedindo a rediscussão posterior dos cálculos.",
+      "D": "INCORRETA. A CLT não exige acréscimo de 30% como preparo dos embargos à execução trabalhista. A garantia do juízo segue as regras do art. 884; a controvérsia está preclusa pela inércia na liquidação."
+    },
+    "trap": "Há dois prazos diferentes: 8 dias para impugnar cálculos de liquidação (art. 879, § 2º), sob pena de preclusão; 5 dias para embargos à execução após garantia (art. 884). O segundo não recupera o prazo perdido do primeiro.",
+    "vade": "Vade Mecum: CLT → arts. 879, § 2º, e 884, caput. A paginação varia conforme a edição.",
+    "example": "A empresa recebe intimação para apontar erros na planilha de liquidação, mas fica em silêncio. Depois de garantir a execução, apresenta embargos dizendo que os cálculos estão inflados. A discussão dos cálculos está preclusa porque não foi impugnada no prazo de oito dias.",
+    "status": "Fundamentação conferida na CLT, com redação da Lei 13.467/2017. Gabarito definitivo do caderno Tipo 2: C."
+  },
+  "38-78": {
+    "title": "Ausência do reclamante após adiamento da instrução já contestada",
+    "subject": "Processo do Trabalho",
+    "correct": "A",
+    "summary": "Quando a instrução é adiada depois de a ação já ter sido contestada em audiência, a ausência injustificada do reclamante na audiência de prosseguimento não importa arquivamento do processo. Aplica-se a Súmula 9 do TST. Se a parte foi intimada para depor com cominação expressa, poderá incidir confissão ficta, mas não arquivamento.",
+    "basis": "CLT, art. 844: o não comparecimento do reclamante à audiência, em regra, importa arquivamento. TST, Súmula 9: a ausência do reclamante, quando adiada a instrução após contestada a ação em audiência, não importa arquivamento do processo. TST, Súmula 74, I: aplica-se confissão à parte expressamente intimada com essa cominação que não comparece à audiência em prosseguimento na qual deveria depor.",
+    "correctReason": "A reclamação já havia sido contestada em audiência, e a instrução foi adiada porque a reclamada pediu nova data devido à ausência de testemunha regularmente intimada. Na audiência de prosseguimento, Pedro faltou sem justificativa. A situação está coberta pela Súmula 9 do TST: não há arquivamento. Se ele deveria prestar depoimento e foi intimado com cominação, pode haver confissão ficta, mas o processo continua.",
+    "alternatives": {
+      "A": "CORRETA. A Súmula 9 do TST determina que a ausência do reclamante, quando a instrução foi adiada após contestação em audiência, não importa arquivamento.",
+      "B": "INCORRETA. O arquivamento do art. 844 da CLT não se aplica à hipótese específica da Súmula 9, em que a ação já foi contestada e a instrução foi adiada.",
+      "C": "INCORRETA. Não há necessidade de novo adiamento. A consequência da ausência, se havia intimação para depoimento com cominação, pode ser confissão ficta, conforme Súmula 74, I, sem arquivamento.",
+      "D": "INCORRETA. A ausência do reclamante nessa fase não extingue o processo por falta de interesse de agir. O processo prossegue, conforme Súmula 9 do TST."
+    },
+    "trap": "A regra geral do art. 844 é arquivamento quando o reclamante falta à audiência. A exceção da Súmula 9: se a ação já foi contestada e a instrução foi adiada, a ausência na continuação não arquiva o feito. Pode haver confissão ficta se houver intimação específica.",
+    "vade": "Vade Mecum: CLT → art. 844. Jurisprudência: TST, Súmulas 9 e 74, I. A paginação varia conforme a edição.",
+    "example": "A empresa apresenta contestação na primeira audiência, e a instrução é adiada para ouvir testemunha. O reclamante falta à audiência de continuação. O processo não é arquivado; se ele estava intimado para depor com advertência, pode ser aplicada confissão ficta.",
+    "status": "Fundamentação conferida na CLT e nas Súmulas 9 e 74 do TST. Gabarito definitivo do caderno Tipo 2: A."
   }
 }
