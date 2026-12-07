@@ -93,9 +93,9 @@ async function loadVoices(){
 function classifySubject(q){
  const t=((q.prompt||'')+' '+(q.raw_text||'')).toLowerCase();
  const rules=[
- ['Ética',/advogad|oab|estatuto da advocacia|código de ética|processo disciplinar|sociedade de advogados|honorários advocatícios|inscrição na oab|desagravo|sigilo profissional/],
+ ['Ética',/estatuto da advocacia|código de ética|processo disciplinar|sociedade de advogados|honorários advocatícios|inscrição na oab|desagravo|sigilo profissional|tribunal de ética|conselho seccional|publicidade profissional|atividade privativa da advocacia|incompatibilidade|impedimento profissional|substabelecimento|mandato advocatício/],
  ['Filosofia do Direito',/filosofia do direito|jusnatural|positivismo jurídico|justiça distributiva|aristóteles|kelsen|habermas|dworkin/],
- ['Direitos Humanos',/direitos humanos|convenção americana|pacto de são josé|comissão interamericana|corte interamericana|tratado internacional de direitos humanos/],
+ ['Direitos Humanos',/direitos humanos|convenção americana|pacto de são josé|comissão interamericana|corte interamericana|tratado internacional de direitos humanos|sistema global de proteção|sistema internacional de proteção|proteção internacional dos direitos|genocídio|convenção para a prevenção e a repressão|protocolo adicional de são salvador|estatuto dos refugiados|refugiado|expulsão coletiva de estrangeiros|petição individual perante a comissão/],
  ['Direito Internacional',/direito internacional|homologação de sentença estrangeira|carta rogatória|extradição|conflito de leis no espaço/],
  ['Direito Eleitoral',/direito eleitoral|candidato|partido político|propaganda eleitoral|registro de candidatura|inelegibilidade|justiça eleitoral/],
  ['Direito Financeiro',/direito financeiro|lei orçamentária|orçamento público|crédito adicional|receita pública|despesa pública/],
