@@ -1,26 +1,34 @@
 MISSÃO 40+ — TREINAMENTO OAB
 
-O que foi incluído:
-- Banco de 800 questões extraídas das provas 37ª a 41ª e 43ª a 47ª, com enunciados e quatro alternativas preservados a partir do PDF fornecido.
-- Tipo de caderno identificado para cada edição: 37 tipo 1; 38 tipo 2; 39 tipo 1; 40 tipo 1; 41 tipo 4; 43 tipo 3; 44 tipo 1; 45 tipo 1; 46 tipo 1; 47 tipo 1.
-- Gabaritos correspondentes ao mesmo tipo de caderno. O arquivo fonte indica preliminar ou definitivo; questões anuladas na 43ª aparecem como ANULADA.
-- Leitura em voz alta, resposta por voz (quando suportada), feedback falado, caderno de erros e estatísticas locais.
+CONTEÚDO
+- Banco de 800 questões das provas 37ª a 41ª e 43ª a 47ª, com enunciados e alternativas preservados do material fornecido.
+- A 42ª edição permanece bloqueada até conferência manual.
+- Gabaritos correspondentes aos tipos de caderno identificados nos PDFs.
+- Estudo, caderno de erros, estatísticas e leitura em voz alta.
+- Integração opcional com vozes de IA da ElevenLabs.
 
-PENDÊNCIA IMPORTANTE:
-- A prova da 42ª edição está bloqueada. O texto do PDF veio com codificação de fonte incompatível com extração de texto e ainda não foi possível validar a transcrição por OCR. Não foram inventadas nem preenchidas questões dessa edição. O gabarito Tipo 1 está identificado, mas as 80 questões precisam ser transcritas e conferidas visualmente antes de liberar.
-- As questões da 47ª foram extraídas e associadas ao Tipo 1.
-- Os gabaritos de 37ª a 47ª foram cruzados pelo número de edição e tipo do caderno. O app usa o tipo de prova que consta no PDF de provas, não mistura com outro tipo.
-- O PDF de gabaritos não fornece comentários jurídicos individualizados. O aplicativo informa a letra e o status do gabarito, sem inventar artigos ou explicações específicas. Comentários jurídicos podem ser adicionados numa etapa separada, com verificação legal questão por questão.
+PUBLICAÇÃO COM VOZES DE IA (NETLIFY)
+1. Envie todos os arquivos e pastas desta pasta para um repositório GitHub.
+2. No Netlify, importe o repositório usando a opção de importar de Git.
+3. Nas configurações do projeto no Netlify, abra Variáveis de ambiente.
+4. Crie a variável ELEVENLABS_API_KEY com a chave privada da sua conta ElevenLabs.
+5. Faça um novo deploy.
+6. Abra o endereço publicado. O seletor de voz carregará as vozes disponíveis na sua conta.
 
-COMO PUBLICAR:
-1. Extraia a pasta deste ZIP.
-2. Abra https://app.netlify.com/drop
-3. Arraste a pasta `missao40plus` para a página.
-4. O Netlify gera um link público HTTPS terminado em netlify.app.
-5. Abra no Chrome do celular e permita o microfone.
+SEGURANÇA
+- NUNCA coloque a chave da ElevenLabs no index.html, no GitHub ou em mensagens.
+- A chave deve existir somente como variável de ambiente no Netlify.
+- O consumo de caracteres/créditos da ElevenLabs será feito na conta proprietária da chave. Configure limites e monitore o uso antes de compartilhar o link publicamente.
 
-OBSERVAÇÕES:
-- A leitura em voz alta usa a voz disponível no navegador/aparelho.
-- A resposta por microfone depende de Web Speech Recognition, normalmente compatível com Chrome/Android, e da permissão de microfone.
-- O histórico é salvo localmente no navegador, sem sincronização entre dispositivos.
-- Para manter o banco de dados separado, não renomeie database.json nem o mova para fora da pasta.
+ESTRUTURA NECESSÁRIA
+- index.html
+- database.json
+- LEIA-ME.txt
+- netlify.toml
+- netlify/functions/tts.js
+
+OBSERVAÇÕES
+- Se a integração de IA não estiver configurada ou falhar, o aplicativo tenta usar a voz disponível no aparelho.
+- A resposta por microfone depende do suporte do navegador e da permissão de microfone.
+- O histórico de estudo continua salvo localmente no navegador; não há contas individuais nem sincronização entre dispositivos nesta versão.
+- O banco de questões permanece em database.json; não renomeie nem mova esse arquivo.
