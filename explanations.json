@@ -4522,5 +4522,158 @@
     "trap": "A palavra-chave é “pressuposta”. A norma fundamental não é escrita nem aprovada pelo Parlamento; é uma pressuposição lógico-jurídica da teoria kelseniana.",
     "vade": "Não há artigo de lei a localizar no Vade Mecum. Referência de estudo: Hans Kelsen, Teoria Pura do Direito, teoria da norma fundamental e estrutura escalonada do ordenamento.",
     "status": "Fundamentação teórica conferida na doutrina de Kelsen. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+  },
+  "40-11": {
+    "title": "Efeitos da súmula vinculante sobre o Poder Legislativo",
+    "subject": "Direito Constitucional",
+    "correct": "B",
+    "summary": "A súmula vinculante obriga os demais órgãos do Poder Judiciário e a Administração Pública direta e indireta. Ela não impede o Congresso Nacional de exercer sua função típica de legislar.",
+    "basis": "Constituição Federal, art. 103-A, caput: efeito vinculante em relação aos demais órgãos do Poder Judiciário e à Administração Pública direta e indireta. A função legislativa típica do Congresso não fica vinculada como se fosse órgão administrativo.",
+    "correctReason": "O Congresso pode aprovar lei em sentido contrário à orientação sumulada. A nova lei poderá ser submetida a controle de constitucionalidade, mas a súmula não paralisa nem vincula o processo legislativo em si.",
+    "alternatives": {
+      "A": "INCORRETA. A súmula também vincula a Administração Pública direta e indireta, não apenas o Judiciário.",
+      "B": "CORRETA. O efeito vinculante do art. 103-A não alcança o exercício da função legislativa típica do Congresso Nacional.",
+      "C": "INCORRETA. A súmula vinculante não é mera orientação: possui força obrigatória para os órgãos e entidades expressamente indicados na Constituição.",
+      "D": "INCORRETA. A alternativa tenta estender a vinculação a todos os Poderes indistintamente. O texto constitucional delimita os destinatários e não inclui o Legislativo em sua função típica de legislar."
+    },
+    "trap": "Separe função legislativa típica de função administrativa. O Legislativo não fica impedido de editar lei contrária à súmula, mas a Administração Pública está vinculada.",
+    "vade": "Vade Mecum: Constituição Federal, art. 103-A; Lei 11.417/2006, especialmente arts. 2º e 7º.",
+    "status": "Fundamentação conferida no texto constitucional. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+  },
+  "40-12": {
+    "title": "Universalidade do acesso ao SUS",
+    "subject": "Direito Constitucional",
+    "correct": "D",
+    "summary": "O SUS é orientado pela universalidade e pela igualdade de acesso. O atendimento não depende de contribuição previdenciária, vínculo de trabalho ou nacionalidade brasileira.",
+    "basis": "Constituição Federal, arts. 6º e 196: saúde é direito de todos e dever do Estado. Lei 8.080/1990, art. 2º, § 1º, assegura acesso universal e igualitário; art. 7º, I e IV, prevê universalidade e igualdade de acesso e assistência.",
+    "correctReason": "José precisa de atendimento de saúde, e a ausência de documento ou de vínculo previdenciário não pode ser usada para negar o acesso ao SUS. A saúde é direito universal, não benefício previdenciário contributivo.",
+    "alternatives": {
+      "A": "INCORRETA. O SUS não exige contribuição ao sistema previdenciário; essa confusão mistura saúde pública com benefícios contributivos da Previdência.",
+      "B": "INCORRETA. Não é necessário comprovar condição de trabalhador para receber atendimento pelo SUS.",
+      "C": "INCORRETA. O direito à saúde é assegurado a todos, e não somente a brasileiros natos ou naturalizados.",
+      "D": "CORRETA. O atendimento é universal e igualitário, independentemente de nacionalidade, emprego ou contribuição previdenciária."
+    },
+    "trap": "Não confunda SUS com INSS. Saúde é direito universal; Previdência Social possui lógica contributiva.",
+    "vade": "Vade Mecum: Constituição Federal, arts. 6º e 196; Lei 8.080/1990, arts. 2º e 7º, I e IV.",
+    "status": "Fundamentação conferida na Constituição e na Lei 8.080/1990. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+  },
+  "40-13": {
+    "title": "Prazo do estado de defesa",
+    "subject": "Direito Constitucional",
+    "correct": "B",
+    "summary": "O estado de defesa não pode durar mais de 30 dias e pode ser prorrogado uma única vez, por igual período, se persistirem as razões que justificaram sua decretação.",
+    "basis": "Constituição Federal, art. 136, § 2º: duração máxima de 30 dias, prorrogável uma vez por igual período se persistirem as razões da decretação.",
+    "correctReason": "A calamidade de grandes proporções na natureza pode justificar estado de defesa, mas a Constituição fixa limite temporal objetivo. A alternativa B reproduz esse limite.",
+    "alternatives": {
+      "A": "INCORRETA. O Presidente não tem liberdade para fixar qualquer prazo; a duração está limitada diretamente pela Constituição.",
+      "B": "CORRETA. É a regra expressa do art. 136, § 2º, da Constituição.",
+      "C": "INCORRETA. A Constituição não usa como limite uma sessão legislativa para o estado de defesa.",
+      "D": "INCORRETA. O Congresso exerce controle político sobre a medida, mas não escolhe discricionariamente o prazo em substituição ao limite constitucional."
+    },
+    "trap": "Não confunda estado de defesa com estado de sítio. Para o estado de defesa, memorize 30 dias + uma prorrogação por mais 30.",
+    "vade": "Vade Mecum: Constituição Federal, art. 136, especialmente §§ 1º a 7º.",
+    "status": "Fundamentação conferida no texto constitucional. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+  },
+  "40-14": {
+    "title": "Urgência constitucional em projeto de lei de iniciativa presidencial",
+    "subject": "Direito Constitucional",
+    "correct": "B",
+    "summary": "O Presidente da República pode solicitar urgência para apreciação de projeto de sua iniciativa. Cada Casa deve se manifestar sucessivamente em até 45 dias, sob pena de sobrestamento das demais deliberações, ressalvadas as exceções constitucionais.",
+    "basis": "Constituição Federal, art. 64, §§ 1º e 2º: o Presidente pode solicitar urgência para apreciação de projetos de sua iniciativa; se cada Casa não se manifestar no prazo de 45 dias, ficam sobrestadas as demais deliberações legislativas da respectiva Casa, com as exceções do próprio dispositivo.",
+    "correctReason": "A matéria é cidadania e o Presidente quer acelerar projeto de lei de sua iniciativa. A via constitucional descrita é o pedido de urgência do art. 64, §§ 1º e 2º, com prazo sucessivo de 45 dias em cada Casa.",
+    "alternatives": {
+      "A": "INCORRETA. Medida provisória exige relevância e urgência e não produz automaticamente o efeito descrito de trancar toda a pauta sem as ressalvas constitucionais. Além disso, o enunciado pergunta pela via de urgência para projeto de lei.",
+      "B": "CORRETA. Descreve o regime de urgência constitucional para projeto de iniciativa do Presidente da República.",
+      "C": "INCORRETA. A iniciativa de PEC não é necessária para pedir urgência a projeto de lei presidencial; são procedimentos legislativos distintos.",
+      "D": "INCORRETA. Lei delegada depende de resolução do Congresso que especifique conteúdo e termos da delegação; não é a via de urgência descrita."
+    },
+    "trap": "A expressão “projeto de iniciativa do Presidente” aponta para o art. 64. Não confunda urgência constitucional de projeto de lei com medida provisória ou lei delegada.",
+    "vade": "Vade Mecum: Constituição Federal, arts. 61, § 1º, e 64, §§ 1º e 2º; para comparar, arts. 62 e 68.",
+    "status": "Fundamentação conferida no texto constitucional. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+  },
+  "40-15": {
+    "title": "Destinação dos emolumentos cartorários",
+    "subject": "Direito Constitucional",
+    "correct": "B",
+    "summary": "As custas e os emolumentos judiciais devem ser destinados exclusivamente ao custeio dos serviços afetos às atividades específicas da Justiça. Não podem ser desviados para financiar política pública federal estranha a essa finalidade.",
+    "basis": "Constituição Federal, art. 98, § 2º: as custas e emolumentos serão destinados exclusivamente ao custeio dos serviços afetos às atividades específicas da Justiça.",
+    "correctReason": "A lei descrita retira parte da arrecadação e a direciona a políticas públicas federais de educação, finalidade estranha ao custeio dos serviços da Justiça. Isso contraria a destinação constitucional vinculada.",
+    "alternatives": {
+      "A": "INCORRETA. A natureza pública da receita não autoriza o legislador a ignorar a destinação específica imposta pela Constituição.",
+      "B": "CORRETA. A destinação a políticas públicas de educação não corresponde ao custeio dos serviços afetos às atividades específicas da Justiça.",
+      "C": "INCORRETA. A limitação constitucional não depende de a destinação ocorrer no âmbito estadual ou federal; a finalidade constitucional é específica.",
+      "D": "INCORRETA. O art. 98, § 2º, vincula os valores ao custeio dos serviços da Justiça, e não genericamente à Seguridade Social."
+    },
+    "trap": "A pegadinha está em dizer que, por serem recursos públicos, poderiam financiar qualquer política pública. O art. 98, § 2º, traz destinação constitucional específica.",
+    "vade": "Vade Mecum: Constituição Federal, art. 98, § 2º; para contexto, art. 236 sobre serviços notariais e de registro.",
+    "status": "Fundamentação conferida no texto constitucional. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+  },
+  "40-16": {
+    "title": "Mandado de segurança preventivo de parlamentar contra PEC ofensiva a cláusula pétrea",
+    "subject": "Direito Constitucional",
+    "correct": "D",
+    "summary": "Parlamentar pode impetrar mandado de segurança para proteger seu direito líquido e certo de participar de processo legislativo constitucionalmente regular, quando a proposta afronta limitação material ao poder de reforma.",
+    "basis": "Constituição Federal, art. 60, § 4º, II: não será objeto de deliberação proposta de emenda tendente a abolir o voto direto, secreto, universal e periódico. A jurisprudência do STF admite controle judicial preventivo, por mandado de segurança impetrado por parlamentar, em hipóteses excepcionais de violação às regras constitucionais do processo legislativo.",
+    "correctReason": "A PEC pretende substituir o voto secreto por voto aberto, atingindo cláusula pétrea. A via adequada, na hipótese descrita, é o mandado de segurança impetrado por parlamentar para impedir a tramitação inconstitucional.",
+    "alternatives": {
+      "A": "INCORRETA. ADI, em regra, pressupõe ato normativo já existente; não é a via adequada para impedir preventivamente a deliberação de uma PEC ainda em tramitação.",
+      "B": "INCORRETA. Embora questões interna corporis tenham espaço de autonomia, o STF admite controle quando há alegação de violação direta a regra constitucional do processo legislativo ou cláusula pétrea, mediante provocação de parlamentar.",
+      "C": "INCORRETA. A ADPF não é a via indicada para o controle preventivo descrito, havendo instrumento específico reconhecido na jurisprudência para a proteção do direito do parlamentar.",
+      "D": "CORRETA. O mandado de segurança pode ser impetrado por parlamentar para impedir a tramitação de proposta que viole limitações constitucionais ao poder de reforma."
+    },
+    "trap": "A banca cobra a exceção ao entendimento de que não há controle preventivo abstrato de constitucionalidade: parlamentar pode usar mandado de segurança para proteger o devido processo legislativo constitucional.",
+    "vade": "Vade Mecum: Constituição Federal, art. 60, § 4º, II; art. 5º, LXIX. Para a tese de controle preventivo, consulte a jurisprudência do STF sobre mandado de segurança parlamentar.",
+    "status": "Fundamentação constitucional conferida. A formulação jurisprudencial deve ser lida restritivamente: controle preventivo excepcional, provocado por parlamentar no exercício do mandato. A letra do gabarito foi mantida conforme o banco; gabarito definitivo da edição ainda pendente."
+  },
+  "40-17": {
+    "title": "Artigo 3º comum às Convenções de Genebra",
+    "subject": "Direitos Humanos",
+    "correct": "A",
+    "summary": "O artigo 3º comum às quatro Convenções de Genebra estabelece garantias humanitárias mínimas para conflitos armados sem caráter internacional que ocorram no território de um Estado-parte.",
+    "basis": "Artigo 3º comum às quatro Convenções de Genebra de 1949: aplica-se a conflito armado de caráter não internacional no território de uma das Altas Partes Contratantes e exige tratamento humano às pessoas que não participam diretamente das hostilidades ou estejam fora de combate.",
+    "correctReason": "A alternativa A reproduz o âmbito de aplicação do artigo 3º comum: conflito armado não internacional em território de Estado-parte. O dispositivo proíbe homicídio, tortura, tomada de reféns, tratamentos humilhantes e julgamentos sem garantias judiciais.",
+    "alternatives": {
+      "A": "CORRETA. É o campo de aplicação expressamente previsto no artigo 3º comum às Convenções de Genebra.",
+      "B": "INCORRETA. O artigo 3º comum não determina cessar-fogo obrigatório pelo início de negociações.",
+      "C": "INCORRETA. O dispositivo não atribui ao Conselho de Segurança da ONU competência para julgar a legitimidade da guerra.",
+      "D": "INCORRETA. O artigo 3º comum não institui tribunal específico pela Assembleia-Geral da ONU."
+    },
+    "trap": "A palavra-chave é conflito armado não internacional. O artigo 3º comum fixa um piso humanitário mínimo, sem decidir a legitimidade política do conflito.",
+    "vade": "Vade Mecum: Convenções de Genebra de 12 de agosto de 1949, artigo 3º comum. Consulte a seção de tratados internacionais e Direito Internacional Humanitário.",
+    "status": "Fundamentação conferida no texto do Comitê Internacional da Cruz Vermelha e no artigo 3º comum às Convenções de Genebra. A letra do gabarito foi mantida conforme o banco; gabarito definitivo da edição ainda pendente."
+  },
+  "40-18": {
+    "title": "Incidente de deslocamento de competência em grave violação de direitos humanos",
+    "subject": "Direitos Humanos",
+    "correct": "B",
+    "summary": "O incidente de deslocamento de competência permite transferir para a Justiça Federal a investigação ou o julgamento de casos de grave violação de direitos humanos, para assegurar o cumprimento de obrigações internacionais assumidas pelo Brasil.",
+    "basis": "Constituição Federal, art. 109, § 5º: nas hipóteses de grave violação de direitos humanos, o Procurador-Geral da República pode suscitar perante o Superior Tribunal de Justiça, em qualquer fase do inquérito ou processo, incidente de deslocamento de competência para a Justiça Federal.",
+    "correctReason": "A notícia relata pedido da PGR ao STJ para deslocar investigações de homicídios de defensores de direitos humanos à Justiça Federal. Isso corresponde ao incidente de deslocamento de competência (IDC).",
+    "alternatives": {
+      "A": "INCORRETA. ADPF é instrumento de controle concentrado de constitucionalidade, não mecanismo de deslocamento de competência criminal.",
+      "B": "CORRETA. É o IDC previsto no art. 109, § 5º, da Constituição.",
+      "C": "INCORRETA. Repercussão geral é técnica de seleção de recursos extraordinários no STF, sem relação com deslocamento de competência.",
+      "D": "INCORRETA. Ação popular busca anular atos lesivos ao patrimônio público, moralidade administrativa, meio ambiente e patrimônio histórico-cultural; não desloca investigação criminal."
+    },
+    "trap": "Identifique os elementos do IDC: grave violação de direitos humanos, pedido do PGR e decisão do STJ para deslocar à Justiça Federal.",
+    "vade": "Vade Mecum: Constituição Federal, art. 109, § 5º; consulte também o art. 5º, § 2º, sobre tratados de direitos humanos.",
+    "status": "Fundamentação conferida no texto constitucional e na descrição institucional do incidente. A letra do gabarito foi mantida conforme o banco; gabarito definitivo da edição ainda pendente."
+  },
+  "40-19": {
+    "title": "Cobertura jornalística das prévias partidárias",
+    "subject": "Direito Eleitoral",
+    "correct": "D",
+    "summary": "As prévias partidárias podem receber cobertura dos meios de comunicação, mas é vedada a transmissão ao vivo por emissoras de rádio e televisão.",
+    "basis": "Lei 9.504/1997, art. 36-A, III e § 1º: permite a realização e a cobertura das prévias partidárias, mas veda sua transmissão ao vivo por emissoras de rádio e televisão.",
+    "correctReason": "A alternativa D está alinhada à vedação expressa do § 1º. A lei não proíbe toda cobertura jornalística; proíbe especificamente a transmissão ao vivo por rádio e TV.",
+    "alternatives": {
+      "A": "INCORRETA. A lei não obsta toda cobertura das prévias; o art. 36-A, III, admite a realização e divulgação de prévias e o § 1º ressalva a cobertura dos meios de comunicação.",
+      "B": "INCORRETA. A cobertura é possível, mas a transmissão ao vivo por rádio e televisão é expressamente vedada.",
+      "C": "INCORRETA. A lei não cria uma autorização exclusiva para transmissão de imagens ao vivo; faz justamente o contrário quanto a rádio e TV.",
+      "D": "CORRETA. Reproduz a vedação específica do art. 36-A, § 1º, da Lei das Eleições."
+    },
+    "trap": "A diferença está entre cobertura jornalística e transmissão ao vivo. A primeira é permitida; a segunda, por rádio e televisão, é vedada.",
+    "vade": "Vade Mecum: Lei 9.504/1997 (Lei das Eleições), art. 36-A, III e § 1º.",
+    "status": "Fundamentação conferida no texto atualizado da Lei 9.504/1997. A letra do gabarito foi mantida conforme o banco; gabarito definitivo da edição ainda pendente."
   }
 }
