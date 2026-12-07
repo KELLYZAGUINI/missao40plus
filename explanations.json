@@ -374,5 +374,95 @@
     "vade": "Vade Mecum: Constituição Federal → art. 102, I, e; compare com art. 105, II, c, e art. 109, II. A paginação varia conforme a edição.",
     "example": "Se um Estado estrangeiro é demandado por um Estado brasileiro para reparar danos causados por veículo oficial, o processo começa diretamente no STF, pois a Constituição prevê competência originária para esse conflito entre entes estatais.",
     "status": "Fundamentação conferida no texto constitucional. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "37-21": {
+    "title": "Competência internacional brasileira: obrigação a cumprir em Santos",
+    "subject": "Direito Internacional",
+    "correct": "C",
+    "summary": "A Justiça brasileira tem competência internacional concorrente porque a obrigação contratual deveria ser cumprida no Porto de Santos. A nacionalidade e o domicílio estrangeiro das sociedades não afastam a jurisdição brasileira quando o local de cumprimento da obrigação é o Brasil.",
+    "basis": "Código de Processo Civil, art. 21, II: compete à autoridade judiciária brasileira processar e julgar ações em que no Brasil tiver de ser cumprida a obrigação. Art. 21, III: também há competência quando o fundamento seja fato ocorrido ou ato praticado no Brasil. A competência é concorrente, não exclusiva, pois o caso não se enquadra nas hipóteses de competência internacional exclusiva do art. 23 do CPC.",
+    "correctReason": "O contrato prevê entrega de minério de ferro no Porto de Santos, em São Paulo. O cumprimento da obrigação contratual ocorreria no Brasil, preenchendo o art. 21, II, do CPC. Por isso, a Justiça brasileira pode processar e julgar a demanda, sem que isso exclua necessariamente a jurisdição estrangeira competente.",
+    "alternatives": {
+      "A": "INCORRETA. Não existe competência exclusivamente inglesa. Londres não aparece no enunciado como local de cumprimento da obrigação ou de ocorrência do fato.",
+      "B": "INCORRETA. A competência não é definida exclusivamente pelos domicílios das empresas na China e na Alemanha. O local de cumprimento da obrigação também atrai a jurisdição brasileira.",
+      "C": "CORRETA. A entrega estava prevista para ocorrer no Porto de Santos, de modo que a obrigação deveria ser cumprida no Brasil, atraindo o art. 21, II, do CPC.",
+      "D": "INCORRETA. A Alemanha não possui competência exclusiva apenas por ser o país da sociedade demandada. O CPC reconhece competência concorrente brasileira quando a obrigação deve ser cumprida no País."
+    },
+    "trap": "A FGV quer que você observe o local de cumprimento da obrigação, não apenas a nacionalidade ou o domicílio das empresas. Porto de Santos = obrigação a cumprir no Brasil = art. 21, II, CPC.",
+    "vade": "Vade Mecum: Código de Processo Civil → arts. 21, II e III, e 23. Compare competência concorrente e competência exclusiva da jurisdição nacional. A paginação varia conforme a edição.",
+    "example": "Duas empresas estrangeiras celebram contrato para entregar mercadoria em porto brasileiro. Mesmo sem sede no Brasil, a Justiça brasileira pode julgar controvérsia relacionada ao cumprimento da obrigação no território nacional.",
+    "status": "Fundamentação conferida no Código de Processo Civil. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "37-22": {
+    "title": "IPTU devido por proprietário menor de idade",
+    "subject": "Direito Tributário",
+    "correct": "A",
+    "summary": "A incapacidade civil não impede que uma pessoa seja sujeito passivo de obrigação tributária. Lucas, embora tenha menos de oito anos, é proprietário do imóvel e pode figurar como contribuinte do IPTU. O contrato de locação que atribui o pagamento ao locatário não altera, perante o Fisco, a definição legal do contribuinte.",
+    "basis": "Código Tributário Nacional, art. 34: contribuinte do IPTU é o proprietário do imóvel, o titular do domínio útil ou seu possuidor a qualquer título. Art. 126, I: a capacidade tributária passiva independe da capacidade civil das pessoas naturais. Art. 123: convenções particulares sobre responsabilidade pelo pagamento de tributos não podem ser opostas à Fazenda Pública para modificar a definição legal do sujeito passivo.",
+    "correctReason": "Lucas é proprietário do imóvel herdado, portanto é contribuinte do IPTU conforme o art. 34 do CTN. Sua menoridade não afasta a capacidade tributária passiva, por força do art. 126, I. Os pais o representam civilmente, e a cláusula contratual que atribui o pagamento ao locatário produz efeitos entre as partes, mas não altera a sujeição passiva perante o Município.",
+    "alternatives": {
+      "A": "CORRETA. O menor pode ser contribuinte. O art. 126, I, do CTN estabelece que a capacidade tributária passiva independe da capacidade civil; o art. 34 define o proprietário como contribuinte do IPTU.",
+      "B": "INCORRETA. Os pais não se tornam contribuintes apenas por representarem o filho. O contribuinte é o proprietário do imóvel, Lucas. A responsabilidade dos pais pode surgir nas condições do art. 134, I, do CTN, mas isso não os transforma em contribuintes.",
+      "C": "INCORRETA. A alternativa confunde contribuinte e responsáveis tributários e ainda estabelece uma ordem de execução que não decorre do enunciado. A sujeição passiva deve ser analisada conforme os arts. 34, 126 e 134 do CTN.",
+      "D": "INCORRETA. O locatário pode ter assumido contratualmente o pagamento, mas essa convenção não altera perante o Fisco o contribuinte definido em lei. O art. 123 do CTN impede opor esse ajuste à Fazenda para modificar o sujeito passivo."
+    },
+    "trap": "Menoridade civil não significa incapacidade tributária. Separe três conceitos: contribuinte (proprietário), responsável tributário (quem a lei indica em situação própria) e obrigação contratual do locatário. O contrato não muda o sujeito passivo perante o Fisco.",
+    "vade": "Vade Mecum: Código Tributário Nacional → arts. 34, 123, 126, I, e 134, I. A paginação varia conforme a edição.",
+    "example": "Uma criança herda um imóvel e seus pais o administram. A criança continua sendo contribuinte do IPTU por ser proprietária. Se o contrato de aluguel diz que o inquilino pagará o imposto, isso permite cobrança contratual entre locador e locatário, mas não retira do proprietário a posição tributária perante o Município.",
+    "status": "Fundamentação conferida no Código Tributário Nacional. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "37-23": {
+    "title": "Taxa de licença e base de cálculo vinculada ao capital social",
+    "subject": "Direito Tributário",
+    "correct": "B",
+    "summary": "O Distrito Federal pode instituir taxa decorrente do exercício regular do poder de polícia, inclusive para licenciamento de atividade de risco. Porém, a taxa não pode ser calculada com base no capital social da empresa, pois esse elemento econômico não mede o custo ou a intensidade da atividade estatal de fiscalização.",
+    "basis": "Constituição Federal, art. 145, II e § 2º: permite taxas pelo exercício do poder de polícia ou por serviço público específico e divisível e veda que tenham base de cálculo própria de impostos. Código Tributário Nacional, arts. 77 e 78: disciplinam a taxa e o poder de polícia. STF, RE 554.951/SP: a taxa de licença não pode ter base de cálculo em elementos econômicos sem relação com o custo da atividade estatal, como patrimônio, renda ou volume de produção.",
+    "correctReason": "A atividade de comércio de fogos de artifício pode justificar fiscalização e licenciamento pelo poder público, especialmente pelo risco envolvido. O problema está na forma de cálculo: o capital social não representa o custo do exercício do poder de polícia. Assim, a taxa, tal como prevista no enunciado, é indevida por adotar base de cálculo inadequada.",
+    "alternatives": {
+      "A": "INCORRETA. O Distrito Federal possui competência para instituir taxas pelo exercício regular do poder de polícia, nos termos do art. 145, II, da Constituição.",
+      "B": "CORRETA. A cobrança não pode ser calculada em função do capital social, elemento que não mede o custo ou a intensidade da fiscalização estatal. A base de cálculo deve guardar relação com a atividade que justifica a taxa.",
+      "C": "INCORRETA. Embora o poder de polícia possa justificar a instituição da taxa, isso não torna válida qualquer base de cálculo. O capital social não é critério adequado para mensurar a atividade fiscalizatória.",
+      "D": "INCORRETA. O enunciado trata de taxa de licenciamento e alvará fundada no poder de polícia, não de taxa por serviço público específico e divisível efetivamente prestado."
+    },
+    "trap": "Não confunda fato gerador válido com base de cálculo válida. A atividade de risco pode justificar fiscalização e taxa; isso não autoriza calcular o tributo pelo capital social da empresa.",
+    "vade": "Vade Mecum: Constituição Federal → art. 145, II e § 2º; CTN → arts. 77 e 78. Para jurisprudência, consulte STF, RE 554.951/SP. A paginação varia conforme a edição.",
+    "example": "Duas empresas podem ter o mesmo capital social, mas operar em estruturas e condições de fiscalização muito diferentes. O capital social, isoladamente, não demonstra o custo da fiscalização que fundamenta a taxa.",
+    "status": "Fundamentação conferida na Constituição, no CTN e na orientação do STF sobre base de cálculo de taxa de polícia. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "37-24": {
+    "title": "Prazo dos embargos à execução fiscal após penhora on-line",
+    "subject": "Processo Civil",
+    "correct": "C",
+    "summary": "Na execução fiscal, os embargos do executado devem ser apresentados em 30 dias contados da intimação da penhora, quando essa for a forma de garantia da execução. O prazo não começa com a citação, com o despacho inicial ou com a juntada do mandado cumprido.",
+    "basis": "Lei 6.830/1980 (Lei de Execução Fiscal), art. 16, caput, III: o prazo de 30 dias para embargos conta-se da intimação da penhora. Art. 16, § 1º: não são admissíveis embargos antes de garantida a execução.",
+    "correctReason": "João teve dinheiro bloqueado pelo SISBAJUD e a penhora foi efetivada. Como a garantia ocorreu por penhora, o prazo de 30 dias para embargos começa com a efetiva intimação da penhora, conforme art. 16, III, da LEF.",
+    "alternatives": {
+      "A": "INCORRETA. A citação não inicia o prazo dos embargos na hipótese de garantia por penhora. A lei prevê marcos específicos no art. 16.",
+      "B": "INCORRETA. O despacho que recebe a inicial da execução fiscal não inicia o prazo dos embargos.",
+      "C": "CORRETA. O art. 16, III, da Lei 6.830/1980 estabelece expressamente a intimação da penhora como termo inicial.",
+      "D": "INCORRETA. A lei fala em intimação da penhora, não em juntada do mandado de intimação cumprido. A juntada não é o marco legal indicado no inciso III."
+    },
+    "trap": "Na execução fiscal, não use automaticamente o prazo de contestação do CPC. Memorize os três marcos do art. 16 da LEF: depósito; juntada da prova da fiança bancária ou seguro garantia; intimação da penhora.",
+    "vade": "Vade Mecum: Lei 6.830/1980 (Lei de Execução Fiscal) → art. 16, caput, incisos I a III, e § 1º. A paginação varia conforme a edição.",
+    "example": "Se o SISBAJUD bloqueia e converte em penhora valores do executado, o prazo de 30 dias para embargos começa quando ele é intimado da penhora. Não espere a juntada do mandado para contar o prazo.",
+    "status": "Fundamentação conferida na Lei de Execução Fiscal. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "37-25": {
+    "title": "Tutela antecipada suspende crédito tributário e gera CPEN",
+    "subject": "Direito Tributário",
+    "correct": "C",
+    "summary": "A tutela antecipada concedida na ação anulatória suspende a exigibilidade do crédito tributário. Como há crédito constituído, mas sua exigibilidade está suspensa, a sociedade tem direito à Certidão Positiva com Efeitos de Negativa (CPEN), e não à Certidão Negativa.",
+    "basis": "Código Tributário Nacional, art. 151, V: a concessão de liminar ou tutela antecipada em outras espécies de ação judicial suspende a exigibilidade do crédito tributário. Art. 206: produz os mesmos efeitos da certidão negativa a certidão de que conste a existência de créditos cuja exigibilidade esteja suspensa. Art. 205: disciplina a certidão negativa.",
+    "correctReason": "A decisão judicial deferiu tutela antecipada para suspender a exigibilidade do ISS. O crédito continua existindo, mas não pode ser exigido enquanto durar a suspensão. Por isso, a certidão correta é positiva com efeitos de negativa, conforme art. 206 do CTN.",
+    "alternatives": {
+      "A": "INCORRETA. A decisão judicial produz efeitos na exigibilidade do crédito tributário. O art. 151, V, do CTN prevê expressamente a suspensão por tutela antecipada em ação judicial.",
+      "B": "INCORRETA. A Certidão Negativa pressupõe ausência de crédito exigível e de situações que indiquem crédito pendente. Como há lançamento em discussão, embora suspenso, a certidão adequada é a positiva com efeitos de negativa.",
+      "C": "CORRETA. A tutela antecipada suspende a exigibilidade (art. 151, V), e o art. 206 garante certidão positiva com efeitos de negativa nessa situação.",
+      "D": "INCORRETA. O depósito integral é outra hipótese de suspensão da exigibilidade, prevista no art. 151, II, mas não é requisito quando já existe tutela antecipada deferida com fundamento no inciso V."
+    },
+    "trap": "Não confunda suspensão da exigibilidade com extinção do crédito. A tutela antecipada não apaga o débito: apenas impede sua cobrança enquanto vigorar a decisão. Por isso, a certidão é positiva com efeitos de negativa, não negativa pura.",
+    "vade": "Vade Mecum: Código Tributário Nacional → arts. 151, V; 205; e 206. A paginação varia conforme a edição.",
+    "example": "Uma empresa discute judicialmente um lançamento de ISS e obtém tutela antecipada suspendendo a cobrança. Enquanto não houver outro débito impeditivo, pode obter CPEN para participar de licitação, pois o crédito está suspenso.",
+    "status": "Fundamentação conferida no Código Tributário Nacional e na orientação do STJ sobre certidões fiscais. Gabarito definitivo do caderno Tipo 1: C."
   }
 }
