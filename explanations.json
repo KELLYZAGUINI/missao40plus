@@ -4368,7 +4368,7 @@
     },
     "trap": "A FGV mistura as regras dos sócios com as do advogado associado. Sócio e associado não são a mesma figura: o associado pode ter contratos com mais de uma sociedade.",
     "vade": "Vade Mecum: Estatuto da OAB, art. 15; Regulamento Geral, art. 39; Provimento CFOAB 169/2015, arts. 5º a 7º. A paginação varia conforme a edição.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido no documento do Conselho Federal da OAB (prova de 24/03/2024). Fundamentação conferida no Provimento oficial do Conselho Federal da OAB. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
   },
   "40-2": {
     "title": "Duração do mandato profissional",
@@ -4385,7 +4385,7 @@
     },
     "trap": "Não confunda mandato sem prazo com mandato eterno: a regra é que o tempo, sozinho, não o extingue; mas o instrumento pode fixar prazo e o negócio pode ser concluído.",
     "vade": "Vade Mecum: Código de Ética e Disciplina da OAB, art. 16; Código Civil, art. 682, IV. Procure também a parte de Ética Profissional.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido no documento do Conselho Federal da OAB (prova de 24/03/2024). Fundamentação conferida no Código de Ética e no Código Civil oficiais. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
   },
   "40-3": {
     "title": "Prisão em flagrante de advogada no exercício profissional",
@@ -4402,7 +4402,7 @@
     },
     "trap": "A expressão decisiva é “por motivo ligado ao exercício da advocacia”. Sem esse vínculo, não se pode generalizar a prerrogativa para qualquer flagrante.",
     "vade": "Vade Mecum: Lei 8.906/1994 (Estatuto da Advocacia), art. 7º, IV. Confira também os parágrafos do art. 7º relativos às prerrogativas.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido no documento do Conselho Federal da OAB (prova de 24/03/2024). Fundamentação conferida no texto atualizado do Estatuto da Advocacia. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
   },
   "40-4": {
     "title": "Exercício simultâneo da advocacia e contabilidade",
@@ -4419,13 +4419,13 @@
     },
     "trap": "A banca testa a diferença entre incompatibilidade para exercer a advocacia e vedação ética de publicidade conjunta. Não transforme uma regra de publicidade em proibição de exercer duas profissões.",
     "vade": "Vade Mecum: Lei 8.906/1994, arts. 1º, § 3º, e 27 a 30; Código de Ética e Disciplina da OAB, arts. 39 a 47.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido no documento do Conselho Federal da OAB (prova de 24/03/2024). Fundamentação conferida no Estatuto da Advocacia e nas regras de publicidade profissional. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
   },
   "40-5": {
     "title": "Questão anulada pela OAB",
     "correct": "ANULADA",
     "summary": "A questão 5 do caderno Tipo 1 da 40ª edição foi anulada no gabarito definitivo oficial. Ela não deve ser contabilizada como acerto ou erro no aplicativo.",
-    "status": "Questão anulada conforme gabarito definitivo oficial do Conselho Federal da OAB para o 40º Exame, Tipo 1. Não gera acerto nem erro."
+    "status": "Questão anulada no gabarito definitivo oficial do Conselho Federal da OAB (Tipo 1, 24/03/2024). A questão não deve ser contabilizada como erro."
   },
   "40-6": {
     "title": "Incompatibilidade da atividade policial com a advocacia pro bono",
@@ -4442,7 +4442,7 @@
     },
     "trap": "A FGV tenta fazer você acreditar que a gratuidade elimina a incompatibilidade. Não elimina: incompatibilidade é proibição total, enquanto impedimento é parcial.",
     "vade": "Vade Mecum: Lei 8.906/1994, arts. 27, 28, V e § 3º, e 30, I. Compare incompatibilidade e impedimento.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido no documento do Conselho Federal da OAB (prova de 24/03/2024). Fundamentação conferida no texto atualizado do Estatuto da Advocacia. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
   },
   "40-7": {
     "title": "Preferência da advogada lactante em audiências",
@@ -4459,7 +4459,7 @@
     },
     "trap": "A pegadinha é transportar para a preferência em audiência a condição de “única patrona”, que aparece em outro direito da advogada: a suspensão de prazos.",
     "vade": "Vade Mecum: Lei 8.906/1994, art. 7º-A, especialmente incisos III e IV e parágrafos.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido no documento do Conselho Federal da OAB (prova de 24/03/2024). Fundamentação conferida no texto atualizado do Estatuto da Advocacia. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
   },
   "40-8": {
     "title": "Instrução e tramitação do processo disciplinar na OAB",
@@ -4476,7 +4476,7 @@
     },
     "trap": "Memorize a divisão: o Conselho Seccional exerce o poder disciplinar; o TED julga; a instrução pode ser feita pela Subseção ou por relator do Conselho.",
     "vade": "Vade Mecum: Lei 8.906/1994, arts. 70, §§ 1º e 3º, 72 e 73.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido no documento do Conselho Federal da OAB (prova de 24/03/2024). Fundamentação conferida no texto atualizado do Estatuto da Advocacia. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
   },
   "40-9": {
     "title": "Dignidade na filosofia moral de Kant",
@@ -4493,7 +4493,7 @@
     },
     "trap": "A questão cita diretamente a obra de Kant. Não misture dignidade moral universal com honra social, participação política ou autoestima.",
     "vade": "Não há dispositivo específico para localizar no Vade Mecum. Referência de estudo: Kant, Fundamentação da Metafísica dos Costumes, seção II, distinção entre preço e dignidade. A Constituição Federal, art. 1º, III, trata da dignidade da pessoa humana como fundamento da República, mas não substitui a referência filosófica.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido no documento do Conselho Federal da OAB (prova de 24/03/2024). Fundamentação conceitual conferida pela passagem clássica de Kant. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
   },
   "40-10": {
     "title": "Norma fundamental pressuposta em Hans Kelsen",
@@ -4510,7 +4510,7 @@
     },
     "trap": "A palavra-chave é “pressuposta”. A norma fundamental não é escrita nem aprovada pelo Parlamento; é uma pressuposição lógico-jurídica da teoria kelseniana.",
     "vade": "Não há artigo de lei a localizar no Vade Mecum. Referência de estudo: Hans Kelsen, Teoria Pura do Direito, teoria da norma fundamental e estrutura escalonada do ordenamento.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido no documento do Conselho Federal da OAB (prova de 24/03/2024). Fundamentação teórica conferida na doutrina de Kelsen. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
   },
   "40-11": {
     "title": "Efeitos da súmula vinculante sobre o Poder Legislativo",
@@ -4527,7 +4527,7 @@
     },
     "trap": "Separe função legislativa típica de função administrativa. O Legislativo não fica impedido de editar lei contrária à súmula, mas a Administração Pública está vinculada.",
     "vade": "Vade Mecum: Constituição Federal, art. 103-A; Lei 11.417/2006, especialmente arts. 2º e 7º.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido no documento do Conselho Federal da OAB (prova de 24/03/2024). Fundamentação conferida no texto constitucional. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
   },
   "40-12": {
     "title": "Universalidade do acesso ao SUS",
@@ -4544,7 +4544,7 @@
     },
     "trap": "Não confunda SUS com INSS. Saúde é direito universal; Previdência Social possui lógica contributiva.",
     "vade": "Vade Mecum: Constituição Federal, arts. 6º e 196; Lei 8.080/1990, arts. 2º e 7º, I e IV.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido no documento do Conselho Federal da OAB (prova de 24/03/2024). Fundamentação conferida na Constituição e na Lei 8.080/1990. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
   },
   "40-13": {
     "title": "Prazo do estado de defesa",
@@ -4561,7 +4561,7 @@
     },
     "trap": "Não confunda estado de defesa com estado de sítio. Para o estado de defesa, memorize 30 dias + uma prorrogação por mais 30.",
     "vade": "Vade Mecum: Constituição Federal, art. 136, especialmente §§ 1º a 7º.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido no documento do Conselho Federal da OAB (prova de 24/03/2024). Fundamentação conferida no texto constitucional. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
   },
   "40-14": {
     "title": "Urgência constitucional em projeto de lei de iniciativa presidencial",
@@ -4578,7 +4578,7 @@
     },
     "trap": "A expressão “projeto de iniciativa do Presidente” aponta para o art. 64. Não confunda urgência constitucional de projeto de lei com medida provisória ou lei delegada.",
     "vade": "Vade Mecum: Constituição Federal, arts. 61, § 1º, e 64, §§ 1º e 2º; para comparar, arts. 62 e 68.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido no documento do Conselho Federal da OAB (prova de 24/03/2024). Fundamentação conferida no texto constitucional. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
   },
   "40-15": {
     "title": "Destinação dos emolumentos cartorários",
@@ -4595,7 +4595,7 @@
     },
     "trap": "A pegadinha está em dizer que, por serem recursos públicos, poderiam financiar qualquer política pública. O art. 98, § 2º, traz destinação constitucional específica.",
     "vade": "Vade Mecum: Constituição Federal, art. 98, § 2º; para contexto, art. 236 sobre serviços notariais e de registro.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido no documento do Conselho Federal da OAB (prova de 24/03/2024). Fundamentação conferida no texto constitucional. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
   },
   "40-16": {
     "title": "Mandado de segurança preventivo de parlamentar contra PEC ofensiva a cláusula pétrea",
@@ -4612,7 +4612,7 @@
     },
     "trap": "A banca cobra a exceção ao entendimento de que não há controle preventivo abstrato de constitucionalidade: parlamentar pode usar mandado de segurança para proteger o devido processo legislativo constitucional.",
     "vade": "Vade Mecum: Constituição Federal, art. 60, § 4º, II; art. 5º, LXIX. Para a tese de controle preventivo, consulte a jurisprudência do STF sobre mandado de segurança parlamentar.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido no documento do Conselho Federal da OAB (prova de 24/03/2024). Fundamentação constitucional conferida. A formulação jurisprudencial deve ser lida restritivamente: controle preventivo excepcional, provocado por parlamentar no exercício do mandato. A letra do gabarito foi mantida conforme o banco; gabarito definitivo da edição ainda pendente."
+    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
   },
   "40-17": {
     "title": "Artigo 3º comum às Convenções de Genebra",
@@ -4629,7 +4629,7 @@
     },
     "trap": "A palavra-chave é conflito armado não internacional. O artigo 3º comum fixa um piso humanitário mínimo, sem decidir a legitimidade política do conflito.",
     "vade": "Vade Mecum: Convenções de Genebra de 12 de agosto de 1949, artigo 3º comum. Consulte a seção de tratados internacionais e Direito Internacional Humanitário.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido no documento do Conselho Federal da OAB (prova de 24/03/2024). Fundamentação conferida no texto do Comitê Internacional da Cruz Vermelha e no artigo 3º comum às Convenções de Genebra. A letra do gabarito foi mantida conforme o banco; gabarito definitivo da edição ainda pendente."
+    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
   },
   "40-18": {
     "title": "Incidente de deslocamento de competência em grave violação de direitos humanos",
@@ -4646,7 +4646,7 @@
     },
     "trap": "Identifique os elementos do IDC: grave violação de direitos humanos, pedido do PGR e decisão do STJ para deslocar à Justiça Federal.",
     "vade": "Vade Mecum: Constituição Federal, art. 109, § 5º; consulte também o art. 5º, § 2º, sobre tratados de direitos humanos.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido no documento do Conselho Federal da OAB (prova de 24/03/2024). Fundamentação conferida no texto constitucional e na descrição institucional do incidente. A letra do gabarito foi mantida conforme o banco; gabarito definitivo da edição ainda pendente."
+    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
   },
   "40-19": {
     "title": "Cobertura jornalística das prévias partidárias",
@@ -4663,7 +4663,7 @@
     },
     "trap": "A diferença está entre cobertura jornalística e transmissão ao vivo. A primeira é permitida; a segunda, por rádio e televisão, é vedada.",
     "vade": "Vade Mecum: Lei 9.504/1997 (Lei das Eleições), art. 36-A, III e § 1º.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido no documento do Conselho Federal da OAB (prova de 24/03/2024). Fundamentação conferida no texto atualizado da Lei 9.504/1997. A letra do gabarito foi mantida conforme o banco; gabarito definitivo da edição ainda pendente."
+    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
   },
   "40-20": {
     "title": "Omissão da prestação de contas e diplomação",
@@ -4680,7 +4680,7 @@
     },
     "trap": "Atenção à diferença entre contas apresentadas com irregularidades e contas não apresentadas. Aqui há omissão total, e a consequência expressa é impedir a diplomação enquanto ela durar.",
     "vade": "Vade Mecum: Lei 9.504/1997, art. 29, § 2º; Resolução-TSE 23.607/2019, art. 83. Consulte a legislação eleitoral compilada do TSE.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido no documento do Conselho Federal da OAB (prova de 24/03/2024). Fundamentação conferida na legislação e na resolução oficial do TSE. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
   },
   "40-21": {
     "title": "Jurisdição brasileira em contrato internacional",
