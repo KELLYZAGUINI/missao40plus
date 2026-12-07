@@ -4010,5 +4010,77 @@
     "vade": "Vade Mecum: Código Penal → arts. 14, II, 15 e 16. A paginação varia conforme a edição.",
     "example": "Uma pessoa começa a retirar uma carteira da bolsa, mas, sem ser descoberta ou impedida, muda de ideia e solta o objeto. Responde apenas pelos atos já praticados, se constituírem outro delito; não responde por tentativa de furto, por desistência voluntária.",
     "status": "Fundamentação conferida no Código Penal. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "39-61": {
+    "title": "Legítima defesa de terceiro",
+    "subject": "Direito Penal",
+    "correct": "D",
+    "summary": "Caio agiu para repelir agressão injusta, atual, praticada contra outra pessoa. A legítima defesa pode proteger direito próprio ou de terceiro, desde que o agente utilize moderadamente os meios necessários. O soco foi empregado para interromper as agressões e permitir a imobilização do agressor até a chegada da polícia.",
+    "basis": "Código Penal, art. 23, II: não há crime quando o agente pratica o fato em legítima defesa. Art. 25: entende-se em legítima defesa quem, usando moderadamente dos meios necessários, repele injusta agressão, atual ou iminente, a direito seu ou de outrem. A legítima defesa de terceiro é expressamente admitida pelo texto legal.",
+    "correctReason": "A senhora sofria agressão injusta e atual. Caio tentou primeiro persuadir o agressor, sem sucesso, e depois desferiu um soco para cessar a agressão e imobilizá-lo. O art. 25 permite a defesa de direito alheio, desde que usados moderadamente os meios necessários. Assim, a conduta pode ser justificada por legítima defesa de terceiro, excluindo a ilicitude.",
+    "alternatives": {
+      "A": "INCORRETA. Não houve coação física irresistível. Caio agiu voluntariamente para defender a senhora; a justificativa é legítima defesa de terceiro.",
+      "B": "INCORRETA. Não houve ameaça moral irresistível que retirasse a exigibilidade de conduta diversa. A hipótese é de exclusão da ilicitude, não da culpabilidade.",
+      "C": "INCORRETA. Exercício regular de direito não é o fundamento específico. Caio repeliu agressão injusta atual contra terceiro, configurando legítima defesa.",
+      "D": "CORRETA. O art. 25 do CP autoriza repelir agressão injusta atual ou iminente contra direito próprio ou de terceiro, usando moderadamente os meios necessários."
+    },
+    "trap": "Legítima defesa pode ser própria ou de terceiro. Agressão injusta + atual/iminente + meio necessário + moderação = art. 25 do CP. Exclui ilicitude, não tipicidade ou culpabilidade.",
+    "vade": "Vade Mecum: Código Penal → arts. 23, II, e 25. A paginação varia conforme a edição.",
+    "example": "Uma pessoa vê alguém sendo espancado. Tenta interromper verbalmente, mas o agressor continua. Ela usa força moderada para afastá-lo e proteger a vítima. Pode agir em legítima defesa de terceiro.",
+    "status": "Fundamentação conferida no Código Penal. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "39-62": {
+    "title": "Prescrição do homicídio simples praticado por menor de 21 anos",
+    "subject": "Direito Penal",
+    "correct": "A",
+    "summary": "O homicídio simples tem pena máxima de 20 anos, o que gera prazo prescricional abstrato de 20 anos. Como Paulo tinha menos de 21 anos na data do crime, o prazo é reduzido pela metade, resultando em dez anos. O fato ocorreu em julho de 2011 e a denúncia só foi oferecida em 2022; sem causa interruptiva anterior, a pretensão punitiva prescreveu em 2021.",
+    "basis": "Código Penal, art. 121, caput: homicídio simples, pena de reclusão de seis a vinte anos. Art. 109, I: prescrição em vinte anos quando a pena máxima é superior a doze anos. Art. 115: redução pela metade dos prazos prescricionais quando o agente era, ao tempo do crime, menor de 21 anos, ressalvada a hipótese legal de crime envolvendo violência sexual contra mulher. Art. 117, I: o recebimento da denúncia ou queixa interrompe a prescrição; o simples oferecimento não é marco interruptivo.",
+    "correctReason": "Paulo nasceu em outubro de 1990 e praticou o crime em julho de 2011, quando tinha 20 anos. O homicídio simples tem pena máxima de 20 anos, de modo que o prazo do art. 109, I, é de 20 anos. Como era menor de 21 anos, aplica-se a redução do art. 115, chegando a dez anos. O prazo iniciou em julho de 2011 e se completou em julho de 2021; a denúncia só foi oferecida em 2022, depois da prescrição.",
+    "alternatives": {
+      "A": "CORRETA. O prazo de 20 anos é reduzido pela metade porque Paulo era menor de 21 anos na data do crime. A prescrição ocorreu em 2021.",
+      "B": "INCORRETA. O prazo abstrato de 20 anos não é aplicado integralmente, pois incide a redução do art. 115 do CP.",
+      "C": "INCORRETA. A condição de crime hediondo não acrescenta um terço ao prazo prescricional. Além disso, homicídio simples não é automaticamente hediondo em qualquer hipótese.",
+      "D": "INCORRETA. Homicídio não é crime imprescritível. A Constituição prevê imprescritibilidade apenas para racismo e ação de grupos armados contra a ordem constitucional e o Estado Democrático."
+    },
+    "trap": "Faça a conta em três passos: pena máxima do homicídio simples = 20 anos; art. 109, I = prazo de 20 anos; agente menor de 21 = metade pelo art. 115, total de 10 anos. Denúncia só interrompe quando recebida (art. 117, I).",
+    "vade": "Vade Mecum: Código Penal → arts. 109, I; 115; 117, I; e 121, caput. Constituição Federal → art. 5º, XLII e XLIV. A paginação varia conforme a edição.",
+    "example": "Uma pessoa de 20 anos comete homicídio simples em julho de 2011. O prazo prescricional abstrato de 20 anos é reduzido para 10. Se não houver causa suspensiva ou interruptiva, a pretensão punitiva prescreve em julho de 2021.",
+    "status": "Fundamentação conferida no Código Penal e na Constituição. Gabarito definitivo do caderno Tipo 1: A. Nota: a redação atual do art. 115 foi alterada em 2025, mas a exceção para violência sexual contra mulher não se aplica ao caso."
+  },
+  "39-64": {
+    "title": "Remição da pena por trabalho ou estudo",
+    "subject": "Direito Penal",
+    "correct": "C",
+    "summary": "A remição permite reduzir o tempo de execução da pena por trabalho ou estudo. A cada três dias de trabalho, remite-se um dia de pena; a cada 12 horas de frequência escolar, divididas em pelo menos três dias, remite-se um dia. O advogado deve requerer a inclusão do condenado em atividades laborais e educacionais, com registro e certificação adequados.",
+    "basis": "Lei 7.210/1984 (Lei de Execução Penal), art. 126, caput: o condenado em regime fechado ou semiaberto pode remir parte do tempo de execução por trabalho ou estudo. § 1º, I: um dia de pena a cada 12 horas de frequência escolar, divididas em pelo menos três dias. § 1º, II: um dia de pena a cada três dias de trabalho. § 8º: a remição será declarada pelo juiz da execução, ouvidos o Ministério Público e a defesa.",
+    "correctReason": "Júnior cumpre pena em regime fechado e pode obter remição por trabalho e estudo, conforme art. 126 da LEP. A remição diminui o tempo de cumprimento da pena e depende de atividade comprovada e reconhecida pelo juízo da execução. Perdão do ofendido não se aplica ao latrocínio, e comutação depende de decreto presidencial.",
+    "alternatives": {
+      "A": "INCORRETA. O perdão do ofendido não extingue a punibilidade de latrocínio, crime de ação penal pública incondicionada. Não reduz a pena nesse contexto.",
+      "B": "INCORRETA. A comutação depende de decreto presidencial e não é providência que o advogado possa exigir como direito subjetivo imediato.",
+      "C": "CORRETA. Trabalho e estudo permitem remição da pena, nos termos do art. 126 da LEP, reduzindo o tempo de encarceramento.",
+      "D": "INCORRETA. Anistia é concedida por lei federal, não por decreto estadual ou Assembleia Legislativa. Não é a via indicada para reduzir o tempo de execução da pena."
+    },
+    "trap": "Remição não é perdão nem indulto. É abatimento de dias da pena por trabalho ou estudo: 3 dias de trabalho = 1 dia de pena; 12 horas de estudo, em pelo menos 3 dias = 1 dia de pena.",
+    "vade": "Vade Mecum: Lei de Execução Penal (Lei 7.210/1984) → art. 126, caput e §§ 1º e 8º. A paginação varia conforme a edição.",
+    "example": "Um condenado trabalha por 30 dias e estuda 120 horas, distribuídas em pelo menos 30 dias. Poderá obter remição de 10 dias pelo trabalho e 10 dias pelo estudo, observados os registros e a validação do juízo da execução.",
+    "status": "Fundamentação conferida na Lei de Execução Penal. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "39-65": {
+    "title": "Princípio da não autoincriminação e recusa do acusado à acareação",
+    "subject": "Processo Penal",
+    "correct": "D",
+    "summary": "O acusado não pode ser compelido a participar ativamente de ato probatório que exija colaboração pessoal para produzir prova contra si. O princípio nemo tenetur se detegere assegura o direito de não produzir prova contra a própria pessoa, inclusive podendo recusar-se a participar de acareação sem que isso configure crime de desobediência.",
+    "basis": "Constituição Federal, art. 5º, LXIII: o preso será informado de seus direitos, entre os quais o de permanecer calado. Código de Processo Penal, art. 186, parágrafo único: o silêncio não importará confissão e não poderá ser interpretado em prejuízo da defesa. Art. 229: a acareação será admitida entre acusados, entre acusado e testemunha, entre testemunhas, entre acusado ou testemunha e pessoa ofendida, e entre ofendidos, quando houver divergência sobre declarações. Princípio nemo tenetur se detegere, extraído do direito ao silêncio e da ampla defesa.",
+    "correctReason": "A acareação entre Osvaldo, Flávio e Fabiana exige participação ativa do acusado, que não pode ser obrigado a colaborar na produção de prova contra si. O direito à não autoincriminação permite que Osvaldo se recuse a participar, sem que essa recusa configure desobediência. O ato pode ser realizado com os demais participantes, respeitados os direitos de defesa.",
+    "alternatives": {
+      "A": "INCORRETA. A acareação entre acusado e testemunha é expressamente admitida pelo art. 229 do CPP, desde que haja divergência relevante nas declarações.",
+      "B": "INCORRETA. A necessidade de fundamentação da decisão não é o princípio específico que protege Osvaldo contra participação compulsória em ato que possa autoincriminá-lo.",
+      "C": "INCORRETA. A presunção de inocência não impede toda acareação com acusado. O fundamento para recusar participação ativa é a não autoincriminação.",
+      "D": "CORRETA. O princípio nemo tenetur se detegere assegura ao acusado o direito de não colaborar ativamente na produção de prova contra si, inclusive em acareação."
+    },
+    "trap": "O acusado pode ser confrontado com provas, mas não obrigado a produzir prova contra si. Direito ao silêncio e nemo tenetur protegem contra colaboração compulsória em atos que exigem participação ativa.",
+    "vade": "Vade Mecum: Constituição Federal → art. 5º, LXIII; CPP → arts. 186, parágrafo único, e 229. A paginação varia conforme a edição.",
+    "example": "Em investigação, o juiz marca acareação entre acusado e testemunha. O acusado pode comparecer assistido por defensor e exercer o direito de não participar ativamente da produção de prova que possa incriminá-lo, sem cometer desobediência.",
+    "status": "Fundamentação conferida na Constituição Federal, no CPP e no princípio nemo tenetur se detegere. Gabarito definitivo do caderno Tipo 1: D."
   }
 }
