@@ -15,5 +15,22 @@
     "trap": "A FGV tenta fazer você aplicar automaticamente o art. 581, I, do CPP ou confundir o recurso criminal com o recurso inominado do Juizado Cível. A palavra-chave é JECRIM: procure primeiro a regra especial da Lei 9.099/1995.",
     "vade": "Vade Mecum: Lei 9.099/1995 → Capítulo III (Dos Juizados Especiais Criminais) → art. 82. Para comparar: CPP, arts. 581, I, e 639; Lei 9.099/1995, art. 41 (Juizado Cível). A paginação varia conforme a edição.",
     "status": "Fundamentação conferida com o texto legal e o caderno da prova. Gabarito oficial: A."
+  },
+  "46-69": {
+    "title": "Idade e carência para aposentadoria no RGPS",
+    "subject": "Direito Previdenciário",
+    "correct": "B",
+    "summary": "Antônio tem 65 anos de idade e 30 anos de atividade remunerada como segurado empregado. Esses dados superam a idade mínima masculina e o tempo necessário para cumprir a carência e o tempo mínimo de contribuição, tanto na regra de transição quanto na regra permanente.",
+    "basis": "Constituição Federal, art. 201, § 7º, I: idade de 65 anos para o homem, observado o tempo mínimo de contribuição. EC 103/2019, art. 18, II: 15 anos de contribuição para o homem já filiado ao RGPS antes da Reforma. EC 103/2019, art. 19: 20 anos de contribuição para o homem filiado após a Reforma. Lei 8.213/1991, art. 25, II: carência de 180 contribuições mensais.",
+    "correctReason": "Com 30 anos ininterruptos como segurado empregado, Antônio possui tempo superior aos 15 ou 20 anos exigidos, conforme a data de filiação, e supera a carência de 180 contribuições mensais. Aos 65 anos, também cumpre a idade mínima masculina. Por isso, a orientação correta é que já possui idade e carência para a aposentadoria, sem prejuízo da análise administrativa dos registros no CNIS.",
+    "alternatives": {
+      "A": "INCORRETA. Trinta anos de atividade remunerada como empregado representam período muito superior à carência de 180 contribuições mensais prevista no art. 25, II, da Lei 8.213/1991. O enunciado informa atividade ininterrupta.",
+      "B": "CORRETA. O segurado tem 65 anos e 30 anos de atividade como empregado. Cumpre a idade mínima do art. 201, § 7º, I, da Constituição e supera o tempo mínimo e a carência aplicáveis.",
+      "C": "INCORRETA. A exigência de 35 anos não é requisito geral da aposentadoria programada por idade após a EC 103/2019. Para o homem, a regra permanente do art. 19 exige 20 anos de contribuição; a regra de transição do art. 18 exige 15 anos.",
+      "D": "INCORRETA. A Constituição prevê expressamente 65 anos como idade mínima para o homem na regra geral do RGPS. Antônio já alcançou essa idade."
+    },
+    "trap": "A pegadinha é misturar a antiga aposentadoria por tempo de contribuição (35 anos para homem) com a aposentadoria programada por idade após a Reforma da Previdência. O enunciado destaca 65 anos e 30 anos de atividade: ele já ultrapassou os requisitos relevantes.",
+    "vade": "Vade Mecum: Constituição Federal → art. 201, § 7º, I; Emenda Constitucional 103/2019 → arts. 18 e 19; Lei 8.213/1991 → art. 25, II (carência de 180 contribuições). A paginação varia conforme a edição.",
+    "status": "Gabarito conferido com o gabarito definitivo oficial da OAB (Tipo 1). Fundamentação conferida na legislação federal."
   }
 }
