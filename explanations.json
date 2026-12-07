@@ -4422,21 +4422,10 @@
     "status": "Fundamentação conferida no Estatuto da Advocacia e nas regras de publicidade profissional. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
   },
   "40-5": {
-    "title": "Competência da OAB para lista do quinto constitucional",
-    "subject": "Ética",
-    "correct": "A",
-    "summary": "A lista para vaga no TRE estadual é elaborada pelo Conselho Seccional competente. Para Tribunal Regional Federal cuja jurisdição abrange mais de um Estado, a competência é do Conselho Federal da OAB.",
-    "basis": "Lei 8.906/1994, art. 54, XIII: Conselho Federal elabora listas para tribunais de âmbito nacional ou interestadual. Art. 58, XIV: Conselho Seccional elege listas no âmbito de sua competência. Provimento CFOAB 102/2004, art. 1º, §§ 1º e 2º: detalha a divisão de competências, atribuindo ao Conselho Federal os TRFs com jurisdição em mais de um Estado.",
-    "correctReason": "O TRE tem âmbito estadual, então a lista cabe ao Conselho Seccional do Estado Alfa. O TRF descrito abrange Alfa, Beta e Gama, portanto é interestadual e a lista cabe ao Conselho Federal.",
-    "alternatives": {
-      "A": "CORRETA. Aplica a divisão entre competência estadual do Conselho Seccional e competência interestadual do Conselho Federal.",
-      "B": "INCORRETA. A elaboração da lista para TRF com jurisdição em mais de um Estado não é conjunta entre os Conselhos Seccionais; o Provimento 102/2004 atribui essa tarefa ao Conselho Federal.",
-      "C": "INCORRETA. O fato de os dois órgãos integrarem o Poder Judiciário da União não torna automaticamente federal a competência da OAB para ambas as listas. O critério é o âmbito territorial do tribunal.",
-      "D": "INCORRETA. A localização da sede do TRF não define a competência. Importa a extensão territorial da jurisdição, que no enunciado alcança três Estados."
-    },
-    "trap": "Não olhe apenas para a sede física do tribunal. Para o quinto constitucional, observe se a competência territorial do tribunal é estadual ou interestadual.",
-    "vade": "Vade Mecum: Lei 8.906/1994, arts. 54, XIII, e 58, XIV; Provimento CFOAB 102/2004, art. 1º, §§ 1º e 2º; Constituição Federal, art. 94.",
-    "status": "Fundamentação conferida no Estatuto da OAB e no Provimento oficial 102/2004. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+    "title": "Questão anulada pela OAB",
+    "correct": "ANULADA",
+    "summary": "A questão 5 do caderno Tipo 1 da 40ª edição foi anulada no gabarito definitivo oficial. Ela não deve ser contabilizada como acerto ou erro no aplicativo.",
+    "status": "Anulação confirmada no gabarito definitivo oficial do 40º Exame de Ordem Unificado, publicado pelo Conselho Federal da OAB em 10/04/2024. A fundamentação anterior foi substituída por este aviso para impedir correção indevida."
   },
   "40-6": {
     "title": "Incompatibilidade da atividade policial com a advocacia pro bono",
