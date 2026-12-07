@@ -32,5 +32,23 @@
     "trap": "A pegadinha é misturar a antiga aposentadoria por tempo de contribuição (35 anos para homem) com a aposentadoria programada por idade após a Reforma da Previdência. O enunciado destaca 65 anos e 30 anos de atividade: ele já ultrapassou os requisitos relevantes.",
     "vade": "Vade Mecum: Constituição Federal → art. 201, § 7º, I; Emenda Constitucional 103/2019 → arts. 18 e 19; Lei 8.213/1991 → art. 25, II (carência de 180 contribuições). A paginação varia conforme a edição.",
     "status": "Gabarito conferido com o gabarito definitivo oficial da OAB (Tipo 1). Fundamentação conferida na legislação federal."
+  },
+  "37-1": {
+    "title": "Notificação no processo disciplinar da OAB",
+    "subject": "Ética Profissional",
+    "correct": "D",
+    "summary": "A correspondência enviada com aviso de recebimento ao endereço residencial ou profissional que consta no cadastro da OAB presume-se recebida. O advogado tem o dever de manter seus dados cadastrais atualizados.",
+    "basis": "Regra aplicável à prova de 26/02/2023: Regulamento Geral do Estatuto da Advocacia e da OAB, art. 137-D, caput e § 1º. O caput determinava a notificação inicial por correspondência com aviso de recebimento ao endereço profissional ou residencial cadastrado; o § 1º atribuía ao advogado o dever de manter o cadastro atualizado e estabelecia a presunção de recebimento. Atenção à atualização legislativa posterior: em 2026, o caput foi alterado para admitir correspondência eletrônica ou correspondência com aviso de recebimento, conforme o texto vigente. A regra cobrada em 2023 deve ser estudada na redação então aplicável.",
+    "correctReason": "A alternativa D reproduz a consequência prevista no art. 137-D, § 1º: se a correspondência com AR é enviada a um dos endereços que o próprio advogado informou ao Conselho Seccional, presume-se recebida. A obrigação de atualizar endereço é do inscrito; ele não pode simplesmente deixar o cadastro desatualizado e depois alegar que não recebeu a comunicação.",
+    "alternatives": {
+      "A": "INCORRETA. O art. 137-D, caput, na redação aplicável em fevereiro de 2023, previa a notificação inicial por correspondência com aviso de recebimento enviada ao endereço profissional ou residencial cadastrado. Não estabelecia notificação pessoal como forma preferencial nem restringia o AR a hipóteses excepcionais.",
+      "B": "INCORRETA. O art. 137-D, § 3º, protegia o sigilo do processo disciplinar: no edital da notificação inicial não poderia constar referência a matéria disciplinar. O edital deveria trazer os dados de identificação e convocar o advogado para tratar de assunto de seu interesse, sem revelar que se tratava de processo disciplinar.",
+      "C": "INCORRETA. O art. 137-D, § 4º, determinava que, nas publicações das demais notificações do processo disciplinar, o nome do representado fosse substituído por suas iniciais, com indicação do nome completo do procurador — ou do próprio advogado, quando atuasse em causa própria. A alternativa erra ao exigir o nome completo de Nino.",
+      "D": "CORRETA. É a regra expressa do art. 137-D, § 1º, do Regulamento Geral: presume-se recebida a correspondência encaminhada ao endereço constante do cadastro do Conselho Seccional."
+    },
+    "trap": "A FGV inverte a regra para ver se você confunde notificação pessoal com correspondência por AR. Guarde o núcleo: endereço cadastrado + dever de atualização + presunção de recebimento. Nas publicações posteriores, lembre também do sigilo por iniciais do representado.",
+    "example": "Exemplo prático: a advogada muda de escritório, mas não atualiza o endereço na OAB. A Seccional envia a correspondência com AR para o endereço profissional que ainda consta no cadastro. Pela regra do § 1º, presume-se recebida. A advogada não afasta essa consequência apenas dizendo que já não trabalha naquele local; deveria ter atualizado seus dados.",
+    "vade": "Vade Mecum: Regulamento Geral do Estatuto da Advocacia e da OAB → Capítulo VIII (Das Notificações e dos Recursos) → art. 137-D, especialmente §§ 1º, 3º e 4º. Consulte também Lei 8.906/1994, art. 72, § 2º, sobre sigilo do processo disciplinar. A paginação varia conforme a edição.",
+    "status": "Questão 1 do XXXVII Exame, Tipo 1 (Branca), aplicado em 26/02/2023. Alternativa D conferida no gabarito definitivo. Fundamentação conferida no Regulamento Geral, na redação aplicável à data da prova. Nota de atualização: o caput do art. 137-D recebeu alteração em 2026; não confunda a redação atual com a regra histórica cobrada."
   }
 }
