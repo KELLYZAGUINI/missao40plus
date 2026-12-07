@@ -9520,5 +9520,141 @@
     "trap": "Lei Maria da Penha: lesão corporal é ação pública incondicionada; indígena não gera competência federal automaticamente.",
     "vade": "Vade: Lei 11.340/2006, arts. 5º, III, 14 e 41; Súmula 542 do STJ.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-65": {
+    "title": "Prisão temporária fora das hipóteses legais",
+    "subject": "Direito Processual Penal",
+    "correct": "C",
+    "basis": "Lei 7.960/1989, arts. 1º e 2º; Lei 8.072/1990, art. 2º, § 4º.",
+    "summary": "A prisão temporária só pode ser decretada para os crimes previstos na Lei 7.960/1989 e nas hipóteses legais específicas. Homicídio culposo na direção de veículo não está no rol.",
+    "correctReason": "Peterson é investigado por homicídio culposo na direção de veículo automotor, crime que não integra o rol da Lei 7.960/1989. A prisão temporária é ilegal desde o início e deve ser relaxada imediatamente, não apenas após cinco dias.",
+    "alternatives": {
+      "A": "INCORRETA. O pedido adequado não é liberdade provisória com fiança, pois a prisão temporária não é cabível para o delito investigado.",
+      "B": "INCORRETA. Medidas cautelares diversas não corrigem a ausência de hipótese legal para prisão temporária.",
+      "C": "CORRETA. A prisão temporária é ilegal porque o crime investigado não está no rol legal; cabe relaxamento imediato.",
+      "D": "INCORRETA. O prazo de cinco dias não se aplica como limite posterior; a prisão é ilegal desde a decretação."
+    },
+    "trap": "Prisão temporária: rol legal taxativo. Se o crime não está previsto, relaxamento imediato.",
+    "vade": "Vade: Lei 7.960/1989, art. 1º; Lei 8.072/1990, art. 2º, § 4º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-66": {
+    "title": "Ausência de perícia em qualificadora de rompimento de obstáculo",
+    "subject": "Direito Processual Penal",
+    "correct": "B",
+    "basis": "Código Penal, art. 155, § 4º, I; Código de Processo Penal, arts. 158 e 167.",
+    "summary": "Quando a infração deixa vestígios, o exame de corpo de delito é indispensável, não podendo ser suprido pela confissão. Sem perícia injustificadamente ausente, afasta-se a qualificadora de rompimento de obstáculo.",
+    "correctReason": "O rompimento de obstáculo deixa vestígios e exige exame pericial, conforme art. 158 do CPP. Como não houve perícia nem justificativa para sua ausência, a qualificadora não pode ser reconhecida. A subtração permanece comprovada, permitindo condenação por furto simples.",
+    "alternatives": {
+      "A": "INCORRETA. A subtração foi comprovada e constitui infração penal; o problema é a prova da qualificadora.",
+      "B": "CORRETA. Deve ser afastada a qualificadora do rompimento de obstáculo, desclassificando para furto simples.",
+      "C": "INCORRETA. A falta de perícia não gera nulidade de todo o processo desde o recebimento da denúncia.",
+      "D": "INCORRETA. Encerrada a instrução, sem justificativa para a ausência do exame, não cabe reabrir a prova apenas para suprir a falha acusatória."
+    },
+    "trap": "Vestígio exige perícia. Sem exame injustificadamente ausente, afasta-se a qualificadora, não necessariamente o crime principal.",
+    "vade": "Vade: CPP, arts. 158 e 167; CP, art. 155, § 4º, I.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-67": {
+    "title": "Princípio da identidade física do juiz no processo penal",
+    "subject": "Direito Processual Penal",
+    "correct": "A",
+    "basis": "Código de Processo Penal, art. 399, § 2º; princípio da identidade física do juiz; jurisprudência do STJ sobre nulidade relativa.",
+    "summary": "O juiz que presidiu a instrução deve, em regra, proferir a sentença. A substituição sem justificativa legal pode violar a identidade física do juiz, gerando nulidade relativa, sujeita à demonstração de prejuízo.",
+    "correctReason": "O juiz titular presidiu a instrução e estava afastado por apenas dois dias para curso. A sentença foi proferida por substituto sem urgência ou justificativa concreta. O art. 399, § 2º, do CPP consagra a identidade física do juiz; a violação gera nulidade relativa, que deve ser arguida e acompanhada da demonstração de prejuízo.",
+    "alternatives": {
+      "A": "CORRETA. Houve violação ao princípio da identidade física do juiz, hipótese de nulidade relativa.",
+      "B": "INCORRETA. Não há fato que demonstre suspeição subjetiva do juiz substituto.",
+      "C": "INCORRETA. A situação não corresponde às hipóteses legais de impedimento do magistrado.",
+      "D": "INCORRETA. A designação pela Corregedoria não viola, por si só, o juiz natural; a questão é a identidade física do juiz que presidiu a instrução."
+    },
+    "trap": "Juiz que instruiu deve sentenciar, salvo exceções justificadas. Nulidade relativa exige alegação oportuna e prejuízo.",
+    "vade": "Vade: CPP, art. 399, § 2º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-68": {
+    "title": "Requerimento de diligências complementares após a instrução",
+    "subject": "Direito Processual Penal",
+    "correct": "B",
+    "basis": "Código de Processo Penal, art. 402.",
+    "summary": "Encerrada a instrução e realizado o interrogatório, as partes podem requerer diligências cuja necessidade decorra de circunstâncias ou fatos apurados na instrução.",
+    "correctReason": "A testemunha revelou a existência de imagens que podem comprovar o álibi de Flávio. Após o interrogatório, a defesa deve requerer diligências complementares, nos termos do art. 402 do CPP, para que o juízo oficie à loja e obtenha as gravações.",
+    "alternatives": {
+      "A": "INCORRETA. Alegações finais por memoriais não substituem a diligência necessária para obter prova relevante que surgiu durante a instrução.",
+      "B": "CORRETA. Cabe requerer diligência complementar para obtenção das imagens mencionadas pela testemunha.",
+      "C": "INCORRETA. Não se trata de absolvição sumária nessa fase, e a prova ainda precisa ser obtida.",
+      "D": "INCORRETA. A falta de apresentação espontânea das imagens na delegacia não gera nulidade da audiência."
+    },
+    "trap": "Depois do interrogatório, se surgiu prova necessária na instrução, peça diligência pelo art. 402 do CPP.",
+    "vade": "Vade: CPP, art. 402.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-69": {
+    "title": "Transporte e aparelhos no processo de reabilitação profissional",
+    "subject": "Direito Previdenciário",
+    "correct": "A",
+    "basis": "Lei 8.213/1991, arts. 89 e 90; Decreto 3.048/1999, arts. 136 e seguintes.",
+    "summary": "A reabilitação profissional compreende fornecimento de próteses, órteses, instrumentos de auxílio e transporte do acidentado quando necessário.",
+    "correctReason": "O art. 89 da Lei 8.213/1991 prevê que a reabilitação profissional compreende, entre outros meios, fornecimento de aparelho de prótese, órtese e instrumentos de auxílio para locomoção, além de transporte do acidentado quando necessário.",
+    "alternatives": {
+      "A": "CORRETA. O transporte, quando necessário, integra o processo de reabilitação profissional.",
+      "B": "INCORRETA. A reabilitação profissional é obrigatória aos segurados indicados pela Previdência, não mera opção sem consequência.",
+      "C": "INCORRETA. Não existe estabilidade provisória de cinco anos decorrente da reabilitação profissional.",
+      "D": "INCORRETA. A lei inclui expressamente próteses, órteses e instrumentos de auxílio para locomoção."
+    },
+    "trap": "Reabilitação profissional inclui transporte, próteses, órteses e instrumentos auxiliares.",
+    "vade": "Vade: Lei 8.213/1991, arts. 89 e 90.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-70": {
+    "title": "Enquadramento do trabalhador autônomo como segurado obrigatório",
+    "subject": "Direito Previdenciário",
+    "correct": "A",
+    "basis": "Lei 8.212/1991, art. 12, V, h; Lei 8.213/1991, art. 11, V, h.",
+    "summary": "O trabalhador autônomo que presta serviços remunerados por conta própria é segurado obrigatório do RGPS na categoria de contribuinte individual.",
+    "correctReason": "Humberto exerce atividade remunerada por conta própria, sem vínculo de emprego. Enquadra-se como contribuinte individual e segurado obrigatório do RGPS, devendo recolher contribuições previdenciárias.",
+    "alternatives": {
+      "A": "CORRETA. O autônomo remunerado é segurado obrigatório do RGPS como contribuinte individual.",
+      "B": "INCORRETA. O contribuinte individual pode ter direito a aposentadoria por idade e por incapacidade permanente, se cumprir os requisitos.",
+      "C": "INCORRETA. A ausência de vínculo de emprego não dispensa recolhimentos previdenciários.",
+      "D": "INCORRETA. Trabalhador avulso presta serviços a diversas empresas com intermediação obrigatória de sindicato ou órgão gestor de mão de obra; não é o caso do autônomo."
+    },
+    "trap": "Autônomo remunerado = contribuinte individual, segurado obrigatório. Não confunda com trabalhador avulso.",
+    "vade": "Vade: Lei 8.212/1991, art. 12, V, h; Lei 8.213/1991, art. 11, V, h.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-71": {
+    "title": "Fracionamento das férias em até três períodos",
+    "subject": "Direito do Trabalho",
+    "correct": "D",
+    "basis": "CLT, art. 134, § 1º.",
+    "summary": "As férias podem ser fracionadas em até três períodos, desde que haja concordância do empregado, um período tenha pelo menos 14 dias corridos e os demais pelo menos cinco dias corridos cada.",
+    "correctReason": "O art. 134, § 1º, da CLT permite fracionar as férias em até três períodos, com concordância do empregado, sendo um deles de no mínimo 14 dias corridos e os demais de no mínimo cinco dias corridos cada.",
+    "alternatives": {
+      "A": "INCORRETA. A ausência de fracionamento nos anos anteriores não impede o fracionamento futuro; a conversão de um terço em abono pecuniário é direito distinto.",
+      "B": "INCORRETA. Não é obrigatório dividir em três períodos iguais de dez dias.",
+      "C": "INCORRETA. A lei exige períodos mínimos de 14 e cinco dias corridos, não períodos inferiores a cinco dias úteis.",
+      "D": "CORRETA. Reproduz os requisitos do art. 134, § 1º, da CLT."
+    },
+    "trap": "Férias fracionadas: até 3 períodos; um com 14 dias corridos e os demais com pelo menos 5 dias corridos.",
+    "vade": "Vade: CLT, art. 134, § 1º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-72": {
+    "title": "Intervalo intrajornada para jornada efetiva superior a seis horas",
+    "subject": "Direito do Trabalho",
+    "correct": "C",
+    "basis": "CLT, art. 71, caput e § 4º; Constituição Federal, art. 7º, XXII; Súmula 437 do TST (para período anterior à Reforma, quando aplicável).",
+    "summary": "Jornada superior a seis horas exige intervalo mínimo de uma hora, salvo redução válida por norma coletiva dentro do limite legal. A concessão parcial gera pagamento indenizatório do período suprimido com adicional de 50%.",
+    "correctReason": "Pedro trabalha das 10h às 18h, totalizando oito horas de trabalho com apenas 15 minutos de intervalo. Sem norma coletiva válida que reduza o intervalo para 30 minutos, houve supressão de 45 minutos. Pelo art. 71, § 4º, da CLT, deve receber o período suprimido, com acréscimo de 50%, de natureza indenizatória.",
+    "alternatives": {
+      "A": "INCORRETA. Jornada superior a seis horas gera direito a intervalo mínimo, não ausência de intervalo.",
+      "B": "INCORRETA. Quinze minutos são insuficientes para jornada efetiva superior a seis horas.",
+      "C": "CORRETA. O intervalo mínimo é de uma hora; como foram concedidos 15 minutos, faltam 45 minutos indenizáveis com adicional de 50%.",
+      "D": "INCORRETA. O período suprimido é pago como indenização, não como 55 minutos de horas extras diárias."
+    },
+    "trap": "Jornada acima de 6h: intervalo de 1h, salvo redução coletiva válida. Concedeu 15 min? Faltam 45 min.",
+    "vade": "Vade: CLT, art. 71, caput e § 4º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
