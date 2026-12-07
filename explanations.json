@@ -7208,5 +7208,141 @@
     "trap": "Coworking jurídico é permitido com sigilo; registro da sociedade é na Seccional.",
     "vade": "Vade: Estatuto da OAB, arts. 15 e 16; Provimento CFOAB 170/2016.",
     "status": "Fundamentação individualizada conforme o gabarito cadastrado."
+  },
+  "43-9": {
+    "title": "Dignidade humana como valor sem preço em Kant",
+    "subject": "Filosofia do Direito",
+    "correct": "D",
+    "basis": "Immanuel Kant, Fundamentação da Metafísica dos Costumes, seção II; distinção entre preço e dignidade.",
+    "summary": "Para Kant, aquilo que tem preço admite equivalente; aquilo que possui dignidade está acima de qualquer preço e deve ser tratado como fim em si mesmo.",
+    "correctReason": "A alternativa D expressa a ideia kantiana de que a dignidade não tem valor relativo ou preço. A pessoa racional deve ser considerada um fim em si mesma, nunca mero instrumento para objetivos alheios.",
+    "alternatives": {
+      "A": "INCORRETA. A alternativa apresenta uma concepção jurídico-constitucional contemporânea de direitos fundamentais, não a definição filosófica kantiana.",
+      "B": "INCORRETA. Dignidade não é valor a ser calculado ou comparado com coisas que possuem preço.",
+      "C": "INCORRETA. O valor do trabalho não corresponde ao conceito de dignidade desenvolvido por Kant.",
+      "D": "CORRETA. Dignidade é valor íntimo, sem preço, próprio do ser racional considerado fim em si mesmo."
+    },
+    "trap": "Preço admite equivalente; dignidade não tem equivalente. É a distinção clássica de Kant.",
+    "vade": "Revisão: Kant, Fundamentação da Metafísica dos Costumes, distinção entre preço e dignidade.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-10": {
+    "title": "Tese fundamental da Escola da Exegese",
+    "subject": "Filosofia do Direito",
+    "correct": "B",
+    "basis": "Miguel Reale, Filosofia do Direito; Escola da Exegese e positivismo legalista.",
+    "summary": "A Escola da Exegese, ligada ao Código de Napoleão, via a lei estatal como fonte central e praticamente exclusiva do Direito.",
+    "correctReason": "A alternativa B apresenta a tese legalista da Escola da Exegese: o Direito é revelado pelas leis gerais escritas emanadas do Estado, e a evolução jurídica ocorre sobretudo pela atividade legislativa.",
+    "alternatives": {
+      "A": "INCORRETA. Não é a Constituição nem um ideal de justiça supralegal que constitui a tese central da Escola da Exegese.",
+      "B": "CORRETA. A escola identifica o Direito, por excelência, com a lei escrita emanada do Estado.",
+      "C": "INCORRETA. A alternativa aproxima-se de correntes jusnaturalistas, que reconhecem valores anteriores e superiores ao Estado.",
+      "D": "INCORRETA. A interpretação teleológica e orientada a fins sociais não corresponde ao legalismo estrito atribuído à Escola da Exegese."
+    },
+    "trap": "Exegese = centralidade da lei escrita e do legislador. Não confunda com jusnaturalismo.",
+    "vade": "Revisão: Miguel Reale, Filosofia do Direito; positivismo jurídico e Escola da Exegese.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-11": {
+    "title": "Redução das desigualdades regionais como objetivo constitucional",
+    "subject": "Direito Constitucional",
+    "correct": "B",
+    "basis": "Constituição Federal, arts. 3º, III; 43, § 2º, III; 170, VII.",
+    "summary": "A Constituição autoriza medidas de incentivo econômico para reduzir desigualdades regionais, inclusive juros favorecidos para financiar atividades prioritárias.",
+    "correctReason": "A alternativa B está correta. A redução das desigualdades sociais e regionais é objetivo fundamental da República, conforme art. 3º, III. O art. 43, § 2º, III, prevê expressamente juros favorecidos para financiamento de atividades prioritárias em regiões de desenvolvimento.",
+    "alternatives": {
+      "A": "INCORRETA. A Constituição não exige tratamento idêntico quando há desigualdades regionais que justificam políticas de redução dessas diferenças.",
+      "B": "CORRETA. O combate às desigualdades regionais é objetivo fundamental e possui instrumentos expressos na Constituição.",
+      "C": "INCORRETA. A própria Constituição admite juros favorecidos como instrumento de desenvolvimento regional.",
+      "D": "INCORRETA. O tema possui previsão constitucional expressa, não sendo mera opção infraconstitucional do legislador."
+    },
+    "trap": "Desigualdade regional: objetivo fundamental no art. 3º, III, e instrumento específico no art. 43, § 2º, III.",
+    "vade": "Vade: Constituição Federal, arts. 3º, III, 43, § 2º, III, e 170, VII.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-12": {
+    "title": "Ação direta contra decreto autônomo",
+    "subject": "Direito Constitucional",
+    "correct": "C",
+    "basis": "Constituição Federal, arts. 84, VI, e 102, I, a; Lei 9.868/1999, art. 3º.",
+    "summary": "Decreto autônomo, nas hipóteses do art. 84, VI, possui natureza normativa primária e pode ser objeto de ação direta de inconstitucionalidade.",
+    "correctReason": "O decreto autônomo retira fundamento diretamente da Constituição e possui conteúdo normativo primário. Por isso, pode ser impugnado por ADI perante o STF, desde que presentes os demais requisitos de cabimento e legitimidade.",
+    "alternatives": {
+      "A": "INCORRETA. A ação popular não é instrumento de controle abstrato de constitucionalidade e exige lesividade nos termos constitucionais.",
+      "B": "INCORRETA. O decreto autônomo possui natureza normativa primária, não é mero ato mandamental sem conteúdo normativo.",
+      "C": "CORRETA. Por buscar fundamento diretamente na Constituição, o decreto autônomo pode ser objeto de ADI.",
+      "D": "INCORRETA. A ADPF não é a única via possível. A ADI é cabível contra decreto autônomo de caráter normativo primário."
+    },
+    "trap": "Decreto regulamentar normalmente é secundário; decreto autônomo do art. 84, VI, é primário e pode ser objeto de ADI.",
+    "vade": "Vade: Constituição Federal, arts. 84, VI, e 102, I, a; Lei 9.868/1999.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-13": {
+    "title": "Ingresso em domicílio para prestar socorro durante desastre",
+    "subject": "Direito Constitucional",
+    "correct": "B",
+    "basis": "Constituição Federal, art. 5º, XI.",
+    "summary": "A casa é asilo inviolável, mas é permitido ingressar sem consentimento do morador, a qualquer hora, em caso de desastre ou para prestar socorro.",
+    "correctReason": "A alternativa B está correta. O art. 5º, XI, da Constituição permite ingresso na casa sem consentimento do morador, a qualquer hora, em caso de desastre ou para prestar socorro. O temporal com risco de desabamento enquadra-se na exceção constitucional.",
+    "alternatives": {
+      "A": "INCORRETA. A inviolabilidade do domicílio não é absoluta; a Constituição prevê exceções expressas.",
+      "B": "CORRETA. Em caso de desastre ou para prestar socorro, o ingresso pode ocorrer a qualquer hora, inclusive à noite.",
+      "C": "INCORRETA. A exigência de ordem judicial vale para ingresso durante o dia por determinação judicial, não para desastre ou socorro.",
+      "D": "INCORRETA. A exceção para desastre ou socorro não se limita ao período diurno."
+    },
+    "trap": "As exceções de desastre e socorro valem a qualquer hora. A ordem judicial, por sua vez, permite ingresso durante o dia.",
+    "vade": "Vade: Constituição Federal, art. 5º, XI.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-14": {
+    "title": "Preferência de pessoa com deficiência no pagamento de precatórios",
+    "subject": "Direito Constitucional",
+    "correct": "B",
+    "basis": "Constituição Federal, art. 100, §§ 1º e 2º.",
+    "summary": "Pessoas com deficiência integram o grupo com preferência especial no pagamento de precatórios alimentares, limitada ao triplo do valor fixado para obrigações de pequeno valor.",
+    "correctReason": "O art. 100, § 2º, assegura preferência especial aos titulares de créditos alimentares que sejam idosos, pessoas com doença grave ou pessoas com deficiência, até o valor equivalente ao triplo da RPV, admitido fracionamento para essa finalidade.",
+    "alternatives": {
+      "A": "INCORRETA. A preferência não é ilimitada; está sujeita ao teto de três vezes o valor da obrigação de pequeno valor.",
+      "B": "CORRETA. Pessoas com deficiência têm preferência especial no pagamento de precatórios alimentares, observados os limites constitucionais.",
+      "C": "INCORRETA. A preferência não é absoluta nem limitada a cinco salários mínimos; o parâmetro constitucional é o triplo da RPV.",
+      "D": "INCORRETA. A Constituição prevê expressamente prioridade especial para pessoa com deficiência em crédito alimentar."
+    },
+    "trap": "Preferência especial não significa prioridade ilimitada: memorize até 3 vezes a RPV.",
+    "vade": "Vade: Constituição Federal, art. 100, §§ 1º e 2º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-15": {
+    "title": "Convocação de Ministro de Estado por comissão permanente",
+    "subject": "Direito Constitucional",
+    "correct": "A",
+    "basis": "Constituição Federal, arts. 50, caput, e 58, § 2º, III.",
+    "summary": "Comissões permanentes do Congresso e de suas Casas podem convocar Ministros de Estado para prestar informações sobre assuntos inerentes às suas atribuições.",
+    "correctReason": "A alternativa A está correta. O art. 50, caput, permite que a Câmara, o Senado ou qualquer de suas comissões convoque Ministro de Estado para prestar pessoalmente informações sobre assunto previamente determinado. Não é prerrogativa exclusiva de CPI.",
+    "alternatives": {
+      "A": "CORRETA. Comissão permanente da Câmara pode convocar Ministro de Estado para prestar informações sobre assunto de sua pasta.",
+      "B": "INCORRETA. A convocação está expressamente prevista na Constituição e não viola a separação dos Poderes.",
+      "C": "INCORRETA. A competência não é exclusiva das CPIs; comissões permanentes também podem convocar ministros.",
+      "D": "INCORRETA. Ministro de Estado não possui imunidades idênticas às do Presidente da República para esse fim."
+    },
+    "trap": "Comissão permanente também convoca ministro. Não confunda convocação para prestar informações com poderes investigatórios próprios de CPI.",
+    "vade": "Vade: Constituição Federal, arts. 50, caput, e 58, § 2º, III.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-16": {
+    "title": "Legitimidade do naturalizado para ação popular",
+    "subject": "Direito Constitucional",
+    "correct": "D",
+    "basis": "Constituição Federal, arts. 5º, LXXIII, 12, § 2º, e 109, I; Lei 4.717/1965, art. 1º.",
+    "summary": "A ação popular pode ser ajuizada por qualquer cidadão brasileiro em pleno gozo dos direitos políticos, inclusive brasileiro naturalizado. A competência é do juízo de primeiro grau, conforme a autoridade e o ato impugnado.",
+    "correctReason": "Enzo é brasileiro naturalizado e, como cidadão no gozo dos direitos políticos, possui legitimidade para propor ação popular visando anular ato lesivo ao patrimônio público e à moralidade administrativa. A ação popular não é proposta originariamente no STF apenas porque o ato é atribuído ao Presidente da República; a competência segue as regras constitucionais e legais do juízo competente de primeiro grau.",
+    "alternatives": {
+      "A": "INCORRETA. A naturalização não impede a legitimidade para ação popular; além disso, mandado de segurança no STJ não é a via indicada.",
+      "B": "INCORRETA. Embora Enzo possa ajuizar ação popular, não cabe ajuizá-la originariamente no STF nessa hipótese.",
+      "C": "INCORRETA. A ação civil pública não é a ação constitucional de titularidade individual do cidadão descrita no enunciado.",
+      "D": "CORRETA. O brasileiro naturalizado, na condição de cidadão, pode ajuizar ação popular perante o juízo competente de primeiro grau."
+    },
+    "trap": "Ação popular exige cidadania, não nacionalidade originária. Naturalizado com direitos políticos também pode ajuizar.",
+    "vade": "Vade: Constituição Federal, art. 5º, LXXIII; art. 12, § 2º; Lei 4.717/1965, art. 1º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
