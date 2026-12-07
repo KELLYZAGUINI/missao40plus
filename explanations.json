@@ -1,0 +1,19 @@
+{
+  "46-67": {
+    "title": "Recurso contra rejeição da queixa no JECRIM",
+    "subject": "Processo Penal",
+    "correct": "A",
+    "summary": "A decisão que rejeita a denúncia ou a queixa no Juizado Especial Criminal é impugnável por apelação. A Lei 9.099/1995 traz regra recursal própria para o JECRIM.",
+    "basis": "Lei 9.099/1995, art. 82, caput: prevê expressamente apelação contra a decisão de rejeição da denúncia ou queixa e contra a sentença. § 1º: prazo de 10 dias, por petição escrita com razões e pedido.",
+    "correctReason": "O enunciado destaca que a queixa foi oferecida no Juizado Especial Criminal. Por isso, aplica-se a regra especial do art. 82 da Lei 9.099/1995. O recurso cabível é apelação, julgada pela Turma Recursal.",
+    "alternatives": {
+      "A": "CORRETA. É exatamente o recurso previsto no art. 82, caput, da Lei 9.099/1995 para a rejeição da denúncia ou queixa no JECRIM.",
+      "B": "INCORRETA. “Recurso inominado” é a denominação usual do recurso contra sentença no Juizado Especial Cível (Lei 9.099/1995, art. 41). Não é o recurso previsto para essa decisão no Juizado Criminal.",
+      "C": "INCORRETA. A carta testemunhável, prevista no art. 639 do CPP, é cabível para situações de denegação ou obstáculo ao seguimento de recurso. Não é o recurso direto contra a rejeição da queixa descrita no enunciado.",
+      "D": "INCORRETA. O RESE do art. 581, I, do CPP é a regra geral para decisões de rejeição da denúncia ou queixa no procedimento comum. No JECRIM, prevalece a regra especial do art. 82 da Lei 9.099/1995."
+    },
+    "trap": "A FGV tenta fazer você aplicar automaticamente o art. 581, I, do CPP ou confundir o recurso criminal com o recurso inominado do Juizado Cível. A palavra-chave é JECRIM: procure primeiro a regra especial da Lei 9.099/1995.",
+    "vade": "Vade Mecum: Lei 9.099/1995 → Capítulo III (Dos Juizados Especiais Criminais) → art. 82. Para comparar: CPP, arts. 581, I, e 639; Lei 9.099/1995, art. 41 (Juizado Cível). A paginação varia conforme a edição.",
+    "status": "Fundamentação conferida com o texto legal e o caderno da prova. Gabarito oficial: A."
+  }
+}
