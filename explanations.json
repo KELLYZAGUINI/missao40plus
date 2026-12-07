@@ -2912,5 +2912,149 @@
     "vade": "Vade Mecum: CLT → art. 895, II; Constituição Federal → art. 114, § 2º. A paginação varia conforme a edição.",
     "example": "Um TRT julga dissídio coletivo e profere sentença normativa. O sindicato patronal que discorda de cláusulas pode interpor recurso ordinário ao TST no prazo legal.",
     "status": "Fundamentação conferida na CLT e na Constituição Federal. Gabarito definitivo do caderno Tipo 2: A."
+  },
+  "39-1": {
+    "title": "Cláusula essencial do contrato de associação de advogado",
+    "subject": "Ética",
+    "correct": "A",
+    "summary": "O contrato de associação entre advogado e sociedade de advocacia deve conter, no mínimo, a qualificação das partes com referência expressa à inscrição no Conselho Seccional da OAB competente. Também deve especificar os serviços, repartir riscos e receitas, definir responsabilidades por condições materiais e despesas e indicar prazo de duração.",
+    "basis": "Lei 8.906/1994 (Estatuto da Advocacia), art. 17-B, parágrafo único, I a V, incluído pela Lei 14.365/2022: estabelece os elementos mínimos do contrato de associação. Art. 17-B, caput: o contrato deve ser registrado no Conselho Seccional da OAB em cuja base territorial esteja a sede da sociedade.",
+    "correctReason": "Mariana pretende ingressar como advogada associada, sem vínculo empregatício. O contrato deve conter a qualificação das partes e referência expressa à inscrição na OAB competente, conforme art. 17-B, parágrafo único, I. A repartição de riscos e receitas não pode concentrar a totalidade em apenas uma parte; o prazo deve ser determinado; e o contrato precisa prever os demais elementos mínimos.",
+    "alternatives": {
+      "A": "CORRETA. A qualificação das partes com referência expressa à inscrição no Conselho Seccional da OAB competente é requisito mínimo do art. 17-B, parágrafo único, I.",
+      "B": "INCORRETA. A lei veda atribuir a totalidade dos riscos ou das receitas exclusivamente a uma das partes. A repartição deve ser pactuada entre ambas, conforme inciso III.",
+      "C": "INCORRETA. A lei exige que o contrato estabeleça a responsabilidade pelo fornecimento de condições materiais e custeio das despesas, mas não proíbe que a totalidade dessas despesas seja atribuída a uma das partes; a vedação de exclusividade refere-se à totalidade dos riscos ou receitas.",
+      "D": "INCORRETA. O prazo de duração deve constar do contrato, conforme art. 17-B, parágrafo único, V. A lei não exige prazo indeterminado."
+    },
+    "trap": "Memorize os cinco itens mínimos do art. 17-B: qualificação e inscrição OAB; serviço delimitado; repartição de riscos/receitas sem exclusividade total; condições materiais e despesas; prazo de duração.",
+    "vade": "Vade Mecum: Estatuto da Advocacia (Lei 8.906/1994) → arts. 17-A e 17-B, especialmente art. 17-B, parágrafo único, I a V. A paginação varia conforme a edição.",
+    "example": "Uma advogada associa-se a escritório sem vínculo de emprego. O contrato deve identificar as partes e seus registros na OAB, delimitar os serviços, dividir riscos e receitas, definir quem fornece estrutura e paga despesas e indicar a duração do vínculo.",
+    "status": "Fundamentação conferida no Estatuto da Advocacia, com redação da Lei 14.365/2022. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "39-2": {
+    "title": "Colaboração premiada contra cliente atual ou antigo",
+    "subject": "Ética",
+    "correct": "D",
+    "summary": "É vedado ao advogado celebrar colaboração premiada contra pessoa que seja ou tenha sido seu cliente. A proibição alcança clientes atuais e antigos, e sua violação pode gerar processo disciplinar com aplicação da pena de exclusão, sem prejuízo das penas do crime de violação de segredo profissional.",
+    "basis": "Lei 8.906/1994, art. 7º, § 6º-I, incluído pela Lei 14.365/2022: proíbe colaboração premiada contra quem seja ou tenha sido cliente; a inobservância importa em processo disciplinar, que pode culminar na pena de exclusão, sem prejuízo das penas do art. 154 do Código Penal. Código Penal, art. 154: violação de segredo profissional. Estatuto da Advocacia, art. 35, III, e art. 38, III: disciplina a exclusão como sanção disciplinar aplicável nas hipóteses legais.",
+    "correctReason": "Leonardo foi cliente anterior de Alice. O fato de não ser mais cliente não afasta o sigilo nem a vedação do art. 7º, § 6º-I. Se Alice colaborar premiadamente contra ele, poderá responder pelo crime de violação de segredo profissional, além de processo disciplinar que pode culminar em exclusão. A ressalva do § 7º trata da apreensão de documentos de cliente formalmente investigado como coautor do mesmo crime, não autoriza colaboração premiada contra cliente atual.",
+    "alternatives": {
+      "A": "INCORRETA. A vedação abrange quem seja ou tenha sido cliente. O término da relação profissional não libera o advogado para colaborar contra antigo cliente.",
+      "B": "INCORRETA. O fato de Robson ser formalmente investigado como coautor não autoriza colaboração premiada contra cliente atual. A ressalva do § 7º refere-se à proteção de documentos em busca e apreensão, não à colaboração.",
+      "C": "INCORRETA. A sanção disciplinar prevista pode culminar em exclusão, e não apenas suspensão, conforme art. 7º, § 6º-I, e art. 35, III, do Estatuto.",
+      "D": "CORRETA. A colaboração contra ex-cliente viola a vedação legal e pode atrair as penas do crime de violação de segredo profissional, sem prejuízo do processo disciplinar."
+    },
+    "trap": "Não confunda a ressalva do art. 7º, § 7º, com a colaboração premiada. A exceção sobre documentos de cliente coautor não autoriza delação contra cliente atual ou antigo. O § 6º-I protege ambos.",
+    "vade": "Vade Mecum: Estatuto da Advocacia → art. 7º, §§ 6º-I e 7º; arts. 35, III, e 38, III. Código Penal → art. 154. A paginação varia conforme a edição.",
+    "example": "Uma advogada atuou para Leonardo em processo anterior. Mesmo após o encerramento do mandato, não pode usar informações protegidas para celebrar colaboração premiada contra ele. A vedação continua após o fim da relação profissional.",
+    "status": "Fundamentação conferida no Estatuto da Advocacia e no Código Penal, com redação da Lei 14.365/2022. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "39-3": {
+    "title": "Local e prazo do desagravo público",
+    "subject": "Ética",
+    "correct": "D",
+    "summary": "A sessão de desagravo público deve ser amplamente divulgada e realizada, preferencialmente, no local em que a ofensa foi sofrida ou onde se encontre a autoridade ofensora. O desagravo pode ser concedido imediatamente em casos de urgência e notoriedade, ad referendum do órgão competente.",
+    "basis": "Regulamento Geral do Estatuto da Advocacia, art. 18, § 1º: em casos de urgência e notoriedade, a Diretoria pode conceder imediatamente o desagravo, ad referendum do órgão competente. § 2º: o relator pode solicitar informações à autoridade ofensora, mas isso não é condição para o desagravo. § 5º: o desagravo deve ser decidido em até 60 dias. § 6º: a sessão deve ser realizada no prazo máximo de 30 dias, preferencialmente no local da ofensa ou onde se encontre a autoridade ofensora.",
+    "correctReason": "Robson foi ofendido pelo juiz durante audiência, no exercício da advocacia. O Regulamento Geral determina que a sessão de desagravo, quando acolhido o pedido, seja realizada preferencialmente no local da ofensa ou onde se encontre a autoridade ofensora. Por isso, a alternativa D está correta.",
+    "alternatives": {
+      "A": "INCORRETA. O relator pode solicitar informações à autoridade ofensora, mas o § 2º deixa claro que essa solicitação não é condição para a concessão do desagravo.",
+      "B": "INCORRETA. Há prazo máximo: 60 dias para decisão do desagravo e 30 dias para realização da sessão após o acolhimento, conforme §§ 5º e 6º.",
+      "C": "INCORRETA. O desagravo pode ser concedido imediatamente em casos de urgência e notoriedade, ad referendum do órgão competente, conforme § 1º.",
+      "D": "CORRETA. A sessão deve ocorrer preferencialmente no local em que a ofensa foi sofrida ou onde se encontre a autoridade ofensora, conforme art. 18, § 6º."
+    },
+    "trap": "Decore os prazos e a preferência de local: 60 dias para decisão; 30 dias para a sessão após acolhimento; local da ofensa ou da autoridade. Em urgência e notoriedade, pode haver desagravo imediato.",
+    "vade": "Vade Mecum: Regulamento Geral do Estatuto da Advocacia → art. 18, §§ 1º, 2º, 5º e 6º. A paginação varia conforme a edição.",
+    "example": "Se um advogado é ofendido por magistrado durante audiência, a OAB pode promover desagravo público. A sessão deve ocorrer preferencialmente no fórum onde houve a ofensa ou onde se encontre a autoridade ofensora.",
+    "status": "Fundamentação conferida no Regulamento Geral da OAB, com redação da Resolução 1/2018. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "39-4": {
+    "title": "Revalidação de diploma estrangeiro e dispensa de estágio para inscrição como advogado",
+    "subject": "Ética",
+    "correct": "C",
+    "summary": "O brasileiro graduado em Direito no exterior precisa revalidar o diploma, ser aprovado no Exame de Ordem, cumprir os demais requisitos legais e prestar compromisso perante o Conselho. A admissão em estágio profissional é requisito para inscrição como estagiário, não para inscrição como advogado.",
+    "basis": "Lei 8.906/1994, art. 8º, II e § 2º: exige diploma de graduação em Direito e, para quem se graduou no exterior, revalidação do título. Art. 8º, IV: aprovação no Exame de Ordem. Art. 8º, VII: prestação de compromisso perante o Conselho. Art. 9º, I e II: para inscrição como estagiário, exige-se admissão em estágio profissional de advocacia.",
+    "correctReason": "Pedro graduou-se em Direito nos Estados Unidos. Para inscrever-se como advogado no Brasil, deve revalidar o diploma estrangeiro, ser aprovado no Exame de Ordem e prestar compromisso. A admissão em estágio profissional não é requisito para inscrição como advogado; é exigência específica para inscrição como estagiário, conforme art. 9º.",
+    "alternatives": {
+      "A": "INCORRETA. O diploma estrangeiro precisa ser devidamente revalidado, conforme art. 8º, § 2º, do Estatuto.",
+      "B": "INCORRETA. A aprovação no Exame de Ordem é requisito obrigatório para inscrição como advogado, conforme art. 8º, IV.",
+      "C": "CORRETA. A admissão em estágio profissional é requisito para inscrição como estagiário (art. 9º), não para inscrição como advogado.",
+      "D": "INCORRETA. A prestação de compromisso perante o Conselho é requisito para inscrição como advogado, conforme art. 8º, VII."
+    },
+    "trap": "Não misture os requisitos de advogado e estagiário. Advogado: diploma válido/revalidado, Exame de Ordem, capacidade, idoneidade, ausência de incompatibilidade e compromisso. Estagiário: admissão em estágio profissional.",
+    "vade": "Vade Mecum: Estatuto da Advocacia (Lei 8.906/1994) → arts. 8º, II, IV, VII e § 2º, e 9º. A paginação varia conforme a edição.",
+    "example": "Um brasileiro conclui Direito em universidade estrangeira. Deve revalidar o diploma e passar no Exame de Ordem para inscrever-se como advogado; não precisa ter sido admitido em estágio profissional para essa inscrição.",
+    "status": "Fundamentação conferida no Estatuto da Advocacia. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "39-5": {
+    "title": "Assessoria jurídica verbal sem procuração ou contrato de honorários",
+    "subject": "Ética",
+    "correct": "A",
+    "summary": "As atividades de consultoria e assessoria jurídicas podem ser prestadas verbalmente ou por escrito, a critério do advogado e do cliente, e independem de procuração e de formalização por contrato de honorários. Essa regra foi expressamente incluída no Estatuto pela Lei 14.365/2022.",
+    "basis": "Lei 8.906/1994, art. 5º, § 4º, incluído pela Lei 14.365/2022: as atividades de consultoria e assessoria jurídicas podem ser exercidas de modo verbal ou por escrito, a critério do advogado e do cliente, e independem de outorga de mandato ou de formalização por contrato de honorários. Código de Ética e Disciplina, art. 48: a contratação de serviços profissionais deve ser preferencialmente escrita, mas não exige forma especial.",
+    "correctReason": "Edson foi contratado para prestar assessoria jurídica sobre questão imobiliária, não para postular em juízo. O art. 5º, § 4º, permite que a assessoria seja verbal ou escrita e dispensa procuração e contrato de honorários formal. A preferência ética pela contratação escrita não transforma a forma escrita em requisito de validade.",
+    "alternatives": {
+      "A": "CORRETA. O art. 5º, § 4º, do Estatuto permite assessoria verbal e dispensa mandato e contrato formal de honorários.",
+      "B": "INCORRETA. A assessoria não precisa ser escrita, e a outorga de mandato é dispensada pelo art. 5º, § 4º.",
+      "C": "INCORRETA. A assessoria pode ser verbal, mas não exige procuração. O mandato é necessário para postulação em juízo, não para consultoria ou assessoria.",
+      "D": "INCORRETA. A assessoria pode ser verbal, conforme art. 5º, § 4º. A forma escrita não é obrigatória."
+    },
+    "trap": "Atenção à diferença: postulação em juízo exige mandato (art. 5º, caput e § 1º); consultoria e assessoria jurídicas podem ser verbais ou escritas e independem de procuração e contrato de honorários (§ 4º).",
+    "vade": "Vade Mecum: Estatuto da Advocacia (Lei 8.906/1994) → art. 5º, caput e § 4º; Código de Ética → art. 48. A paginação varia conforme a edição.",
+    "example": "Uma pessoa procura advogado para orientação sobre compra de imóvel. O profissional pode prestar a assessoria verbalmente, sem procuração e sem contrato formal de honorários, embora seja recomendável documentar os termos da contratação.",
+    "status": "Fundamentação conferida no Estatuto da Advocacia e no Código de Ética, com redação da Lei 14.365/2022. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "39-18": {
+    "title": "Questão anulada pela banca",
+    "subject": "",
+    "correct": "ANULADA",
+    "summary": "A questão 18 do 39º Exame, caderno Tipo 1, foi anulada no gabarito definitivo da OAB. Não há alternativa correta a ser marcada.",
+    "basis": "Gabarito definitivo oficial da OAB para o XXXIX Exame, caderno Tipo 1: questão 18 anulada.",
+    "correctReason": "Questão anulada pela banca. A pontuação foi atribuída a todos os examinandos.",
+    "alternatives": {
+      "A": "Não se aplica: questão anulada.",
+      "B": "Não se aplica: questão anulada.",
+      "C": "Não se aplica: questão anulada.",
+      "D": "Não se aplica: questão anulada."
+    },
+    "trap": "Não perca tempo tentando memorizar uma letra como correta: a banca anulou a questão.",
+    "vade": "Não há artigo a localizar para fins de gabarito, pois a questão foi anulada pela banca.",
+    "example": "No simulado, a questão deve aparecer como ANULADA e não contar como erro ou acerto por alternativa.",
+    "status": "ANULADA no gabarito definitivo."
+  },
+  "39-49": {
+    "title": "Questão anulada pela banca",
+    "subject": "",
+    "correct": "ANULADA",
+    "summary": "A questão 49 do 39º Exame, caderno Tipo 1, foi anulada no gabarito definitivo da OAB. Não há alternativa correta a ser marcada.",
+    "basis": "Gabarito definitivo oficial da OAB para o XXXIX Exame, caderno Tipo 1: questão 49 anulada.",
+    "correctReason": "Questão anulada pela banca. A pontuação foi atribuída a todos os examinandos.",
+    "alternatives": {
+      "A": "Não se aplica: questão anulada.",
+      "B": "Não se aplica: questão anulada.",
+      "C": "Não se aplica: questão anulada.",
+      "D": "Não se aplica: questão anulada."
+    },
+    "trap": "Não perca tempo tentando memorizar uma letra como correta: a banca anulou a questão.",
+    "vade": "Não há artigo a localizar para fins de gabarito, pois a questão foi anulada pela banca.",
+    "example": "No simulado, a questão deve aparecer como ANULADA e não contar como erro ou acerto por alternativa.",
+    "status": "ANULADA no gabarito definitivo."
+  },
+  "39-63": {
+    "title": "Questão anulada pela banca",
+    "subject": "",
+    "correct": "ANULADA",
+    "summary": "A questão 63 do 39º Exame, caderno Tipo 1, foi anulada no gabarito definitivo da OAB. Não há alternativa correta a ser marcada.",
+    "basis": "Gabarito definitivo oficial da OAB para o XXXIX Exame, caderno Tipo 1: questão 63 anulada.",
+    "correctReason": "Questão anulada pela banca. A pontuação foi atribuída a todos os examinandos.",
+    "alternatives": {
+      "A": "Não se aplica: questão anulada.",
+      "B": "Não se aplica: questão anulada.",
+      "C": "Não se aplica: questão anulada.",
+      "D": "Não se aplica: questão anulada."
+    },
+    "trap": "Não perca tempo tentando memorizar uma letra como correta: a banca anulou a questão.",
+    "vade": "Não há artigo a localizar para fins de gabarito, pois a questão foi anulada pela banca.",
+    "example": "No simulado, a questão deve aparecer como ANULADA e não contar como erro ou acerto por alternativa.",
+    "status": "ANULADA no gabarito definitivo."
   }
 }
