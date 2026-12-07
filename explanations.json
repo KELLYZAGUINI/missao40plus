@@ -7888,5 +7888,141 @@
     "trap": "Mora comprovada: o credor pode vender o bem a terceiro sem leilão ou avaliação, salvo cláusula contratual em contrário.",
     "vade": "Vade: Decreto-Lei 911/1969, art. 2º; Código Civil, arts. 1.361 e seguintes.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-49": {
+    "title": "Denominação da sociedade anônima",
+    "subject": "Direito Empresarial",
+    "correct": "A",
+    "basis": "Lei 6.404/1976, art. 3º, caput e § 1º.",
+    "summary": "A companhia adota denominação, que pode conter o nome do fundador ou acionista que tenha concorrido para o êxito da empresa. A designação do objeto social não é obrigatória na denominação.",
+    "correctReason": "A Lei das Sociedades por Ações determina que a companhia seja designada por denominação, acompanhada de Sociedade Anônima ou Companhia, e permite que nela figure o nome do fundador ou acionista que tenha concorrido para o êxito da formação ou desenvolvimento da empresa.",
+    "alternatives": {
+      "A": "CORRETA. A denominação pode conter o nome dos fundadores, e a designação do objeto social é facultativa.",
+      "B": "INCORRETA. Companhia adota denominação, não firma.",
+      "C": "INCORRETA. A denominação não é formada apenas pelo nome dos sócios, e as expressões Companhia ou Sociedade Anônima têm regras específicas de posicionamento.",
+      "D": "INCORRETA. A companhia não adota firma; deve utilizar denominação."
+    },
+    "trap": "Sociedade anônima = denominação. Pode incluir nome de fundador; não usa firma.",
+    "vade": "Vade: Lei 6.404/1976, art. 3º, caput e § 1º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-50": {
+    "title": "Responsabilidade dos sócios na sociedade em comum",
+    "subject": "Direito Empresarial",
+    "correct": "B",
+    "basis": "Código Civil, arts. 986, 987, 989 e 990.",
+    "summary": "A sociedade sem registro é sociedade em comum. Os sócios respondem solidária e ilimitadamente, mas os que não contrataram pela sociedade conservam benefício de ordem.",
+    "correctReason": "A sociedade não registrada pode ser demandada e seus atos podem ser provados por terceiros por qualquer meio. O art. 990 estabelece responsabilidade solidária e ilimitada, mas exclui do benefício de ordem apenas o sócio que contratou pela sociedade. Como Marília praticou o ato, Lucélia e Natividade mantêm o benefício.",
+    "alternatives": {
+      "A": "INCORRETA. A sociedade em comum pode ser demandada, e não apenas os sócios.",
+      "B": "CORRETA. O credor pode demandar a sociedade e os sócios; aqueles que não contrataram pela sociedade mantêm benefício de ordem.",
+      "C": "INCORRETA. A responsabilidade sem benefício de ordem não alcança indistintamente todos os sócios; a lei ressalva quem não contratou pela sociedade.",
+      "D": "INCORRETA. A sociedade em comum pode ser demandada, e a responsabilidade dos sócios não é afastada pela ausência de registro."
+    },
+    "trap": "Sociedade em comum: todos respondem solidária e ilimitadamente; sem benefício de ordem fica quem contratou pela sociedade.",
+    "vade": "Vade: Código Civil, arts. 986 a 990, especialmente art. 990.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-51": {
+    "title": "Hipóteses de dispensa da remessa necessária",
+    "subject": "Direito Processual Civil",
+    "correct": "C",
+    "basis": "Código de Processo Civil, art. 496, §§ 3º e 4º; Lei 10.259/2001, art. 13.",
+    "summary": "A remessa necessária não se aplica às sentenças proferidas no âmbito dos Juizados Especiais Federais, mas pode incidir em ações julgadas por Vara Federal, observadas as exceções legais.",
+    "correctReason": "A Lei 10.259/2001, art. 13, afasta o reexame necessário no Juizado Especial Federal. Já as sentenças de Vara Federal podem estar sujeitas à remessa necessária, conforme o art. 496 do CPC, se não incidirem os limites de valor ou as demais exceções.",
+    "alternatives": {
+      "A": "INCORRETA. O art. 496, § 4º, III, dispensa a remessa quando a sentença estiver fundada em entendimento firmado em incidente de assunção de competência ou resolução de demandas repetitivas.",
+      "B": "INCORRETA. Para a União, a remessa é dispensada quando a condenação ou proveito econômico for inferior a mil salários mínimos, e não quando for inferior que o texto sugere como hipótese de incidência.",
+      "C": "CORRETA. Não há remessa necessária nos Juizados Especiais Federais; pode haver nas Varas Federais, observados os limites do CPC.",
+      "D": "INCORRETA. A remessa necessária independe de apelação da Fazenda Pública. O juiz deve encaminhar os autos quando a hipótese legal estiver presente."
+    },
+    "trap": "Juizado Especial Federal não tem remessa necessária. Vara Federal pode ter, conforme limites e exceções do art. 496.",
+    "vade": "Vade: CPC, art. 496, §§ 3º e 4º; Lei 10.259/2001, art. 13.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-52": {
+    "title": "Limitação do litisconsórcio facultativo multitudinário",
+    "subject": "Direito Processual Civil",
+    "correct": "C",
+    "basis": "Código de Processo Civil, art. 113, §§ 1º e 2º.",
+    "summary": "O juiz pode limitar o número de litigantes no litisconsórcio facultativo quando isso comprometer a rápida solução do processo ou dificultar a defesa ou o cumprimento da sentença.",
+    "correctReason": "O art. 113, § 1º, do CPC permite ao juiz limitar o litisconsórcio facultativo quanto ao número de litigantes na fase de conhecimento, liquidação ou execução, quando houver risco à duração razoável, à defesa ou ao cumprimento da decisão.",
+    "alternatives": {
+      "A": "INCORRETA. O CPC admite expressamente litisconsórcio no mesmo processo.",
+      "B": "INCORRETA. O litisconsórcio pode ocorrer no polo ativo ou passivo, conforme os requisitos legais.",
+      "C": "CORRETA. O juiz pode limitar o litisconsórcio facultativo multitudinário nas hipóteses do art. 113, § 1º.",
+      "D": "INCORRETA. Existe previsão expressa de limitação do litisconsórcio facultativo no CPC."
+    },
+    "trap": "Muitas partes não significam proibição automática: o juiz pode limitar o litisconsórcio facultativo se houver prejuízo processual.",
+    "vade": "Vade: CPC, art. 113, §§ 1º e 2º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-53": {
+    "title": "Revelia no Juizado Especial Cível e assistência por advogado",
+    "subject": "Direito Processual Civil",
+    "correct": "D",
+    "basis": "Lei 9.099/1995, arts. 9º, 20 e 23.",
+    "summary": "No Juizado Especial Cível, a assistência por advogado é facultativa até 20 salários mínimos; acima disso é obrigatória. A ausência do réu pode gerar presunção de veracidade dos fatos, salvo convicção contrária do juiz.",
+    "correctReason": "O art. 20 da Lei 9.099/1995 estabelece que, não comparecendo o demandado à sessão de conciliação ou à audiência de instrução e julgamento, reputam-se verdadeiros os fatos alegados no pedido inicial, salvo se o contrário resultar da convicção do juiz.",
+    "alternatives": {
+      "A": "INCORRETA. A assistência por advogado é facultativa apenas nas causas de até 20 salários mínimos, não até 30.",
+      "B": "INCORRETA. O teto geral do Juizado é 40 salários mínimos, mas o autor pode renunciar ao excedente para utilizar o procedimento.",
+      "C": "INCORRETA. A lei não fixa renda máxima de 10 salários mínimos como requisito geral para gratuidade de justiça.",
+      "D": "CORRETA. É a regra do art. 20 da Lei 9.099/1995 sobre ausência do demandado."
+    },
+    "trap": "JEC: até 20 salários mínimos pode ir sem advogado; acima de 20, advogado obrigatório. Revelia: art. 20.",
+    "vade": "Vade: Lei 9.099/1995, arts. 9º e 20.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-54": {
+    "title": "Cláusula compromissória e renúncia à arbitragem por omissão",
+    "subject": "Direito Processual Civil",
+    "correct": "B",
+    "basis": "Código de Processo Civil, art. 337, X e § 6º; Lei 9.307/1996, arts. 3º e 4º.",
+    "summary": "A existência de convenção de arbitragem deve ser alegada pelo réu como preliminar de contestação. Se não for alegada, presume-se aceitação da jurisdição estatal e renúncia ao juízo arbitral.",
+    "correctReason": "O art. 337, X, do CPC determina que a convenção de arbitragem seja alegada em preliminar de contestação. O § 6º prevê que a ausência de alegação implica aceitação da jurisdição estatal e renúncia ao juízo arbitral.",
+    "alternatives": {
+      "A": "INCORRETA. A instauração posterior de arbitragem não desloca automaticamente a ação judicial se a convenção não foi alegada tempestivamente.",
+      "B": "CORRETA. A omissão de João em alegar a cláusula compromissória na contestação importa aceitação da jurisdição estatal.",
+      "C": "INCORRETA. O momento adequado é a contestação, em preliminar, não a fase de especificação de provas.",
+      "D": "INCORRETA. O juiz não pode conhecer de ofício a convenção de arbitragem; cabe à parte interessada alegá-la."
+    },
+    "trap": "Cláusula arbitral deve ser arguida na contestação. O juiz não conhece de ofício; silêncio do réu = renúncia à arbitragem.",
+    "vade": "Vade: CPC, art. 337, X e § 6º; Lei 9.307/1996, arts. 3º e 4º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-55": {
+    "title": "Cumprimento provisório de sentença de alimentos e caução",
+    "subject": "Direito Processual Civil",
+    "correct": "A",
+    "basis": "Código de Processo Civil, arts. 520, IV, 521, I, e 528.",
+    "summary": "O cumprimento provisório pode ser iniciado enquanto pendente recurso sem efeito suspensivo. A caução pode ser dispensada quando o crédito for de natureza alimentar.",
+    "correctReason": "O crédito de alimentos tem natureza alimentar e se enquadra na hipótese de dispensa de caução do art. 521, I, do CPC. Assim, Henrique pode requerer o cumprimento provisório da sentença, observadas as regras próprias da execução de alimentos.",
+    "alternatives": {
+      "A": "CORRETA. A caução pode ser dispensada quando o crédito for de natureza alimentar, conforme art. 521, I.",
+      "B": "INCORRETA. A reforma parcial da sentença não acarreta necessariamente perda total de eficácia; os atos são ajustados na extensão da reforma.",
+      "C": "INCORRETA. O cumprimento provisório pode gerar multa e honorários conforme as regras legais, não sendo afastados apenas pela pendência de recurso.",
+      "D": "INCORRETA. O depósito para garantir o juízo ou evitar consequências executivas não implica automaticamente renúncia ao recurso ou preclusão lógica."
+    },
+    "trap": "Crédito alimentar é hipótese legal de dispensa de caução no cumprimento provisório.",
+    "vade": "Vade: CPC, arts. 520, IV, 521, I, e 528.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-56": {
+    "title": "Liquidação de sentença na pendência de apelação",
+    "subject": "Direito Processual Civil",
+    "correct": "B",
+    "basis": "Código de Processo Civil, art. 512.",
+    "summary": "A liquidação de sentença pode ser realizada na pendência de recurso, independentemente dos efeitos em que ele foi recebido, processando-se em autos apartados no juízo de origem.",
+    "correctReason": "O art. 512 do CPC permite que a liquidação seja realizada na pendência de recurso, em autos apartados no juízo de origem, cabendo ao liquidante instruir o pedido com cópias das peças processuais pertinentes.",
+    "alternatives": {
+      "A": "INCORRETA. A liquidação provisória não exige caução como regra geral.",
+      "B": "CORRETA. O art. 512 autoriza a liquidação na pendência de recurso, independentemente dos efeitos em que recebido.",
+      "C": "INCORRETA. A possibilidade não depende de a apelação ter sido recebida apenas no efeito devolutivo.",
+      "D": "INCORRETA. A possibilidade de reforma posterior não impede a liquidação provisória, que pode ser ajustada conforme o resultado do recurso."
+    },
+    "trap": "Liquidação provisória é possível enquanto há recurso; não confunda liquidação com levantamento definitivo do valor.",
+    "vade": "Vade: CPC, art. 512.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
