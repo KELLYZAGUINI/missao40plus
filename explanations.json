@@ -3830,5 +3830,95 @@
     "vade": "Vade Mecum: Código Civil → arts. 693, 695, 696, 697 e 698. A paginação varia conforme a edição.",
     "example": "Uma empresa contrata comissário para comprar grãos. Ele segue todas as instruções e fecha negócio em nome próprio, mas o vendedor não entrega. Sem cláusula del credere e sem culpa do comissário, o risco do inadimplemento do vendedor é do comitente.",
     "status": "Fundamentação conferida no Código Civil. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "39-51": {
+    "title": "Incidente de desconsideração da personalidade jurídica no cumprimento de sentença",
+    "subject": "Processo Civil",
+    "correct": "B",
+    "summary": "O incidente de desconsideração da personalidade jurídica é cabível no cumprimento de sentença, suspende o processo nos termos do art. 134, § 3º, e é resolvido por decisão interlocutória, conforme art. 136. Os sócios devem ser citados para manifestação e requerimento de provas. Atenção: o STJ, em julgamento posterior à prova, esclareceu que a suspensão não impede o prosseguimento da execução contra o devedor original.",
+    "basis": "Código de Processo Civil, art. 133: incidente instaurado a pedido da parte ou do Ministério Público. Art. 134, caput: cabível em todas as fases do processo de conhecimento, no cumprimento de sentença e na execução extrajudicial. § 3º: instauração suspende o processo, salvo pedido formulado na inicial. Art. 135: instaurado o incidente, o sócio ou a pessoa jurídica será citado para manifestar-se e requerer provas em 15 dias. Art. 136: concluída a instrução, se necessária, o incidente será resolvido por decisão interlocutória. STJ, REsp 1.918.813/PR, julgado em 17/02/2025: a suspensão deve ser interpretada restritivamente, não impedindo o prosseguimento da execução contra o devedor original.",
+    "correctReason": "O incidente é cabível na fase de cumprimento de sentença, pois o art. 134 expressamente o admite. Sua instauração acarreta suspensão nos termos do § 3º e a decisão que o resolve é interlocutória (art. 136). Os sócios devem ser citados para exercer contraditório e ampla defesa, conforme art. 135. Para a questão da prova, a alternativa B reproduz o texto legal. Na prática atual, observe a interpretação do STJ de 2025: a execução pode continuar contra o devedor originário, suspendendo-se apenas as questões dependentes do incidente.",
+    "alternatives": {
+      "A": "INCORRETA. O incidente é cabível no procedimento comum e também no cumprimento de sentença, conforme art. 134 do CPC.",
+      "B": "CORRETA. O art. 134, § 3º, prevê suspensão do processo, e o art. 136 determina que a resolução do incidente ocorra por decisão interlocutória.",
+      "C": "INCORRETA. O incidente pode ser instaurado no cumprimento de sentença, mesmo que o título judicial tenha sido formado apenas contra a sociedade. A finalidade é ampliar o polo passivo, observados os requisitos legais.",
+      "D": "INCORRETA. O CPC determina a citação dos sócios para manifestação e requerimento de provas, não simples intimação, conforme art. 135."
+    },
+    "trap": "Cabimento em todas as fases (art. 134); citação do sócio/pessoa jurídica (art. 135); decisão interlocutória (art. 136). Atualização jurisprudencial: STJ, REsp 1.918.813/PR (2025), limitou a suspensão para não paralisar a execução contra o devedor original.",
+    "vade": "Vade Mecum: CPC → arts. 133 a 137. Jurisprudência atual: STJ, REsp 1.918.813/PR, julgado em 17/02/2025. A paginação varia conforme a edição.",
+    "example": "Uma empresa perde ação e não possui bens. Na fase de cumprimento, o credor pede desconsideração para alcançar os sócios. O incidente é cabível, os sócios devem ser citados e o juiz decide por interlocutória; a execução pode prosseguir contra a empresa enquanto se discute a inclusão dos sócios, conforme orientação posterior do STJ.",
+    "status": "Fundamentação conferida no CPC. Gabarito definitivo do caderno Tipo 1: B. Nota de atualização: interpretação do STJ em 2025 sobre alcance da suspensão."
+  },
+  "39-52": {
+    "title": "Tutela de urgência para retirar inscrição indevida de cadastro de inadimplentes",
+    "subject": "Processo Civil",
+    "correct": "D",
+    "summary": "A tutela provisória de urgência pode ser concedida antes da sentença quando houver elementos que evidenciem a probabilidade do direito e o perigo de dano ou risco ao resultado útil do processo. No caso, a inexistência de contratação, os documentos apresentados e o bloqueio das operações financeiras demonstram, em tese, os dois requisitos.",
+    "basis": "Código de Processo Civil, art. 294: tutela provisória pode fundamentar-se em urgência ou evidência. Art. 300, caput: tutela de urgência será concedida quando houver elementos que evidenciem a probabilidade do direito e o perigo de dano ou risco ao resultado útil do processo. § 2º: pode ser concedida liminarmente ou após justificação prévia. § 3º: tutela antecipada não será concedida quando houver perigo de irreversibilidade dos efeitos.",
+    "correctReason": "Ademir afirma nunca ter contratado o empréstimo e sofreu inscrição negativa e bloqueio de ações, o que compromete sua atividade e o sustento familiar. Para retirar provisoriamente a negativação antes do fim do processo, deve requerer tutela de urgência e demonstrar probabilidade do direito (ausência de contratação, documentos e eventual fraude) e perigo de dano (restrição de crédito e bloqueio patrimonial). A alternativa D contém os dois requisitos do art. 300.",
+    "alternatives": {
+      "A": "INCORRETA. O CPC admite tutela provisória antes da sentença, inclusive liminarmente, desde que presentes os requisitos legais.",
+      "B": "INCORRETA. A tutela de urgência exige demonstração de probabilidade do direito e perigo de dano ou risco ao resultado útil. Não há dispensa desses requisitos.",
+      "C": "INCORRETA. A tutela de evidência não exige perigo de dano, mas depende das hipóteses do art. 311. A situação narrada se enquadra na tutela de urgência, pois há perigo de dano.",
+      "D": "CORRETA. A tutela de urgência exige probabilidade do direito e perigo de dano ou risco ao resultado útil, conforme art. 300 do CPC."
+    },
+    "trap": "Tutela de urgência = probabilidade do direito + perigo de dano/risco ao resultado útil. Tutela de evidência = hipóteses do art. 311, sem necessidade de perigo. Não misture os requisitos.",
+    "vade": "Vade Mecum: CPC → arts. 294, 300 e 311. A paginação varia conforme a edição.",
+    "example": "Uma pessoa prova que nunca contratou empréstimo e apresenta boletim de ocorrência e documentos que indicam fraude. Como a negativação bloqueia crédito e prejudica sua atividade, pode pedir liminar para retirar o nome enquanto a ação tramita.",
+    "status": "Fundamentação conferida no Código de Processo Civil. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "39-53": {
+    "title": "Termo inicial do prazo de contestação após pedido de cancelamento da audiência",
+    "subject": "Processo Civil",
+    "correct": "C",
+    "summary": "Quando ambas as partes manifestam desinteresse na audiência de conciliação, o prazo de 15 dias para contestar começa, para o réu, na data do protocolo do pedido de cancelamento da audiência apresentado por ele. Não começa com a juntada do aviso de recebimento nem com a decisão judicial que cancela a audiência.",
+    "basis": "Código de Processo Civil, art. 334, § 4º, I: a audiência não será realizada se ambas as partes manifestarem expressamente desinteresse na composição consensual. Art. 335, II: o prazo de 15 dias para contestação começa na data do protocolo do pedido de cancelamento da audiência de conciliação ou mediação apresentado pelo réu, quando ocorrer a hipótese do art. 334, § 4º, I.",
+    "correctReason": "Martina manifestou desinteresse na inicial e Marcela também pediu o cancelamento da audiência. Como ambas as partes expressaram desinteresse, incide o art. 335, II, do CPC: o prazo de 15 dias para contestação começa no protocolo do pedido de cancelamento apresentado pela ré, e não na decisão do juiz ou na juntada do AR.",
+    "alternatives": {
+      "A": "INCORRETA. A juntada do AR é termo inicial em hipóteses do art. 231, quando não incide a regra específica do art. 335, II.",
+      "B": "INCORRETA. O prazo não começa com a publicação da decisão que cancela a audiência. O art. 335, II, escolhe a data do protocolo do pedido de cancelamento pelo réu.",
+      "C": "CORRETA. O prazo começa no protocolo do pedido de cancelamento apresentado pela ré, conforme art. 335, II, do CPC.",
+      "D": "INCORRETA. A audiência pode ser dispensada quando ambas as partes manifestam desinteresse, conforme art. 334, § 4º, I."
+    },
+    "trap": "Quando ambos recusam conciliação, o prazo de contestação começa no protocolo do pedido de cancelamento feito pelo réu (art. 335, II), não na decisão judicial nem no AR.",
+    "vade": "Vade Mecum: CPC → arts. 334, § 4º, I, e 335, II. A paginação varia conforme a edição.",
+    "example": "O autor informa na inicial que não quer audiência. O réu protocola pedido concordando com o cancelamento. A partir desse protocolo começa o prazo de 15 dias para contestar.",
+    "status": "Fundamentação conferida no Código de Processo Civil. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "39-54": {
+    "title": "Ação de exigir contas: forma de apresentação das contas",
+    "subject": "Processo Civil",
+    "correct": "D",
+    "summary": "Na ação de exigir contas, se o réu for condenado a prestá-las, deverá fazê-lo no prazo de 15 dias fixado pelo juiz, em forma adequada, especificando receitas, aplicação das despesas e investimentos, se houver. Se não apresentar as contas no prazo, o autor poderá apresentá-las, e o réu não poderá impugná-las.",
+    "basis": "Código de Processo Civil, art. 550, § 5º: a decisão que julgar procedente o pedido condenará o réu a prestar as contas no prazo de 15 dias, sob pena de não lhe ser lícito impugnar as que o autor apresentar. § 6º: se o réu não prestar as contas, o autor as apresentará em 15 dias, podendo o juiz determinar perícia. Art. 551, caput: as contas do réu serão apresentadas na forma adequada, especificando receitas, aplicação das despesas e investimentos. Art. 551, § 2º: as contas do autor devem ser instruídas com documentos justificativos e especificar receitas, despesas, investimentos e saldo.",
+    "correctReason": "Maria foi condenada a prestar contas em 15 dias úteis. O prazo corresponde ao art. 550, § 5º. As contas devem ser apresentadas de forma adequada, com discriminação de receitas, aplicação de despesas e investimentos, conforme art. 551. Se não cumprir o prazo, Samuel poderá apresentar as contas e Maria perderá o direito de impugná-las, nos termos do § 5º.",
+    "alternatives": {
+      "A": "INCORRETA. Se o réu não prestar contas, o autor pode apresentá-las e o juiz pode determinar exame pericial, conforme art. 550, § 6º. Não existe proibição de perícia.",
+      "B": "INCORRETA. Se Maria não prestar contas no prazo, perde o direito de impugnar as contas apresentadas por Samuel, conforme art. 550, § 5º.",
+      "C": "INCORRETA. O prazo legal para prestação de contas após sentença é de 15 dias, conforme art. 550, § 5º, e não 30 dias.",
+      "D": "CORRETA. As contas devem especificar receitas, aplicação das despesas e investimentos, se houver, conforme art. 551 do CPC."
+    },
+    "trap": "Ação de exigir contas tem duas fases: primeiro, reconhece-se o dever de prestar; depois, apura-se o saldo. Se o réu não presta em 15 dias, perde o direito de impugnar as contas do autor, que podem ser periciadas.",
+    "vade": "Vade Mecum: CPC → arts. 550, §§ 5º e 6º, e 551, caput e § 2º. A paginação varia conforme a edição.",
+    "example": "O administrador é condenado a prestar contas em 15 dias. Deve apresentar entradas, despesas e investimentos. Se não cumprir, o autor apresenta suas contas com documentos; o juiz pode determinar perícia e o réu não poderá impugná-las.",
+    "status": "Fundamentação conferida no Código de Processo Civil. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "39-55": {
+    "title": "Homologação de sentença arbitral estrangeira pelo STJ",
+    "subject": "Processo Civil",
+    "correct": "D",
+    "summary": "A sentença arbitral proferida fora do território nacional é sentença arbitral estrangeira e só pode produzir efeitos e ser executada no Brasil após homologação pelo Superior Tribunal de Justiça. Depois da homologação, a execução ocorre perante o juízo federal competente, conforme as regras constitucionais e processuais.",
+    "basis": "Constituição Federal, art. 105, I, i: compete ao STJ homologar decisões estrangeiras e conceder exequatur às cartas rogatórias. Lei 9.307/1996, art. 34: sentença arbitral estrangeira será reconhecida ou executada no Brasil conforme tratados e a lei interna. Art. 35: para ser reconhecida ou executada no Brasil, a sentença arbitral estrangeira está sujeita unicamente à homologação do STJ. CPC, arts. 960 e 961: homologação de decisão estrangeira e eficácia no Brasil após homologação.",
+    "correctReason": "A arbitragem foi realizada na Inglaterra e a sentença foi proferida fora do território brasileiro. Trata-se de sentença arbitral estrangeira. A General Food não pode executá-la diretamente no Brasil nem ajuizar nova ação de conhecimento para rediscutir o mérito. Deve requerer homologação perante o STJ; após homologada, poderá promover execução no juízo competente.",
+    "alternatives": {
+      "A": "INCORRETA. A sentença arbitral estrangeira não é executável diretamente no Brasil sem homologação do STJ, conforme art. 35 da Lei 9.307/1996.",
+      "B": "INCORRETA. A arbitragem estrangeira é admitida e sua sentença pode ser reconhecida no Brasil após homologação pelo STJ.",
+      "C": "INCORRETA. Não é necessário ajuizar nova ação indenizatória para rediscutir o mérito da arbitragem. A via adequada é a homologação da sentença arbitral estrangeira.",
+      "D": "CORRETA. A sentença arbitral estrangeira precisa ser homologada pelo STJ antes de ser executada no Brasil."
+    },
+    "trap": "Sentença arbitral estrangeira = homologação pelo STJ (CF, art. 105, I, i; Lei 9.307, art. 35). Não confunda com sentença arbitral nacional, que é título executivo judicial e não precisa de homologação.",
+    "vade": "Vade Mecum: Constituição Federal → art. 105, I, i; Lei 9.307/1996 → arts. 34 a 40; CPC → arts. 960 e 961. A paginação varia conforme a edição.",
+    "example": "Uma empresa ganha arbitragem em Londres contra ex-diretor brasileiro que só possui bens no Brasil. Antes de penhorar os bens aqui, deve pedir ao STJ a homologação da sentença arbitral estrangeira.",
+    "status": "Fundamentação conferida na Constituição Federal, na Lei de Arbitragem e no CPC. Gabarito definitivo do caderno Tipo 1: D."
   }
 }
