@@ -284,5 +284,95 @@
     "vade": "Vade Mecum: Constituição Federal → arts. 25, caput e § 1º; 47; 60 (para comparar o processo de emenda federal); e 69. Para jurisprudência, consulte STF, ADI 5.003/SC e ADI 7.436/SP. A paginação varia conforme a edição.",
     "example": "Se a Constituição Federal estabelece maioria simples como regra para leis ordinárias, o Estado não pode criar, sem autorização constitucional, uma exigência geral de maioria absoluta para dificultar a aprovação dessas leis.",
     "status": "Fundamentação conferida na Constituição Federal e em precedentes do STF sobre simetria e processo legislativo. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "37-16": {
+    "title": "Casa iniciadora de projeto de lei de iniciativa do Presidente",
+    "subject": "Direito Constitucional",
+    "correct": "B",
+    "summary": "Os projetos de lei de iniciativa do Presidente da República devem iniciar sua tramitação na Câmara dos Deputados. O Senado Federal atua como casa revisora, não podendo ser escolhido livremente como casa iniciadora.",
+    "basis": "Constituição Federal, art. 64, caput: a discussão e votação dos projetos de lei de iniciativa do Presidente da República, do STF e dos Tribunais Superiores têm início na Câmara dos Deputados. Art. 64, § 1º: o Presidente pode solicitar urgência para apreciação de projetos de sua iniciativa.",
+    "correctReason": "A iniciativa privativa do Presidente não altera a regra constitucional sobre a casa iniciadora. O art. 64 determina expressamente que a discussão e votação comecem na Câmara dos Deputados. O apoio político no Senado não autoriza inverter essa ordem.",
+    "alternatives": {
+      "A": "INCORRETA. A escolha da casa iniciadora não é discricionária. A Constituição determina a Câmara dos Deputados para projetos de iniciativa presidencial.",
+      "B": "CORRETA. O art. 64, caput, estabelece a Câmara dos Deputados como casa iniciadora; o Senado exerce a função revisora.",
+      "C": "INCORRETA. Não existe regra de alternância entre Câmara e Senado para essa hipótese. A casa iniciadora está definida constitucionalmente.",
+      "D": "INCORRETA. A regra é o início na Câmara dos Deputados, e não no Senado Federal."
+    },
+    "trap": "Não confunda apoio político ou preferência do Presidente com competência constitucional. Projeto de iniciativa presidencial começa na Câmara, ainda que a matéria tenha apoio maior no Senado.",
+    "vade": "Vade Mecum: Constituição Federal → art. 64, caput e §§ 1º a 3º. A paginação varia conforme a edição.",
+    "example": "Se o Presidente envia projeto de lei de sua iniciativa privativa, o protocolo e o início da discussão legislativa ocorrem na Câmara dos Deputados. Depois, o projeto segue ao Senado para revisão.",
+    "status": "Fundamentação conferida no texto constitucional. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "37-17": {
+    "title": "Emenda constitucional: dois turnos e promulgação pelas Mesas",
+    "subject": "Direito Constitucional",
+    "correct": "B",
+    "summary": "A PEC apresentada por um terço dos Senadores tem iniciativa válida, e a inclusão de novo direito fundamental não viola, por si só, cláusula pétrea. Porém, a proposta foi votada em apenas um turno em cada Casa, quando a Constituição exige dois turnos em cada uma. Por isso, há inconstitucionalidade formal.",
+    "basis": "Constituição Federal, art. 60, I: a PEC pode ser proposta por um terço, no mínimo, dos membros da Câmara dos Deputados ou do Senado Federal. Art. 60, § 2º: a proposta será discutida e votada em cada Casa do Congresso Nacional, em dois turnos, considerando-se aprovada se obtiver três quintos dos votos dos respectivos membros. Art. 60, § 3º: a emenda será promulgada pelas Mesas da Câmara dos Deputados e do Senado Federal, com o respectivo número de ordem. Art. 60, § 4º: cláusulas pétreas vedam propostas tendentes a abolir os bens protegidos, não a ampliação de direitos.",
+    "correctReason": "A iniciativa por um terço dos membros do Senado é válida, e a promulgação pelas Mesas também está correta. O defeito está no procedimento de votação: houve apenas um turno em cada Casa. O art. 60, § 2º, exige dois turnos na Câmara e dois turnos no Senado, além do quórum de três quintos em cada votação.",
+    "alternatives": {
+      "A": "INCORRETA. O art. 5º não é imutável em todos os seus detalhes. O art. 60, § 4º, proíbe proposta tendente a abolir direitos e garantias individuais; a ampliação do catálogo de direitos fundamentais não é vedada por si só.",
+      "B": "CORRETA. Há vício formal porque a PEC foi votada em um único turno em cada Casa, em afronta ao art. 60, § 2º, da Constituição.",
+      "C": "INCORRETA. A iniciativa não é exclusiva do Presidente. O art. 60, I, permite que um terço dos membros da Câmara ou do Senado apresente PEC.",
+      "D": "INCORRETA. A promulgação de emenda constitucional compete às Mesas da Câmara e do Senado, conforme o art. 60, § 3º, e não ao Presidente da República."
+    },
+    "trap": "A questão mistura três requisitos: legitimidade para propor, quórum e turnos de votação, e promulgação. A iniciativa e a promulgação estão corretas; o erro está em realizar apenas um turno. Não confunda os três quintos com o número de turnos.",
+    "vade": "Vade Mecum: Constituição Federal → art. 60, incisos e §§ 2º, 3º e 4º. A paginação varia conforme a edição.",
+    "example": "Uma PEC pode ser proposta por um terço dos Senadores e, depois de aprovada em dois turnos por três quintos em cada Casa, é promulgada pelas Mesas da Câmara e do Senado. Se houver apenas uma votação em cada Casa, o procedimento é inválido.",
+    "status": "Fundamentação conferida no texto constitucional. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "37-18": {
+    "title": "Medidas provisórias no Sistema Interamericano de Direitos Humanos",
+    "subject": "Direitos Humanos",
+    "correct": "D",
+    "summary": "Quando há extrema gravidade, urgência e risco de dano irreparável, a Comissão Interamericana de Direitos Humanos pode solicitar à Corte Interamericana a adoção de medidas provisórias. Se o caso ainda não estiver submetido à Corte, a via adequada é encaminhar a situação à Comissão para que avalie a solicitação.",
+    "basis": "Convenção Americana sobre Direitos Humanos, art. 63, § 2º: em casos de extrema gravidade e urgência, e quando necessário para evitar danos irreparáveis às pessoas, a Corte pode adotar medidas provisórias nos assuntos que já estiverem sob seu conhecimento; nos assuntos ainda não submetidos à Corte, pode atuar a pedido da Comissão. Regulamento da Comissão Interamericana, art. 25: disciplina medidas cautelares e a solicitação de medidas provisórias à Corte.",
+    "correctReason": "O enunciado informa que o caso ainda não está sob conhecimento da Corte. Nessa hipótese, não cabe peticionar diretamente à Corte como se o processo já estivesse submetido a ela. A situação deve ser apresentada à Comissão Interamericana, que avaliará a necessidade de solicitar medidas provisórias à Corte.",
+    "alternatives": {
+      "A": "INCORRETA. A Corte pode adotar medidas provisórias em assuntos sob seu conhecimento. Se o caso ainda não foi submetido à Corte, o art. 63, § 2º, prevê atuação a pedido da Comissão.",
+      "B": "INCORRETA. A Comissão Jurídica Interamericana não é o órgão competente para solicitar as medidas provisórias previstas no art. 63, § 2º, da Convenção Americana.",
+      "C": "INCORRETA. O sistema interamericano não exige aguardar necessariamente decisão de Tribunal Superior. A Convenção admite exceções ao esgotamento dos recursos internos, inclusive demora injustificada, conforme art. 46, § 2º, c.",
+      "D": "CORRETA. A Comissão Interamericana pode avaliar o caso e solicitar à Corte a adoção de medidas provisórias quando presentes os requisitos convencionais."
+    },
+    "trap": "Atenção à diferença entre medidas cautelares da Comissão e medidas provisórias da Corte. Se o assunto ainda não está perante a Corte, a Comissão é a porta de entrada para pedir que a Corte adote medidas provisórias.",
+    "vade": "Vade Mecum: Convenção Americana sobre Direitos Humanos (Pacto de San José da Costa Rica) → arts. 46, § 2º, c, e 63, § 2º. Consulte também o Regulamento da Comissão Interamericana → art. 25. A paginação varia conforme a edição.",
+    "example": "Uma comunidade enfrenta risco iminente de remoção forçada com danos irreparáveis e os recursos internos estão paralisados sem justificativa. A representação pode ser apresentada à Comissão, que avalia pedir à Corte medidas provisórias para proteger as vítimas.",
+    "status": "Fundamentação conferida na Convenção Americana e nas regras do Sistema Interamericano. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "37-19": {
+    "title": "Educação indígena: língua materna e processos próprios de aprendizagem",
+    "subject": "Direitos Humanos",
+    "correct": "D",
+    "summary": "A Constituição garante às comunidades indígenas a utilização de suas línguas maternas e processos próprios de aprendizagem, mesmo que o ensino fundamental regular seja ministrado em língua portuguesa. O modelo constitucional é de reconhecimento e proteção da diversidade cultural, não de assimilação forçada.",
+    "basis": "Constituição Federal, art. 210, § 2º: o ensino fundamental regular será ministrado em língua portuguesa, assegurada às comunidades indígenas também a utilização de suas línguas maternas e processos próprios de aprendizagem. Art. 231: reconhece aos povos indígenas sua organização social, costumes, línguas, crenças e tradições.",
+    "correctReason": "A alternativa D concilia as duas partes do art. 210, § 2º: o português é a língua do ensino fundamental regular, mas as comunidades indígenas têm assegurado o uso de suas línguas maternas e processos próprios de aprendizagem. A regra não autoriza excluir as línguas indígenas do sistema educacional.",
+    "alternatives": {
+      "A": "INCORRETA. O paradigma constitucional não é o da integração assimilacionista. A Constituição reconhece e protege a organização social, os costumes, as línguas, as crenças e as tradições indígenas.",
+      "B": "INCORRETA. O uso da língua materna não fica restrito a atividades fora do ensino regular ou a escolas mantidas exclusivamente pelas comunidades. A Constituição assegura essa utilização também no contexto educacional.",
+      "C": "INCORRETA. A garantia decorre diretamente da Constituição Federal e não depende de decisão discricionária de cada Município.",
+      "D": "CORRETA. Reproduz a solução do art. 210, § 2º: ensino regular em português, sem afastar a utilização das línguas maternas e dos processos próprios de aprendizagem."
+    },
+    "trap": "Não confunda a regra geral de ensino fundamental em língua portuguesa com exclusividade do português. O texto constitucional usa a expressão “também”, garantindo o uso das línguas maternas indígenas.",
+    "vade": "Vade Mecum: Constituição Federal → art. 210, § 2º, e art. 231. A paginação varia conforme a edição.",
+    "example": "Uma escola pública que atende crianças indígenas deve assegurar condições para que a comunidade utilize sua língua materna e seus métodos próprios de aprendizagem, sem abandonar a oferta do ensino regular em português.",
+    "status": "Fundamentação conferida no texto constitucional. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "37-20": {
+    "title": "Competência originária do STF em ação entre Estado estrangeiro e Estado-membro",
+    "subject": "Direito Constitucional",
+    "correct": "A",
+    "summary": "A ação indenizatória proposta por Estado-membro brasileiro contra Estado estrangeiro, em razão de dano causado por veículo oficial consular, enquadra-se na competência originária do Supremo Tribunal Federal para causas entre Estado estrangeiro ou organismo internacional e Estado da Federação.",
+    "basis": "Constituição Federal, art. 102, I, e: compete ao STF processar e julgar originariamente o litígio entre Estado estrangeiro ou organismo internacional e a União, os Estados, o Distrito Federal ou os Territórios. A hipótese envolve Estado estrangeiro e Estado-membro da Federação brasileira.",
+    "correctReason": "O dado determinante é a natureza das partes na demanda: de um lado, Estado estrangeiro; de outro, Estado da Federação, que busca indenização pelo dano causado à viatura policial. A competência é originária do STF, conforme art. 102, I, e, da Constituição.",
+    "alternatives": {
+      "A": "CORRETA. A Constituição atribui ao STF o julgamento originário das causas entre Estado estrangeiro e Estado da Federação.",
+      "B": "INCORRETA. O STJ possui competência originária para outras hipóteses envolvendo Estados estrangeiros e pessoas residentes ou domiciliadas no País, nos termos do art. 105, II, c, mas não para litígio entre Estado estrangeiro e Estado-membro.",
+      "C": "INCORRETA. A Justiça Federal de primeiro grau julga, em regra, causas em que Estado estrangeiro ou organismo internacional litigue com Município ou pessoa domiciliada ou residente no País (CF, art. 109, II). Não é a situação descrita.",
+      "D": "INCORRETA. A presença de Estado estrangeiro como parte atrai a competência constitucional específica, afastando a competência originária da Justiça Estadual."
+    },
+    "trap": "A FGV quer que você diferencie as três regras: Estado estrangeiro contra Estado-membro = STF (art. 102, I, e); Estado estrangeiro contra Município ou pessoa residente/domiciliada no Brasil = Justiça Federal (art. 109, II); não confunda com competência do STJ.",
+    "vade": "Vade Mecum: Constituição Federal → art. 102, I, e; compare com art. 105, II, c, e art. 109, II. A paginação varia conforme a edição.",
+    "example": "Se um Estado estrangeiro é demandado por um Estado brasileiro para reparar danos causados por veículo oficial, o processo começa diretamente no STF, pois a Constituição prevê competência originária para esse conflito entre entes estatais.",
+    "status": "Fundamentação conferida no texto constitucional. Gabarito definitivo do caderno Tipo 1: A."
   }
 }
