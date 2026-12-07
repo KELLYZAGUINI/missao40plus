@@ -1274,5 +1274,95 @@
     "vade": "Vade Mecum: Constituição Federal → art. 7º, VI e XIII; CLT → arts. 611-A, caput e § 3º, e 614, § 3º. A paginação varia conforme a edição.",
     "example": "Uma empresa e o sindicato profissional negociam redução temporária de 20% da jornada e do salário. O acordo pode ser válido, mas deve incluir cláusula protegendo os empregados contra dispensa sem justa causa durante sua vigência.",
     "status": "Fundamentação conferida na Constituição Federal e na CLT. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "37-71": {
+    "title": "Contrato de trabalho do empregado eleito diretor",
+    "subject": "Direito do Trabalho",
+    "correct": "A",
+    "summary": "Em regra, o empregado eleito para ocupar cargo de diretor tem o contrato de trabalho suspenso, sem contagem do período como tempo de serviço. A exceção ocorre quando permanece a subordinação jurídica própria da relação de emprego.",
+    "basis": "Consolidação das Leis do Trabalho, art. 499: não há estabilidade no exercício dos cargos de diretoria, gerência ou outros de confiança imediata do empregador, ressalvadas as hipóteses legais. TST, Súmula 269: o empregado eleito para ocupar cargo de diretor tem o contrato de trabalho suspenso, não se computando o tempo de serviço do período, salvo se permanecer a subordinação jurídica inerente à relação de emprego.",
+    "correctReason": "João Luiz foi eleito diretor da sociedade empresária. A regra jurisprudencial é a suspensão do contrato, sem contagem do tempo de serviço, pois o diretor normalmente passa a exercer poderes de gestão em posição incompatível com a subordinação típica do empregado. Se, na realidade, continuar subordinado, o contrato não fica suspenso. A alternativa A reproduz a Súmula 269 do TST.",
+    "alternatives": {
+      "A": "CORRETA. Reproduz a Súmula 269 do TST: suspensão do contrato, sem contagem do tempo de serviço, salvo permanência da subordinação jurídica.",
+      "B": "INCORRETA. A eleição para diretor não extingue automaticamente o contrato de trabalho. A regra é suspensão, com a exceção de manutenção da subordinação.",
+      "C": "INCORRETA. Não se trata necessariamente de promoção nem de simples interrupção. A regra é a suspensão contratual, conforme a Súmula 269 do TST.",
+      "D": "INCORRETA. A interrupção pressupõe continuidade da remuneração e da contagem do tempo de serviço. A regra aplicável é suspensão, salvo se mantida a subordinação."
+    },
+    "trap": "A palavra-chave é subordinação. Diretor eleito sem subordinação = contrato suspenso. Se continua subordinado como empregado, a relação de emprego permanece e não há suspensão.",
+    "vade": "Vade Mecum: CLT → art. 499. Jurisprudência: TST, Súmula 269. A paginação varia conforme a edição.",
+    "example": "Um empregado é eleito diretor estatutário e passa a gerir a empresa com autonomia, sem subordinação. O contrato fica suspenso. Se, apesar do título, continua recebendo ordens e trabalhando subordinado, a suspensão não se aplica.",
+    "status": "Fundamentação conferida na CLT e na Súmula 269 do TST. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "37-72": {
+    "title": "Empregado da iniciativa privada candidato a cargo eletivo",
+    "subject": "Direito do Trabalho",
+    "correct": "A",
+    "summary": "Não existe na CLT regra que conceda ao empregado da iniciativa privada licença remunerada automática para realizar campanha eleitoral. Sem previsão em norma coletiva ou ajuste com o empregador, o empregado não pode exigir a interrupção remunerada do contrato apenas por ter lançado candidatura.",
+    "basis": "Constituição Federal, art. 14, § 3º: estabelece condições de elegibilidade, sem criar licença trabalhista remunerada para empregado privado candidato. CLT, arts. 4º e 473: não há hipótese geral de ausência remunerada para campanha eleitoral de candidato empregado da iniciativa privada. Lei Complementar 64/1990: disciplina afastamentos e desincompatibilização para situações específicas, mas não cria licença remunerada geral para empregado privado em campanha.",
+    "correctReason": "Pedro é empregado de empresa privada e pretende afastar-se por 30 dias com remuneração para fazer campanha. A CLT não prevê licença remunerada para essa finalidade. Ele pode negociar uma licença não remunerada ou verificar se há previsão em norma coletiva, mas não pode exigir a interrupção remunerada do contrato apenas por ser candidato.",
+    "alternatives": {
+      "A": "CORRETA. Não há previsão geral na CLT que assegure licença remunerada ou interrupção contratual para campanha eleitoral de empregado da iniciativa privada.",
+      "B": "INCORRETA. A legislação não limita o tema a candidaturas estaduais ou municipais. O problema é a ausência de previsão geral de licença remunerada para empregado privado, independentemente do cargo eletivo.",
+      "C": "INCORRETA. O lançamento da candidatura não suspende automaticamente o contrato de trabalho. A suspensão depende de previsão legal específica ou ajuste entre as partes.",
+      "D": "INCORRETA. A candidatura, por si só, não configura falta grave nem justa causa. O empregado pode candidatar-se, mas não tem direito automático à licença remunerada."
+    },
+    "trap": "Não confunda afastamentos de servidores públicos com empregados da iniciativa privada. A candidatura não gera suspensão automática nem licença remunerada pela CLT; eventual afastamento deve ser negociado ou previsto em norma coletiva.",
+    "vade": "Vade Mecum: Constituição Federal → art. 14, § 3º; CLT → arts. 4º e 473; Lei Complementar 64/1990, para hipóteses específicas de desincompatibilização. A paginação varia conforme a edição.",
+    "example": "Um empregado de empresa privada decide concorrer a deputado. Pode negociar com a empresa uma licença sem remuneração durante a campanha, mas não pode exigir 30 dias de salário sem previsão legal ou coletiva.",
+    "status": "Fundamentação conferida na Constituição, CLT e legislação eleitoral aplicável. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "37-73": {
+    "title": "Troca de uniforme quando não é obrigatória nas dependências da empresa",
+    "subject": "Direito do Trabalho",
+    "correct": "D",
+    "summary": "O tempo gasto na troca de roupa ou uniforme não é computado como jornada quando não existe obrigatoriedade de realizar a troca nas dependências da empresa. Como Sabrina podia chegar uniformizada e optou por trocar de roupa no local por conveniência pessoal, os dez minutos diários não são tempo à disposição do empregador.",
+    "basis": "Consolidação das Leis do Trabalho, art. 4º, caput: considera serviço efetivo o período em que o empregado está à disposição do empregador. Art. 4º, § 2º, VIII: não se considera tempo à disposição o período gasto pelo empregado para troca de roupa ou uniforme quando não houver obrigatoriedade de realizar a troca na empresa. Art. 58, § 1º: disciplina variações de registro de ponto de até cinco minutos, observado o limite máximo de dez minutos diários, regra distinta da hipótese de troca voluntária de uniforme.",
+    "correctReason": "O empregador permitia que Sabrina chegasse já uniformizada. Ela escolhia trocar de roupa na empresa por questão de segurança e conveniência, sem exigência patronal. O art. 4º, § 2º, VIII, exclui esse período da jornada quando a troca não é obrigatória no estabelecimento. Portanto, não há horas extras a pagar.",
+    "alternatives": {
+      "A": "INCORRETA. A troca de uniforme não é tempo à disposição em qualquer hipótese. A CLT exclui expressamente o período quando não existe obrigação de trocar na empresa.",
+      "B": "INCORRETA. Não há regra de pagamento de metade do tempo. A hipótese está excluída da jornada pelo art. 4º, § 2º, VIII.",
+      "C": "INCORRETA. Não há pagamento de horas extras sem adicional. Como a troca era voluntária no local, o período não integra a jornada.",
+      "D": "CORRETA. O período de troca de roupa não é computado nem descontado da jornada quando não há obrigatoriedade de realizá-la na empresa."
+    },
+    "trap": "A pergunta não é quanto tempo a troca levou, mas se a empresa obrigava a troca dentro do estabelecimento. Se o empregado podia chegar uniformizado e escolheu trocar no local, o tempo fica fora da jornada.",
+    "vade": "Vade Mecum: CLT → art. 4º, § 2º, VIII; compare com art. 58, § 1º. A regra foi incluída pela Lei 13.467/2017. A paginação varia conforme a edição.",
+    "example": "Uma empresa permite que os empregados venham de casa já uniformizados. Se a trabalhadora prefere trocar de roupa no vestiário por segurança, esse tempo não conta como jornada. Se a empresa exigisse a troca dentro do local, a análise seria diferente.",
+    "status": "Fundamentação conferida na CLT, com redação da Lei 13.467/2017. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "37-74": {
+    "title": "Horas in itinere após a Reforma Trabalhista",
+    "subject": "Direito do Trabalho",
+    "correct": "B",
+    "summary": "Após a Reforma Trabalhista, o tempo de deslocamento entre a residência e a efetiva ocupação do posto de trabalho, e para o retorno, não é computado na jornada, mesmo quando o local é de difícil acesso, não servido por transporte público e o empregador fornece condução.",
+    "basis": "Consolidação das Leis do Trabalho, art. 58, § 2º, com redação da Lei 13.467/2017: o tempo despendido pelo empregado desde sua residência até a efetiva ocupação do posto de trabalho e para o retorno, caminhando ou por qualquer meio de transporte, inclusive o fornecido pelo empregador, não é computado na jornada por não ser tempo à disposição do empregador. A antiga redação do art. 58, § 2º, que previa horas in itinere em certas situações, foi revogada.",
+    "correctReason": "Rachel foi contratada em 2019, já sob a vigência da Reforma Trabalhista. O fato de a fábrica estar em local de difícil acesso e não servido por transporte público, bem como o fornecimento de ônibus pela empresa, não altera a regra atual: o tempo de deslocamento não integra a jornada.",
+    "alternatives": {
+      "A": "INCORRETA. A regra antiga das horas in itinere foi alterada pela Lei 13.467/2017. Para contrato iniciado em 2019, aplica-se a redação atual do art. 58, § 2º.",
+      "B": "CORRETA. O art. 58, § 2º, da CLT exclui o tempo de deslocamento, inclusive em transporte fornecido pelo empregador.",
+      "C": "INCORRETA. O tempo de deslocamento não é computado na jornada, portanto não há pagamento como hora normal ou extraordinária por esse fundamento.",
+      "D": "INCORRETA. O juiz não tem liberdade para decidir caso a caso contra o texto expresso do art. 58, § 2º. A regra legal exclui o deslocamento da jornada."
+    },
+    "trap": "A FGV tenta usar a antiga regra das horas in itinere. A contratação ocorreu em 2019, após a Reforma Trabalhista: o deslocamento não integra a jornada, mesmo com transporte fornecido pela empresa e local de difícil acesso.",
+    "vade": "Vade Mecum: CLT → art. 58, § 2º. Confira a redação dada pela Lei 13.467/2017 e compare com a redação anterior. A paginação varia conforme a edição.",
+    "example": "Uma fábrica fica longe da cidade e oferece ônibus para os empregados. Mesmo que a viagem dure 50 minutos, o tempo de ida e volta não integra a jornada para contrato submetido à redação atual do art. 58, § 2º.",
+    "status": "Fundamentação conferida na redação atual do art. 58, § 2º, da CLT. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "37-75": {
+    "title": "Banco de horas por acordo individual escrito em até seis meses",
+    "subject": "Direito do Trabalho",
+    "correct": "B",
+    "summary": "O banco de horas pode ser pactuado por acordo individual escrito quando a compensação ocorrer em até seis meses. Se o prazo for de até um ano, exige-se negociação coletiva; se a compensação ocorrer dentro do mesmo mês, pode haver acordo individual tácito ou escrito.",
+    "basis": "Consolidação das Leis do Trabalho, art. 59, § 2º: banco de horas por acordo ou convenção coletiva, com compensação em até um ano. Art. 59, § 5º: banco de horas pode ser pactuado por acordo individual escrito, desde que a compensação ocorra no período máximo de seis meses. Art. 59, § 6º: é lícito o regime de compensação por acordo individual, tácito ou escrito, para compensação no mesmo mês.",
+    "correctReason": "A empresa pretende compensar horas extras em até dois meses. Esse prazo está dentro do limite de seis meses do art. 59, § 5º, permitindo a instituição do banco de horas por acordo individual escrito, sem necessidade de norma coletiva.",
+    "alternatives": {
+      "A": "INCORRETA. A exigência de norma coletiva não se aplica a todo banco de horas com prazo superior a 30 dias. O § 5º permite acordo individual escrito para compensação em até seis meses.",
+      "B": "CORRETA. O art. 59, § 5º, autoriza banco de horas por acordo individual escrito, desde que a compensação ocorra em até seis meses.",
+      "C": "INCORRETA. O banco de horas é expressamente permitido pela CLT, observados os requisitos e prazos legais.",
+      "D": "INCORRETA. O prazo de compensação altera a forma de pactuação. Para até seis meses, exige-se acordo individual escrito; para até um ano, negociação coletiva; no mesmo mês, acordo individual tácito ou escrito."
+    },
+    "trap": "Decore os três prazos do art. 59: mesmo mês = acordo individual tácito ou escrito; até seis meses = acordo individual escrito; até um ano = acordo ou convenção coletiva.",
+    "vade": "Vade Mecum: CLT → art. 59, §§ 2º, 5º e 6º. A regra foi modificada pela Lei 13.467/2017. A paginação varia conforme a edição.",
+    "example": "Uma empresa quer compensar horas extras ao longo de dois meses. Pode firmar acordo individual escrito com cada empregado, pois o prazo está dentro do limite de seis meses previsto no § 5º.",
+    "status": "Fundamentação conferida na CLT, com redação da Lei 13.467/2017. Gabarito definitivo do caderno Tipo 1: B."
   }
 }
