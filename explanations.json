@@ -914,5 +914,95 @@
     "vade": "Vade Mecum: Código Civil → arts. 966, parágrafo único; 982; 1.150; 1.155, parágrafo único; e 1.158, caput e §§ 1º a 3º. A paginação varia conforme a edição.",
     "example": "Três médicos podem formar uma sociedade simples para prestar serviços profissionais, mas escolher o tipo limitada. A sociedade será simples quanto à natureza da atividade, porém sua designação deverá incluir “Limitada” ou “Ltda.” e seguir as regras legais do tipo.",
     "status": "Fundamentação conferida no Código Civil e na distinção entre natureza simples e tipo societário limitado. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "37-51": {
+    "title": "Substituição da penhora em dinheiro por seguro garantia ou fiança bancária",
+    "subject": "Processo Civil",
+    "correct": "C",
+    "summary": "Embora o dinheiro tenha preferência na ordem de penhora, o CPC admite sua substituição por fiança bancária ou seguro garantia judicial. Para a substituição, a garantia deve corresponder ao valor do débito indicado na inicial acrescido de 30%.",
+    "basis": "Código de Processo Civil, art. 835, caput e § 1º: estabelece a ordem preferencial de penhora e a prioridade do dinheiro. Art. 835, § 2º: para fins de substituição da penhora, equiparam-se a dinheiro a fiança bancária e o seguro garantia judicial, desde que em valor não inferior ao débito constante da inicial, acrescido de 30%. Art. 848, parágrafo único: prevê a substituição por fiança bancária ou seguro garantia judicial observada a mesma margem.",
+    "correctReason": "A Vida Fitness não quer discutir a validade da penhora, mas substituir o dinheiro bloqueado para liberar fluxo de caixa. O art. 835, § 2º, permite a substituição por fiança bancária ou seguro garantia judicial, desde que o valor da garantia seja igual ao débito da inicial acrescido de 30%. Como a execução é de R$ 500 mil, a garantia deve cobrir pelo menos R$ 650 mil, sem prejuízo dos encargos que componham o débito.",
+    "alternatives": {
+      "A": "INCORRETA. A preferência do dinheiro não torna a penhora absolutamente insubstituível. O próprio § 2º do art. 835 prevê a substituição por fiança bancária ou seguro garantia judicial.",
+      "B": "INCORRETA. A garantia não pode corresponder apenas ao valor nominal do débito. A lei exige acréscimo de 30%.",
+      "C": "CORRETA. É a exigência expressa do art. 835, § 2º, do CPC: valor não inferior ao débito da inicial acrescido de 30%.",
+      "D": "INCORRETA. A substituição não está limitada a imóvel. A lei equipara fiança bancária e seguro garantia judicial a dinheiro para essa finalidade."
+    },
+    "trap": "Atenção: dinheiro é prioritário, mas pode ser substituído por fiança bancária ou seguro garantia. O detalhe que a FGV cobra é o acréscimo obrigatório de 30%.",
+    "vade": "Vade Mecum: Código de Processo Civil → arts. 835, §§ 1º e 2º, e 848, parágrafo único. A paginação varia conforme a edição.",
+    "example": "Se a execução cobra R$ 500 mil e o executado quer liberar o saldo bloqueado, pode oferecer seguro garantia judicial ou fiança bancária de pelo menos R$ 650 mil, observados os requisitos legais e a idoneidade da garantia.",
+    "status": "Fundamentação conferida no Código de Processo Civil. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "37-52": {
+    "title": "Embargos de declaração, omissão sobre precedente e interrupção do prazo recursal",
+    "subject": "Processo Civil",
+    "correct": "C",
+    "summary": "Os embargos de declaração são cabíveis para sanar omissão, inclusive quando o acórdão deixa de enfrentar tese firmada em incidente de assunção de competência aplicável ao caso. Eles não têm efeito suspensivo, mas interrompem o prazo para a interposição de outros recursos.",
+    "basis": "Código de Processo Civil, art. 1.022, II e parágrafo único, I: cabem embargos para suprir omissão, inclusive quando a decisão deixa de se manifestar sobre tese firmada em julgamento de casos repetitivos ou em incidente de assunção de competência aplicável. Art. 1.025: disciplina o prequestionamento ficto. Art. 1.026, caput: embargos de declaração não possuem efeito suspensivo e interrompem o prazo para a interposição de recurso. Art. 1.024, §§ 4º e 5º: regula o recurso da parte contrária interposto antes dos embargos e afasta a necessidade de ratificação se os embargos forem rejeitados ou não alterarem a conclusão.",
+    "correctReason": "Diego podia opor embargos porque alegou omissão sobre tese firmada em incidente de assunção de competência aplicável, hipótese expressamente prevista no art. 1.022, parágrafo único, I. Os embargos não suspendem os efeitos do acórdão, mas interrompem o prazo para recursos. Assim, após o julgamento dos embargos, Diego terá novo prazo recursal, se ainda houver interesse.",
+    "alternatives": {
+      "A": "INCORRETA. Embora os embargos sejam recurso de fundamentação vinculada, a omissão sobre precedente obrigatório em incidente de assunção de competência é hipótese expressa do art. 1.022, parágrafo único, I.",
+      "B": "INCORRETA. Pelo art. 1.024, § 5º, se os embargos forem rejeitados ou não modificarem a conclusão, o recurso interposto pela outra parte antes do julgamento dos embargos será processado independentemente de ratificação.",
+      "C": "CORRETA. O art. 1.026 estabelece que os embargos não possuem efeito suspensivo, mas interrompem o prazo para interposição de outros recursos.",
+      "D": "INCORRETA. O art. 1.025 prevê o prequestionamento ficto: consideram-se incluídos no acórdão os elementos suscitados nos embargos, para fins de prequestionamento, caso o tribunal superior reconheça a existência de erro, omissão, contradição ou obscuridade."
+    },
+    "trap": "Não confunda efeito suspensivo com efeito interruptivo. Os embargos não suspendem automaticamente a eficácia da decisão, mas interrompem o prazo recursal. Também não esqueça o prequestionamento ficto do art. 1.025.",
+    "vade": "Vade Mecum: Código de Processo Civil → arts. 1.022, parágrafo único, I; 1.024, §§ 4º e 5º; 1.025; e 1.026. A paginação varia conforme a edição.",
+    "example": "Se o tribunal não enfrenta tese firmada em IAC, a parte pode opor embargos de declaração. Enquanto os embargos são julgados, o prazo para outros recursos é interrompido; depois, recomeça integralmente.",
+    "status": "Fundamentação conferida no Código de Processo Civil. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "37-53": {
+    "title": "Alteração do pedido após a citação",
+    "subject": "Processo Civil",
+    "correct": "B",
+    "summary": "Depois da citação, o autor só pode aditar ou alterar o pedido ou a causa de pedir até o saneamento do processo com o consentimento do réu, assegurando-se a ele oportunidade de manifestação por pelo menos 15 dias e possibilidade de requerer prova suplementar. A mudança de junho para julho amplia o período cobrado e não é simples correção material.",
+    "basis": "Código de Processo Civil, art. 329, I: até a citação, o autor pode aditar ou alterar o pedido ou a causa de pedir independentemente do consentimento do réu. Art. 329, II: até o saneamento, após a citação, a alteração depende do consentimento do réu e deve ser assegurado contraditório com prazo mínimo de 15 dias para manifestação e possibilidade de prova suplementar. Art. 10: proíbe decisão surpresa sem oportunidade prévia de manifestação.",
+    "correctReason": "A inicial cobrava aluguéis de fevereiro a junho. Ao incluir julho, Marcela ampliou o pedido e o período da dívida, não corrigiu mero erro material. Como Gabriel já havia sido citado, a alteração dependia de seu consentimento e da oportunidade de manifestação. O juiz não poderia condená-lo por julho sem ouvi-lo.",
+    "alternatives": {
+      "A": "INCORRETA. A inclusão de mais um mês aumenta o objeto da cobrança e modifica o pedido; não é simples retificação de erro material que possa ser feita a qualquer tempo sem contraditório.",
+      "B": "CORRETA. Após a citação e antes do saneamento, a alteração depende do consentimento do réu e deve ser acompanhada de oportunidade para manifestação, conforme art. 329, II.",
+      "C": "INCORRETA. O contraditório, isoladamente, não basta: o art. 329, II, exige também o consentimento do réu para alteração após a citação e antes do saneamento.",
+      "D": "INCORRETA. O fato de a alteração ocorrer antes do saneamento não dispensa o consentimento do réu. Essa é justamente a condição expressa no inciso II."
+    },
+    "trap": "A FGV testa a linha do tempo do art. 329: antes da citação, alteração livre; depois da citação e até o saneamento, exige consentimento do réu e contraditório; depois do saneamento, a alteração do pedido não é livre.",
+    "vade": "Vade Mecum: Código de Processo Civil → arts. 10 e 329, incisos I e II. A paginação varia conforme a edição.",
+    "example": "Se a autora ajuíza cobrança de fevereiro a junho e, depois da citação, percebe que também quer cobrar julho, ela precisa do consentimento do réu e deve permitir que ele se manifeste. O juiz não pode incluir julho na condenação sem esse procedimento.",
+    "status": "Fundamentação conferida no Código de Processo Civil. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "37-54": {
+    "title": "Consignação em pagamento quando há dúvida sobre o credor",
+    "subject": "Processo Civil",
+    "correct": "C",
+    "summary": "Quando o devedor tem dúvida legítima sobre quem deve receber o pagamento, pode ajuizar ação de consignação em pagamento, realizar o depósito e pedir a citação de todos os possíveis titulares do crédito para que provem seu direito.",
+    "basis": "Código de Processo Civil, art. 547: havendo dúvida sobre quem deva legitimamente receber o pagamento, o autor requererá o depósito e a citação dos possíveis titulares do crédito para provarem seu direito. Art. 548: disciplina o prosseguimento conforme compareça nenhum, um ou mais pretendentes. Código Civil, art. 335, IV: a consignação tem lugar se ocorrer dúvida sobre quem deva legitimamente receber o objeto do pagamento.",
+    "correctReason": "Danilo e Juarez afirmam ser titulares do mesmo crédito, e Vitor não sabe quem efetivamente realizou o serviço. A lei resolve essa situação por meio do depósito judicial e da citação de todos os possíveis credores, para que provem quem tem direito ao recebimento. É exatamente o procedimento do art. 547 do CPC.",
+    "alternatives": {
+      "A": "INCORRETA. Não há razão para citar primeiro apenas Danilo e aguardar eventual resultado para depois chamar Juarez. A lei determina a citação dos possíveis titulares do crédito.",
+      "B": "INCORRETA. O depósito integra o procedimento de consignação. O art. 547 prevê expressamente que o devedor requererá o depósito e a citação dos possíveis credores.",
+      "C": "CORRETA. É a solução literal do art. 547 do CPC: depósito e citação dos possíveis titulares para provarem o direito.",
+      "D": "INCORRETA. O chamamento ao processo não é o instrumento adequado para resolver dúvida sobre a titularidade do crédito. A consignação segue o rito especial do art. 547."
+    },
+    "trap": "Quando não se sabe quem é o credor, não escolha um deles por conta própria. Deposite e cite todos os possíveis titulares para que provem seu direito. Isso protege o devedor contra pagamento à pessoa errada.",
+    "vade": "Vade Mecum: Código de Processo Civil → arts. 539, 547 e 548; Código Civil → art. 335, IV. A paginação varia conforme a edição.",
+    "example": "Duas pessoas afirmam ter prestado o mesmo serviço e cobram o pagamento. O devedor deposita o valor em juízo e pede a citação de ambas para que provem quem é o credor legítimo.",
+    "status": "Fundamentação conferida no Código de Processo Civil e no Código Civil. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "37-55": {
+    "title": "Embargos à ação monitória e alegação de excesso",
+    "subject": "Processo Civil",
+    "correct": "D",
+    "summary": "Os embargos à ação monitória podem ser opostos nos próprios autos independentemente de prévia garantia do juízo. Se o réu alegar excesso na cobrança, deve indicar imediatamente o valor que entende correto e apresentar demonstrativo discriminado e atualizado da dívida.",
+    "basis": "Código de Processo Civil, art. 702, caput: independentemente de prévia segurança do juízo, o réu pode opor embargos à ação monitória nos próprios autos. Art. 702, § 2º: ao alegar que o autor cobra quantia superior à devida, o réu deve declarar de imediato o valor correto e apresentar demonstrativo discriminado e atualizado da dívida. Art. 702, § 3º: se não indicar o valor ou não apresentar o demonstrativo, os embargos serão liminarmente rejeitados se esse for o único fundamento; havendo outros fundamentos, a alegação de excesso não será examinada.",
+    "correctReason": "Juliana pode apresentar embargos sem depósito, penhora ou qualquer garantia prévia. Porém, como sua defesa se baseia em cobrança excessiva, deve indicar desde logo o montante que considera correto e anexar memória discriminada e atualizada do cálculo. A alternativa D reúne os dois requisitos legais.",
+    "alternatives": {
+      "A": "INCORRETA. Exige garantia prévia, que o art. 702, caput, expressamente dispensa. Também erra ao dispensar o demonstrativo discriminado e atualizado.",
+      "B": "INCORRETA. A garantia prévia é dispensada, mas, se a defesa alegar excesso, é obrigatório indicar o valor correto e apresentar demonstrativo atualizado.",
+      "C": "INCORRETA. Acerta ao dispensar garantia prévia, mas erra ao afirmar que não é necessário indicar o valor que entende devido e apresentar a memória de cálculo.",
+      "D": "CORRETA. Reproduz o art. 702, caput e § 2º: embargos sem garantia prévia e, na alegação de excesso, indicação do valor correto acompanhada de demonstrativo discriminado e atualizado."
+    },
+    "trap": "Atenção a duas regras distintas: não se exige garantia do juízo para embargar a monitória; mas quem alega excesso tem o ônus de apontar o valor correto e juntar memória de cálculo. Não misture os requisitos.",
+    "vade": "Vade Mecum: Código de Processo Civil → art. 702, caput e §§ 2º e 3º. A paginação varia conforme a edição.",
+    "example": "Se o autor cobra R$ 10 mil, mas a ré entende dever apenas R$ 6 mil, ela pode embargar sem depositar nada. Contudo, precisa declarar os R$ 6 mil como valor correto e juntar planilha discriminada e atualizada.",
+    "status": "Fundamentação conferida no Código de Processo Civil. Gabarito definitivo do caderno Tipo 1: D."
   }
 }
