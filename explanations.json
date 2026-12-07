@@ -2408,5 +2408,95 @@
     "vade": "Vade Mecum: Código Civil → arts. 1.155, 1.156 e 1.158. A paginação varia conforme a edição.",
     "example": "Se Alexandre Fernandes abre uma loja de bicicletas como empresário individual, pode usar “Alexandre Fernandes” ou “A. Fernandes”, acrescentando, se quiser, “Bicicletas”. Não pode simplesmente escolher uma denominação fantasia sem relação com seu nome.",
     "status": "Fundamentação conferida no Código Civil. Gabarito definitivo do caderno Tipo 2: A."
+  },
+  "38-51": {
+    "title": "Dissolução parcial consensual e ausência de honorários sucumbenciais",
+    "subject": "Processo Civil",
+    "correct": "B",
+    "summary": "Quando todos os sócios citados manifestam expressa e unanimemente concordância com a dissolução parcial, o juiz decreta a dissolução e passa imediatamente à liquidação dos haveres. Nessa hipótese consensual, o CPC determina que não haja condenação em honorários advocatícios de nenhuma das partes; as custas são rateadas conforme a participação no capital social.",
+    "basis": "Código de Processo Civil, art. 599: disciplina a ação de dissolução parcial de sociedade. Art. 601, parágrafo único: a sociedade não será citada se todos os seus sócios o forem. Art. 603, caput: havendo manifestação expressa e unânime pela concordância da dissolução, o juiz a decretará, passando-se imediatamente à fase de liquidação. Art. 603, § 1º: nessa hipótese, não haverá condenação em honorários advocatícios de nenhuma das partes, e as custas serão rateadas segundo a participação no capital social. Art. 604: disciplina a apuração de haveres no mesmo processo.",
+    "correctReason": "Paulo e Maria, únicos sócios remanescentes, foram citados e concordaram expressamente com a dissolução parcial. Assim, a sociedade não precisava ser citada, conforme art. 601, parágrafo único. A liquidação pode ocorrer na fase subsequente e imediata, no mesmo processo. Porém, como houve concordância unânime, não cabia condenar os réus ao pagamento de honorários sucumbenciais, conforme art. 603, § 1º. Por isso, eles podem apelar para afastar essa condenação.",
+    "alternatives": {
+      "A": "INCORRETA. A sociedade não precisa ser citada se todos os seus sócios forem citados, conforme art. 601, parágrafo único, do CPC. Paulo e Maria eram os únicos sócios remanescentes.",
+      "B": "CORRETA. Havendo concordância expressa e unânime com a dissolução, o art. 603, § 1º, veda condenação em honorários advocatícios de qualquer das partes.",
+      "C": "INCORRETA. O espólio do sócio falecido tem legitimidade para requerer a dissolução parcial, observadas as regras do art. 600 do CPC. A partilha dos bens do falecido não é requisito absoluto para o ajuizamento.",
+      "D": "INCORRETA. A apuração de haveres é realizada na fase de liquidação da própria ação de dissolução parcial, conforme arts. 603 e 604 do CPC, não exigindo ação autônoma."
+    },
+    "trap": "A FGV combina três artigos: sociedade dispensada de citação se todos os sócios forem citados (art. 601, parágrafo único); concordância unânime leva à liquidação imediata (art. 603); e não há honorários sucumbenciais nessa hipótese (§ 1º).",
+    "vade": "Vade Mecum: Código de Processo Civil → arts. 599 a 609, especialmente 600, 601, parágrafo único, 603, § 1º, e 604. A paginação varia conforme a edição.",
+    "example": "O espólio de um sócio falecido pede dissolução parcial. Os dois sócios remanescentes concordam expressamente. O juiz pode decretar a dissolução e iniciar a apuração de haveres no mesmo processo, mas não pode condenar os réus em honorários sucumbenciais por essa concordância.",
+    "status": "Fundamentação conferida no Código de Processo Civil. Gabarito definitivo do caderno Tipo 2: B."
+  },
+  "38-52": {
+    "title": "Gratuidade da justiça e cobrança posterior de honorários sucumbenciais",
+    "subject": "Processo Civil",
+    "correct": "A",
+    "summary": "A gratuidade da justiça não elimina a responsabilidade do beneficiário pelos honorários sucumbenciais; apenas suspende sua exigibilidade. Nos cinco anos seguintes ao trânsito em julgado, o credor pode executar a verba se demonstrar que deixou de existir a situação de insuficiência de recursos que justificou a gratuidade. Passado o prazo sem essa demonstração, a obrigação se extingue.",
+    "basis": "Código de Processo Civil, art. 98, § 2º: a gratuidade não afasta a responsabilidade do beneficiário pelas despesas processuais e honorários decorrentes da sucumbência. Art. 98, § 3º: as obrigações ficam sob condição suspensiva de exigibilidade e só podem ser executadas se, nos cinco anos subsequentes ao trânsito em julgado, o credor demonstrar que deixou de existir a insuficiência de recursos; passado o prazo, extinguem-se as obrigações.",
+    "correctReason": "Tatiana foi condenada em honorários, mas a exigibilidade ficou suspensa pela gratuidade. Dois anos depois, recebeu prêmio milionário, o que pode demonstrar alteração relevante da situação econômica. O advogado de José poderá cobrar os honorários se demonstrar, dentro do prazo de cinco anos contado do trânsito em julgado, que deixou de existir a insuficiência de recursos. O prêmio não cancela automaticamente a gratuidade; é necessário demonstrar a mudança patrimonial.",
+    "alternatives": {
+      "A": "CORRETA. O art. 98, § 3º, permite executar os honorários nos cinco anos seguintes ao trânsito em julgado se o credor provar que cessou a insuficiência de recursos.",
+      "B": "INCORRETA. A gratuidade pode ser revista se houver mudança na situação econômica. Ela não é imutável nem elimina a responsabilidade pela sucumbência.",
+      "C": "INCORRETA. O trânsito em julgado não impede a cobrança durante o período de suspensão. O art. 98, § 3º, prevê expressamente a possibilidade de execução em até cinco anos se comprovada a mudança econômica.",
+      "D": "INCORRETA. O prazo legal é de cinco anos, não um ano, contado do trânsito em julgado da decisão que certificou a sucumbência."
+    },
+    "trap": "Gratuidade não significa perdão da dívida. A obrigação existe, mas fica suspensa. O credor tem cinco anos após o trânsito em julgado para provar que a insuficiência cessou; depois disso, a obrigação se extingue.",
+    "vade": "Vade Mecum: Código de Processo Civil → art. 98, §§ 2º e 3º. A paginação varia conforme a edição.",
+    "example": "Uma pessoa beneficiária da gratuidade perde a ação e é condenada em honorários. Dois anos depois, recebe herança ou prêmio milionário. O advogado pode demonstrar a mudança financeira e executar os honorários dentro do prazo de cinco anos.",
+    "status": "Fundamentação conferida no Código de Processo Civil. Gabarito definitivo do caderno Tipo 2: A."
+  },
+  "38-53": {
+    "title": "Recusa injustificada ao depoimento pessoal e pena de confesso",
+    "subject": "Processo Civil",
+    "correct": "D",
+    "summary": "A parte que é pessoalmente intimada para prestar depoimento pessoal e advertida expressamente da pena de confesso, mas comparece e se recusa a depor, fica sujeita à pena de confesso. Não é necessária ausência à audiência: a recusa em responder, nas condições legais, já autoriza a consequência.",
+    "basis": "Código de Processo Civil, art. 385, caput: a parte pode requerer o depoimento pessoal da outra parte. Art. 385, § 1º: se a parte, pessoalmente intimada para prestar depoimento e advertida da pena de confesso, não comparecer ou, comparecendo, se recusar a depor, o juiz aplicar-lhe-á a pena. Art. 386: disciplina a recusa em responder ou o emprego de evasivas.",
+    "correctReason": "Felipe foi pessoalmente intimado e advertido das consequências legais. Compareceu à audiência, mas se recusou a depor. O art. 385, § 1º, prevê expressamente a aplicação da pena de confesso também quando a parte comparece e se recusa a depor. Portanto, Arthur deve requerer a aplicação dessa pena.",
+    "alternatives": {
+      "A": "INCORRETA. A recusa ao depoimento pessoal não configura automaticamente ato atentatório à dignidade da justiça com multa de até 2%. A consequência específica prevista no art. 385, § 1º, é a pena de confesso.",
+      "B": "INCORRETA. A pena de confesso não se limita à ausência à audiência. O art. 385, § 1º, também a aplica quando a parte comparece e se recusa a depor.",
+      "C": "INCORRETA. A recusa ao depoimento, nas condições do art. 385, § 1º, gera a pena de confesso, não necessariamente litigância de má-fé com multa de até 10%.",
+      "D": "CORRETA. O art. 385, § 1º, determina a aplicação da pena de confesso quando a parte, pessoalmente intimada e advertida, comparece mas se recusa a depor."
+    },
+    "trap": "Não confunda ausência e recusa. A pena de confesso pode ocorrer nas duas situações: não comparecer ou comparecer e se recusar a depor, desde que haja intimação pessoal e advertência expressa.",
+    "vade": "Vade Mecum: Código de Processo Civil → arts. 385, § 1º, e 386. A paginação varia conforme a edição.",
+    "example": "O réu recebe intimação pessoal para depor, com advertência expressa da pena de confesso. Vai à audiência, mas se recusa a responder. O juiz pode aplicar a pena de confesso, conforme art. 385, § 1º.",
+    "status": "Fundamentação conferida no Código de Processo Civil. Gabarito definitivo do caderno Tipo 2: D."
+  },
+  "38-54": {
+    "title": "Execução para entrega de coisa certa: conversão em valor e perdas e danos",
+    "subject": "Processo Civil",
+    "correct": "B",
+    "summary": "Se a coisa certa não é entregue e não é encontrada, o exequente tem direito a receber, além das perdas e danos, o valor da coisa. O valor e os prejuízos são apurados em liquidação, no mesmo processo de execução, sem necessidade de ajuizar nova ação de conhecimento ou nova execução autônoma.",
+    "basis": "Código de Processo Civil, art. 809, caput: o exequente tem direito a receber, além de perdas e danos, o valor da coisa quando ela se deteriorar, não for entregue, não for encontrada ou não for reclamada do poder de terceiro adquirente. Art. 809, § 1º: se o título não indicar o valor e a avaliação for impossível, o exequente apresenta estimativa sujeita a arbitramento judicial. Art. 809, § 2º: o valor da coisa e os prejuízos serão apurados em liquidação.",
+    "correctReason": "A execução foi ajuizada para entrega de coisa certa, mas a busca e apreensão foi infrutífera porque o veículo não foi encontrado. O art. 809 do CPC assegura ao exequente o valor da coisa, além das perdas e danos, apurados em liquidação. Tudo ocorre nos mesmos autos da execução, sem necessidade de nova ação.",
+    "alternatives": {
+      "A": "INCORRETA. Não é necessário ajuizar ação de conhecimento. O art. 809 do CPC prevê a conversão da obrigação de entrega em valor da coisa e perdas e danos dentro da própria execução.",
+      "B": "CORRETA. O exequente pode requerer, no mesmo processo, o valor do veículo e as perdas e danos, com apuração em liquidação, conforme art. 809.",
+      "C": "INCORRETA. O direito não se limita ao valor da coisa; o art. 809 assegura também perdas e danos.",
+      "D": "INCORRETA. Não é necessário ajuizar outra execução autônoma. O art. 809 permite apurar valor e prejuízos na própria execução para entrega de coisa certa."
+    },
+    "trap": "A coisa não foi encontrada? Não comece tudo de novo. O art. 809 permite converter a execução no valor da coisa mais perdas e danos, apurados em liquidação nos mesmos autos.",
+    "vade": "Vade Mecum: Código de Processo Civil → art. 809, caput e §§ 1º e 2º. A paginação varia conforme a edição.",
+    "example": "O comprador executa a entrega de um carro, mas o veículo não é localizado. No mesmo processo, pode pedir o valor do automóvel e os prejuízos decorrentes da não entrega, com apuração em liquidação.",
+    "status": "Fundamentação conferida no Código de Processo Civil. Gabarito definitivo do caderno Tipo 2: B."
+  },
+  "38-55": {
+    "title": "Agravo interno contra negativa de seguimento por ausência de repercussão geral",
+    "subject": "Processo Civil",
+    "correct": "C",
+    "summary": "Quando a vice-presidência do tribunal recorrido nega seguimento a recurso extraordinário com fundamento em precedente do STF que reconheceu a inexistência de repercussão geral, cabe agravo interno no próprio tribunal de origem. O recorrente pode demonstrar distinção entre a questão do seu caso e aquela que teve repercussão geral negada.",
+    "basis": "Código de Processo Civil, art. 1.030, I, a: o presidente ou vice-presidente do tribunal recorrido negará seguimento a recurso extraordinário que discuta questão constitucional à qual o STF não tenha reconhecido repercussão geral. Art. 1.030, § 2º: da decisão fundada nos incisos I e III cabe agravo interno, nos termos do art. 1.021. Art. 1.035: disciplina a repercussão geral e o reconhecimento de sua ausência.",
+    "correctReason": "A vice-presidência negou seguimento ao recurso extraordinário porque o STF já havia reconhecido a inexistência de repercussão geral da questão. A decisão se fundamenta no art. 1.030, I, a, e o recurso cabível é agravo interno, conforme § 2º. Nesse agravo, Rafael pode demonstrar distinção entre a questão do seu processo e a questão cuja repercussão geral foi negada.",
+    "alternatives": {
+      "A": "INCORRETA. O agravo em recurso extraordinário do art. 1.042 é cabível contra decisão de inadmissibilidade que não se funde em precedente de repercussão geral. Aqui, a negativa decorre de ausência de repercussão geral reconhecida pelo STF.",
+      "B": "INCORRETA. Não cabe novo recurso extraordinário para que o STF reexamine a própria existência de repercussão geral. O instrumento previsto é agravo interno no tribunal de origem.",
+      "C": "CORRETA. O art. 1.030, § 2º, prevê agravo interno contra a decisão que nega seguimento com base na sistemática da repercussão geral; nele, pode-se demonstrar distinção.",
+      "D": "INCORRETA. A reclamação constitucional não é o recurso cabível contra essa decisão. A lei prevê agravo interno."
+    },
+    "trap": "A FGV cobra a diferença entre agravo interno e agravo em recurso extraordinário. Se a negativa se baseia em repercussão geral (art. 1.030, I), cabe agravo interno (§ 2º). Se é inadmissão por outros requisitos, pode caber o agravo do art. 1.042.",
+    "vade": "Vade Mecum: Código de Processo Civil → arts. 1.021, 1.030, I, a e § 2º, e 1.035. A paginação varia conforme a edição.",
+    "example": "O STF decide que uma questão constitucional não tem repercussão geral. A vice-presidência do tribunal local nega seguimento a recurso extraordinário sobre o mesmo tema. A parte interpõe agravo interno e demonstra que seu caso possui distinção relevante.",
+    "status": "Fundamentação conferida no Código de Processo Civil e na orientação do STF sobre o art. 1.030, § 2º. Gabarito definitivo do caderno Tipo 2: C."
   }
 }
