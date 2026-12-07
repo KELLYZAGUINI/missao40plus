@@ -7004,5 +7004,73 @@
     "trap": "Se o TRT julga habeas corpus em competência originária e denega a ordem, o recurso é ordinário ao TST.",
     "vade": "Vade: CLT, art. 895, II; CF, art. 114, IV.",
     "status": "Fundamentação individualizada conforme o gabarito cadastrado."
+  },
+  "41-73": {
+    "title": "Estabilidade gestante: estagiária, aprendiz e empregada",
+    "subject": "Direito do Trabalho",
+    "correct": "B",
+    "basis": "ADCT, art. 10, II, b; CLT, art. 428; Lei 11.788/2008, art. 3º; Súmula 244 do TST.",
+    "summary": "A estabilidade gestante alcança empregadas, inclusive aprendizes. Estágio regular não gera vínculo empregatício.",
+    "correctReason": "Rogéria é aprendiz e Fabiane é empregada, ambas protegidas. Roberta é estagiária em relação regular, sem vínculo de emprego.",
+    "alternatives": {
+      "A": "INCORRETA. A aprendiz também é empregada e tem estabilidade gestante.",
+      "B": "CORRETA. A aprendiz e a empregada têm garantia; a estagiária regular não.",
+      "C": "INCORRETA. O estágio regular não gera automaticamente estabilidade trabalhista.",
+      "D": "INCORRETA. Modernização de máquinas não é, por si só, força maior que afaste a estabilidade."
+    },
+    "trap": "Aprendiz é empregada; estagiária regular não. A estabilidade alcança a aprendiz.",
+    "vade": "Vade: ADCT, art. 10, II, b; CLT, art. 428; Lei 11.788/2008, art. 3º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "41-74": {
+    "title": "Tempo de afastamento por serviço militar e acidente do trabalho",
+    "subject": "Direito do Trabalho",
+    "correct": "A",
+    "basis": "CLT, art. 4º, § 1º.",
+    "summary": "Afastamentos por serviço militar obrigatório e por acidente do trabalho contam como tempo de serviço para indenização e estabilidade.",
+    "correctReason": "A CLT, art. 4º, § 1º, determina o cômputo dos dois períodos. Portanto, tanto Pedro quanto Vitor têm o afastamento computado para os efeitos indicados.",
+    "alternatives": {
+      "A": "CORRETA. Ambos os afastamentos são computados para indenização e estabilidade.",
+      "B": "INCORRETA. O afastamento por acidente do trabalho também é computado.",
+      "C": "INCORRETA. A lei prevê expressamente o cômputo dos dois períodos.",
+      "D": "INCORRETA. Não é apenas o afastamento de Vitor que conta; o serviço militar também."
+    },
+    "trap": "Memorize o art. 4º, § 1º: serviço militar e acidente do trabalho.",
+    "vade": "Vade: CLT, art. 4º, § 1º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "41-75": {
+    "title": "Recebimento de denúncia criminal e efeitos no contrato de trabalho",
+    "subject": "Direito do Trabalho",
+    "correct": "C",
+    "basis": "CLT, art. 482, d; Constituição Federal, art. 5º, LVII.",
+    "summary": "O simples recebimento de denúncia criminal por fato sem relação com o trabalho não suspende nem extingue automaticamente o contrato de trabalho.",
+    "correctReason": "A denúncia recebida não equivale a condenação criminal transitada em julgado. A justa causa do art. 482, d, exige condenação criminal definitiva, sem suspensão da execução da pena.",
+    "alternatives": {
+      "A": "INCORRETA. O recebimento da denúncia, por si só, não suspende o contrato.",
+      "B": "INCORRETA. A justa causa exige condenação criminal transitada em julgado, sem suspensão da execução da pena.",
+      "C": "CORRETA. A mera denúncia e seu recebimento não produzem consequência automática no contrato.",
+      "D": "INCORRETA. Não há interrupção ou licença automática até o fim do processo criminal."
+    },
+    "trap": "Denúncia recebida não é condenação definitiva. Para a justa causa do art. 482, d, exige-se trânsito em julgado.",
+    "vade": "Vade: CLT, art. 482, d; CF, art. 5º, LVII.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "41-76": {
+    "title": "Limites da execução provisória trabalhista",
+    "subject": "Direito Processual do Trabalho",
+    "correct": "A",
+    "basis": "CLT, art. 899, caput.",
+    "summary": "Na Justiça do Trabalho, a execução provisória é permitida, mas fica limitada até a penhora.",
+    "correctReason": "O art. 899 da CLT estabelece que os recursos trabalhistas têm, em regra, efeito meramente devolutivo, permitindo execução provisória até a penhora. O depósito não autoriza levantamento pelo credor antes do trânsito em julgado.",
+    "alternatives": {
+      "A": "CORRETA. A execução provisória fica limitada à penhora.",
+      "B": "INCORRETA. Termo de compromisso não autoriza o levantamento do valor na execução provisória.",
+      "C": "INCORRETA. A natureza alimentar do crédito não elimina o limite legal.",
+      "D": "INCORRETA. Os recursos trabalhistas têm, em regra, efeito meramente devolutivo, não suspensivo."
+    },
+    "trap": "Execução provisória trabalhista: pode avançar até a penhora, mas não permite levantamento do dinheiro antes do trânsito em julgado.",
+    "vade": "Vade: CLT, art. 899, caput.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
