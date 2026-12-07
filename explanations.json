@@ -824,5 +824,95 @@
     "vade": "Vade Mecum: Código de Defesa do Consumidor → art. 39, incisos I e III. A paginação varia conforme a edição.",
     "example": "Uma loja pode oferecer ao cliente um seguro residencial opcional. Mas não pode ativá-lo nem cobrar por ele sem consentimento. E não pode obrigar o cliente a comprar tapetes para poder levar as persianas escolhidas.",
     "status": "Fundamentação conferida no Código de Defesa do Consumidor. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "37-46": {
+    "title": "Sociedade em comum e responsabilidade dos sócios",
+    "subject": "Direito Empresarial",
+    "correct": "A",
+    "summary": "Como o contrato social não foi registrado, a sociedade não adquiriu personalidade jurídica e é tratada como sociedade em comum. Os bens sociais respondem pela obrigação e todos os sócios respondem solidária e ilimitadamente. O sócio que contratou pela sociedade não tem benefício de ordem; o outro sócio pode invocá-lo, observada a excussão prévia do patrimônio social.",
+    "basis": "Código Civil, arts. 985 e 986: a personalidade jurídica surge com a inscrição dos atos constitutivos; enquanto não inscritos, aplica-se o regime da sociedade em comum. Art. 988: bens e dívidas sociais formam patrimônio especial de titularidade comum dos sócios. Art. 989: os bens sociais respondem pelos atos de gestão praticados por qualquer sócio. Art. 990: todos os sócios respondem solidária e ilimitadamente pelas obrigações sociais, excluído do benefício de ordem o sócio que contratou pela sociedade. Art. 1.024: regra geral de excussão prévia dos bens sociais, ressalvada a exceção do art. 990.",
+    "correctReason": "Lauro e Moysés assinaram contrato de sociedade, mas não o registraram na Junta Comercial. Portanto, não existe pessoa jurídica regularmente constituída; há sociedade em comum. Agnes, terceira de boa-fé, pode provar sua existência por qualquer meio (art. 987). Os bens sociais respondem e os dois sócios respondem solidária e ilimitadamente. Como Lauro contratou pela sociedade, não pode invocar benefício de ordem; Moysés, que não contratou, pode invocá-lo, de modo que os bens sociais devem ser excutidos antes de seus bens particulares.",
+    "alternatives": {
+      "A": "CORRETA. Reflete os arts. 988 a 990: patrimônio social comum, responsabilidade solidária e ilimitada dos sócios, com exclusão do benefício de ordem apenas para Lauro, que contratou pela sociedade.",
+      "B": "INCORRETA. A falta de registro não impede Agnes, como terceira, de provar a existência da sociedade. Os bens sociais respondem e Moysés também responde como sócio, embora possa invocar o benefício de ordem.",
+      "C": "INCORRETA. A responsabilidade de Moysés não é afastada pelo fato de não ter assinado o contrato. O art. 990 estabelece responsabilidade solidária e ilimitada de todos os sócios; a diferença é o benefício de ordem.",
+      "D": "INCORRETA. A sociedade em comum não possui autonomia patrimonial de pessoa jurídica regularmente constituída que exclua a responsabilidade pessoal dos sócios. O art. 990 prevê responsabilidade solidária e ilimitada."
+    },
+    "trap": "Não confunda sociedade em comum com sociedade limitada registrada. Sem inscrição, não há personalidade jurídica. Todos os sócios respondem solidária e ilimitadamente; apenas o sócio que contratou pela sociedade perde o benefício de ordem.",
+    "vade": "Vade Mecum: Código Civil → arts. 985 a 990, especialmente 987, 988, 989 e 990, e art. 1.024. A paginação varia conforme a edição.",
+    "example": "Dois amigos assinam contrato de sociedade, mas nunca o registram. Um deles compra equipamentos em nome próprio para a atividade comum. O fornecedor pode cobrar o patrimônio social e os sócios; aquele que assinou o contrato não pode exigir que primeiro se esgotem os bens sociais.",
+    "status": "Fundamentação conferida no Código Civil. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "37-47": {
+    "title": "Falência do vendedor e crédito do comprador por mercadoria não entregue",
+    "subject": "Direito Empresarial",
+    "correct": "C",
+    "summary": "Se o vendedor falido não entregou a coisa móvel e o administrador judicial decide não executar o contrato, o crédito correspondente ao valor pago deve ser habilitado na classe própria no processo falimentar. No caso descrito, o comprador deve habilitar seu crédito, em regra na classe dos quirografários, e não executar individualmente a massa ou pedir restituição em dinheiro como proprietário de bem arrecadado.",
+    "basis": "Lei 11.101/2005, art. 117: contratos bilaterais não se resolvem automaticamente pela falência; o administrador judicial pode decidir pelo cumprimento, observados os requisitos legais. Art. 119, III: não tendo o devedor entregue coisa móvel ou prestado serviço que vendeu ou contratou a prestações, e resolvendo o administrador judicial não executar o contrato, o crédito relativo ao valor pago será habilitado na classe própria. Art. 83, VI: classifica os créditos quirografários, ressalvadas preferências legais específicas.",
+    "correctReason": "O administrador judicial declarou que não continuará a execução do contrato. Como as mercadorias não foram entregues e Aral já pagou parcelas, a consequência expressa do art. 119, III, é habilitar o crédito relativo ao valor pago na classe própria. Não há bem do comprador em poder da massa a justificar pedido de restituição; há crédito decorrente de contrato não executado.",
+    "alternatives": {
+      "A": "INCORRETA. A lei não prevê indisponibilidade de bens da massa como via ordinária para o comprador obter o pagamento. O art. 119, III, determina a habilitação do crédito.",
+      "B": "INCORRETA. A restituição em dinheiro prevista no art. 86 tem hipóteses próprias. Aqui, a regra específica do art. 119, III, é habilitar o crédito relativo às parcelas pagas.",
+      "C": "CORRETA. O crédito pelo valor pago deve ser habilitado no processo falimentar, na classe própria, em regra como quirografário quando não houver privilégio legal específico.",
+      "D": "INCORRETA. A execução individual contra a massa falida não é a via adequada para contornar o concurso de credores. O crédito deve ser habilitado no processo falimentar."
+    },
+    "trap": "A pegadinha é diferenciar restituição de bem/dinheiro e habilitação de crédito. Se o bem não foi entregue e o administrador não cumpre o contrato, o art. 119, III, manda habilitar o valor pago na classe própria.",
+    "vade": "Vade Mecum: Lei 11.101/2005 → arts. 83, VI; 117; 119, III; e 149. A paginação varia conforme a edição.",
+    "example": "Uma pessoa paga parcelas por um produto que a empresa falida nunca entregou. Se o administrador judicial não prossegue com o contrato, o comprador habilita o valor pago no processo falimentar e aguarda o pagamento conforme a classificação legal dos créditos.",
+    "status": "Fundamentação conferida na Lei 11.101/2005. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "37-48": {
+    "title": "Gerente: alteração ou revogação do mandato e registro",
+    "subject": "Direito Empresarial",
+    "correct": "D",
+    "summary": "A alteração ou revogação do mandato conferido pelo empresário ao gerente deve ser arquivada e averbada no Registro Público de Empresas Mercantis para que possa ser oposta a terceiros, salvo prova de que o terceiro já tinha conhecimento. Essa é a orientação prevista no Código Civil.",
+    "basis": "Código Civil, art. 1.172: define gerente como preposto permanente no exercício da empresa. Art. 1.173: na ausência de exigência de poderes especiais, o gerente é autorizado a praticar os atos necessários ao exercício dos poderes que lhe foram outorgados; parágrafo único: na falta de estipulação diversa, os poderes de dois ou mais gerentes são solidários. Art. 1.174, parágrafo único: a modificação ou revogação do mandato deve ser arquivada e averbada no Registro Público de Empresas Mercantis para produzir efeitos perante terceiros, ressalvada prova de conhecimento. Art. 1.176: o gerente pode estar em juízo em nome do preponente pelas obrigações resultantes de sua função.",
+    "correctReason": "Marília quer nomear gerente e precisa saber como tornar eficaz perante terceiros uma futura alteração ou revogação dos poderes. O art. 1.174, parágrafo único, exige arquivamento e averbação do ato no Registro Público de Empresas Mercantis, salvo se ficar provado que o terceiro conhecia a alteração. Portanto, a alternativa D está correta.",
+    "alternatives": {
+      "A": "INCORRETA. O art. 1.173 autoriza o gerente a praticar os atos necessários ao exercício dos poderes que lhe foram outorgados, quando a lei não exigir poderes especiais. Não é verdade que todo ato exija poderes especiais.",
+      "B": "INCORRETA. Na falta de estipulação diversa, os poderes conferidos a dois ou mais gerentes presumem-se solidários, conforme art. 1.173, parágrafo único, e não individuais sem solidariedade.",
+      "C": "INCORRETA. O art. 1.176 permite expressamente que o gerente esteja em juízo em nome do preponente pelas obrigações resultantes do exercício de sua função.",
+      "D": "CORRETA. O art. 1.174, parágrafo único, determina o arquivamento e a averbação da modificação ou revogação do mandato para que seja oponível a terceiros, salvo prova de conhecimento."
+    },
+    "trap": "A FGV troca a regra do gerente por uma suposta exclusividade do administrador. Memorize: gerente pode praticar atos necessários aos poderes outorgados; poderes de vários gerentes são solidários se nada for estipulado; alteração ou revogação do mandato deve ser registrada para valer contra terceiros.",
+    "vade": "Vade Mecum: Código Civil → arts. 1.172 a 1.176, especialmente 1.173, parágrafo único, e 1.174, parágrafo único. A paginação varia conforme a edição.",
+    "example": "Se o empresário retira os poderes de uma gerente, deve arquivar e averbar a revogação na Junta Comercial. Sem essa publicidade, um terceiro de boa-fé pode não ser obrigado a reconhecer a alteração, salvo se for provado que já a conhecia.",
+    "status": "Fundamentação conferida no Código Civil. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "37-49": {
+    "title": "Registro de marca como instrumento de proteção da propriedade industrial",
+    "subject": "Direito Empresarial",
+    "correct": "A",
+    "summary": "A marca é protegida por meio de registro no Instituto Nacional da Propriedade Industrial (INPI). O registro assegura ao titular o uso exclusivo da marca em todo o território nacional, observadas as limitações legais e o princípio da especialidade.",
+    "basis": "Lei 9.279/1996 (Lei da Propriedade Industrial), art. 122: são registráveis como marca os sinais distintivos visualmente perceptíveis, não compreendidos nas proibições legais. Art. 123: define as marcas de produto ou serviço, de certificação e coletivas. Art. 129, caput: a propriedade da marca adquire-se pelo registro validamente expedido, assegurado ao titular o uso exclusivo em todo o território nacional, ressalvadas as exceções legais.",
+    "correctReason": "O enunciado pergunta qual direito de propriedade industrial é concedido por registro. A marca é registrada no INPI e seu titular adquire o direito de propriedade e uso exclusivo nacional, nos termos do art. 129 da Lei 9.279/1996. Nome empresarial, título de estabelecimento e direitos autorais sobre obras não são protegidos por esse mesmo registro de marca.",
+    "alternatives": {
+      "A": "CORRETA. A marca é objeto de registro no INPI e a propriedade é adquirida com o registro validamente expedido, conforme arts. 122 e 129 da Lei 9.279/1996.",
+      "B": "INCORRETA. O nome empresarial recebe proteção própria por meio do registro dos atos constitutivos na Junta Comercial ou registro competente, conforme o regime jurídico, não por registro de marca.",
+      "C": "INCORRETA. O título de estabelecimento não é objeto de registro de marca como categoria autônoma com o mesmo regime descrito na questão; a proteção depende das regras próprias e pode envolver a marca se houver sinal distintivo registrado.",
+      "D": "INCORRETA. Obras literárias, artísticas e arquitetônicas são protegidas pelo direito autoral, que não depende de registro constitutivo para o nascimento do direito, nos termos da Lei 9.610/1998."
+    },
+    "trap": "Não confunda os sinais distintivos empresariais. Marca identifica produto ou serviço e é registrada no INPI; nome empresarial identifica o sujeito que exerce a atividade; obra autoral tem proteção própria e não depende de registro constitutivo.",
+    "vade": "Vade Mecum: Lei 9.279/1996 (Lei da Propriedade Industrial) → arts. 122, 123 e 129; compare com Lei 9.610/1998 para direitos autorais. A paginação varia conforme a edição.",
+    "example": "Uma clínica cria um sinal gráfico e um nome para identificar seus serviços. Para obter exclusividade marcária dentro das classes e limites legais, deve requerer o registro da marca no INPI.",
+    "status": "Fundamentação conferida na Lei da Propriedade Industrial. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "37-50": {
+    "title": "Sociedade simples constituída sob o tipo limitada e sua designação",
+    "subject": "Direito Empresarial",
+    "correct": "C",
+    "summary": "A sociedade simples não exerce atividade empresária e, por isso, sua designação não é nome empresarial em sentido técnico. Entretanto, se adotar o tipo jurídico de sociedade limitada, a formação de sua designação deve observar as regras próprias da limitada, inclusive a utilização da palavra “limitada” ou “Ltda.”.",
+    "basis": "Código Civil, art. 1.150: define o registro da sociedade simples no Registro Civil das Pessoas Jurídicas e da sociedade empresária no Registro Público de Empresas Mercantis, observadas as regras próprias. Art. 1.155, caput: nome empresarial é a firma ou denominação adotada para o exercício de empresa; parágrafo único: a denominação das sociedades simples, associações e fundações é equiparada ao nome empresarial para efeitos de proteção legal. Art. 1.158: a sociedade limitada pode adotar firma ou denominação, integradas pela palavra final “limitada” ou sua abreviatura.",
+    "correctReason": "Os médicos vão constituir sociedade simples, porque o objeto é atividade intelectual de natureza científica, sem elemento de empresa. A sociedade simples não adota nome empresarial em sentido técnico, mas sua designação recebe proteção legal equivalente. Como escolheram o tipo limitada, a formação da designação deve seguir as regras do art. 1.158, inclusive a inclusão de “Limitada” ou “Ltda.”.",
+    "alternatives": {
+      "A": "INCORRETA. A sociedade simples pode ter denominação protegida por lei e, ao adotar o tipo limitada, deve observar as regras de formação desse tipo. Não é livre de qualquer regra.",
+      "B": "INCORRETA. O art. 1.155 define nome empresarial para o exercício de empresa. A denominação da sociedade simples é equiparada ao nome empresarial apenas para efeitos de proteção legal, não se confundindo tecnicamente com o nome empresarial da sociedade empresária.",
+      "C": "CORRETA. A sociedade simples não tem nome empresarial em sentido técnico, mas sua designação deve observar as regras do tipo limitada escolhido, nos termos dos arts. 1.155, parágrafo único, e 1.158.",
+      "D": "INCORRETA. A sociedade simples não passa a ser empresária apenas por exercer atividade econômica. Além disso, a palavra “limitada” ou sua abreviatura é obrigatória no nome da sociedade limitada, sob pena da consequência prevista no art. 1.158, § 3º."
+    },
+    "trap": "A pegadinha é separar natureza da sociedade e tipo societário. Simples ou empresária diz respeito à natureza da atividade; limitada diz respeito ao tipo jurídico. A sociedade simples pode adotar o tipo limitada, mas sua designação deve obedecer às regras da limitada.",
+    "vade": "Vade Mecum: Código Civil → arts. 966, parágrafo único; 982; 1.150; 1.155, parágrafo único; e 1.158, caput e §§ 1º a 3º. A paginação varia conforme a edição.",
+    "example": "Três médicos podem formar uma sociedade simples para prestar serviços profissionais, mas escolher o tipo limitada. A sociedade será simples quanto à natureza da atividade, porém sua designação deverá incluir “Limitada” ou “Ltda.” e seguir as regras legais do tipo.",
+    "status": "Fundamentação conferida no Código Civil e na distinção entre natureza simples e tipo societário limitado. Gabarito definitivo do caderno Tipo 1: C."
   }
 }
