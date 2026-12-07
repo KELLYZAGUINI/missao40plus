@@ -10200,5 +10200,141 @@
     "trap": "Contingenciamento: não atinge obrigação legal/constitucional nem serviço da dívida; despesas administrativas discricionárias podem ser limitadas.",
     "vade": "Vade: LRF, art. 9º, especialmente § 2º.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-25": {
+    "title": "Vigência de lei tributária federal omissa quanto ao início de vigência",
+    "subject": "Direito Tributário",
+    "correct": "B",
+    "basis": "LINDB, art. 1º, caput; CTN, art. 101.",
+    "summary": "Se a lei não indicar quando começa a vigorar, aplica-se a regra geral da LINDB: 45 dias após a publicação oficial, no território nacional.",
+    "correctReason": "A lei federal foi publicada e não estabeleceu vacatio legis específica. Pelo art. 1º da LINDB, salvo disposição contrária, a lei começa a vigorar em todo o País 45 dias depois de oficialmente publicada. O art. 101 do CTN remete às regras gerais de vigência.",
+    "alternatives": {
+      "A": "INCORRETA. O prazo geral de vacatio legis no Brasil não é de 30 dias.",
+      "B": "CORRETA. A regra geral é 45 dias após a publicação oficial.",
+      "C": "INCORRETA. Noventa dias é prazo relacionado à anterioridade nonagesimal tributária, não à vigência geral da lei.",
+      "D": "INCORRETA. A anterioridade anual não determina a vigência da lei; regula o momento de cobrança de tributo instituído ou majorado."
+    },
+    "trap": "Vigência geral da lei omissa = 45 dias. Não confunda com anterioridade tributária.",
+    "vade": "Vade: LINDB, art. 1º; CTN, art. 101.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-26": {
+    "title": "Anterioridade nonagesimal para nova hipótese de IPVA",
+    "subject": "Direito Tributário",
+    "correct": "C",
+    "basis": "Constituição Federal, art. 150, III, b e c; art. 155, III e § 6º, com redação da EC 132/2023.",
+    "summary": "A lei estadual que amplia a incidência do IPVA para veículos aquáticos e aéreos deve respeitar a anterioridade anual e a nonagesimal, salvo exceções constitucionais.",
+    "correctReason": "A lei foi publicada em 29/12/2024 e pretende cobrar o imposto em janeiro de 2025. Embora o exercício seguinte já tenha começado, não decorreram 90 dias da publicação. A cobrança só pode ocorrer após o prazo nonagesimal, respeitada também a anterioridade anual.",
+    "alternatives": {
+      "A": "INCORRETA. A cobrança em 01/01/2025 viola a anterioridade nonagesimal.",
+      "B": "INCORRETA. A Constituição passou a permitir IPVA sobre veículos terrestres, aquáticos e aéreos, ressalvadas exceções expressas.",
+      "C": "CORRETA. A cobrança deve aguardar 90 dias da publicação, além da anterioridade anual.",
+      "D": "INCORRETA. A Constituição permite incidência sobre veículos terrestres, aquáticos e aéreos, não apenas aquáticos."
+    },
+    "trap": "IPVA novo: confira as duas anterioridades. Publicação no fim de dezembro não autoriza cobrar em janeiro se não passaram 90 dias.",
+    "vade": "Vade: Constituição Federal, art. 150, III, b e c; art. 155, III e § 6º; EC 132/2023.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-27": {
+    "title": "Termo inicial da prescrição para cobrança de tributo declarado e não pago",
+    "subject": "Direito Tributário",
+    "correct": "B",
+    "basis": "Código Tributário Nacional, arts. 150, 174; Súmula 436 do STJ.",
+    "summary": "Quando o contribuinte declara o débito e não paga, a declaração constitui o crédito tributário; a prescrição começa no dia seguinte ao vencimento para pagamento.",
+    "correctReason": "Júlia apresentou declaração correta do ITCMD, e o sistema gerou guia com vencimento em 07/03/2024. Como a declaração constitui o crédito tributário, o prazo prescricional de cinco anos começa no dia seguinte ao vencimento, conforme orientação do STJ.",
+    "alternatives": {
+      "A": "INCORRETA. O fato gerador não é o termo inicial automático da prescrição quando o crédito já foi declarado e tem vencimento posterior.",
+      "B": "CORRETA. A prescrição começa no dia seguinte ao vencimento indicado na guia.",
+      "C": "INCORRETA. A regra do primeiro dia do exercício seguinte não se aplica à hipótese de crédito declarado e vencido.",
+      "D": "INCORRETA. A entrega da declaração constitui o crédito, mas a prescrição para cobrança começa com o vencimento, se posterior."
+    },
+    "trap": "Tributo declarado e não pago: Súmula 436 STJ. Prescrição começa no dia seguinte ao vencimento.",
+    "vade": "Vade: CTN, arts. 150 e 174; Súmula 436 do STJ.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-28": {
+    "title": "Responsabilidade tributária do tomador imune por retenção de ISS",
+    "subject": "Direito Tributário",
+    "correct": "B",
+    "basis": "Código Tributário Nacional, arts. 9º, IV, c, 14, 121, II, 128 e 150, § 4º; LC 116/2003, art. 6º.",
+    "summary": "A imunidade tributária da entidade beneficente não afasta sua responsabilidade como substituta ou responsável tributária pela retenção de imposto devido por terceiro.",
+    "correctReason": "O ISS incide sobre o serviço prestado pela construtora. A entidade imune não é contribuinte do imposto sobre esse serviço, mas a lei municipal pode atribuir-lhe responsabilidade pela retenção na fonte, nos termos do art. 6º da LC 116/2003 e art. 128 do CTN. A imunidade própria não elimina a responsabilidade por tributo devido por terceiro.",
+    "alternatives": {
+      "A": "INCORRETA. A imunidade da entidade não se estende automaticamente ao serviço prestado pela construtora.",
+      "B": "CORRETA. Como responsável tributária pela retenção, a entidade pode ser cobrada pelo Fisco se descumprir a obrigação legal.",
+      "C": "INCORRETA. A entidade não é contribuinte do ISS sobre o serviço prestado pela construtora; sua responsabilidade decorre da retenção legal.",
+      "D": "INCORRETA. A imunidade não afasta a obrigação de reter tributo devido por terceiro quando a lei atribui responsabilidade."
+    },
+    "trap": "Imunidade protege a entidade quanto aos seus próprios impostos; não afasta automaticamente responsabilidade tributária por tributo de terceiro.",
+    "vade": "Vade: CTN, arts. 9º, IV, c, 14, 121, II e 128; LC 116/2003, art. 6º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-29": {
+    "title": "Impossibilidade de Município criar imposto fora da competência constitucional",
+    "subject": "Direito Tributário",
+    "correct": "D",
+    "basis": "Constituição Federal, arts. 145, 149-A, 153, 155 e 156; princípio da competência tributária.",
+    "summary": "Municípios só podem instituir os impostos expressamente previstos na Constituição e não possuem competência residual para criar novos impostos.",
+    "correctReason": "A Constituição atribui aos Municípios competência para instituir IPTU, ITBI e ISS, além da contribuição de iluminação pública do art. 149-A. Não há competência para criar imposto sobre autorização de localização e funcionamento de estabelecimentos. A taxa de polícia pode ser cobrada se presentes seus requisitos, mas não um novo imposto.",
+    "alternatives": {
+      "A": "INCORRETA. A ação declaratória preventiva pode ser adequada antes da cobrança, mas não resolve o vício de competência indicado.",
+      "B": "INCORRETA. A questão não é a exigência de lei complementar municipal; falta competência tributária para instituir esse imposto.",
+      "C": "INCORRETA. A anterioridade nonagesimal não é o vício central; a lei não pode criar imposto fora da competência constitucional.",
+      "D": "CORRETA. O Município não possui competência para instituir esse novo imposto."
+    },
+    "trap": "Taxa de licença pode decorrer do poder de polícia; imposto novo depende de competência constitucional expressa.",
+    "vade": "Vade: Constituição Federal, arts. 145, 149-A, 153, 155 e 156.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-30": {
+    "title": "Consequências jurídicas e administrativas da invalidação de ato",
+    "subject": "Direito Administrativo",
+    "correct": "B",
+    "basis": "LINDB, arts. 20, 21 e 24; Decreto-Lei 4.657/1942, redação da Lei 13.655/2018.",
+    "summary": "A decisão que invalidar ato, contrato, ajuste, processo ou norma administrativa deve indicar expressamente suas consequências jurídicas e administrativas.",
+    "correctReason": "O ato ainda produz efeitos e beneficia a empresa. Pelo art. 21 da LINDB, a decisão que decretar invalidação deve indicar expressamente suas consequências jurídicas e administrativas e, quando cabível, condições proporcionais e equânimes de regularização.",
+    "alternatives": {
+      "A": "INCORRETA. A invalidação não pode impor ônus ou perdas anormais ou excessivos sem considerar consequências e alternativas.",
+      "B": "CORRETA. A decisão deve indicar expressamente as consequências jurídicas e administrativas da invalidação.",
+      "C": "INCORRETA. A LINDB exige consideração das consequências e alternativas, podendo haver regularização ou convalidação quando juridicamente possível.",
+      "D": "INCORRETA. A invalidação não dispensa contraditório, ampla defesa e motivação sobre necessidade e adequação."
+    },
+    "trap": "LINDB art. 21: invalidou? Explique consequências jurídicas e administrativas e eventual regularização.",
+    "vade": "Vade: LINDB, arts. 20, 21 e 24.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-31": {
+    "title": "Extinção de contrato administrativo por suspensão prolongada da execução",
+    "subject": "Direito Administrativo",
+    "correct": "D",
+    "basis": "Lei 14.133/2021, arts. 137, § 2º, II, 138 e 151.",
+    "summary": "Suspensão da execução por ordem escrita da Administração por mais de três meses dá ao contratado direito à extinção do contrato, que pode ocorrer consensualmente ou por decisão judicial.",
+    "correctReason": "A Administração suspendeu a execução por seis meses, sem justificativa. O art. 137, § 2º, II, da Lei 14.133/2021 permite ao contratado optar pela extinção quando a suspensão por ordem escrita ultrapassa três meses. A extinção pode ser consensual, por conciliação, mediação, comitê de resolução de disputas ou decisão judicial, conforme os dispositivos legais.",
+    "alternatives": {
+      "A": "INCORRETA. O prazo legal relevante é superior a três meses, não doze.",
+      "B": "INCORRETA. A suspensão prolongada por ordem administrativa pode configurar hipótese legal de extinção, mesmo que determinada pelo próprio Estado.",
+      "C": "INCORRETA. A Lei 14.133/2021 admite expressamente meios consensuais de resolução de controvérsias.",
+      "D": "CORRETA. A contratada pode buscar extinção diante da suspensão superior a três meses, inclusive por meios consensuais ou decisão judicial."
+    },
+    "trap": "Suspensão escrita por mais de 3 meses: contratado pode optar pela extinção. Lei 14.133 admite meios consensuais.",
+    "vade": "Vade: Lei 14.133/2021, arts. 137, § 2º, II, 138 e 151.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-32": {
+    "title": "Agravo de instrumento contra rejeição de preliminares em ação de improbidade",
+    "subject": "Direito Administrativo",
+    "correct": "A",
+    "basis": "Lei 8.429/1992, art. 17, § 21; Código de Processo Civil, art. 1.015.",
+    "summary": "Na ação de improbidade administrativa, cabe agravo de instrumento contra decisões interlocutórias, inclusive a que rejeita preliminares suscitadas na contestação.",
+    "correctReason": "O art. 17, § 21, da Lei 8.429/1992 prevê expressamente agravo de instrumento contra decisões interlocutórias proferidas na ação de improbidade, inclusive a decisão que rejeitar preliminares suscitadas pelo réu na contestação.",
+    "alternatives": {
+      "A": "CORRETA. Cabe agravo de instrumento contra decisão que rejeita preliminares da contestação em ação de improbidade.",
+      "B": "INCORRETA. A indisponibilidade de bens não pode atingir bem de família licitamente adquirido, salvo prova de que seja fruto de vantagem patrimonial indevida.",
+      "C": "INCORRETA. A Lei de Improbidade prevê suspensão dos direitos políticos, não cassação; além disso, as sanções dependem dos requisitos legais e do tipo de ato.",
+      "D": "INCORRETA. O acordo de não persecução cível não exige confissão formal como condição legal geral e deve observar os requisitos de ressarcimento integral e demais condições."
+    },
+    "trap": "Ação de improbidade: agravo de instrumento inclusive contra rejeição de preliminares da contestação.",
+    "vade": "Vade: Lei 8.429/1992, art. 17, § 21; art. 16 sobre indisponibilidade; art. 17-B sobre ANPC.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
