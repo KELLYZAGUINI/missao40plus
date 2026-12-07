@@ -4439,89 +4439,89 @@
     "status": "Anulação conferida no gabarito definitivo do 40º Exame, caderno Tipo 1. Não contabilizar como questão errada."
   },
   "40-6": {
-    "title": "Incompatibilidade da atividade policial com a advocacia pro bono",
-    "subject": "Ética",
+    "title": "Incompatibilidade da atividade policial com a advocacia",
+    "subject": "Ética e Estatuto da Advocacia",
     "correct": "C",
-    "summary": "Ocupantes de cargos ou funções vinculados direta ou indiretamente à atividade policial estão em situação de incompatibilidade, que impede totalmente o exercício da advocacia, inclusive pro bono.",
-    "basis": "Lei 8.906/1994, arts. 27 e 28, V: a incompatibilidade determina proibição total do exercício da advocacia e alcança ocupantes de cargos ou funções vinculados direta ou indiretamente à atividade policial de qualquer natureza. O art. 28, § 3º, prevê exceção restrita para defesa de direitos pessoais em causa própria, que não corresponde ao caso.",
-    "correctReason": "Valmir é agente de Polícia Civil. O cargo se enquadra no art. 28, V, do Estatuto, gerando incompatibilidade total. O caráter gratuito, eventual ou beneficente do serviço não afasta a proibição.",
+    "summary": "O exercício de cargo ou função vinculado direta ou indiretamente à atividade policial gera incompatibilidade total com a advocacia. A vedação alcança também a atuação gratuita, eventual ou pro bono.",
+    "basis": "Lei 8.906/1994 (Estatuto da Advocacia), arts. 27 e 28, V. O art. 27 diferencia incompatibilidade (proibição total) de impedimento (proibição parcial); o art. 28, V, inclui cargos vinculados à atividade policial de qualquer natureza.",
+    "correctReason": "Valmir é agente da Polícia Civil. Seu cargo está expressamente abrangido pelo art. 28, V. Como se trata de incompatibilidade, não pode exercer advocacia em nenhuma modalidade, inclusive pro bono. A gratuidade não afasta a vedação legal.",
     "alternatives": {
-      "A": "INCORRETA. O cargo policial gera incompatibilidade, de modo que Valmir não pode exercer advocacia regularmente.",
-      "B": "INCORRETA. Não se trata de mero impedimento limitado à advocacia remunerada; a incompatibilidade proíbe também a atuação pro bono.",
-      "C": "CORRETA. A incompatibilidade decorrente da atividade policial impede o exercício da advocacia, mesmo gratuito.",
-      "D": "INCORRETA. O impedimento do art. 30, I, aplica-se genericamente a servidores contra a Fazenda que os remunera, mas a situação específica do agente policial é mais gravosa: incompatibilidade total do art. 28, V."
+      "A": "INCORRETA. A aprovação no Exame de Ordem não afasta a incompatibilidade decorrente do cargo policial. O art. 28, V, proíbe o exercício da advocacia.",
+      "B": "INCORRETA. A incompatibilidade não se limita à advocacia remunerada. Ela impede o exercício profissional também de forma gratuita ou voluntária.",
+      "C": "CORRETA. O cargo de agente da Polícia Civil está abrangido pelo art. 28, V, do Estatuto. A incompatibilidade é total, conforme art. 27.",
+      "D": "INCORRETA. A alternativa confunde incompatibilidade com impedimento. O art. 28, V, estabelece proibição total, não apenas a vedação de advogar contra a Fazenda Pública que remunera o servidor."
     },
-    "trap": "A FGV tenta fazer você acreditar que a gratuidade elimina a incompatibilidade. Não elimina: incompatibilidade é proibição total, enquanto impedimento é parcial.",
-    "vade": "Vade Mecum: Lei 8.906/1994, arts. 27, 28, V e § 3º, e 30, I. Compare incompatibilidade e impedimento.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
+    "trap": "A palavra 'pro bono' tenta levar o candidato a pensar que a ausência de remuneração elimina a incompatibilidade. Não elimina: incompatibilidade é proibição total; impedimento é parcial.",
+    "vade": "Vade Mecum: Lei 8.906/1994, arts. 27 e 28, especialmente inciso V. A paginação varia conforme a edição.",
+    "status": "Fundamentação conferida no Estatuto da Advocacia atualizado e compatível com o gabarito do caderno Tipo 1. Gabarito: C."
   },
   "40-7": {
-    "title": "Preferência da advogada lactante em audiências",
-    "subject": "Ética",
+    "title": "Preferência da advogada lactante na ordem das audiências",
+    "subject": "Ética e Estatuto da Advocacia",
     "correct": "D",
-    "summary": "A advogada lactante tem direito de preferência na ordem das audiências realizadas a cada dia, mediante comprovação da condição. A existência de outra advogada constituída no processo não elimina essa prerrogativa.",
-    "basis": "Lei 8.906/1994, art. 7º-A, III: assegura à advogada gestante, lactante, adotante ou que der à luz preferência na ordem das sustentações orais e das audiências realizadas a cada dia, mediante comprovação da condição.",
-    "correctReason": "Mariângela comprovou ser lactante e requereu preferência na ordem das audiências. A lei não condiciona esse direito a ser a única patrona da causa; a exigência de única patrona refere-se à suspensão de prazos do inciso IV, não à preferência do inciso III.",
+    "summary": "A advogada lactante tem preferência na ordem das audiências realizadas a cada dia, mediante comprovação da condição. Esse direito não depende de ser a única advogada constituída no processo.",
+    "basis": "Lei 8.906/1994 (Estatuto da Advocacia), art. 7º-A, II e III, e § 1º. O inciso III assegura à gestante, lactante, adotante ou àquela que deu à luz preferência na ordem das sustentações orais e audiências, mediante comprovação; o § 1º delimita a duração dos direitos da gestante e lactante.",
+    "correctReason": "Mariângela comprovou ser lactante e pediu preferência na ordem das audiências. O art. 7º-A, III, assegura expressamente esse direito e não condiciona sua concessão à inexistência de outro advogado ou advogada na procuração. A exigência de ser única patrona aparece em hipótese diversa, ligada à suspensão de prazos do inciso IV.",
     "alternatives": {
-      "A": "INCORRETA. A presença de outra advogada nos autos não afasta a preferência legal da profissional lactante.",
-      "B": "INCORRETA. Há previsão legal expressa, portanto o pedido não depende apenas de razoabilidade ou prática judiciária.",
-      "C": "INCORRETA. A exigência de ser única patrona está relacionada à suspensão de prazos processuais prevista no art. 7º-A, IV, e não à preferência em audiências.",
-      "D": "CORRETA. O art. 7º-A, III, garante a preferência mediante comprovação da condição, sem exigir exclusividade de patrocínio."
+      "A": "INCORRETA. Existe previsão legal expressa: art. 7º-A, III, do Estatuto da Advocacia. A presença de outra advogada constituída não afasta a preferência.",
+      "B": "INCORRETA. O pedido não depende apenas de razoabilidade ou prática forense. Há fundamento legal específico no art. 7º-A, III.",
+      "C": "INCORRETA. A exigência de ser única patrona refere-se à suspensão de prazos processuais prevista no art. 7º-A, IV, para adotante ou advogada que deu à luz, e não à preferência em audiências do inciso III.",
+      "D": "CORRETA. A preferência da advogada lactante na ordem das audiências depende da comprovação da condição, não de ser a única patrona da causa. Fundamento: art. 7º-A, III."
     },
-    "trap": "A pegadinha é transportar para a preferência em audiência a condição de “única patrona”, que aparece em outro direito da advogada: a suspensão de prazos.",
-    "vade": "Vade Mecum: Lei 8.906/1994, art. 7º-A, especialmente incisos III e IV e parágrafos.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
+    "trap": "A FGV mistura dois direitos diferentes: preferência na ordem das audiências (art. 7º-A, III) e suspensão de prazos quando a advogada é a única patrona (art. 7º-A, IV). Guarde a diferença.",
+    "vade": "Vade Mecum: Lei 8.906/1994, art. 7º-A, especialmente incisos III e IV e § 1º. A paginação varia conforme a edição.",
+    "status": "Fundamentação conferida no Estatuto da Advocacia atualizado e compatível com o gabarito do caderno Tipo 1. Gabarito: D."
   },
   "40-8": {
-    "title": "Instrução e tramitação do processo disciplinar na OAB",
-    "subject": "Ética",
+    "title": "Instrução do processo disciplinar na OAB",
+    "subject": "Ética e Estatuto da Advocacia",
     "correct": "A",
-    "summary": "O processo disciplinar é julgado pelo Tribunal de Ética e Disciplina e pode ser instruído pelas Subseções ou por relatores do próprio Conselho Seccional.",
-    "basis": "Lei 8.906/1994, art. 70, § 1º: cabe ao Tribunal de Ética e Disciplina julgar os processos disciplinares, instruídos pelas Subseções ou por relatores do próprio Conselho Seccional. Art. 72: o processo pode ser instaurado de ofício ou por representação.",
-    "correctReason": "A alternativa A reproduz a regra expressa do art. 70, § 1º, do Estatuto da Advocacia: a instrução pode ocorrer por Subseção ou por relator do Conselho Seccional.",
+    "summary": "A instrução do processo disciplinar pode ser realizada por Subseção ou por relatores do próprio Conselho Seccional, conforme previsão expressa do Estatuto da Advocacia.",
+    "basis": "Lei 8.906/1994 (Estatuto da Advocacia), art. 70, caput e §§ 1º e 2º; art. 71, § 1º; art. 73, § 2º. O art. 70, § 2º, autoriza que a instrução seja realizada por Subseção ou por relatores do próprio Conselho Seccional.",
+    "correctReason": "A alternativa A corresponde literalmente à regra do art. 70, § 2º, do Estatuto da Advocacia: a instrução do processo disciplinar poderá ser realizada por Subseção ou por relatores do próprio Conselho Seccional.",
     "alternatives": {
-      "A": "CORRETA. Corresponde literalmente à competência de instrução prevista no art. 70, § 1º.",
-      "B": "INCORRETA. O art. 70, § 3º, admite suspensão preventiva após oitiva em sessão especial, mas prevê exceção quando o acusado não atende à notificação para comparecer.",
-      "C": "INCORRETA. O art. 72 permite expressamente instauração de ofício ou mediante representação.",
-      "D": "INCORRETA. A defesa prévia é seguida pela instrução e pelo parecer preliminar do relator, submetido ao Tribunal de Ética e Disciplina; não existe a regra geral de arquivamento liminar pelo simples oferecimento da defesa nos termos afirmados."
+      "A": "CORRETA. Reproduz a autorização do art. 70, § 2º, do Estatuto da Advocacia.",
+      "B": "INCORRETA. O Estatuto prevê a possibilidade de suspensão preventiva e disciplina a hipótese de não comparecimento do advogado regularmente notificado. A ausência injustificada não torna absoluta a exigência de oitiva prévia.",
+      "C": "INCORRETA. O art. 70, caput, permite que o processo disciplinar seja instaurado de ofício ou mediante representação de qualquer autoridade ou pessoa interessada. Não há violação ao sistema acusatório nessa previsão administrativa disciplinar.",
+      "D": "INCORRETA. O relator pode manifestar-se pelo indeferimento liminar após a defesa prévia, mas a decisão de arquivamento cabe ao Presidente do Conselho Seccional, conforme art. 73, § 2º. A alternativa atribui ao relator poder decisório que a lei reserva ao Presidente."
     },
-    "trap": "Memorize a divisão: o Conselho Seccional exerce o poder disciplinar; o TED julga; a instrução pode ser feita pela Subseção ou por relator do Conselho.",
-    "vade": "Vade Mecum: Lei 8.906/1994, arts. 70, §§ 1º e 3º, 72 e 73.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
+    "trap": "A questão troca quem instrui, quem propõe o arquivamento e quem decide. Memorize: art. 70, § 2º = instrução por Subseção ou relator; art. 73, § 2º = relator se manifesta e o Presidente decide o arquivamento liminar.",
+    "vade": "Vade Mecum: Lei 8.906/1994, arts. 70, 71 e 73. Dê atenção especial ao art. 70, § 2º, e ao art. 73, § 2º. A paginação varia conforme a edição.",
+    "status": "Fundamentação conferida no Estatuto da Advocacia e confrontada com comentário jurídico da questão. Gabarito: A."
   },
   "40-9": {
-    "title": "Dignidade na filosofia moral de Kant",
+    "title": "Kant e a dignidade humana",
     "subject": "Filosofia do Direito",
     "correct": "B",
-    "summary": "Para Kant, aquilo que tem preço pode ser substituído por equivalente; aquilo que está acima de todo preço e não admite equivalente possui dignidade.",
-    "basis": "Immanuel Kant, Fundamentação da Metafísica dos Costumes, seção II: distinção entre preço e dignidade. Não há artigo de lei a indicar; trata-se de fundamento filosófico.",
-    "correctReason": "A alternativa B expressa a fórmula kantiana: o que não admite equivalente e está acima de todo preço tem dignidade. A dignidade não decorre de status político, autoestima ou patriotismo.",
+    "summary": "Para Immanuel Kant, aquilo que tem preço pode ser substituído por equivalente; aquilo que está acima de todo preço, sem equivalente, possui dignidade. A dignidade está ligada à humanidade enquanto ser racional e moral.",
+    "basis": "Immanuel Kant, Fundamentação da Metafísica dos Costumes, seção II (distinção entre preço e dignidade). A formulação é filosófica, não corresponde a um artigo de lei. Como conexão constitucional, CF/1988, art. 1º, III, estabelece a dignidade da pessoa humana como fundamento da República.",
+    "correctReason": "A alternativa B apresenta a distinção kantiana entre preço e dignidade: o que admite equivalente tem preço; o que está acima de todo preço e não admite equivalente possui dignidade. A dignidade decorre do valor intrínseco da humanidade como capaz de moralidade.",
     "alternatives": {
-      "A": "INCORRETA. A participação política não é o critério kantiano apresentado na passagem citada.",
-      "B": "CORRETA. É a formulação clássica da distinção kantiana entre aquilo que tem preço e aquilo que possui dignidade.",
-      "C": "INCORRETA. Amor à lei e à pátria não é o fundamento conceitual da dignidade na passagem indicada.",
-      "D": "INCORRETA. Dignidade não é sinônimo de autoestima ou amor-próprio elevado."
+      "A": "INCORRETA. Vincula dignidade à participação nos destinos políticos da cidade, ideia que não corresponde ao fundamento kantiano cobrado no enunciado.",
+      "B": "CORRETA. Expressa a distinção de Kant entre aquilo que tem preço e pode ser substituído por equivalente e aquilo que possui dignidade por não admitir equivalente.",
+      "C": "INCORRETA. O amor à pátria e à lei não constitui, na passagem indicada, o critério kantiano para definir dignidade.",
+      "D": "INCORRETA. Reduz dignidade à autoestima ou ao amor-próprio, quando Kant trata de valor intrínseco ligado à humanidade racional e moral."
     },
-    "trap": "A questão cita diretamente a obra de Kant. Não misture dignidade moral universal com honra social, participação política ou autoestima.",
-    "vade": "Não há dispositivo específico para localizar no Vade Mecum. Referência de estudo: Kant, Fundamentação da Metafísica dos Costumes, seção II, distinção entre preço e dignidade. A Constituição Federal, art. 1º, III, trata da dignidade da pessoa humana como fundamento da República, mas não substitui a referência filosófica.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
+    "trap": "A banca entrega a pista no próprio trecho citado: 'acima de todo preço' e 'não permite equivalente'. Associe imediatamente à distinção kantiana entre preço e dignidade.",
+    "vade": "Não há artigo de lei para decorar. Leia Kant, Fundamentação da Metafísica dos Costumes, seção II, na passagem sobre preço e dignidade. Para a conexão constitucional, CF/1988, art. 1º, III.",
+    "status": "Fundamentação filosófica confrontada com a obra indicada e com comentário jurídico da questão. Gabarito: B."
   },
   "40-10": {
-    "title": "Norma fundamental pressuposta em Hans Kelsen",
+    "title": "Kelsen e a norma fundamental pressuposta",
     "subject": "Filosofia do Direito",
     "correct": "C",
-    "summary": "No normativismo de Kelsen, a validade do ordenamento jurídico é explicada por uma estrutura escalonada que remete, em última análise, à norma fundamental pressuposta (Grundnorm).",
-    "basis": "Hans Kelsen, Teoria Pura do Direito: a norma fundamental é pressuposta como fundamento último de validade do sistema jurídico positivo. Não é uma lei promulgada nem a vontade pessoal de um legislador.",
-    "correctReason": "A alternativa C identifica a norma fundamental pressuposta, que permite compreender a unidade e a validade do ordenamento sem buscar o fundamento em outra norma positiva superior indefinidamente.",
+    "summary": "Na Teoria Pura do Direito, Hans Kelsen explica que a validade das normas de uma ordem jurídica se apoia, em última análise, em uma norma fundamental pressuposta (Grundnorm), que fundamenta a unidade e a validade do sistema.",
+    "basis": "Hans Kelsen, Teoria Pura do Direito, capítulo sobre a dinâmica jurídica e o fundamento de validade de uma ordem jurídica. A norma fundamental é pressuposta, não criada por um legislador concreto nem deduzida do conteúdo moral da norma.",
+    "correctReason": "A alternativa C identifica a Grundnorm, ou norma fundamental pressuposta. Ela funciona como pressuposto lógico de validade da ordem jurídica e permite compreender a cadeia de validade das normas positivas.",
     "alternatives": {
-      "A": "INCORRETA. O legislador democrático pode produzir normas, mas sua competência também precisa estar fundada em normas superiores; não é o fundamento último de validade.",
-      "B": "INCORRETA. A soberania popular é um princípio político-constitucional, mas não é a categoria teórica apontada por Kelsen como fundamento último da validade normativa.",
-      "C": "CORRETA. A Grundnorm é a norma fundamental pressuposta que funciona como ponto de partida lógico da validade do direito positivo.",
-      "D": "INCORRETA. O direito das gentes não é a categoria geral que Kelsen aponta como fundamento lógico do ordenamento jurídico positivo."
+      "A": "INCORRETA. O legislador democrático pode criar normas conforme as competências previstas no ordenamento, mas sua autoridade também precisa de fundamento de validade dentro do sistema.",
+      "B": "INCORRETA. A soberania popular é um princípio político e constitucional, mas não é a categoria lógico-jurídica indicada por Kelsen como pressuposto último de validade do ordenamento.",
+      "C": "CORRETA. A norma fundamental pressuposta (Grundnorm) é o fundamento lógico de validade da ordem jurídica na teoria normativista de Kelsen.",
+      "D": "INCORRETA. O direito das gentes é expressão histórica associada ao direito internacional; não corresponde à Grundnorm da teoria pura do direito."
     },
-    "trap": "A palavra-chave é “pressuposta”. A norma fundamental não é escrita nem aprovada pelo Parlamento; é uma pressuposição lógico-jurídica da teoria kelseniana.",
-    "vade": "Não há artigo de lei a localizar no Vade Mecum. Referência de estudo: Hans Kelsen, Teoria Pura do Direito, teoria da norma fundamental e estrutura escalonada do ordenamento.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
+    "trap": "A pergunta não quer saber quem aprova as leis nem qual princípio político legitima a democracia. Quer o pressuposto lógico que fundamenta a validade do sistema: Grundnorm.",
+    "vade": "Não há artigo de lei para localizar. Consulte Hans Kelsen, Teoria Pura do Direito, capítulo sobre a dinâmica jurídica e o fundamento de validade de uma ordem jurídica. A edição e a paginação variam.",
+    "status": "Fundamentação filosófica confrontada com a obra indicada e com comentário jurídico da questão. Gabarito: C."
   },
   "40-11": {
     "title": "Efeitos da súmula vinculante sobre o Poder Legislativo",
