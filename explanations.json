@@ -3056,5 +3056,95 @@
     "vade": "Não há artigo a localizar para fins de gabarito, pois a questão foi anulada pela banca.",
     "example": "No simulado, a questão deve aparecer como ANULADA e não contar como erro ou acerto por alternativa.",
     "status": "ANULADA no gabarito definitivo."
+  },
+  "39-6": {
+    "title": "Atuação urgente sem procuração e prazo para juntada",
+    "subject": "Ética",
+    "correct": "D",
+    "summary": "O advogado pode postular sem procuração quando afirma urgência, como na hipótese de prescrição iminente. Deve apresentar o instrumento de mandato em quinze dias, prazo prorrogável por igual período. A lei não exige risco à vida ou à integridade física para reconhecer urgência.",
+    "basis": "Lei 8.906/1994 (Estatuto da Advocacia), art. 5º, caput: o advogado postula em juízo ou fora dele fazendo prova do mandato. § 1º: afirmando urgência, pode atuar sem procuração, obrigando-se a apresentá-la no prazo de quinze dias, prorrogável por igual período.",
+    "correctReason": "A pretensão de Carla prescreveria no dia seguinte, caracterizando urgência concreta. Luana podia ajuizar a ação sem anexar imediatamente a procuração, desde que afirmasse a urgência e apresentasse o mandato em quinze dias, prorrogáveis por mais quinze. O dispositivo não restringe a urgência a risco à vida ou à integridade física.",
+    "alternatives": {
+      "A": "INCORRETA. O art. 5º, § 1º, permite expressamente atuação sem procuração em situação de urgência.",
+      "B": "INCORRETA. A lei não exige risco à vida ou à integridade física. A iminência de prescrição é situação que pode justificar a urgência.",
+      "C": "INCORRETA. O mandato não é presumido pela narrativa da inicial. A procuração deve ser juntada, mas pode ser apresentada posteriormente no prazo legal quando afirmada a urgência.",
+      "D": "CORRETA. A advogada pode atuar sem procuração afirmando urgência e deve apresentá-la em quinze dias, prorrogáveis por igual período."
+    },
+    "trap": "Não invente requisito: o Estatuto não exige risco de morte. Basta afirmar urgência. Prazo: 15 dias, prorrogável por mais 15 (art. 5º, § 1º).",
+    "vade": "Vade Mecum: Estatuto da Advocacia (Lei 8.906/1994) → art. 5º, caput e § 1º. A paginação varia conforme a edição.",
+    "example": "Uma advogada recebe caso no último dia antes da prescrição. Pode ajuizar a ação afirmando urgência e juntar a procuração em até 15 dias, prorrogáveis por igual período.",
+    "status": "Fundamentação conferida no Estatuto da Advocacia. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "39-7": {
+    "title": "Independência do advogado e inexistência de hierarquia perante o magistrado",
+    "subject": "Ética",
+    "correct": "B",
+    "summary": "O advogado é indispensável à administração da justiça e não está subordinado ao magistrado. Embora o juiz deva manter a ordem dos trabalhos, não pode cassar a palavra do advogado apenas porque ele orienta o cliente sobre a conveniência de aceitar ou rejeitar proposta de acordo. A decisão final sobre transigir é do cliente, mas a orientação jurídica integra a função do patrono.",
+    "basis": "Constituição Federal, art. 133: o advogado é indispensável à administração da justiça, sendo inviolável por seus atos e manifestações no exercício da profissão, nos limites da lei. Lei 8.906/1994, art. 6º: não há hierarquia nem subordinação entre advogados, magistrados e membros do Ministério Público, devendo todos tratar-se com consideração e respeito recíprocos. Art. 7º, X: direito de usar da palavra, pela ordem, em qualquer juízo ou tribunal, para esclarecer equívoco ou dúvida sobre fatos, documentos ou afirmações que influam no julgamento.",
+    "correctReason": "Bruno recebeu poderes para transigir, mas isso não elimina seu dever de orientar o cliente. A decisão de aceitar o acordo é de Carlos, porém a orientação técnica do advogado é parte essencial da defesa dos interesses do cliente. O magistrado pode organizar a audiência e manter a ordem, mas não pode cassar a palavra com fundamento em suposta subordinação do advogado, pois o art. 6º do Estatuto afasta hierarquia entre as funções.",
+    "alternatives": {
+      "A": "INCORRETA. O poder de conduzir a audiência e estimular a conciliação não autoriza o juiz a impedir o advogado de orientar seu cliente. O advogado não é subordinado ao magistrado.",
+      "B": "CORRETA. O advogado é indispensável à administração da justiça e deve orientar o cliente; não há hierarquia ou subordinação entre advogado e juiz, conforme art. 6º do Estatuto.",
+      "C": "INCORRETA. O advogado não viola hierarquia ao orientar o cliente. O Estatuto afasta expressamente relação hierárquica entre magistrado e advogado.",
+      "D": "INCORRETA. O juiz não pode aplicar suspensão da advocacia. Sanções disciplinares são da competência da OAB, mediante processo próprio; o magistrado não pode impor diretamente pena disciplinar."
+    },
+    "trap": "O cliente decide se aceita o acordo; o advogado orienta sobre riscos, direitos e consequências. Não há hierarquia entre advogado e magistrado. O juiz pode manter a ordem, mas não silenciar o patrono por exercer sua função técnica.",
+    "vade": "Vade Mecum: Constituição Federal → art. 133; Estatuto da Advocacia → arts. 6º e 7º, X. A paginação varia conforme a edição.",
+    "example": "Em audiência, a parte recebe proposta de acordo. O advogado pode explicar por que a proposta é desvantajosa e orientar o cliente. O juiz não pode cassar sua palavra apenas porque discorda da orientação, embora possa controlar excessos e manter a ordem.",
+    "status": "Fundamentação conferida na Constituição Federal e no Estatuto da Advocacia. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "39-8": {
+    "title": "Servidor público pode ser sócio-administrador se não tiver dedicação exclusiva",
+    "subject": "Ética",
+    "correct": "A",
+    "summary": "O advogado que atua como servidor da Administração direta, indireta ou fundacional pode ser escolhido sócio-administrador de sociedade de advocacia, desde que não esteja sujeito a regime de dedicação exclusiva. A condição de servidor não impede, por si só, a participação societária; o regime de dedicação exclusiva é o limite específico para a administração da sociedade.",
+    "basis": "Lei 8.906/1994, art. 15, § 8º, incluído pela Lei 14.365/2022: nas sociedades de advogados, a escolha do sócio-administrador poderá recair sobre advogado que atue como servidor da Administração direta, indireta e fundacional, desde que não esteja sujeito ao regime de dedicação exclusiva. Art. 30, I: servidores da Administração direta, indireta e fundacional são impedidos de advogar contra a Fazenda Pública que os remunera ou à qual esteja vinculada a entidade empregadora.",
+    "correctReason": "Pedro é servidor da Administração indireta e deseja integrar sociedade de advogados como sócio e administrador. O art. 15, § 8º, permite expressamente a escolha de servidor público para sócio-administrador, desde que não esteja submetido à dedicação exclusiva. Se houver dedicação exclusiva, não poderá exercer a administração societária. A participação societária deve respeitar também os impedimentos profissionais do art. 30, I.",
+    "alternatives": {
+      "A": "CORRETA. O art. 15, § 8º, permite que servidor da Administração direta, indireta ou fundacional seja sócio-administrador, desde que não esteja sujeito à dedicação exclusiva.",
+      "B": "INCORRETA. Não há vedação absoluta à participação societária do servidor público. O Estatuto permite a associação, observados os impedimentos e o regime funcional.",
+      "C": "INCORRETA. O Estatuto permite expressamente que servidor público seja sócio-administrador, desde que não tenha dedicação exclusiva.",
+      "D": "INCORRETA. A dedicação exclusiva impede a escolha do servidor como sócio-administrador, conforme art. 15, § 8º."
+    },
+    "trap": "Atenção ao § 8º do art. 15: servidor da Administração direta, indireta ou fundacional pode ser sócio-administrador, mas não se estiver em regime de dedicação exclusiva. Não confunda com o impedimento de advogar contra o ente que o remunera (art. 30, I).",
+    "vade": "Vade Mecum: Estatuto da Advocacia (Lei 8.906/1994) → arts. 15, § 8º, e 30, I. A regra foi incluída pela Lei 14.365/2022. A paginação varia conforme a edição.",
+    "example": "Uma advogada trabalha em empresa pública e não está submetida à dedicação exclusiva. Ela pode integrar sociedade de advocacia e ser escolhida sócia-administradora, mas não pode advogar contra a entidade que a remunera, nos termos do art. 30, I.",
+    "status": "Fundamentação conferida no Estatuto da Advocacia, com redação da Lei 14.365/2022. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "39-9": {
+    "title": "Aristóteles: conceito de lei natural",
+    "subject": "Filosofia do Direito",
+    "correct": "D",
+    "summary": "Para Aristóteles, a lei natural corresponde à justiça que todos, de algum modo, reconhecem e que é comum independentemente de leis escritas, Estados ou convenções particulares. Distingue-se da lei positiva, que varia conforme a comunidade política e suas convenções.",
+    "basis": "Fundamento filosófico: Aristóteles, Retórica, Livro I, capítulo 13 (1373b). O filósofo distingue o justo natural, que tem validade comum independentemente de convenção humana, do justo legal, que decorre de determinações particulares de cada comunidade política. A passagem dialoga com a peça Antígona, de Sófocles, ao contrapor leis não escritas e eternas aos decretos humanos.",
+    "correctReason": "O excerto de Antígona contrapõe o decreto de Creonte às leis não escritas, eternas e reconhecidas como justas independentemente da autoridade política. Na Retórica, Aristóteles chama de lei natural a justiça que todos têm, de alguma maneira, intuição e que é comum a todos, independentemente de Estado ou convenção recíproca. A alternativa D corresponde a essa definição.",
+    "alternatives": {
+      "A": "INCORRETA. A alternativa descreve um acordo entre comunidades políticas, portanto uma convenção, não a lei natural que independe de convenção estatal.",
+      "B": "INCORRETA. Aristóteles não define a lei natural como expressão da vontade divina encarnada no soberano ou como fundamento da monarquia.",
+      "C": "INCORRETA. Tradições transmitidas por uma comunidade podem integrar o direito costumeiro, mas não definem a lei natural aristotélica, que é comum a todos independentemente de cada comunidade.",
+      "D": "CORRETA. É a definição aristotélica de lei natural: justiça intuída de alguma forma por todos e comum independentemente de Estado ou convenção."
+    },
+    "trap": "A oposição é entre justo natural e justo legal. Natural = comum e independente de convenção; legal/positivo = depende de decisão e convenção da comunidade política.",
+    "vade": "Não há artigo de lei para memorizar. Consulte Aristóteles, Retórica, Livro I, capítulo 13, 1373b; compare com Antígona, de Sófocles.",
+    "example": "Uma autoridade proíbe uma conduta por decreto, mas a personagem sustenta que existe um dever de justiça anterior e superior à ordem estatal. Essa oposição entre norma humana e justiça não escrita ilustra a ideia de lei natural.",
+    "status": "Fundamentação conferida na Retórica de Aristóteles, Livro I, capítulo 13. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "39-10": {
+    "title": "Escola da Exegese e a completude da lei escrita",
+    "subject": "Filosofia do Direito",
+    "correct": "D",
+    "summary": "A Escola da Exegese, associada ao Código Civil francês de 1804, acreditava na completude e suficiência da lei escrita. Para essa corrente, o Código continha solução para todos os casos da vida social, cabendo ao intérprete descobrir a vontade do legislador por meio da interpretação do texto legal.",
+    "basis": "Fundamento doutrinário: Miguel Reale, Lições Preliminares do Direito, capítulo sobre fontes e interpretação do Direito. A Escola da Exegese desenvolveu-se em torno do Código Civil napoleônico, valorizando a lei escrita, a vontade do legislador e a ideia de que o ordenamento codificado oferecia resposta para todos os casos, com reduzido espaço para criação judicial.",
+    "correctReason": "O enunciado destaca a confiança nos poderes da lei escrita após o Código Civil de Napoleão. A Escola da Exegese sustentava que a lei positiva, especialmente o Código Civil, continha solução para todos os casos possíveis da vida social. A alternativa D expressa a ideia de completude do código e primazia da lei.",
+    "alternatives": {
+      "A": "INCORRETA. A ideia de interpretar o Direito conforme tradições e espírito do povo está associada à Escola Histórica do Direito, especialmente Savigny, não à Escola da Exegese.",
+      "B": "INCORRETA. A possibilidade de recorrer a outras fontes diante da insuficiência da lei contraria a crença exegética na completude do código.",
+      "C": "INCORRETA. A liberdade do juiz para decidir contra a lei ou conforme sua consciência aproxima-se de correntes de livre investigação do Direito, não da Escola da Exegese.",
+      "D": "CORRETA. A Escola da Exegese acreditava que a lei positiva, especialmente o Código Civil, continha solução para todos os casos da vida social."
+    },
+    "trap": "Não confunda as escolas: Exegese = lei escrita e completude do código; Histórica = espírito do povo e tradição; livre investigação = maior liberdade judicial diante de lacunas ou injustiças.",
+    "vade": "Não há artigo de lei para memorizar. Consulte Miguel Reale, Lições Preliminares do Direito, tópico sobre Escola da Exegese e interpretação da lei.",
+    "example": "Um juiz adepto da Exegese procura no Código Civil a solução para o caso e entende que não pode substituir a lei por sua própria concepção de justiça. Acredita que o código contém resposta para todas as situações.",
+    "status": "Fundamentação conferida na doutrina de Miguel Reale sobre a Escola da Exegese. Gabarito definitivo do caderno Tipo 1: D."
   }
 }
