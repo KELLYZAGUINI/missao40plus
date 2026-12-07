@@ -68,5 +68,23 @@
     "example": "Exemplo prático: uma cliente procura uma nova advogada na véspera do vencimento de um prazo para recorrer. Ainda não conseguiu assinar a procuração. Se a nova advogada afirma a urgência, pode praticar o ato para evitar a perda do prazo e juntar a procuração em até 15 dias, podendo pedir prorrogação por igual período. O ato deve ser ratificado; se não for, aplica-se a consequência do art. 104, § 2º, do CPC.",
     "vade": "Vade Mecum: Lei 8.906/1994 → art. 5º, caput e §§ 1º e 3º; Código de Processo Civil → art. 104, §§ 1º e 2º, e art. 112, § 1º. A paginação varia conforme a edição.",
     "status": "Questão 2 do XXXVII Exame, Tipo 1 (Branca), aplicada em 26/02/2023. Gabarito D conferido no caderno oficial da OAB. Fundamentação conferida no Estatuto da Advocacia e no CPC."
+  },
+  "37-3": {
+    "title": "Deturpação de julgados e sanção disciplinar",
+    "subject": "Ética Profissional",
+    "correct": "B",
+    "summary": "Deturpar deliberadamente o conteúdo de julgados para iludir o juiz constitui infração disciplinar do art. 34, XIV, do Estatuto da Advocacia. A sanção aplicável é a censura, que pode ser convertida em advertência reservada quando houver circunstância atenuante. A ausência de punição disciplinar anterior é uma dessas atenuantes.",
+    "basis": "Lei 8.906/1994 (Estatuto da Advocacia): art. 34, XIV (deturpar o teor de dispositivo de lei, citação doutrinária ou julgado para confundir o adversário ou iludir o juiz); art. 36, I e parágrafo único (censura para as infrações dos incisos I a XVI do art. 34 e possibilidade de conversão em advertência, em ofício reservado, sem registro nos assentamentos, quando presente atenuante); art. 40, II (ausência de punição disciplinar anterior como circunstância atenuante).",
+    "correctReason": "Laura não apenas selecionou trechos de julgados: o enunciado diz que ela deturpou o teor deles com o objetivo de iludir o juiz. Isso corresponde literalmente à infração do art. 34, XIV. Como a infração está entre os incisos I a XVI, aplica-se censura (art. 36, I). E, como Laura não tem punição disciplinar anterior, existe a atenuante do art. 40, II, permitindo converter a censura em advertência reservada, nos termos do art. 36, parágrafo único. Por isso, a alternativa B está correta.",
+    "alternatives": {
+      "A": "INCORRETA. A interdição do exercício profissional por 30 dias a 12 meses é efeito da suspensão, conforme art. 37, § 1º, do Estatuto. A infração do art. 34, XIV, está no grupo punido com censura, e o enunciado não apresenta reincidência que justificasse suspensão por esse fundamento.",
+      "B": "CORRETA. A censura decorre dos arts. 34, XIV, e 36, I. A ausência de punição anterior é atenuante expressa no art. 40, II, e permite a conversão em advertência, em ofício reservado e sem registro nos assentamentos, conforme art. 36, parágrafo único.",
+      "C": "INCORRETA. A multa do art. 39 é aplicada cumulativamente com censura ou suspensão quando houver circunstâncias agravantes. Além disso, o dispositivo prevê faixa de uma anuidade até o décuplo, não o sêxtuplo indicado na alternativa. O enunciado afirma que não há agravante.",
+      "D": "INCORRETA. O art. 42 não cria uma sanção autônoma de impedimento para esse comportamento. Ele estabelece que fica impedido de exercer mandato na OAB o profissional a quem forem aplicadas as sanções de suspensão ou exclusão. Não é a consequência aplicável à infração narrada."
+    },
+    "trap": "A FGV quer que você identifique primeiro o verbo do art. 34: DETURPAR julgados para ILUDIR o juiz. Depois faça o caminho da sanção: art. 34, XIV → censura (art. 36, I) → atenuante por ausência de punição anterior (art. 40, II) → possibilidade de conversão em advertência reservada (art. 36, parágrafo único).",
+    "example": "Exemplo prático: em uma petição, a advogada copia apenas parte de um acórdão e altera o sentido do entendimento do tribunal para fazer o juiz acreditar que existe precedente favorável. Isso não é simples interpretação jurídica: se houver deturpação deliberada para iludir o juiz, pode configurar a infração do art. 34, XIV. Se a advogada não tiver punição anterior, essa circunstância pode atenuar a sanção e permitir a conversão da censura em advertência reservada.",
+    "vade": "Vade Mecum: Lei 8.906/1994 → art. 34, XIV; art. 36, I e parágrafo único; art. 37, § 1º (comparação com suspensão); art. 39 (multa); art. 40, II (atenuante); art. 42 (impedimento de exercer mandato na OAB). A paginação varia conforme a edição.",
+    "status": "Questão 3 do XXXVII Exame, Tipo 1 (Branca), aplicada em 26/02/2023. Gabarito B conferido no caderno/gabarito definitivo. Fundamentação conferida no texto oficial da Lei 8.906/1994."
   }
 }
