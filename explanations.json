@@ -6936,5 +6936,73 @@
     "trap": "Duas perguntas diferentes: o evento é acidente do trabalho por equiparação? Sim. Gera estabilidade? Não necessariamente: atenção ao afastamento superior a 15 dias e ao benefício acidentário.",
     "vade": "Vade Mecum: Lei 8.213/1991, arts. 21, IV, c, e 118; Súmula 378, II, do TST.",
     "status": "Fundamentação individualizada. Gabarito cadastrado: C."
+  },
+  "41-77": {
+    "title": "Horário de realização das audiências trabalhistas",
+    "subject": "Direito Processual do Trabalho",
+    "correct": "C",
+    "basis": "CLT, art. 813.",
+    "summary": "As audiências trabalhistas devem ocorrer em dias úteis, entre 8h e 18h, respeitado o limite legal de duração, salvo matéria urgente.",
+    "correctReason": "O art. 813 da CLT estabelece que as audiências serão realizadas entre 8 e 18 horas. A audiência marcada para 17h deve respeitar a ordem da pauta e o limite legal, não havendo garantia de que ocorra exatamente no horário previsto.",
+    "alternatives": {
+      "A": "INCORRETA. A audiência não ocorre independentemente do horário de término das anteriores; deve ser respeitada a pauta e o limite legal.",
+      "B": "INCORRETA. O horário legal não fica inteiramente à livre escolha de cada juiz.",
+      "C": "CORRETA. O art. 813 fixa o período entre 8h e 18h, ressalvada a hipótese legal de matéria urgente.",
+      "D": "INCORRETA. A CLT não determina paralisação geral às 17h30."
+    },
+    "trap": "O limite geral é 8h às 18h. Não confunda horário marcado na pauta com direito a iniciar pontualmente se audiências anteriores atrasarem.",
+    "vade": "Vade: CLT, art. 813.",
+    "status": "Fundamentação individualizada conforme o gabarito cadastrado."
+  },
+  "41-78": {
+    "title": "Correção de erro material nos cálculos de liquidação",
+    "subject": "Direito Processual do Trabalho",
+    "correct": "D",
+    "basis": "CLT, arts. 879, § 2º, e 897-A, § 1º; CPC, art. 494, I.",
+    "summary": "Erros materiais ou de cálculo podem ser corrigidos, inclusive após o prazo de impugnação, sem que isso signifique rediscutir o mérito da condenação.",
+    "correctReason": "A ausência de inclusão dos honorários sucumbenciais já deferidos na sentença configura erro material de cálculo. O erro pode ser corrigido, mesmo após o prazo de impugnação da liquidação, pois não altera o título executivo nem rediscute o mérito.",
+    "alternatives": {
+      "A": "INCORRETA. O erro material não extingue o direito aos honorários já reconhecidos na decisão transitada em julgado.",
+      "B": "INCORRETA. Não é necessária ação autônoma para corrigir erro material na conta do próprio processo.",
+      "C": "INCORRETA. A correção de erro material não depende de concordância expressa do executado.",
+      "D": "CORRETA. Erros materiais de cálculo podem ser corrigidos mesmo após o prazo de impugnação."
+    },
+    "trap": "Erro material não se confunde com rediscussão do mérito. Pode ser corrigido para que a conta reflita o título judicial.",
+    "vade": "Vade: CLT, art. 879, § 2º, e art. 897-A, § 1º; CPC, art. 494, I.",
+    "status": "Fundamentação individualizada conforme o gabarito cadastrado."
+  },
+  "41-79": {
+    "title": "Agravo de petição contra decisão em embargos à execução",
+    "subject": "Direito Processual do Trabalho",
+    "correct": "B",
+    "basis": "CLT, art. 897, alínea a, e § 1º.",
+    "summary": "Da decisão do juiz na execução trabalhista, inclusive em embargos à execução, cabe agravo de petição, no prazo de oito dias.",
+    "correctReason": "O juiz julgou improcedentes os embargos à execução e manteve o valor executado. Trata-se de decisão proferida na fase de execução, impugnável por agravo de petição, conforme art. 897, a, da CLT. O agravante deve delimitar justificadamente as matérias e os valores impugnados.",
+    "alternatives": {
+      "A": "INCORRETA. Agravo de instrumento é utilizado, em regra, para destrancar recurso cuja interposição foi denegada.",
+      "B": "CORRETA. O agravo de petição é o recurso próprio contra decisões do juiz na execução trabalhista.",
+      "C": "INCORRETA. Recurso ordinário é cabível, em regra, contra decisões definitivas ou terminativas das Varas do Trabalho na fase de conhecimento.",
+      "D": "INCORRETA. Recurso de revista tem cabimento restrito e não é o recurso ordinário contra decisão de embargos à execução."
+    },
+    "trap": "Execução trabalhista = agravo de petição. Lembre do prazo de oito dias e da delimitação de matérias e valores.",
+    "vade": "Vade: CLT, art. 897, a e § 1º.",
+    "status": "Fundamentação individualizada conforme o gabarito cadastrado."
+  },
+  "41-80": {
+    "title": "Recurso contra decisão do TRT em habeas corpus",
+    "subject": "Direito Processual do Trabalho",
+    "correct": "A",
+    "basis": "CLT, art. 895, II; Constituição Federal, art. 114, IV.",
+    "summary": "Da decisão definitiva ou terminativa do TRT em processo de sua competência originária, como habeas corpus, cabe recurso ordinário ao TST.",
+    "correctReason": "O habeas corpus foi julgado originariamente pelo TRT e houve decisão colegiada de mérito denegando a ordem. O recurso cabível é o ordinário para o Tribunal Superior do Trabalho, conforme art. 895, II, da CLT.",
+    "alternatives": {
+      "A": "CORRETA. Cabe recurso ordinário ao TST contra decisão definitiva ou terminativa do TRT em processo de sua competência originária.",
+      "B": "INCORRETA. Agravo de petição é recurso da execução trabalhista e não se dirige ao STJ nessa hipótese.",
+      "C": "INCORRETA. Recurso de revista não é o instrumento cabível contra decisão originária do TRT em habeas corpus.",
+      "D": "INCORRETA. Agravo de instrumento não é dirigido ao próprio TRT para revisar decisão colegiada de mérito em habeas corpus."
+    },
+    "trap": "Se o TRT julga habeas corpus em competência originária e denega a ordem, o recurso é ordinário ao TST.",
+    "vade": "Vade: CLT, art. 895, II; CF, art. 114, IV.",
+    "status": "Fundamentação individualizada conforme o gabarito cadastrado."
   }
 }
