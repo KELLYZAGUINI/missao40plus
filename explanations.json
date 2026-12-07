@@ -1454,5 +1454,23 @@
     "vade": "Vade Mecum: CLT → arts. 789 e 836; CPC → art. 966. A paginação varia conforme a edição.",
     "example": "Uma empresa de grande porte pretende rescindir sentença trabalhista por nulidade de citação. Além de recolher as custas aplicáveis, deve realizar o depósito prévio de 20% do valor da causa, salvo se comprovar hipótese legal de dispensa.",
     "status": "Fundamentação conferida na CLT e no CPC. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "37-7": {
+    "title": "Questão anulada pela banca",
+    "subject": "Ética",
+    "correct": "ANULADA",
+    "summary": "A questão 7 do 37º Exame, caderno Tipo 1, foi anulada no gabarito definitivo da OAB. Não há alternativa correta a ser marcada.",
+    "basis": "Gabarito definitivo da OAB para o 37º Exame, caderno Tipo 1: questão 7 anulada. A Coordenação Nacional do Exame de Ordem comunicou a anulação em 16/03/2023.",
+    "correctReason": "Questão anulada. A pontuação foi atribuída a todos os examinandos, conforme comunicado oficial da OAB.",
+    "alternatives": {
+      "A": "Não se aplica: questão anulada.",
+      "B": "Não se aplica: questão anulada.",
+      "C": "Não se aplica: questão anulada.",
+      "D": "Não se aplica: questão anulada."
+    },
+    "trap": "Não perca tempo tentando memorizar uma letra como correta: a banca anulou a questão.",
+    "vade": "Não há artigo a localizar para fins de gabarito, pois a questão foi anulada pela banca.",
+    "example": "No simulado, a questão deve aparecer como ANULADA e não contar como erro ou acerto por alternativa.",
+    "status": "ANULADA no gabarito definitivo."
   }
 }
