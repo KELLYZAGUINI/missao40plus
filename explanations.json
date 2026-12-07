@@ -464,5 +464,95 @@
     "vade": "Vade Mecum: Código Tributário Nacional → arts. 151, V; 205; e 206. A paginação varia conforme a edição.",
     "example": "Uma empresa discute judicialmente um lançamento de ISS e obtém tutela antecipada suspendendo a cobrança. Enquanto não houver outro débito impeditivo, pode obter CPEN para participar de licitação, pois o crédito está suspenso.",
     "status": "Fundamentação conferida no Código Tributário Nacional e na orientação do STJ sobre certidões fiscais. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "37-26": {
+    "title": "Ação anulatória para desconstituir lançamento tributário",
+    "subject": "Direito Tributário",
+    "correct": "B",
+    "summary": "A instituição assistencial já foi notificada de lançamento de IRPJ e pretende desconstituí-lo com ampla produção de provas contábeis e periciais. A via adequada é a ação anulatória de débito fiscal. O mandado de segurança não comporta dilação probatória, e a controvérsia exige exame documental e técnico.",
+    "basis": "Constituição Federal, art. 150, VI, c: imunidade de impostos sobre patrimônio, renda ou serviços das instituições de educação e de assistência social sem fins lucrativos que atendam aos requisitos legais. CTN, art. 14: requisitos para fruição da imunidade. CPC, art. 19, I: admite ação declaratória sobre existência ou inexistência de relação jurídica; porém, havendo lançamento constituído cuja desconstituição se busca, a ação anulatória é a via adequada. Lei 12.016/2009, art. 1º: mandado de segurança exige direito líquido e certo demonstrável por prova pré-constituída.",
+    "correctReason": "Já existe lançamento tributário referente aos exercícios de 2018 a 2021 e a instituição pretende anulá-lo. Além disso, a própria narrativa informa que serão necessários livros contábeis, documentos, parecer de auditoria e perícia judicial. A ação anulatória permite instrução probatória ampla, adequada à discussão sobre o preenchimento dos requisitos da imunidade.",
+    "alternatives": {
+      "A": "INCORRETA. O mandado de segurança exige prova pré-constituída e não admite dilação probatória. A necessidade de perícia e exame aprofundado de documentos torna inadequada essa via.",
+      "B": "CORRETA. A ação anulatória é adequada para desconstituir lançamento já efetuado e permite produção de prova documental, pericial e demais meios necessários.",
+      "C": "INCORRETA. A ação declaratória é especialmente adequada para obter declaração sobre a existência ou inexistência de relação jurídico-tributária, mas aqui já existe lançamento constituído e a pretensão é anulá-lo, com instrução probatória ampla.",
+      "D": "INCORRETA. A medida cautelar fiscal é instrumento de proteção do crédito tributário utilizado pela Fazenda Pública, não ação do contribuinte para anular lançamento."
+    },
+    "trap": "Duas pistas definem a resposta: o crédito já foi lançado (pretensão anulatória) e há necessidade de perícia (não cabe mandado de segurança). Não confunda ação declaratória preventiva com ação anulatória repressiva.",
+    "vade": "Vade Mecum: Constituição Federal → art. 150, VI, c; CTN → art. 14; CPC → art. 19, I; Lei 12.016/2009 → art. 1º. A paginação varia conforme a edição.",
+    "example": "Uma entidade beneficente recebe auto de lançamento de IRPJ e precisa demonstrar por perícia contábil que cumpriu os requisitos legais da imunidade. Como o lançamento já existe e a prova exige instrução, ajuíza ação anulatória para desconstituí-lo.",
+    "status": "Fundamentação conferida na Constituição, no CTN e na legislação processual. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "37-27": {
+    "title": "Desapropriação em contratação semi-integrada e matriz de riscos",
+    "subject": "Direito Administrativo",
+    "correct": "D",
+    "summary": "Na contratação integrada ou semi-integrada, o edital e o contrato devem prever as providências necessárias à desapropriação autorizada pelo Poder Público, inclusive responsáveis por cada fase, pagamento das indenizações, estimativa e distribuição objetiva dos riscos. A matriz de riscos deve ser observada, inclusive quanto a eventos supervenientes que tenham sido alocados às partes.",
+    "basis": "Lei 14.133/2021, art. 46, § 4º, incisos I a V: disciplina a previsão de providências para efetivação de desapropriação autorizada pelo Poder Público nos regimes integrado e semi-integrado. Art. 103, caput e §§ 4º e 5º: permite matriz de alocação de riscos, que define o equilíbrio econômico-financeiro inicial em relação a eventos supervenientes e deve ser observada nos pleitos das partes; riscos assumidos não geram, em regra, direito ao restabelecimento do equilíbrio.",
+    "correctReason": "A Lei 14.133/2021 permite que o edital e o contrato atribuam ao contratado providências e responsabilidades ligadas às fases do procedimento expropriatório, inclusive o pagamento da indenização, desde que a desapropriação tenha sido autorizada pelo Poder Público. A lei exige distribuição objetiva de riscos e inclui expressamente diferenças de custo e danos decorrentes de atraso na disponibilização dos bens. Se o risco foi validamente alocado na matriz, a repartição deve ser respeitada.",
+    "alternatives": {
+      "A": "INCORRETA. O art. 46, § 4º, permite que o edital e o contrato atribuam ao contratado responsabilidades por fases do procedimento expropriatório, desde que a desapropriação tenha sido autorizada pelo Poder Público.",
+      "B": "INCORRETA. O contratado não pode editar o decreto expropriatório. A declaração de utilidade pública ou interesse social é ato de autoridade pública competente; o particular pode assumir providências materiais e procedimentais previstas no contrato, não exercer competência pública de declarar a desapropriação.",
+      "C": "INCORRETA. A lei não determina que a indenização seja necessariamente paga pelo contratante. O art. 46, § 4º, II, exige que o edital e o contrato indiquem a responsabilidade pelo pagamento das indenizações.",
+      "D": "CORRETA. A matriz de riscos deve ser observada na solução de pleitos, inclusive quanto a eventos supervenientes, e os riscos assumidos não autorizam automaticamente reequilíbrio econômico-financeiro."
+    },
+    "trap": "A pegadinha é confundir a declaração de desapropriação — ato estatal — com as providências materiais e financeiras do procedimento, que podem ser alocadas contratualmente. Também não confunda fato imprevisível com risco não alocado: a matriz define quem suporta os riscos que foram atribuídos.",
+    "vade": "Vade Mecum: Lei 14.133/2021 → art. 46, § 4º, incisos I a V, e art. 103, especialmente §§ 4º e 5º. A paginação varia conforme a edição.",
+    "example": "O Poder Público autoriza a desapropriação e o contrato semi-integrado atribui à empresa contratada a condução das etapas administrativas permitidas e o pagamento da indenização. Se o edital também aloca à contratada o risco de atraso, a matriz orienta quem suporta os efeitos financeiros desse evento.",
+    "status": "Fundamentação conferida na Lei 14.133/2021, especialmente nos arts. 46, § 4º, e 103. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "37-28": {
+    "title": "Declaração de imposto de renda para posse e exercício em cargo público",
+    "subject": "Direito Administrativo",
+    "correct": "A",
+    "summary": "Na redação atual da Lei de Improbidade Administrativa, a posse e o exercício de agente público ficam condicionados à apresentação da declaração de imposto de renda e proventos apresentada à Receita Federal, para arquivamento no serviço de pessoal competente. Portanto, a exigência é obrigatória.",
+    "basis": "Lei 8.429/1992 (Lei de Improbidade Administrativa), art. 13, caput, com redação dada pela Lei 14.230/2021: a posse e o exercício de agente público ficam condicionados à apresentação da declaração de imposto de renda e proventos de qualquer natureza apresentada à Secretaria Especial da Receita Federal, para arquivamento no serviço de pessoal competente. Art. 13, §§ 2º e 3º: atualização anual e na saída do cargo; recusa ou declaração falsa sujeita o agente à pena de demissão, sem prejuízo de outras sanções.",
+    "correctReason": "O enunciado pergunta expressamente pela redação atual da Lei de Improbidade. Após a Lei 14.230/2021, o art. 13, caput, passou a condicionar a posse e o exercício à apresentação da declaração de imposto de renda apresentada à Receita Federal. Assim, Fernanda deve entregá-la para arquivamento no serviço de pessoal.",
+    "alternatives": {
+      "A": "CORRETA. É exatamente a exigência do art. 13, caput, da Lei 8.429/1992, na redação dada pela Lei 14.230/2021.",
+      "B": "INCORRETA. A lei não condiciona apenas o pagamento dos vencimentos; condiciona a própria posse e o exercício do cargo à apresentação da declaração.",
+      "C": "INCORRETA. O dispositivo não exige prévia ordem judicial de quebra de sigilo fiscal. A própria lei impõe a apresentação da declaração pelo agente público.",
+      "D": "INCORRETA. A alternativa inverte a regra legal. A apresentação é condição para posse e exercício; além disso, a consequência expressa do § 3º para recusa é demissão, sem prejuízo de outras sanções, e não a regra dos 30 dias após a posse descrita."
+    },
+    "trap": "A FGV quer que você conheça a alteração da Lei 14.230/2021. Não use a redação antiga do art. 13: hoje a posse e o exercício ficam condicionados à apresentação da declaração de IR.",
+    "vade": "Vade Mecum: Lei 8.429/1992 (Lei de Improbidade Administrativa) → art. 13, caput e §§ 2º e 3º. Confira a redação dada pela Lei 14.230/2021. A paginação varia conforme a edição.",
+    "example": "Uma candidata aprovada em concurso para auditora fiscal é convocada para posse. O órgão pode exigir a declaração de imposto de renda apresentada à Receita Federal, para arquivamento no setor de pessoal, como condição legal para posse e exercício.",
+    "status": "Fundamentação conferida na redação vigente do art. 13 da Lei 8.429/1992, alterada pela Lei 14.230/2021. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "37-29": {
+    "title": "Concessão administrativa para serviços em presídio",
+    "subject": "Direito Administrativo",
+    "correct": "D",
+    "summary": "A concessão administrativa é modalidade de parceria público-privada em que a Administração Pública é usuária direta ou indireta do serviço, ainda que haja obras e fornecimento de bens. O objeto descrito é possível porque reúne serviços de limpeza, manutenção, alimentação e vestuário, não se limitando ao fornecimento isolado de mão de obra, equipamentos ou obra pública. Atividades típicas de segurança pública e poder de polícia não podem ser delegadas.",
+    "basis": "Lei 11.079/2004, art. 2º, § 2º: define concessão administrativa como contrato de prestação de serviços de que a Administração seja usuária direta ou indireta, mesmo com execução de obra ou fornecimento de bens. Art. 2º, § 4º, III: veda PPP cujo objeto único seja fornecimento de mão de obra, equipamentos e instalação ou execução de obra pública. Art. 4º, III: estabelece a indelegabilidade das funções de regulação, jurisdicional, exercício do poder de polícia e outras atividades exclusivas do Estado.",
+    "correctReason": "O Estado será o usuário direto ou indireto dos serviços prestados no presídio, sem cobrança de tarifa dos detentos, o que se ajusta à concessão administrativa. O objeto envolve um conjunto de serviços e manutenção, não apenas fornecimento de mão de obra. A segurança pública e as funções de polícia permanecem indelegáveis, mas não integram o objeto descrito.",
+    "alternatives": {
+      "A": "INCORRETA. A concessão patrocinada pressupõe tarifa cobrada dos usuários acrescida de contraprestação pública. Como não haverá tarifa e a Administração é usuária do serviço, a modalidade é administrativa.",
+      "B": "INCORRETA. O prazo mínimo de prestação de serviço em PPP é de cinco anos, e a lei não estabelece prazo máximo de dois anos. O art. 5º, I, prevê prazo compatível com a amortização dos investimentos, limitado a 35 anos.",
+      "C": "INCORRETA. As funções de regulação, jurisdição, poder de polícia e outras atividades exclusivas do Estado são indelegáveis, conforme art. 4º, III, da Lei 11.079/2004. A segurança pública não pode ser transferida como núcleo de função estatal.",
+      "D": "CORRETA. O objeto é possível porque não consiste exclusivamente em fornecimento de mão de obra, equipamentos ou execução de obra pública, vedação do art. 2º, § 4º, III."
+    },
+    "trap": "Diferencie concessão patrocinada (tarifa + contraprestação pública) de concessão administrativa (Administração usuária direta ou indireta). E memorize a vedação: PPP não pode ter como objeto único mão de obra, equipamentos ou obra pública.",
+    "vade": "Vade Mecum: Lei 11.079/2004 → arts. 2º, §§ 1º, 2º e 4º; 4º, III; e 5º, I. A paginação varia conforme a edição.",
+    "example": "O Estado pode contratar uma PPP para construir e manter instalações prisionais, fornecer refeições e cuidar da limpeza e manutenção. A direção, a custódia e o exercício do poder de polícia permanecem sob responsabilidade estatal.",
+    "status": "Fundamentação conferida na Lei 11.079/2004. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "37-30": {
+    "title": "Manifestação à ouvidoria e vedação de exigência de motivos",
+    "subject": "Direito Administrativo",
+    "correct": "A",
+    "summary": "O usuário de serviço público pode apresentar manifestação à ouvidoria sem ter de justificar os motivos que o levaram a fazê-la. A identificação pode ser exigida, mas não pode conter exigências que inviabilizem o exercício do direito.",
+    "basis": "Lei 13.460/2017, art. 9º: o usuário pode apresentar manifestações perante a Administração acerca da prestação de serviços públicos. Art. 10, caput: a manifestação será dirigida à ouvidoria e conterá identificação do requerente. Art. 10, § 1º: a identificação não pode conter exigências que inviabilizem a manifestação. Art. 10, § 2º: são vedadas exigências relativas aos motivos determinantes da apresentação da manifestação.",
+    "correctReason": "Felipe quer comunicar falhas na prestação de serviço público federal. A Lei 13.460/2017 assegura esse direito e proíbe que a Administração exija explicação sobre os motivos que levaram o usuário a se manifestar. A identificação é admitida, mas não pode ser usada para inviabilizar a manifestação.",
+    "alternatives": {
+      "A": "CORRETA. O art. 10, § 2º, da Lei 13.460/2017 proíbe expressamente exigências relativas aos motivos determinantes da manifestação perante a ouvidoria.",
+      "B": "INCORRETA. O usuário pode provocar a via administrativa para reclamar da prestação de serviço público, mesmo quando executado por concessionária. A Lei 13.460/2017 alcança os direitos dos usuários de serviços públicos.",
+      "C": "INCORRETA. A Administração deve zelar pela adequada prestação do serviço e pode exigir da concessionária o respeito aos princípios e deveres legais, contratuais e regulatórios.",
+      "D": "INCORRETA. A manifestação deve conter identificação, mas o art. 10, § 1º, proíbe exigências que inviabilizem seu exercício. Portanto, o órgão não pode impor requisito excessivo que impeça o usuário de se manifestar."
+    },
+    "trap": "A diferença é: identificação pode ser exigida; justificativa dos motivos, não. E a identificação não pode virar barreira que inviabilize a manifestação.",
+    "vade": "Vade Mecum: Lei 13.460/2017 → arts. 9º e 10, especialmente §§ 1º e 2º. A paginação varia conforme a edição.",
+    "example": "Um usuário reclama que uma concessionária interrompe frequentemente o serviço. A ouvidoria pode solicitar identificação nos termos legais, mas não pode exigir que ele prove por que decidiu reclamar ou impor cadastro impossível de concluir.",
+    "status": "Fundamentação conferida na Lei 13.460/2017. Gabarito definitivo do caderno Tipo 1: A."
   }
 }
