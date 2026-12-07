@@ -5202,5 +5202,90 @@
     "trap": "Não confunda estabelecimento empresarial com o local em que a atividade é exercida. O Código Civil permite local físico ou virtual e define o endereço para registro.",
     "vade": "Vade Mecum: Código Civil, art. 1.142, §§ 1º a 3º; Lei 14.195/2021, alterações no Código Civil.",
     "status": "Fundamentação conferida no Código Civil, com redação da Lei 14.195/2021, e no caderno oficial Tipo 1. Gabarito definitivo da OAB conferido."
+  },
+  "40-51": {
+    "title": "Complementação da apelação após embargos de declaração",
+    "subject": "Direito Processual Civil",
+    "correct": "B",
+    "summary": "Se os embargos de declaração forem acolhidos e modificarem a sentença, a parte que já apelou pode complementar ou alterar as razões da apelação, mas somente nos limites da modificação. Não precisa apresentar um segundo recurso.",
+    "basis": "Código de Processo Civil, art. 1.024, §§ 4º e 5º. O § 4º assegura ao embargado que já interpôs outro recurso o direito de complementar ou alterar suas razões, nos exatos limites da modificação, em 15 dias da intimação do julgamento dos embargos. O § 5º dispensa ratificação quando os embargos são rejeitados ou não alteram a conclusão do julgamento.",
+    "correctReason": "Gustavo já interpôs apelação. Felipe, por sua vez, opôs embargos para aumentar os honorários. Se os embargos forem acolhidos com alteração da sentença, Gustavo poderá ajustar as razões de sua apelação quanto ao que foi modificado. É exatamente a solução prevista no art. 1.024, § 4º.",
+    "alternatives": {
+      "A": "INCORRETA. Não se apresenta uma nova apelação. O recurso já interposto é aproveitado; se houver modificação, cabe complementar ou alterar suas razões nos limites da mudança.",
+      "B": "CORRETA. É a providência expressamente autorizada pelo art. 1.024, § 4º, do CPC, se o acolhimento dos embargos modificar a decisão.",
+      "C": "INCORRETA. A ratificação não é exigida. Pelo § 5º, se os embargos forem rejeitados ou não alterarem a conclusão do julgamento, o recurso anteriormente interposto será processado independentemente de ratificação.",
+      "D": "INCORRETA. Mesmo que os embargos sejam acolhidos, não se exige nova apelação; a lei prevê complementação ou alteração das razões do recurso já apresentado."
+    },
+    "trap": "Atenção à diferença: embargos rejeitados ou sem efeito modificativo = não precisa ratificar; embargos acolhidos com mudança = pode complementar ou alterar o recurso já interposto, apenas no limite da mudança.",
+    "vade": "Vade Mecum: Código de Processo Civil, art. 1.024, §§ 4º e 5º.",
+    "status": "Fundamentação conferida no CPC, art. 1.024, §§ 4º e 5º, e resposta confrontada com o gabarito armazenado do caderno Tipo 1."
+  },
+  "40-52": {
+    "title": "Recurso contra decisão que mantém o sobrestamento em repetitivo",
+    "subject": "Direito Processual Civil",
+    "correct": "D",
+    "summary": "Quando o relator, no tribunal, decide o requerimento para excluir um recurso do sobrestamento decorrente do julgamento de recursos repetitivos, a decisão pode ser impugnada por agravo interno. No caso, o recurso especial da loja foi mantido sobrestado apesar da alegação de intempestividade.",
+    "basis": "Código de Processo Civil, art. 1.037, §§ 9º a 13, especialmente § 13, II, combinado com art. 1.021. O § 13 prevê agravo de instrumento se a decisão for proferida no primeiro grau e agravo interno se for decisão de relator.",
+    "correctReason": "Leonardo pediu a exclusão do recurso especial do sobrestamento, alegando que ele era intempestivo. Como o pedido foi decidido no âmbito do tribunal por decisão de relator, o recurso cabível é o agravo interno, dirigido ao órgão colegiado competente, nos termos do art. 1.037, § 13, II, do CPC.",
+    "alternatives": {
+      "A": "INCORRETA. A decisão não é irrecorrível: o CPC prevê expressamente recurso contra a decisão que resolve o requerimento de distinção/exclusão do sobrestamento.",
+      "B": "INCORRETA. Reclamação não é o recurso específico previsto para impugnar essa decisão. O CPC estabelece agravo interno quando a decisão é de relator no tribunal.",
+      "C": "INCORRETA. Ação rescisória não é instrumento para atacar essa decisão interlocutória durante o procedimento. Ela tem hipóteses próprias, ligadas à desconstituição de decisão de mérito transitada em julgado.",
+      "D": "CORRETA. Cabe agravo interno contra a decisão do relator que resolve o requerimento de exclusão do sobrestamento, conforme art. 1.037, § 13, II, do CPC."
+    },
+    "trap": "Guarde a bifurcação do art. 1.037, § 13: decisão no primeiro grau = agravo de instrumento; decisão de relator no tribunal = agravo interno. A banca quer que você identifique onde a decisão foi proferida.",
+    "vade": "Vade Mecum: Código de Processo Civil, art. 1.037, §§ 9º a 13, especialmente § 13, II; art. 1.021 (agravo interno).",
+    "status": "Fundamentação conferida no CPC, art. 1.037, § 13, II, e art. 1.021. Resposta confrontada com o gabarito armazenado do caderno Tipo 1."
+  },
+  "40-53": {
+    "title": "Dever do executado de indicar bens à penhora",
+    "subject": "Direito Processual Civil",
+    "correct": "B",
+    "summary": "O executado que, depois de intimado, não informa quais são e onde estão os bens sujeitos à penhora, seus valores e a prova de propriedade, nem apresenta certidão negativa de ônus quando cabível, pratica ato atentatório à dignidade da justiça. Pode receber multa de até 20% do débito atualizado.",
+    "basis": "Código de Processo Civil, art. 774, V e parágrafo único. O inciso V descreve a omissão do executado intimado; o parágrafo único prevê multa de até 20% do valor atualizado do débito, revertida ao exequente, sem prejuízo de outras sanções processuais ou materiais. O art. 798, II, c, também prevê que o exequente indique, sempre que possível, bens suscetíveis de penhora.",
+    "correctReason": "Luzia reconheceu a dívida em documento particular assinado por duas testemunhas, título executivo extrajudicial nos termos do art. 784, III, do CPC. Após a intimação, se ela não indicar os bens, local, valor e prova de propriedade — e certidão negativa de ônus, se cabível — sua omissão pode configurar ato atentatório à dignidade da justiça, exatamente como diz a alternativa B.",
+    "alternatives": {
+      "A": "INCORRETA. A multa é expressamente autorizada pelo art. 774, parágrafo único, do CPC, quando configurada uma das condutas do artigo.",
+      "B": "CORRETA. Reproduz o conteúdo do art. 774, V, do CPC: a omissão do executado intimado em indicar os bens e apresentar as informações exigidas pode configurar ato atentatório.",
+      "C": "INCORRETA. O limite legal não é superior a 30%; a multa não pode ultrapassar 20% do débito atualizado. Além disso, a lei ressalva expressamente a possibilidade de outras sanções processuais ou materiais.",
+      "D": "INCORRETA. O exequente deve indicar bens penhoráveis sempre que possível (art. 798, II, c), mas isso não elimina o dever legal do executado intimado previsto no art. 774, V."
+    },
+    "trap": "Não confunda o dever do credor de indicar bens quando possível com o dever do devedor de colaborar após intimação. E memorize: multa de até 20%, não 30%, sem prejuízo de outras sanções.",
+    "vade": "Vade Mecum: Código de Processo Civil, arts. 774, V e parágrafo único; 784, III; e 798, II, c.",
+    "status": "Fundamentação conferida no CPC, arts. 774, 784 e 798, e resposta confrontada com o gabarito armazenado do caderno Tipo 1."
+  },
+  "40-54": {
+    "title": "Atuação do advogado sem procuração para evitar preclusão",
+    "subject": "Direito Processual Civil",
+    "correct": "A",
+    "summary": "O advogado pode praticar ato processual sem procuração quando isso for necessário para evitar preclusão, decadência ou prescrição, ou para realizar ato urgente. Depois, deve apresentar o mandato no prazo legal de 15 dias, prorrogável por igual período por decisão judicial.",
+    "basis": "Código de Processo Civil, art. 104, caput e §§ 1º e 2º. A regra geral exige procuração, mas o caput abre exceção para evitar preclusão, decadência ou prescrição, ou para ato urgente. O § 1º estabelece 15 dias para exibir a procuração, prorrogáveis por igual período por despacho do juiz; o § 2º disciplina a consequência da falta de ratificação.",
+    "correctReason": "O prazo para contestar está correndo. A apresentação da defesa é necessária para evitar a preclusão, de modo que Júlio pode protocolar a contestação sem aguardar a procuração. Deverá juntar o instrumento de mandato em 15 dias, prazo que pode ser prorrogado por mais 15 dias mediante despacho judicial.",
+    "alternatives": {
+      "A": "CORRETA. Aplica a exceção do art. 104 do CPC: o advogado pode atuar para evitar preclusão e deve apresentar a procuração em 15 dias, prorrogáveis por igual período.",
+      "B": "INCORRETA. A lei não condiciona a atuação urgente à concordância da parte contrária. A autorização decorre diretamente do art. 104 do CPC.",
+      "C": "INCORRETA. A alternativa ignora a exceção legal que permite a prática do ato para evitar preclusão. Aguardar o retorno da cliente poderia fazer perder o prazo da contestação.",
+      "D": "INCORRETA. O art. 104 não diferencia direitos disponíveis e indisponíveis. A exceção legal depende da finalidade urgente ou da necessidade de evitar preclusão, decadência ou prescrição."
+    },
+    "trap": "A regra é: advogado atua com procuração. Exceção: pode agir sem ela para evitar preclusão, decadência, prescrição ou praticar ato urgente. Prazo para juntar: 15 dias + possível prorrogação por mais 15.",
+    "vade": "Vade Mecum: Código de Processo Civil, art. 104, caput e §§ 1º e 2º.",
+    "status": "Fundamentação conferida no CPC, art. 104, e resposta confrontada com o gabarito armazenado do caderno Tipo 1."
+  },
+  "40-55": {
+    "title": "Prazo em dobro da Fazenda Pública e intimação eletrônica",
+    "subject": "Direito Processual Civil",
+    "correct": "D",
+    "summary": "A Fazenda Pública tem prazo em dobro para suas manifestações processuais. Como os embargos de declaração têm prazo comum de 5 dias úteis, o Estado dispõe de 10 dias úteis. A intimação pessoal pode ocorrer por meio eletrônico.",
+    "basis": "Código de Processo Civil, art. 183, caput e § 1º: prazo em dobro para a Fazenda Pública e intimação pessoal por carga, remessa ou meio eletrônico. Art. 1.023: prazo de 5 dias para embargos de declaração. Arts. 219 e 231, V: contagem em dias úteis e termo inicial da intimação eletrônica. Art. 218, § 4º: ato praticado antes do início do prazo é considerado tempestivo.",
+    "correctReason": "O Estado de Minas Gerais integra a Fazenda Pública e tem prazo em dobro para todas as manifestações processuais. Os embargos de declaração, cujo prazo ordinário é de 5 dias, podem ser opostos em 10 dias úteis. Na intimação eletrônica, o termo inicial segue o art. 231, V, do CPC: dia útil seguinte à consulta ou ao término do prazo para consulta.",
+    "alternatives": {
+      "A": "INCORRETA. O prazo da apelação é de 15 dias úteis para a parte em geral (art. 1.003, § 5º), mas, para a Fazenda Pública, é contado em dobro: 30 dias úteis, conforme art. 183.",
+      "B": "INCORRETA. A intimação pessoal da Fazenda Pública não precisa ocorrer exclusivamente por carga ou remessa. O art. 183, § 1º, admite expressamente o meio eletrônico.",
+      "C": "INCORRETA. O recurso interposto antes do termo inicial não é intempestivo. O art. 218, § 4º, considera tempestivo o ato praticado antes do início do prazo.",
+      "D": "CORRETA. O prazo comum dos embargos é de 5 dias; em dobro para a Fazenda Pública, resulta em 10 dias úteis, com contagem a partir do marco da intimação eletrônica."
+    },
+    "trap": "Faça a conta sem cair na pegadinha: embargos = 5 dias; Fazenda Pública = prazo em dobro; resultado = 10 dias úteis. A intimação eletrônica também é intimação pessoal para esse fim.",
+    "vade": "Vade Mecum: Código de Processo Civil, arts. 183, caput e § 1º; 218, § 4º; 219; 231, V; 1.003, § 5º; e 1.023.",
+    "status": "Fundamentação conferida no CPC, arts. 183, 218, 219, 231 e 1.023, e resposta confrontada com o gabarito armazenado do caderno Tipo 1."
   }
 }
