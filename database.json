@@ -3,7 +3,7 @@
     "edition": 37,
     "type": 1,
     "color": "Branca",
-    "key_status": "Preliminar",
+    "key_status": "Definitivo",
     "source_proof_pdf_page_start": 3,
     "questions": [
       {
@@ -184,7 +184,7 @@
           }
         ],
         "raw_text": "Pedro, advogado, é investigado criminalmente, em conjunto com \nAntônio, seu ex-cliente, e Matheus, juiz da comarca, em razão de sua \nsuposta participação em atos fraudulentos que importaram o \npagamento de benefícios previdenciários indevidos.  \nNo âmbito das investigações, a autoridade judiciária competente \ndetermina medida cautelar de busca e apreensão que importa \nviolação do local de trabalho de Pedro. Posteriormente, Pedro é \nconsultado pelo órgão encarregado da investigação criminal acerca \nde seu interesse na celebração de acordo de colaboração premiada.  \nSobre essas medidas, assinale a afirmativa correta.   \nA) É válida a medida de busca e apreensão executada no local de \ntrabalho de Pedro se fundada exclusivamente em declarações de \noutro colaborador, sem confirmação por outros meios de prova. \nB) Em hipótese excepcional, podem ser usados na investigação \ndocumentos, mídias e objetos pertencentes a outros clientes de \nPedro. \nC) Se Pedro efetuar colaboração premiada contra Antônio, tal ato \nimportará em processo disciplinar, que poderá culminar com a \naplicação da sanção de exclusão. \nD) Se Pedro efetuar colaboração premiada contra Matheus, não \nestará sujeito às penas relativas ao crime de violação do segredo \nprofissional.",
-        "answer": "D",
+        "answer": "ANULADA",
         "source_pdf_page": 4,
         "validated_options": true
       },
@@ -1796,7 +1796,7 @@
           }
         ],
         "raw_text": "Nise é acusada em um processo penal pela prática de delito de \nestelionato (pena: 1 a 5 anos de reclusão) e possui condenação \ndefinitiva pelo mesmo delito. Nise é paciente psiquiátrica e laudo \npericial constatou a sua completa incapacidade de se autodeterminar \nde acordo com o entendimento acerca da ilicitude do fato que lhe é \nimputado.  \nSobre a influência deste diagnóstico sobre processos atuais ou já \njulgados, assinale a afirmativa correta. \nA) Se a insanidade for contemporânea ao fato delituoso, ainda que \neventualmente curada no curso do processo, poderá haver \naplicação da medida de segurança.  \nB) Se a insanidade mental ocorreu no curso da execução penal, e \nhouver a conversão em medida de segurança, o posterior \nrestabelecimento importa na cessação da periculosidade, e \nconsequente extinção da punibilidade. \nC) Se a insanidade mental for subsequente aos fatos, constatada \ndurante o curso do processo, ser-lhe-á nomeado curador, sob \npena de nulidade, podendo a sentença, ao final, aplicar a medida \nde segurança ou aplicar pena, deixando-a suspensa. \nD) Se a sentença houver aplicado medida de segurança, o Juiz da \nExecução Penal poderá reconverter as penas em privativa de \nliberdade, se constatada a cura da doença mental que atingia a \nsegurada.",
-        "answer": "B",
+        "answer": "ANULADA",
         "source_pdf_page": 20,
         "validated_options": true
       },
