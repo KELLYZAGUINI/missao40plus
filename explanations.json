@@ -6664,5 +6664,141 @@
     "trap": "Não chame de embargos infringentes: é técnica de ampliação do colegiado. Lembre também que há hipóteses específicas e que a sustentação oral é permitida perante os novos julgadores.",
     "vade": "Vade Mecum: CPC, art. 942, caput e §§ 1º e 2º.",
     "status": "Fundamentação individualizada. Gabarito cadastrado: B."
+  },
+  "41-57": {
+    "title": "Tentativa de furto e corrupção de menores",
+    "subject": "Direito Penal",
+    "correct": "A",
+    "summary": "Para a consumação do furto, exige-se a inversão da posse do bem, ainda que por breve período. Se os agentes são impedidos antes de obter a posse autônoma da mercadoria, a conduta permanece tentada. O delito de corrupção de menores é autônomo e não é absorvido pela qualificadora do concurso de pessoas.",
+    "basis": "Código Penal, arts. 14, II, e 155, § 4º, IV; Lei 8.069/1990, art. 244-B; Súmula 500 do STJ.",
+    "correctReason": "A alternativa A está correta conforme o gabarito cadastrado. Os agentes foram abordados ainda dentro do supermercado, antes de conseguirem consolidar a inversão da posse das mercadorias, o que permite sustentar a tentativa, com redução de pena do art. 14, II, do Código Penal. O concurso de pessoas não absorve o delito autônomo de corrupção de menores.",
+    "alternatives": {
+      "A": "CORRETA. A abordagem antes da inversão da posse permite reconhecer a tentativa, com aplicação da causa de diminuição do art. 14, II, do CP.",
+      "B": "INCORRETA. O valor de R$ 2.000,00 e as circunstâncias do caso não autorizam, automaticamente, o princípio da insignificância. A análise não se limita ao valor da res.",
+      "C": "INCORRETA. A corrupção de menores é delito autônomo, conforme Súmula 500 do STJ, e não é absorvida pela qualificadora do concurso de pessoas no furto.",
+      "D": "INCORRETA. Não há crime impossível. A vigilância e a abordagem dentro do estabelecimento não tornam absolutamente impossível a consumação do furto."
+    },
+    "trap": "Não confunda crime impossível com tentativa. A vigilância do supermercado não torna o furto impossível; a discussão é se houve inversão da posse antes da abordagem.",
+    "vade": "Vade Mecum: Código Penal, arts. 14, II, e 155, § 4º, IV; ECA, art. 244-B; Súmula 500 do STJ.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: A. A consumação do furto exige análise da inversão da posse no caso concreto."
+  },
+  "41-58": {
+    "title": "Regime inicial e substituição da pena para reincidente",
+    "subject": "Direito Penal",
+    "correct": "D",
+    "summary": "A reincidência não impede automaticamente a substituição da pena privativa de liberdade por restritivas de direitos quando não se trata de reincidência específica, desde que a medida seja socialmente recomendável. Para pena de até quatro anos, pode ser fixado regime semiaberto ao reincidente com circunstâncias judiciais favoráveis.",
+    "basis": "Código Penal, arts. 33, § 2º, b e c, 44, II e § 3º, e 77; Súmula 269 do STJ.",
+    "correctReason": "A alternativa D está correta. Douglas é reincidente, mas a condenação anterior foi por lesão corporal no contexto de violência doméstica, enquanto a atual é por furto qualificado, não sendo reincidência específica. O art. 44, § 3º, admite substituição se a medida for socialmente recomendável e a reincidência não decorrer da prática do mesmo crime. Para pena de três anos, o regime semiaberto pode ser fixado ao reincidente, conforme Súmula 269 do STJ, consideradas as circunstâncias judiciais.",
+    "alternatives": {
+      "A": "INCORRETA. A suspensão condicional da pena não é cabível quando a pena privativa de liberdade aplicada supera dois anos, além de haver reincidência dolosa como obstáculo, conforme art. 77 do CP.",
+      "B": "INCORRETA. O regime semiaberto pode ser adequado, mas a substituição por multa substitutiva isolada não corresponde à regra do art. 44, § 2º, para pena superior a um ano, que admite duas restritivas de direitos ou uma restritiva e multa.",
+      "C": "INCORRETA. O regime aberto não é a regra para reincidente com pena de três anos; a Súmula 269 do STJ admite o semiaberto se favoráveis as circunstâncias judiciais. Também não basta indicar apenas uma restritiva de direitos para pena superior a um ano.",
+      "D": "CORRETA. É possível o regime semiaberto e a substituição por duas restritivas de direitos, se presentes os requisitos do art. 44, inclusive a avaliação de que a medida seja socialmente recomendável."
+    },
+    "trap": "Reincidência genérica não é igual à específica. O art. 44, § 3º, permite substituição em certas condições; para pena acima de um ano, confira o art. 44, § 2º.",
+    "vade": "Vade Mecum: Código Penal, arts. 33, § 2º, 44, II e §§ 2º e 3º, e 77; Súmula 269 do STJ.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: D."
+  },
+  "41-59": {
+    "title": "Termo inicial da prescrição em crime sexual contra criança",
+    "subject": "Direito Penal",
+    "correct": "C",
+    "summary": "Nos crimes contra a dignidade sexual ou que envolvam violência contra criança ou adolescente, quando a vítima era menor de 18 anos, o prazo prescricional começa a correr da data em que a vítima completa 18 anos, salvo se a ação penal já tiver sido proposta antes.",
+    "basis": "Código Penal, art. 111, V, com redação da Lei 12.650/2012; art. 109, II (prazo prescricional conforme pena máxima).",
+    "correctReason": "A alternativa C está correta. O art. 111, V, do Código Penal estabelece que, nos crimes contra a dignidade sexual ou que envolvam violência contra criança e adolescente, a prescrição começa a correr da data em que a vítima completa 18 anos, salvo se a ação penal já tiver sido proposta. Como Enzo acabou de completar 18 anos e não houve ação penal, o prazo ainda não se esgotou.",
+    "alternatives": {
+      "A": "INCORRETA. O estupro de vulnerável não é imprescritível. A prescrição segue as regras do Código Penal, com termo inicial especial no art. 111, V.",
+      "B": "INCORRETA. A redução do prazo prescricional pela idade do autor não conduz à prescrição neste caso, pois o prazo ainda nem começou a correr antes dos 18 anos da vítima, ressalvada ação penal anterior.",
+      "C": "CORRETA. O prazo começa na data em que a vítima completa 18 anos, se a ação penal não tiver sido proposta antes.",
+      "D": "INCORRETA. O prazo não começa na data do fato. A regra especial do art. 111, V, desloca o termo inicial para quando a vítima completa 18 anos."
+    },
+    "trap": "Não conte automaticamente da data do fato. Em crimes abrangidos pelo art. 111, V, do CP, o prazo começa quando a vítima completa 18 anos, salvo ação penal já proposta.",
+    "vade": "Vade Mecum: Código Penal, arts. 109 e 111, V. Confira a redação dada pela Lei 12.650/2012.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: C."
+  },
+  "41-60": {
+    "title": "Retratação da representação no crime de perseguição",
+    "subject": "Direito Penal",
+    "correct": "D",
+    "summary": "O crime de perseguição (stalking), previsto no art. 147-A do Código Penal, depende de representação da vítima. No contexto de violência doméstica e familiar contra a mulher, a renúncia à representação deve ocorrer perante o juiz, em audiência especialmente designada, antes do recebimento da denúncia e ouvido o Ministério Público.",
+    "basis": "Código Penal, art. 147-A, § 3º; Lei 11.340/2006 (Lei Maria da Penha), art. 16.",
+    "correctReason": "A alternativa D está correta. O crime de perseguição é de ação penal pública condicionada à representação, conforme art. 147-A, § 3º, do CP. Como o enunciado descreve perseguição praticada pelo ex-cônjuge após o fim do casamento, no contexto de violência doméstica e familiar contra a mulher, aplica-se o art. 16 da Lei Maria da Penha: a renúncia à representação somente é admitida perante o juiz, em audiência especialmente designada, antes do recebimento da denúncia e ouvido o Ministério Público.",
+    "alternatives": {
+      "A": "INCORRETA. O art. 147-A, § 3º, do CP prevê ação penal pública condicionada à representação, não incondicionada.",
+      "B": "INCORRETA. A vítima não pode se retratar a qualquer momento até o trânsito em julgado. Há limite temporal e procedimento específico.",
+      "C": "INCORRETA. A alternativa mistura o marco temporal e a forma do art. 16 da Lei Maria da Penha. A audiência ocorre antes do recebimento da denúncia, e não apenas antes de seu oferecimento.",
+      "D": "CORRETA. A renúncia à representação, no contexto da Lei Maria da Penha, deve ocorrer em audiência perante o juiz, antes do recebimento da denúncia, ouvido o Ministério Público."
+    },
+    "trap": "Guarde a diferença: representação é condição da ação no stalking; no contexto da Lei Maria da Penha, a renúncia tem audiência judicial específica e deve ocorrer antes do recebimento da denúncia.",
+    "vade": "Vade Mecum: Código Penal, art. 147-A, § 3º; Lei 11.340/2006, art. 16.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: D."
+  },
+  "41-61": {
+    "title": "Responsabilidade individualizada na falta disciplinar grave",
+    "subject": "Direito Penal",
+    "correct": "C",
+    "summary": "A imposição de sanção disciplinar exige apuração individualizada da conduta e da responsabilidade do preso. Não é possível responsabilizar coletivamente todos os internos de uma ala sem demonstrar a participação de cada um.",
+    "basis": "Lei 7.210/1984 (Lei de Execução Penal), arts. 45 e 59; princípio constitucional da individualização da pena, art. 5º, XLVI, da Constituição; princípio da culpabilidade.",
+    "correctReason": "A alternativa C está correta. Denis foi indiciado junto com cerca de cem presos sem individualização de condutas. A sanção disciplinar exige apuração da falta e identificação da participação e responsabilidade de cada apenado. A punição coletiva viola o princípio da culpabilidade e a individualização da responsabilidade.",
+    "alternatives": {
+      "A": "INCORRETA. Isonomia não significa impor sanção idêntica a todos indistintamente. É necessário apurar a conduta individual de cada preso.",
+      "B": "INCORRETA. A rebelião e os atos descritos foram efetivamente praticados. O problema não é ausência de consumação, mas falta de individualização da responsabilidade.",
+      "C": "CORRETA. O princípio da culpabilidade impede punição coletiva sem prova da participação individual de Denis.",
+      "D": "INCORRETA. A LEP prevê faltas graves, inclusive incitação ou participação em movimento para subverter a ordem ou a disciplina. A questão central não é ausência de previsão legal, mas a falta de atribuição individual da conduta."
+    },
+    "trap": "Não se pode punir um preso só porque estava na mesma ala ou no mesmo grupo. A Administração deve individualizar a conduta e provar a participação.",
+    "vade": "Vade Mecum: Constituição Federal, art. 5º, XLVI; Lei de Execução Penal, arts. 45, 50 e 59.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: C."
+  },
+  "41-62": {
+    "title": "Nexo causal, causa superveniente e desistência voluntária",
+    "subject": "Direito Penal",
+    "correct": "D",
+    "summary": "A causa superveniente relativamente independente que, por si só, produz o resultado exclui a imputação desse resultado ao agente, mas os atos anteriores continuam puníveis. Já a desistência voluntária ocorre quando o agente, podendo prosseguir, voluntariamente interrompe a execução.",
+    "basis": "Código Penal, arts. 13, § 1º, 15 e 121; art. 15 (desistência voluntária).",
+    "correctReason": "A alternativa D está correta. Em relação a Pedro, a queda decorrente do tropeço foi causa superveniente relativamente independente que, por si só, causou a morte, nos termos do art. 13, § 1º, do CP. Gabriel responde pelos atos anteriores, que configuram tentativa de homicídio. Quanto a Júlia, Gabriel ainda podia prosseguir, mas voluntariamente desistiu; responde apenas pelos atos já praticados, como o disparo de arma de fogo, e não pela morte decorrente do ataque cardíaco sem nexo causal imputável.",
+    "alternatives": {
+      "A": "INCORRETA. Não houve desistência voluntária em relação a Pedro, pois a execução contra ele já havia sido interrompida por causa externa. A desistência voluntária ocorreu apenas quanto a Júlia.",
+      "B": "INCORRETA. Em relação a Júlia, não se trata simplesmente de tentativa de homicídio: houve desistência voluntária, com responsabilização apenas pelos atos já praticados.",
+      "C": "INCORRETA. A ruptura do nexo causal quanto ao resultado morte de Pedro não exclui a tipicidade de todos os atos. Subsiste a tentativa de homicídio.",
+      "D": "CORRETA. Pedro: causa superveniente que por si só produziu a morte, mantendo-se a tentativa. Júlia: desistência voluntária, respondendo Gabriel pelos atos já praticados."
+    },
+    "trap": "Separe as duas vítimas e aplique institutos diferentes: Pedro = art. 13, § 1º; Júlia = art. 15. A causa superveniente não apaga a tentativa, e a desistência voluntária não torna lícitos os atos já praticados.",
+    "vade": "Vade Mecum: Código Penal, arts. 13, § 1º, e 15. Revise também o art. 14, II, sobre tentativa.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: D."
+  },
+  "41-63": {
+    "title": "Flagrante próprio e dever de prisão pela autoridade policial",
+    "subject": "Direito Processual Penal",
+    "correct": "C",
+    "summary": "Está em flagrante próprio quem está cometendo a infração penal ou acaba de cometê-la. Qualquer pessoa pode prender em flagrante, e as autoridades policiais e seus agentes devem fazê-lo.",
+    "basis": "Código de Processo Penal, arts. 301 e 302, incisos I e II.",
+    "correctReason": "A alternativa C está correta. O delegado presenciou a prática do crime e realizou a prisão imediatamente, caracterizando flagrante próprio (art. 302, I, do CPP). O art. 301 estabelece que as autoridades policiais e seus agentes deverão prender quem quer que seja encontrado em flagrante delito. O vínculo profissional entre delegado e investigado não torna o flagrante ilegal.",
+    "alternatives": {
+      "A": "INCORRETA. Não é flagrante impróprio, pois o delegado presenciou a prática do crime. Também não é facultativo para a autoridade policial: o art. 301 utiliza o verbo “deverão”.",
+      "B": "INCORRETA. Flagrante presumido exige que o agente seja encontrado logo depois com instrumentos, armas, objetos ou papéis que façam presumir ser ele o autor. Aqui houve percepção direta do crime.",
+      "C": "CORRETA. É flagrante próprio, pois o crime estava sendo praticado ou acabara de ser praticado diante do delegado, que tinha dever legal de prender.",
+      "D": "INCORRETA. O fato de o delegado trabalhar com Ricardo não impede a prisão em flagrante. O dever legal de atuação permanece."
+    },
+    "trap": "Flagrante próprio = está cometendo ou acabou de cometer. E atenção ao verbo do art. 301: autoridade policial e agentes deverão prender; para qualquer pessoa, a prisão é facultativa.",
+    "vade": "Vade Mecum: Código de Processo Penal, arts. 301 e 302, I e II.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: C."
+  },
+  "41-64": {
+    "title": "Aplicação de lei penal mais benéfica após o trânsito em julgado",
+    "subject": "Direito Penal",
+    "correct": "C",
+    "summary": "A lei penal posterior que favorece o condenado retroage mesmo após o trânsito em julgado. Compete ao juízo da execução aplicar a lei mais benéfica quando a condenação já se tornou definitiva.",
+    "basis": "Constituição Federal, art. 5º, XL; Código Penal, art. 2º, parágrafo único; Lei de Execução Penal, art. 66, I; Súmula 611 do STF.",
+    "correctReason": "A alternativa C está correta. A lei penal mais benéfica retroage para alcançar fatos anteriores, ainda que exista condenação transitada em julgado. Nessa situação, a aplicação compete ao juiz da execução penal, conforme art. 66, I, da LEP e Súmula 611 do STF.",
+    "alternatives": {
+      "A": "INCORRETA. Não é necessária revisão criminal quando a questão consiste apenas em aplicar lei penal posterior mais benéfica. A competência é do juízo da execução.",
+      "B": "INCORRETA. O trânsito em julgado não impede a retroatividade da lei penal mais benéfica, garantida pelo art. 5º, XL, da Constituição.",
+      "C": "CORRETA. Deve ser formulado pedido ao Juízo da Execução Penal, que tem competência para aplicar a lei posterior mais benéfica.",
+      "D": "INCORRETA. Não é necessário ajuizar habeas corpus originariamente no STF. O pedido deve ser dirigido ao juízo competente da execução penal."
+    },
+    "trap": "Lei mais benéfica retroage mesmo com trânsito em julgado. Memorize a competência: depois do trânsito, quem aplica é o juiz da execução penal.",
+    "vade": "Vade Mecum: Constituição Federal, art. 5º, XL; Código Penal, art. 2º, parágrafo único; LEP, art. 66, I; Súmula 611 do STF.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: C."
   }
 }
