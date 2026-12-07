@@ -2300,5 +2300,41 @@
     "vade": "Vade Mecum: Constituição Federal → art. 208, III; ECA → art. 54, III; LDB → arts. 4º, III; 58, § 1º; e 59, III. A paginação varia conforme a edição.",
     "example": "Uma criança com deficiência precisa de professor especializado para participar das atividades escolares. A escola pública deve organizar o apoio necessário, em vez de simplesmente alegar falta de orçamento para negar o atendimento.",
     "status": "Fundamentação conferida na Constituição Federal, no ECA e na LDB. Gabarito definitivo do caderno Tipo 2: C."
+  },
+  "38-44": {
+    "title": "Prazo máximo de permanência de adolescente em repartição policial",
+    "subject": "Direito da Criança e do Adolescente",
+    "correct": "C",
+    "summary": "A internação de adolescente não pode ser cumprida em estabelecimento prisional. Se não houver entidade adequada na comarca e for impossível a transferência imediata, o adolescente pode aguardar remoção em repartição policial, em seção isolada dos adultos e com instalações apropriadas, por no máximo cinco dias. Permanência por vinte dias é ilegal e pode ser corrigida por habeas corpus.",
+    "basis": "Estatuto da Criança e do Adolescente, art. 185, caput: a internação decretada ou mantida judicialmente não pode ser cumprida em estabelecimento prisional. § 1º: inexistindo entidade adequada na comarca, o adolescente deve ser imediatamente transferido para a localidade mais próxima. § 2º: sendo impossível a pronta transferência, pode aguardar remoção em repartição policial, isolado dos adultos e com instalações apropriadas, pelo prazo máximo de cinco dias, sob pena de responsabilidade.",
+    "correctReason": "Pedro está há vinte dias em repartição policial, embora o art. 185, § 2º, do ECA permita essa situação excepcional por no máximo cinco dias, apenas enquanto não for possível a transferência imediata. O prazo foi ultrapassado em quinze dias, tornando ilegal a manutenção. Cabe habeas corpus para cessar a restrição ilegal à liberdade.",
+    "alternatives": {
+      "A": "INCORRETA. O ECA admite excepcionalmente a permanência temporária em repartição policial, desde que isolado dos adultos, com instalações apropriadas e por até cinco dias, se impossível a transferência imediata.",
+      "B": "INCORRETA. O prazo não é indeterminado. O art. 185, § 2º, estabelece limite máximo de cinco dias.",
+      "C": "CORRETA. A permanência por vinte dias supera o limite legal de cinco dias, tornando a internação ilegal e autorizando habeas corpus.",
+      "D": "INCORRETA. A internação não pode ser cumprida em estabelecimento prisional, mesmo que haja atividades pedagógicas. O art. 185, caput, proíbe expressamente essa forma de cumprimento."
+    },
+    "trap": "Memorize o prazo: até cinco dias em repartição policial, somente se impossível transferência imediata, em seção isolada dos adultos e com instalações apropriadas. Depois disso, a manutenção é ilegal.",
+    "vade": "Vade Mecum: Estatuto da Criança e do Adolescente (Lei 8.069/1990) → art. 185, caput e §§ 1º e 2º. A paginação varia conforme a edição.",
+    "example": "Se não existe unidade socioeducativa na comarca, o adolescente deve ser transferido para a unidade mais próxima. Enquanto isso, pode ficar em repartição policial por até cinco dias, isolado dos adultos. Vinte dias excedem o limite legal.",
+    "status": "Fundamentação conferida no ECA. Gabarito definitivo do caderno Tipo 2: C."
+  },
+  "38-45": {
+    "title": "Cláusula que limita tempo de internação e exigência de cheque-caução",
+    "subject": "Direito do Consumidor",
+    "correct": "A",
+    "summary": "É abusiva a cláusula de plano de saúde que limita o tempo de internação hospitalar do segurado, conforme a Súmula 302 do STJ. Além disso, exigir cheque-caução, nota promissória ou qualquer garantia financeira como condição para atendimento médico-hospitalar emergencial é crime, nos termos do art. 135-A do Código Penal.",
+    "basis": "Código de Defesa do Consumidor, art. 51, IV e § 1º: são nulas de pleno direito cláusulas que estabeleçam obrigações abusivas ou coloquem o consumidor em desvantagem exagerada. STJ, Súmula 302: é abusiva a cláusula contratual de plano de saúde que limita no tempo a internação hospitalar do segurado. Código Penal, art. 135-A, incluído pela Lei 12.653/2012: exigir cheque-caução, nota promissória ou qualquer garantia, bem como o preenchimento prévio de formulário administrativo, como condição para atendimento médico-hospitalar emergencial, configura crime.",
+    "correctReason": "A cláusula do seguro-saúde que limita a internação ao número de dias custeados é abusiva, conforme Súmula 302 do STJ. A exigência de depósito-caução para garantir a continuidade do atendimento emergencial também é vedada pelo art. 135-A do Código Penal. A orientação correta é impugnar a cláusula limitadora e a exigência de garantia financeira.",
+    "alternatives": {
+      "A": "CORRETA. A cláusula que limita o tempo de internação é abusiva, conforme Súmula 302 do STJ. A exigência de caução também é vedada pelo art. 135-A do Código Penal.",
+      "B": "INCORRETA. A vulnerabilidade do paciente e a vedação legal afastam a justificativa de equilíbrio contratual. Exigir caução para atendimento médico-hospitalar emergencial é conduta criminalmente tipificada.",
+      "C": "INCORRETA. A clareza da cláusula não afasta sua abusividade. O limite temporal de internação é vedado pela Súmula 302 do STJ, ainda que o texto seja claro.",
+      "D": "INCORRETA. A cláusula abusiva é nula de pleno direito, não apenas anulável, conforme art. 51 do CDC."
+    },
+    "trap": "Não confunda clareza com validade. Uma cláusula pode ser clara e ainda assim abusiva. Limite temporal de internação = Súmula 302/STJ; cheque-caução para atendimento emergencial = art. 135-A do CP.",
+    "vade": "Vade Mecum: Código de Defesa do Consumidor → art. 51, IV e § 1º; Código Penal → art. 135-A. Jurisprudência: STJ, Súmula 302. A paginação varia conforme a edição.",
+    "example": "Um plano de saúde não pode limitar a internação a um número fixo de dias se o tratamento ainda for necessário. Um hospital também não pode exigir depósito ou cheque-caução como condição para atendimento médico-hospitalar emergencial.",
+    "status": "Fundamentação conferida no CDC, no Código Penal e na Súmula 302 do STJ. Gabarito definitivo do caderno Tipo 2: A."
   }
 }
