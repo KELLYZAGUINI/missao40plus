@@ -3758,5 +3758,77 @@
     "vade": "Vade Mecum: CDC → art. 43; Lei 12.414/2011 → arts. 5º e 7º. Jurisprudência: STJ, Tema Repetitivo 710 (REsp 1.419.697/RS). A paginação varia conforme a edição.",
     "example": "Um banco consulta o score de crédito de uma pessoa sem pedir autorização prévia. Isso é permitido. Mas, se o consumidor solicitar, o banco deve explicar quais fontes e informações pessoais foram consideradas na pontuação, respeitado o segredo empresarial.",
     "status": "Fundamentação conferida no CDC, na Lei 12.414/2011 e no Tema 710 do STJ. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "39-46": {
+    "title": "Extravio de bagagem em voo internacional: limite das convenções para dano material",
+    "subject": "Direito do Consumidor",
+    "correct": "B",
+    "summary": "Em transporte aéreo internacional, as Convenções de Varsóvia e Montreal prevalecem sobre o CDC quanto à limitação da indenização por danos materiais decorrentes de extravio de bagagem. Em voos domésticos, aplica-se o CDC. A limitação das convenções não alcança danos morais, conforme a interpretação atual do Tema 210 do STF.",
+    "basis": "Constituição Federal, art. 178: a lei disporá sobre a ordenação dos transportes aéreo, aquático e terrestre, observados os acordos firmados pela União, atendido o princípio da reciprocidade. Convenção de Montreal de 1999, art. 22: estabelece limites de responsabilidade por destruição, perda, avaria ou atraso de bagagem. STF, Tema 210 (RE 636.331): tratados internacionais limitadores da responsabilidade das transportadoras aéreas prevalecem sobre o CDC quanto aos danos materiais. A tese foi ajustada nos embargos do ARE 766.618 para explicitar que não se aplica a danos extrapatrimoniais.",
+    "correctReason": "A viagem ocorreu do Brasil para os Estados Unidos, portanto é transporte aéreo internacional. O prejuízo pedido é material, decorrente de extravio de bagagem. O STF, no Tema 210, reconheceu a prevalência das Convenções de Varsóvia e Montreal sobre o CDC para limitar a indenização material em voos internacionais. A regra não se estende a danos morais. Assim, a alternativa B está correta.",
+    "alternatives": {
+      "A": "INCORRETA. O CDC não prevalece sempre. Em voo internacional, os tratados limitadores prevalecem sobre o CDC quanto aos danos materiais, conforme Tema 210 do STF.",
+      "B": "CORRETA. Convenções internacionais limitam danos materiais em voos internacionais; em voos domésticos, aplica-se o CDC. Danos morais não são tarifados pelas convenções.",
+      "C": "INCORRETA. A limitação das convenções internacionais não se estende automaticamente aos voos domésticos. O Tema 210 trata do transporte internacional.",
+      "D": "INCORRETA. A aplicação dos limites das convenções não depende de cláusula expressa no contrato assinado pelo consumidor. Decorre da prevalência do tratado internacional no transporte aéreo internacional."
+    },
+    "trap": "Separe três pontos: voo internacional + dano material = convenções; voo doméstico = CDC; dano moral = não se aplica a tarifação das convenções. O Tema 210 do STF não permite limitar danos extrapatrimoniais.",
+    "vade": "Vade Mecum: Constituição Federal → art. 178; Convenção de Montreal/1999 → art. 22. Jurisprudência: STF, Tema 210 (RE 636.331 e ARE 766.618). A paginação varia conforme a edição.",
+    "example": "Passageiro perde a mala em voo internacional e pede ressarcimento de roupas e objetos. A indenização material fica sujeita aos limites da Convenção de Montreal. Se também pedir dano moral pelo transtorno, esse dano não fica limitado pela tarifação da convenção.",
+    "status": "Fundamentação conferida no art. 178 da Constituição, na Convenção de Montreal e no Tema 210 do STF, com distinção entre danos materiais e extrapatrimoniais."
+  },
+  "39-47": {
+    "title": "Créditos trabalhistas na recuperação extrajudicial",
+    "subject": "Direito Empresarial",
+    "correct": "A",
+    "summary": "Créditos trabalhistas e decorrentes de acidentes de trabalho podem ser submetidos à recuperação extrajudicial, desde que haja negociação coletiva prévia com o sindicato da respectiva categoria profissional. Créditos tributários permanecem excluídos da recuperação extrajudicial.",
+    "basis": "Lei 11.101/2005, art. 161, § 1º, com redação da Lei 14.112/2020: estão sujeitos à recuperação extrajudicial todos os créditos existentes na data do pedido, exceto os de natureza tributária e os previstos no art. 49, § 3º, e art. 86, II; a sujeição dos créditos de natureza trabalhista e por acidentes de trabalho exige negociação coletiva com o sindicato da respectiva categoria profissional.",
+    "correctReason": "A Lei 14.112/2020 alterou o art. 161, § 1º, da Lei de Recuperação e Falências. Créditos trabalhistas e por acidentes de trabalho podem ser incluídos no plano extrajudicial, desde que haja negociação coletiva com o sindicato da categoria. Não estão excluídos de forma absoluta, ao contrário dos créditos tributários.",
+    "alternatives": {
+      "A": "CORRETA. Créditos trabalhistas e por acidentes de trabalho podem integrar a recuperação extrajudicial mediante negociação coletiva prévia com o sindicato da categoria, conforme art. 161, § 1º.",
+      "B": "INCORRETA. A lei atual permite a sujeição desses créditos à recuperação extrajudicial, desde que observada a negociação coletiva sindical.",
+      "C": "INCORRETA. Não existe limite de 150 salários mínimos para inclusão de créditos por acidente de trabalho na recuperação extrajudicial. A regra exige negociação coletiva para os créditos trabalhistas e acidentários.",
+      "D": "INCORRETA. Créditos por acidentes de trabalho também podem ser incluídos, desde que haja negociação coletiva com o sindicato da respectiva categoria."
+    },
+    "trap": "Atenção à reforma de 2020: antes, créditos trabalhistas e acidentários eram excluídos; hoje podem ser incluídos na recuperação extrajudicial mediante negociação coletiva com o sindicato. Crédito tributário continua excluído.",
+    "vade": "Vade Mecum: Lei 11.101/2005 → art. 161, § 1º, com redação da Lei 14.112/2020. A paginação varia conforme a edição.",
+    "example": "Uma empresa em crise propõe plano extrajudicial que inclui salários e indenizações por acidente de trabalho. Pode fazê-lo se negociar coletivamente com o sindicato da categoria profissional. Débitos tributários não entram no plano.",
+    "status": "Fundamentação conferida na Lei 11.101/2005, com redação da Lei 14.112/2020. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "39-48": {
+    "title": "Transformação do registro de empresário individual em sociedade empresária",
+    "subject": "Direito Empresarial",
+    "correct": "B",
+    "summary": "O empresário individual que decide admitir sócios pode solicitar diretamente ao Registro Público de Empresas Mercantis a transformação de seu registro de empresário para registro de sociedade empresária. Não precisa dissolver a empresa, liquidar o patrimônio ou encerrar as atividades antes da transformação.",
+    "basis": "Código Civil, art. 968, § 3º: caso venha a admitir sócios, o empresário individual poderá solicitar ao Registro Público de Empresas Mercantis a transformação de seu registro de empresário para registro de sociedade empresária, observado, no que couber, o disposto nos arts. 1.113 a 1.115. Código Civil, arts. 1.113 a 1.115: disciplinam a transformação societária, sem dissolução ou liquidação da pessoa jurídica, observados os direitos dos credores.",
+    "correctReason": "Valério pretende admitir Jerônimo e Atílio e manter a mesma atividade e estabelecimento. O art. 968, § 3º, permite transformar o registro de empresário individual em registro de sociedade empresária diretamente na Junta Comercial. Não é necessário dissolver a empresa nem encerrar a liquidação antes de constituir a sociedade.",
+    "alternatives": {
+      "A": "INCORRETA. A transformação permite a continuidade da atividade sem dissolução e liquidação prévias. O empresário pode solicitar a alteração do registro diretamente.",
+      "B": "CORRETA. O art. 968, § 3º, autoriza o empresário individual a requerer ao Registro Público de Empresas Mercantis a transformação do registro em sociedade empresária quando admitir sócios.",
+      "C": "INCORRETA. O enquadramento como microempresa não é requisito para a transformação. O procedimento decorre diretamente do art. 968, § 3º.",
+      "D": "INCORRETA. Não é necessário dissolver a empresa individual nem realizar liquidação. A transformação preserva a continuidade da atividade, observados os arts. 1.113 a 1.115."
+    },
+    "trap": "A palavra-chave é transformação, não dissolução. O empresário individual pode admitir sócios e pedir a transformação do registro na Junta Comercial, sem liquidar a empresa.",
+    "vade": "Vade Mecum: Código Civil → art. 968, § 3º, e arts. 1.113 a 1.115. A paginação varia conforme a edição.",
+    "example": "Uma empresária individual deseja incluir duas pessoas como sócias. Em vez de fechar a empresa e abrir outra, solicita à Junta Comercial a transformação do registro para sociedade empresária, mantendo a continuidade do negócio.",
+    "status": "Fundamentação conferida no Código Civil. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "39-50": {
+    "title": "Contrato de comissão sem cláusula del credere",
+    "subject": "Direito Empresarial",
+    "correct": "A",
+    "summary": "No contrato de comissão, o comissário atua em nome próprio, por conta do comitente. Sem cláusula del credere, não garante a solvência ou o adimplemento do terceiro com quem contratou, salvo se tiver agido com culpa ou descumprido instruções e deveres de diligência. A cláusula del credere é que impõe responsabilidade solidária do comissário com o terceiro.",
+    "basis": "Código Civil, art. 693: contrato de comissão tem por objeto aquisição ou venda de bens ou outro negócio jurídico pelo comissário, em nome próprio e à conta do comitente. Art. 695: o comissário deve agir conforme as ordens e instruções do comitente. Art. 696: deve agir com cuidado e diligência para evitar prejuízo e proporcionar o lucro razoavelmente esperado. Art. 697: não responde pela insolvência das pessoas com quem tratar, salvo culpa e hipótese do artigo seguinte. Art. 698: se houver cláusula del credere, responde solidariamente com as pessoas com quem houver tratado em nome do comitente.",
+    "correctReason": "Eloi realizou a compra conforme as instruções recebidas e o contrato não contém cláusula del credere. Assim, ele não garante o adimplemento da Cerealista Campos Novos. Se a vendedora não entrega os cereais, o risco de inadimplemento do terceiro recai sobre o comitente, salvo prova de culpa do comissário. A cláusula del credere seria necessária para impor responsabilidade solidária.",
+    "alternatives": {
+      "A": "CORRETA. Sem cláusula del credere e sem culpa do comissário, ele não responde pela insolvência/inadimplemento do terceiro com quem contratou, conforme arts. 697 e 698 do Código Civil.",
+      "B": "INCORRETA. A solidariedade do comissário com o terceiro depende da cláusula del credere, que não foi estipulada.",
+      "C": "INCORRETA. O comissário não garante automaticamente o cumprimento da obrigação do terceiro. Só responde se houver culpa ou cláusula del credere.",
+      "D": "INCORRETA. Não existe responsabilidade solidária subsidiária automática. A solidariedade depende da cláusula del credere, conforme art. 698."
+    },
+    "trap": "Comissão sem del credere = comissário não garante o terceiro, salvo culpa. Com del credere = responsabilidade solidária com o terceiro. Não confunda o dever de diligência (art. 696) com garantia universal de adimplemento.",
+    "vade": "Vade Mecum: Código Civil → arts. 693, 695, 696, 697 e 698. A paginação varia conforme a edição.",
+    "example": "Uma empresa contrata comissário para comprar grãos. Ele segue todas as instruções e fecha negócio em nome próprio, mas o vendedor não entrega. Sem cláusula del credere e sem culpa do comissário, o risco do inadimplemento do vendedor é do comitente.",
+    "status": "Fundamentação conferida no Código Civil. Gabarito definitivo do caderno Tipo 1: A."
   }
 }
