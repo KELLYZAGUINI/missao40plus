@@ -2066,5 +2066,95 @@
     "vade": "Vade Mecum: Lei 9.784/1999 → arts. 11 a 15, especialmente arts. 12, 14 e 15. A paginação varia conforme a edição.",
     "example": "Se um órgão subordinado enfrenta situação excepcional de grande relevância, a autoridade superior pode avocar temporariamente a competência, desde que justifique a medida. Para delegar, pode escolher até órgão não subordinado, respeitados os limites legais.",
     "status": "Fundamentação conferida na Lei 9.784/1999. Gabarito definitivo do caderno Tipo 2: D."
+  },
+  "38-31": {
+    "title": "Diálogo competitivo na Lei 14.133/2021",
+    "subject": "Direito Administrativo",
+    "correct": "D",
+    "summary": "O diálogo competitivo é a modalidade adequada quando a Administração precisa contratar solução inovadora, não consegue definir com precisão suficiente as especificações técnicas e precisa dialogar com licitantes previamente selecionados para identificar alternativas. Encerrada a fase de diálogo, os licitantes pré-selecionados apresentam proposta final na fase competitiva.",
+    "basis": "Lei 14.133/2021, art. 6º, XLII: define diálogo competitivo como modalidade em que a Administração dialoga com licitantes previamente selecionados para desenvolver alternativas capazes de atender às necessidades, devendo os licitantes apresentar proposta final após o encerramento dos diálogos. Art. 32, caput e incisos I e II: restringe a modalidade a contratações com inovação técnica/tecnológica, necessidade de adaptar soluções de mercado, impossibilidade de especificar tecnicamente o objeto com precisão suficiente e necessidade de identificar meios e alternativas. Art. 32, § 1º, VIII: encerrado o diálogo, inicia-se a fase competitiva, com prazo para apresentação das propostas finais.",
+    "correctReason": "O Município não consegue definir previamente a solução técnica para abastecimento de água e precisa debater alternativas com o setor privado. O objeto envolve inovação ou adaptação de soluções de mercado, e as especificações não podem ser definidas com precisão suficiente. São exatamente os requisitos do diálogo competitivo. Após os diálogos, os licitantes apresentam propostas finais.",
+    "alternatives": {
+      "A": "INCORRETA. A concorrência é modalidade ampla, mas o caso preenche os requisitos específicos do diálogo competitivo, criado para situações complexas em que a Administração precisa desenvolver alternativas com o mercado.",
+      "B": "INCORRETA. O leilão serve para alienação de bens ou direitos, não para contratação de solução técnica inovadora para abastecimento de água.",
+      "C": "INCORRETA. O concurso é modalidade para escolha de trabalho técnico, científico ou artístico, com prêmio ou remuneração, e não para dialogar sobre soluções complexas de contratação. A proteção de informações sigilosas é prevista no diálogo competitivo, mas não transforma o certame em concurso.",
+      "D": "CORRETA. O diálogo competitivo exige diálogo com licitantes pré-selecionados e apresentação de proposta final após o encerramento da fase de diálogo."
+    },
+    "trap": "A FGV descreve praticamente o art. 32: inovação, impossibilidade de definir especificações técnicas e necessidade de dialogar para identificar alternativas. A palavra-chave é solução complexa ainda não especificável com precisão.",
+    "vade": "Vade Mecum: Lei 14.133/2021 → art. 6º, XLII, e art. 32, caput e § 1º, especialmente incisos IV, V e VIII. A paginação varia conforme a edição.",
+    "example": "Uma Prefeitura precisa implantar sistema inovador de abastecimento de água, mas não sabe qual tecnologia atende melhor às condições locais. Seleciona licitantes com critérios objetivos, dialoga com eles e, depois, recebe propostas finais para escolher a solução mais vantajosa.",
+    "status": "Fundamentação conferida na Lei 14.133/2021. Gabarito definitivo do caderno Tipo 2: D."
+  },
+  "38-32": {
+    "title": "Servidão administrativa e indenização por prejuízo efetivo",
+    "subject": "Direito Administrativo",
+    "correct": "A",
+    "summary": "A servidão administrativa é intervenção restritiva na propriedade: o particular mantém o domínio, mas deve suportar um ônus de uso em favor de serviço público. A indenização não é automática pelo simples ato de instituição; é devida quando houver prejuízo efetivo comprovado ao proprietário.",
+    "basis": "Decreto-Lei 3.365/1941, art. 40: o expropriante pode constituir servidões mediante indenização na forma da lei. Constituição Federal, art. 5º, XXII e XXIV: proteção da propriedade e garantia de justa indenização nas hipóteses constitucionais de desapropriação. Jurisprudência do STJ: servidão administrativa é ônus real de uso e a indenização corresponde aos prejuízos efetivamente suportados pelo proprietário, não ao valor integral do imóvel; se não houver dano, não há indenização.",
+    "correctReason": "A servidão foi instituída para instalação e manutenção de postes e fios de energia elétrica. Gabriel sofreu restrição efetiva ao uso de parte do imóvel, reconhecida como dano no enunciado. A indenização é devida na medida do prejuízo comprovado, não necessariamente de forma prévia ou no valor integral da propriedade. Portanto, a alternativa A está correta.",
+    "alternatives": {
+      "A": "CORRETA. A servidão administrativa gera indenização quando houver dano efetivo comprovado ao proprietário, nos termos do art. 40 do Decreto-Lei 3.365/1941 e da jurisprudência.",
+      "B": "INCORRETA. A servidão administrativa não tem necessariamente prazo determinado, nem exige prorrogação. Em regra, subsiste enquanto persistir a utilidade pública que a justifica.",
+      "C": "INCORRETA. A servidão administrativa tem natureza de direito real público sobre coisa alheia, não mero direito pessoal. Sua constituição e publicidade podem exigir registro; a indenização não é paga necessariamente em títulos da dívida pública.",
+      "D": "INCORRETA. A servidão administrativa não se confunde com desapropriação: não exige necessariamente indenização prévia em dinheiro pelo valor integral do imóvel. Indeniza-se o prejuízo efetivamente causado pela restrição."
+    },
+    "trap": "Não confunda servidão com desapropriação. Na servidão, o proprietário continua dono do imóvel; a indenização corresponde ao dano efetivo causado pela limitação. Na desapropriação, há transferência compulsória da propriedade e justa indenização nos termos constitucionais.",
+    "vade": "Vade Mecum: Decreto-Lei 3.365/1941 → art. 40; Constituição Federal → art. 5º, XXII e XXIV. Jurisprudência: STJ sobre indenização por prejuízo efetivo em servidão administrativa. A paginação varia conforme a edição.",
+    "example": "A instalação de postes e cabos em imóvel particular pode limitar construções ou uso de uma faixa do terreno. O proprietário continua dono, mas tem direito a indenização proporcional ao prejuízo real demonstrado por avaliação técnica.",
+    "status": "Fundamentação conferida no Decreto-Lei 3.365/1941 e na jurisprudência do STJ sobre servidão administrativa."
+  },
+  "38-33": {
+    "title": "Direito de acesso a informações sobre progressão funcional",
+    "subject": "Direito Administrativo",
+    "correct": "D",
+    "summary": "O servidor público tem direito de acessar informações e documentos que fundamentaram a decisão administrativa sobre sua progressão funcional. A Lei de Acesso à Informação abrange informações sobre as atividades exercidas pelos órgãos e entidades, inclusive sua organização e serviços; não é necessário demonstrar interesse público genérico para acessar dados administrativos que dizem respeito ao próprio servidor.",
+    "basis": "Lei 12.527/2011 (Lei de Acesso à Informação), art. 7º, IV: direito de obter informação primária, íntegra, autêntica e atualizada. Art. 7º, V: direito de obter informação sobre atividades exercidas pelos órgãos e entidades, inclusive relativas à sua política, organização e serviços. Art. 10: qualquer interessado pode apresentar pedido de acesso a informações aos órgãos e entidades públicas, por qualquer meio legítimo, devendo o pedido conter identificação do requerente e especificação da informação requerida. Constituição Federal, art. 5º, XXXIII: direito de receber dos órgãos públicos informações de interesse particular, coletivo ou geral.",
+    "correctReason": "Ariquemes quer conhecer a pontuação e os dados usados para negar sua progressão funcional, matéria que diz respeito a sua situação funcional e à atividade do órgão público. O art. 7º, V, da LAI assegura acesso a informações sobre as atividades dos órgãos, inclusive sua organização e serviços. A Administração não pode negar o acesso com a justificativa genérica de ausência de interesse público.",
+    "alternatives": {
+      "A": "INCORRETA. Se o servidor preenche os requisitos legais objetivos de progressão e a Administração pratica ato vinculado, pode surgir direito subjetivo à progressão. A questão central, contudo, é o direito de acesso aos dados que fundamentaram a negativa.",
+      "B": "INCORRETA. Os dados de pontuação e avaliação funcional não são automaticamente reservados ou sigilosos. O órgão deve demonstrar hipótese legal de restrição, não bastando classificá-los como atos internos.",
+      "C": "INCORRETA. O acesso à informação não fica submetido à discricionariedade administrativa. A LAI assegura o direito de acesso, ressalvadas hipóteses legais de sigilo e proteção de dados pessoais de terceiros.",
+      "D": "CORRETA. O art. 7º, V, da Lei 12.527/2011 inclui informações sobre as atividades exercidas pelos órgãos, inclusive sua organização e serviços. O servidor tem direito de acessar os dados que fundamentaram a decisão funcional."
+    },
+    "trap": "Não confunda transparência administrativa com divulgação irrestrita de dados pessoais de terceiros. O servidor pode acessar os dados que fundamentaram sua própria avaliação e progressão; a Administração precisa indicar fundamento legal específico para negar acesso.",
+    "vade": "Vade Mecum: Lei 12.527/2011 (Lei de Acesso à Informação) → arts. 7º, IV e V, e 10; Constituição Federal → art. 5º, XXXIII. A paginação varia conforme a edição.",
+    "example": "Um servidor recebe pontuação inferior à necessária para progressão e pede a planilha de avaliação. O órgão deve fornecer os dados que embasaram a decisão, permitindo que ele confira os critérios e questione eventual erro.",
+    "status": "Fundamentação conferida na Lei 12.527/2011 e na Constituição Federal. Gabarito definitivo do caderno Tipo 2: D."
+  },
+  "38-34": {
+    "title": "Improbidade administrativa por negativa de publicidade e nepotismo",
+    "subject": "Direito Administrativo",
+    "correct": "A",
+    "summary": "Na redação atual da Lei de Improbidade, tanto a negativa dolosa de publicidade a atos oficiais quanto a nomeação de cônjuge ou parente até o terceiro grau para cargo em comissão subordinado podem configurar ato de improbidade que atenta contra os princípios da Administração. É indispensável demonstrar dolo e a finalidade de obter proveito ou benefício indevido para si ou para outra pessoa; não é necessário comprovar dano ao erário ou enriquecimento ilícito.",
+    "basis": "Lei 8.429/1992, art. 11, caput e IV: constitui improbidade a ação ou omissão dolosa que viole deveres de honestidade, imparcialidade e legalidade, incluindo negar publicidade a atos oficiais, salvo exceções legais. Art. 11, XI: tipifica nomeação de cônjuge, companheiro ou parente até terceiro grau da autoridade nomeante ou de servidor da mesma pessoa jurídica investido em direção, chefia ou assessoramento para cargo em comissão, confiança ou função gratificada, inclusive ajuste recíproco. Art. 11, § 1º: exige comprovação de finalidade de obter proveito ou benefício indevido para si ou para outra pessoa ou entidade. Art. 11, § 4º: exige lesividade relevante e dispensa reconhecimento de dano ao erário e enriquecimento ilícito.",
+    "correctReason": "As duas condutas estão tipificadas no art. 11: Carlos negou publicidade a atos oficiais sem hipótese legal de sigilo (inciso IV); Bruno nomeou a esposa para cargo em comissão subordinado a ele (inciso XI). Porém, após a Lei 14.230/2021, a improbidade exige dolo e finalidade específica de obter benefício indevido, conforme § 1º. Também é necessária lesividade relevante, mas não se exige dano ao erário ou enriquecimento ilícito, conforme § 4º. Por isso, as ações são juridicamente pertinentes se demonstrados esses requisitos em cada caso.",
+    "alternatives": {
+      "A": "CORRETA. As duas condutas estão previstas no art. 11, mas a responsabilização exige dolo e finalidade de obter benefício indevido, conforme § 1º. O § 4º dispensa dano ao erário ou enriquecimento ilícito, desde que haja lesividade relevante.",
+      "B": "INCORRETA. O nepotismo está expressamente tipificado no art. 11, XI, da Lei 8.429/1992, com redação da Lei 14.230/2021.",
+      "C": "INCORRETA. A negativa de publicidade a atos oficiais, quando dolosa e fora das exceções legais, está expressamente prevista no art. 11, IV.",
+      "D": "INCORRETA. O art. 11, § 4º, afirma que os atos de improbidade por violação a princípios independem do reconhecimento de dano ao erário ou enriquecimento ilícito, exigindo lesividade relevante."
+    },
+    "trap": "A FGV cobra a Lei 14.230/2021. Hoje não basta ilegalidade: é preciso dolo e finalidade de obter benefício indevido. Mas, para o art. 11, não é necessário provar dano ao erário ou enriquecimento ilícito, desde que haja lesividade relevante.",
+    "vade": "Vade Mecum: Lei 8.429/1992 → art. 11, caput, incisos IV e XI, e §§ 1º e 4º. Confira a redação da Lei 14.230/2021. A paginação varia conforme a edição.",
+    "example": "Prefeito que oculta dolosamente atos oficiais para favorecer aliado e servidor que nomeia a esposa para cargo comissionado subordinado podem responder por improbidade se comprovados o dolo, a finalidade de benefício indevido e a lesividade relevante. Não é indispensável provar prejuízo financeiro ao Município.",
+    "status": "Fundamentação conferida na redação vigente da Lei 8.429/1992, alterada pela Lei 14.230/2021. Gabarito definitivo do caderno Tipo 2: A."
+  },
+  "38-35": {
+    "title": "Competência municipal suplementar para legislar sobre meio ambiente",
+    "subject": "Direito Constitucional",
+    "correct": "C",
+    "summary": "O Município pode legislar sobre proteção ambiental no limite do interesse local e suplementar a legislação federal e estadual. A norma municipal deve ser harmônica com as regras dos demais entes federados e não pode contrariar o padrão de proteção ambiental estabelecido por eles.",
+    "basis": "Constituição Federal, art. 24, VI: competência legislativa concorrente da União, Estados e Distrito Federal para proteção do meio ambiente. Art. 30, I: compete ao Município legislar sobre assuntos de interesse local. Art. 30, II: compete ao Município suplementar a legislação federal e estadual no que couber. STF, Tema 145 (RE 586.224): o Município é competente para legislar sobre meio ambiente com a União e o Estado, no limite de seu interesse local e desde que a disciplina seja harmônica com a estabelecida pelos demais entes federados.",
+    "correctReason": "O projeto municipal trata de proteção ambiental em âmbito territorial e respeita o interesse local, além de estar em harmonia com as normas federal e estadual. O Município possui competência suplementar, conforme art. 30, II, e pode legislar sobre interesse local, art. 30, I. O STF consolidou esse entendimento no Tema 145.",
+    "alternatives": {
+      "A": "INCORRETA. A proteção ambiental não é competência legislativa privativa da União. A Constituição prevê competência concorrente da União, Estados e DF e competência suplementar municipal.",
+      "B": "INCORRETA. A competência legislativa concorrente para proteção ambiental é da União, Estados e Distrito Federal (art. 24, VI), mas o Município pode suplementar a legislação e tratar de interesse local, conforme art. 30, I e II.",
+      "C": "CORRETA. Reproduz o art. 30, I e II, da Constituição e a tese fixada pelo STF no Tema 145: competência municipal limitada ao interesse local e à harmonia com a disciplina federal e estadual.",
+      "D": "INCORRETA. O Município não tem competência concorrente autônoma para contrariar ou reduzir o nível de proteção estabelecido pela União e pelo Estado. Sua competência é suplementar e vinculada ao interesse local."
+    },
+    "trap": "Não diga que o Município tem competência concorrente igual à União e aos Estados. A competência municipal é suplementar (art. 30, II) e para assuntos de interesse local (art. 30, I), devendo manter harmonia com as normas dos demais entes.",
+    "vade": "Vade Mecum: Constituição Federal → arts. 24, VI, e 30, I e II. Jurisprudência: STF, RE 586.224, Tema 145. A paginação varia conforme a edição.",
+    "example": "Um Município pode editar regras sobre proteção de nascentes, arborização urbana e controle de ruído ambiental em razão do interesse local, desde que respeite os padrões federais e estaduais e não reduza a proteção ambiental.",
+    "status": "Fundamentação conferida na Constituição Federal e no Tema 145 do STF. Gabarito definitivo do caderno Tipo 2: C."
   }
 }
