@@ -1094,5 +1094,95 @@
     "vade": "Vade Mecum: Código Penal → art. 157, caput e § 1º. Jurisprudência: STJ, Súmula 582. A paginação varia conforme a edição.",
     "example": "O agente ameaça a vítima, toma seu celular e é perseguido por policiais que recuperam o aparelho segundos depois. O roubo já está consumado, pois houve inversão da posse mediante grave ameaça.",
     "status": "Fundamentação conferida no Código Penal e na Súmula 582 do STJ. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "37-61": {
+    "title": "Furto qualificado mediante fraude e distinção do estelionato",
+    "subject": "Direito Penal",
+    "correct": "A",
+    "summary": "Ygor utilizou disfarce e semelhança física para enganar a vigilância dos moradores e facilitar a subtração dos pacotes. A fraude foi meio para reduzir a vigilância sobre a coisa, sem que os moradores entregassem voluntariamente os bens. Trata-se de furto qualificado mediante fraude, e não de estelionato.",
+    "basis": "Código Penal, art. 155, caput: subtrair coisa alheia móvel. Art. 155, § 4º, II: qualifica o furto quando cometido mediante fraude. Art. 171, caput: o estelionato exige obtenção de vantagem ilícita mediante fraude que induza ou mantenha alguém em erro, levando a vítima a entregar ou permitir a obtenção da vantagem. A distinção jurisprudencial é que no furto mediante fraude a fraude reduz a vigilância e permite a subtração; no estelionato, a fraude causa a entrega voluntária do bem pela vítima.",
+    "correctReason": "Ygor vestiu uniforme idêntico e aproveitou a semelhança com Eduardo para que os moradores acreditassem que era o porteiro. Essa fraude serviu para afastar a suspeita e diminuir a vigilância enquanto ele subtraía os pacotes. Os moradores não entregaram os bens a Ygor; ele próprio os retirou. Por isso, a conduta é furto qualificado mediante fraude.",
+    "alternatives": {
+      "A": "CORRETA. A fraude foi utilizada para iludir a vigilância dos moradores e facilitar a subtração dos pacotes, incidindo o art. 155, § 4º, II, do Código Penal.",
+      "B": "INCORRETA. No estelionato, a vítima, enganada, entrega ou permite a obtenção do bem. Aqui, os moradores não entregaram os pacotes; Ygor os subtraiu sem consentimento.",
+      "C": "INCORRETA. A falsa identidade pode ser absorvida pelo crime patrimonial quando o disfarce é meio de execução do furto e não há finalidade autônoma demonstrada. O enquadramento principal é furto mediante fraude.",
+      "D": "INCORRETA. Não havia relação de confiança entre Ygor e os moradores nem abuso de confiança decorrente de vínculo especial. O meio empregado foi a fraude por disfarce."
+    },
+    "trap": "Furto mediante fraude x estelionato: no furto, a fraude diminui a vigilância e o agente subtrai; no estelionato, a vítima, enganada, entrega o bem. Aqui, os moradores pensaram que era o porteiro, mas não entregaram os pacotes.",
+    "vade": "Vade Mecum: Código Penal → arts. 155, caput e § 4º, II, e 171. A paginação varia conforme a edição.",
+    "example": "Uma pessoa se veste como funcionário de uma loja para que os empregados não desconfiem e retira produtos do estoque. Se ninguém entrega voluntariamente os bens, a fraude serve para facilitar a subtração: furto mediante fraude.",
+    "status": "Fundamentação conferida no Código Penal e na distinção jurisprudencial entre furto mediante fraude e estelionato. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "37-62": {
+    "title": "Responsabilidade penal do cuidador: necessidade de culpa",
+    "subject": "Direito Penal",
+    "correct": "B",
+    "summary": "O dever contratual de cuidado pode colocar Fernanda na posição de garantidora, mas isso não gera responsabilidade penal automática pelo resultado. Para responder por lesão corporal culposa por omissão, é necessário demonstrar que ela descumpriu o dever de cuidado com negligência, imprudência ou imperícia e que essa conduta foi causalmente relevante para o resultado.",
+    "basis": "Código Penal, art. 13, § 2º, b: a omissão é penalmente relevante quando o omitente, de outra forma, assumiu a responsabilidade de impedir o resultado. Art. 13, caput: o resultado somente é imputável a quem lhe deu causa. Art. 18, II: crime culposo ocorre quando o agente dá causa ao resultado por imprudência, negligência ou imperícia. Art. 129: lesão corporal.",
+    "correctReason": "Fernanda foi contratada para cuidar de Luís Fernando e pode ter assumido a posição de garantidora. Porém, o idoso era relativamente independente e sofreu acidente em escada rolante porque a barra da calça se prendeu nos degraus. O simples fato de o resultado ter ocorrido durante o acompanhamento não prova negligência, imprudência ou imperícia. A responsabilização depende da demonstração concreta de culpa e nexo causal.",
+    "alternatives": {
+      "A": "INCORRETA. A posição de garantidora não implica responsabilidade objetiva. É necessário demonstrar que a omissão foi juridicamente relevante e que houve dolo ou culpa, conforme o tipo penal aplicável.",
+      "B": "CORRETA. A responsabilização por resultado culposo depende de prova de negligência, imprudência ou imperícia, além do nexo causal. O resultado danoso, isoladamente, não basta.",
+      "C": "INCORRETA. Não há crime omissivo próprio apenas porque ocorreu lesão. A hipótese envolve possível omissão imprópria, cuja imputação exige posição de garantidor e os demais requisitos do tipo.",
+      "D": "INCORRETA. O enunciado não descreve conduta típica específica do Estatuto da Pessoa Idosa. A análise é de responsabilidade penal por eventual lesão culposa, conforme o Código Penal."
+    },
+    "trap": "Não confunda posição de garantidor com responsabilidade automática. Quem assume o dever de cuidado pode responder por omissão, mas o resultado não basta: é preciso demonstrar culpa, nexo causal e os elementos do tipo penal.",
+    "vade": "Vade Mecum: Código Penal → arts. 13, caput e § 2º, b; 18, II; e 129. A paginação varia conforme a edição.",
+    "example": "Um cuidador acompanha pessoa idosa em local público. Se ela sofre queda por acidente imprevisível, sem falha demonstrada no cuidado, não há responsabilidade penal automática. Se o cuidador, por negligência comprovada, deixa de adotar precaução exigível e isso causa a lesão, pode haver crime culposo.",
+    "status": "Fundamentação conferida no Código Penal. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "37-63": {
+    "title": "Abuso de autoridade: suspensão do exercício do cargo como pena restritiva",
+    "subject": "Direito Penal",
+    "correct": "D",
+    "summary": "A Lei de Abuso de Autoridade prevê, como pena restritiva de direitos substitutiva da pena privativa de liberdade, a suspensão do exercício do cargo, função ou mandato por um a seis meses, com perda dos vencimentos e vantagens. Já a inabilitação e a perda do cargo são efeitos da condenação condicionados à reincidência em crime de abuso de autoridade e não são automáticos.",
+    "basis": "Lei 13.869/2019, art. 4º, II e III e parágrafo único: inabilitação para exercício de cargo, mandato ou função pública por um a cinco anos e perda do cargo são efeitos da condenação condicionados à reincidência em crime de abuso de autoridade, não automáticos e dependentes de declaração motivada na sentença. Art. 5º, II: prevê como pena restritiva de direitos substitutiva a suspensão do exercício do cargo, função ou mandato por um a seis meses, com perda dos vencimentos e vantagens.",
+    "correctReason": "A pena aplicada foi de um ano e dois meses, e a questão pergunta sobre as consequências possíveis. A suspensão do exercício do cargo por um a seis meses, com perda de vencimentos e vantagens, está expressamente prevista no art. 5º, II, como pena restritiva de direitos substitutiva. A alternativa D reproduz essa previsão.",
+    "alternatives": {
+      "A": "INCORRETA. A perda do cargo não é efeito automático da condenação. Pelo art. 4º, parágrafo único, exige reincidência em crime de abuso de autoridade e declaração motivada na sentença.",
+      "B": "INCORRETA. A inabilitação de um a cinco anos é efeito da condenação previsto no art. 4º, II, não pena restritiva de direitos substitutiva. Além disso, depende de reincidência e decisão motivada.",
+      "C": "INCORRETA. A obrigação de indenizar o dano causado pelo crime não depende de reincidência específica. O art. 4º, I, trata da obrigação de reparar, enquanto a reincidência condiciona os efeitos dos incisos II e III.",
+      "D": "CORRETA. O art. 5º, II, prevê suspensão do exercício do cargo, função ou mandato por um a seis meses, com perda dos vencimentos e vantagens, como pena restritiva de direitos."
+    },
+    "trap": "Separe efeitos da condenação (art. 4º) de penas restritivas de direitos (art. 5º). Perda do cargo e inabilitação exigem reincidência e fundamentação; suspensão de um a seis meses é pena substitutiva específica.",
+    "vade": "Vade Mecum: Lei 13.869/2019 (Lei de Abuso de Autoridade) → arts. 4º, II e III, parágrafo único, e 5º, II. A paginação varia conforme a edição.",
+    "example": "Um servidor condenado por abuso de autoridade pode receber, como substituição da pena de prisão, suspensão do exercício do cargo por três meses, com perda dos vencimentos. A perda definitiva do cargo, por sua vez, depende dos requisitos especiais do art. 4º.",
+    "status": "Fundamentação conferida na Lei 13.869/2019. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "37-64": {
+    "title": "Conversão de prisão em flagrante em preventiva de ofício",
+    "subject": "Processo Penal",
+    "correct": "D",
+    "summary": "Após a Lei 13.964/2019, o juiz não pode converter, de ofício, a prisão em flagrante em prisão preventiva. A decretação da preventiva depende de requerimento do Ministério Público, do querelante ou do assistente, ou de representação da autoridade policial. A audiência de custódia ocorreu dentro de 24 horas, portanto o fundamento correto para questionar a prisão é a ausência de provocação.",
+    "basis": "Código de Processo Penal, art. 311: a prisão preventiva pode ser decretada pelo juiz a requerimento do Ministério Público, do querelante ou do assistente, ou por representação da autoridade policial. Art. 310, II: após receber o auto de prisão em flagrante, o juiz pode converter a prisão em preventiva quando presentes os requisitos do art. 312 e inadequadas as medidas cautelares diversas, mas deve observar o sistema acusatório e a necessidade de provocação. Art. 310, caput: audiência de custódia em até 24 horas. Art. 312: requisitos da prisão preventiva.",
+    "correctReason": "Pedro foi apresentado ao juiz 23 horas após a prisão, dentro do prazo de 24 horas. A audiência ocorreu sem presença do Ministério Público, e o magistrado converteu o flagrante em preventiva sem pedido do órgão acusador ou representação policial. O art. 311 do CPP, na redação da Lei 13.964/2019, veda a decretação de preventiva de ofício. Portanto, a tese adequada é a nulidade da conversão por ausência de provocação.",
+    "alternatives": {
+      "A": "INCORRETA. A audiência de custódia ocorreu 23 horas após a prisão, dentro do prazo legal de 24 horas. Não há violação temporal no enunciado.",
+      "B": "INCORRETA. A discussão principal não é a suficiência das cautelares diversas, mas a impossibilidade de o juiz decretar a preventiva de ofício. A ausência de requerimento torna a conversão ilegal.",
+      "C": "INCORRETA. A prisão domiciliar não é consequência automática da ausência de pedido do Ministério Público. A questão é a vedação à conversão de ofício, que deve ser impugnada por essa razão.",
+      "D": "CORRETA. O juiz não poderia converter o flagrante em preventiva sem requerimento ou representação, conforme art. 311 do CPP."
+    },
+    "trap": "A FGV tenta desviar para o prazo da audiência de custódia. Conte: 23 horas está dentro de 24. O problema real é a conversão de ofício, vedada pelo art. 311 do CPP após o Pacote Anticrime.",
+    "vade": "Vade Mecum: Código de Processo Penal → arts. 310, 311 e 312. Confira a redação dada pela Lei 13.964/2019. A paginação varia conforme a edição.",
+    "example": "Se alguém é preso em flagrante e levado ao juiz em 23 horas, a audiência está no prazo. Mas, se o juiz converte a prisão em preventiva sem pedido do Ministério Público ou representação da polícia, a decisão viola o art. 311 do CPP.",
+    "status": "Fundamentação conferida no CPP, com redação da Lei 13.964/2019. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "37-65": {
+    "title": "Recurso contra a recusa de homologação do ANPP",
+    "subject": "Processo Penal",
+    "correct": "B",
+    "summary": "Da decisão que recusa homologação à proposta de Acordo de Não Persecução Penal cabe recurso em sentido estrito, nos termos do art. 581, XXV, do CPP. O Ministério Público, autor da proposta, e o investigado, que tem interesse na homologação do acordo, possuem legitimidade e interesse recursal.",
+    "basis": "Código de Processo Penal, art. 28-A, §§ 5º a 8º: disciplina a devolução da proposta para reformulação e a recusa de homologação pelo juiz. Art. 581, XXV: cabe recurso em sentido estrito da decisão que recusar homologação à proposta de ANPP. Art. 577: o recurso pode ser interposto pelo Ministério Público, pelo querelante, pelo réu, seu procurador ou defensor, conforme o interesse e a legitimidade. Art. 28-A, § 14: trata de hipótese distinta, a recusa do próprio Ministério Público em propor o acordo, que pode ser submetida à revisão interna a pedido do investigado.",
+    "correctReason": "O juiz recusou a homologação da proposta de ANPP após o Ministério Público manter as condições pactuadas. O recurso previsto expressamente é o recurso em sentido estrito (CPP, art. 581, XXV). O Ministério Público tem interesse em impugnar a recusa da proposta que apresentou; Leonardo também tem interesse, pois a homologação pode evitar o prosseguimento da persecução penal. Assim, ambos podem recorrer.",
+    "alternatives": {
+      "A": "INCORRETA. O agravo em execução é cabível contra decisões do juízo da execução penal, não contra a recusa de homologação do ANPP na fase de conhecimento/investigação. O recurso específico está no art. 581, XXV, do CPP.",
+      "B": "CORRETA. Cabe recurso em sentido estrito contra a recusa de homologação do ANPP, e tanto o Ministério Público quanto o investigado podem recorrer quando houver interesse recursal.",
+      "C": "INCORRETA. O recurso não é apelação residual, pois existe previsão expressa no art. 581, XXV, do CPP. Além disso, Leonardo também possui interesse recursal na homologação do acordo.",
+      "D": "INCORRETA. Embora reconheça o interesse de ambas as partes, indica apelação. O recurso cabível é o recurso em sentido estrito, conforme art. 581, XXV."
+    },
+    "trap": "Não confunda duas situações: se o MP se recusa a oferecer ANPP, o investigado pode pedir revisão interna (§ 14); se o juiz recusa homologação de proposta já apresentada, cabe RESE (art. 581, XXV).",
+    "vade": "Vade Mecum: Código de Processo Penal → arts. 28-A, §§ 5º a 8º e 14; 577; e 581, XXV. A paginação varia conforme a edição.",
+    "example": "O Ministério Público oferece ANPP, o investigado concorda e o juiz recusa homologação. A acusação e o investigado podem interpor recurso em sentido estrito para questionar a decisão, desde que demonstrem interesse recursal.",
+    "status": "Fundamentação conferida no CPP, especialmente art. 581, XXV, e art. 28-A. Gabarito definitivo do caderno Tipo 1: B."
   }
 }
