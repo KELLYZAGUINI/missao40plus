@@ -6392,5 +6392,141 @@
     "trap": "Não basta lembrar os elementos da compra e venda. Primeiro confira o art. 108: imóvel acima de 30 salários mínimos exige escritura pública. Depois lembre da conversão do art. 170.",
     "vade": "Vade Mecum: Código Civil, arts. 108, 166, IV, 170, 462 e 1.245.",
     "status": "Fundamentação individualizada. Gabarito cadastrado: D."
+  },
+  "41-41": {
+    "title": "Eficácia da cessão de crédito perante o devedor",
+    "subject": "Direito Civil",
+    "correct": "B",
+    "summary": "A cessão de crédito é permitida, salvo impedimento decorrente da natureza da obrigação, da lei ou de convenção. Para produzir efeitos perante o devedor, é necessário que ele seja notificado ou declare por escrito que tem ciência da cessão.",
+    "basis": "Código Civil, arts. 286, 288, 290, 292, 295 e 296.",
+    "correctReason": "A alternativa B está correta. O art. 290 do Código Civil estabelece que a cessão do crédito não tem eficácia em relação ao devedor senão quando a este notificada; considera-se notificado o devedor que, em escrito público ou particular, se declarou ciente da cessão feita.",
+    "alternatives": {
+      "A": "INCORRETA. Crédito decorrente de prestação de serviços pode ser cedido, desde que não exista impedimento legal, contratual ou decorrente da natureza da obrigação.",
+      "B": "CORRETA. A notificação do devedor ou sua declaração escrita de ciência é necessária para que a cessão produza efeitos perante ele.",
+      "C": "INCORRETA. Antes de ter conhecimento da cessão, o devedor pode pagar validamente ao credor originário; esse pagamento o desobriga, conforme art. 292.",
+      "D": "INCORRETA. O cedente responde pela existência do crédito ao tempo da cessão, mas não pela solvência do devedor, salvo estipulação expressa, conforme arts. 295 e 296."
+    },
+    "trap": "Separe validade da cessão entre cedente e cessionário de eficácia perante o devedor. A notificação protege o devedor e define a quem ele deve pagar.",
+    "vade": "Vade Mecum: Código Civil, arts. 286, 288, 290, 292, 295 e 296.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: B."
+  },
+  "41-42": {
+    "title": "Renúncia à herança em prejuízo dos credores",
+    "subject": "Direito Civil",
+    "correct": "D",
+    "summary": "O credor prejudicado pela renúncia à herança feita pelo devedor pode, com autorização judicial, aceitá-la em nome do renunciante, até o limite de seu crédito.",
+    "basis": "Código Civil, art. 1.813, caput e §§ 1º e 2º; art. 1.806 (forma da renúncia).",
+    "correctReason": "A alternativa D está correta. O art. 1.813 permite que os credores aceitem a herança em nome do herdeiro renunciante quando a renúncia prejudicar seus direitos. A aceitação fica limitada ao montante necessário à satisfação do crédito; satisfeitos os credores, o remanescente retorna aos demais herdeiros.",
+    "alternatives": {
+      "A": "INCORRETA. A existência de credor não torna automaticamente inválida a renúncia. A lei prevê mecanismo específico para proteger o credor prejudicado.",
+      "B": "INCORRETA. O banco não pode aceitar a totalidade do quinhão sem limite. A aceitação em nome da herdeira fica restrita ao valor do crédito e depende de autorização judicial.",
+      "C": "INCORRETA. Tatiana não responde pessoalmente pela dívida particular de Marcela apenas por ter aceitado a própria herança. A responsabilidade hereditária limita-se às forças da herança e aos respectivos quinhões.",
+      "D": "CORRETA. O Banco XYZ poderá aceitar o quinhão renunciado até o limite de seu crédito, mediante autorização judicial, nos termos do art. 1.813."
+    },
+    "trap": "Renúncia não é automaticamente inválida por existir credor. O credor prejudicado pode aceitar a herança em nome do renunciante, mas somente até o valor devido e com autorização judicial.",
+    "vade": "Vade Mecum: Código Civil, art. 1.813, caput e §§ 1º e 2º; art. 1.806.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: D."
+  },
+  "41-43": {
+    "title": "Liberação imediata do adolescente após sentença absolutória",
+    "subject": "Direito da Criança e do Adolescente",
+    "correct": "B",
+    "summary": "Se a sentença reconhece qualquer das hipóteses do art. 189 do ECA, inclusive ausência de prova da existência do ato infracional, o adolescente que estiver internado deve ser imediatamente colocado em liberdade.",
+    "basis": "Estatuto da Criança e do Adolescente (Lei 8.069/1990), art. 189, inciso II e parágrafo único.",
+    "correctReason": "A alternativa B está correta. A sentença reconheceu que não havia prova da existência do ato infracional, hipótese expressa no art. 189, II, do ECA. O parágrafo único determina que, estando o adolescente internado, seja imediatamente colocado em liberdade. Não se deve aguardar o trânsito em julgado.",
+    "alternatives": {
+      "A": "INCORRETA. A sentença falhou ao postergar a soltura. O ECA determina a liberação imediata quando reconhecida qualquer hipótese do art. 189.",
+      "B": "CORRETA. A ausência de prova da existência do ato infracional impõe a imediata liberação do adolescente internado, nos termos do art. 189, parágrafo único.",
+      "C": "INCORRETA. A liberação imediata não se limita ao reconhecimento de que o fato não existiu. Também ocorre quando não há prova da existência do fato, como no caso.",
+      "D": "INCORRETA. A liberação imediata também é determinada quando não há prova da existência do ato infracional, não apenas quando se reconhece que o adolescente não praticou o fato."
+    },
+    "trap": "Leia o art. 189 inteiro: inexistência do fato e ausência de prova da existência do fato são hipóteses distintas, mas ambas levam à liberação imediata se o adolescente estiver internado.",
+    "vade": "Vade Mecum: ECA, art. 189, especialmente inciso II e parágrafo único.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: B."
+  },
+  "41-44": {
+    "title": "Responsabilidade civil pela divulgação de imagem de criança",
+    "subject": "Direito Civil",
+    "correct": "A",
+    "summary": "A reprodução e divulgação não autorizada da imagem de criança pode gerar responsabilidade civil, ainda que o veículo de comunicação não tenha produzido a filmagem original e alegue finalidade informativa ou educativa.",
+    "basis": "Constituição Federal, art. 5º, X; ECA, arts. 17 e 18; Código Civil, arts. 186, 187, 927 e 932; Súmula 403 do STJ (indenização pela publicação não autorizada de imagem com fins econômicos ou comerciais).",
+    "correctReason": "A alternativa A está correta. O jornal que republica as imagens participa da divulgação que expõe a criança e pode responder civilmente pela violação de seus direitos de imagem, intimidade e dignidade. A finalidade de reprovar o bullying não elimina automaticamente o dever de ponderar a proteção integral da criança e evitar exposição desnecessária.",
+    "alternatives": {
+      "A": "CORRETA. O jornal pode ser demandado por sua própria conduta de republicar a imagem, mesmo que não tenha feito a filmagem original. A análise considera a violação à imagem e à dignidade da criança.",
+      "B": "INCORRETA. O autor da filmagem não é necessariamente o único responsável. Os responsáveis pela agressão e quem divulga ou republica a imagem podem responder conforme suas condutas.",
+      "C": "INCORRETA. A agressão física e humilhante também pode gerar responsabilidade civil; não é a única conduta juridicamente relevante no caso.",
+      "D": "INCORRETA. Crianças e adolescentes são titulares de direitos da personalidade e podem ser vítimas de danos indenizáveis. A finalidade jornalística não concede imunidade automática à divulgação."
+    },
+    "trap": "Não olhe apenas para quem filmou. Quem republica a imagem também pratica ato próprio de divulgação e deve respeitar os direitos da personalidade e a proteção integral da criança.",
+    "vade": "Vade Mecum: Constituição Federal, art. 5º, X; ECA, arts. 17 e 18; Código Civil, arts. 186, 187 e 927. Súmula 403 do STJ como complemento.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: A."
+  },
+  "41-45": {
+    "title": "Prazo decadencial para reclamar de vício em produto durável",
+    "subject": "Direito do Consumidor",
+    "correct": "A",
+    "summary": "O prazo para reclamar de vício aparente ou de fácil constatação em produto durável é de 90 dias. A reclamação comprovadamente formulada ao fornecedor obsta a decadência até a resposta negativa correspondente.",
+    "basis": "Código de Defesa do Consumidor, art. 26, II e § 2º, I; art. 18.",
+    "correctReason": "A alternativa A está correta. Fogão é produto durável, então o prazo decadencial é de 90 dias. Nísia reclamou diretamente ao fabricante em 22/09/2023, e a reclamação comprovada obsta a decadência até a resposta negativa inequívoca, transmitida em 30/09/2023. A contagem volta a correr após essa resposta.",
+    "alternatives": {
+      "A": "CORRETA. O prazo é de 90 dias para produto durável e fica obstado desde a reclamação comprovada ao fornecedor até a resposta negativa inequívoca.",
+      "B": "INCORRETA. O prazo não é de 30 dias. Para produto durável, o CDC prevê 90 dias, e a reclamação ao fornecedor obsta a decadência.",
+      "C": "INCORRETA. A hipótese legal expressa de obstamento é a reclamação comprovadamente formulada ao fornecedor, até a resposta negativa. A alternativa desloca o fundamento para a reclamação posterior ao órgão estadual.",
+      "D": "INCORRETA. O prazo não é de 30 dias e a reclamação ao fornecedor tem efeito previsto no art. 26, § 2º, I."
+    },
+    "trap": "Produto durável = 90 dias. Reclamação comprovada ao fornecedor obsta a decadência até resposta negativa inequívoca. Não confunda com prazo para reclamar de produto não durável.",
+    "vade": "Vade Mecum: CDC, art. 26, II e § 2º, I; art. 18.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: A."
+  },
+  "41-46": {
+    "title": "Crédito responsável e prevenção do superendividamento",
+    "subject": "Direito do Consumidor",
+    "correct": "A",
+    "summary": "O CDC reconhece como direito básico a garantia de práticas de crédito responsável e a prevenção e tratamento do superendividamento, além da proteção contra publicidade enganosa e abusiva.",
+    "basis": "Código de Defesa do Consumidor, art. 6º, incisos IV, XI e XII; arts. 54-B, 54-C e 54-D; art. 14 (responsabilidade objetiva do fornecedor de serviços).",
+    "correctReason": "A alternativa A está correta. A Lei 14.181/2021 incluiu no CDC a garantia de práticas de crédito responsável e a prevenção e tratamento do superendividamento como direitos básicos do consumidor, no art. 6º, XI e XII. O art. 6º, IV, também assegura proteção contra publicidade enganosa e abusiva.",
+    "alternatives": {
+      "A": "CORRETA. Reúne direitos básicos expressamente previstos no CDC: práticas de crédito responsável e proteção contra publicidade enganosa.",
+      "B": "INCORRETA. A responsabilidade do fornecedor de serviços é, em regra, objetiva, nos termos do art. 14 do CDC, não exigindo prova de culpa ou negligência do preposto.",
+      "C": "INCORRETA. O prazo de arrependimento para contratação fora do estabelecimento comercial é de sete dias, e não dez, conforme art. 49 do CDC.",
+      "D": "INCORRETA. O CDC impõe deveres relacionados à concessão responsável de crédito, inclusive avaliação responsável das condições do consumidor e informações claras, conforme arts. 54-B a 54-D. O texto da alternativa D está truncado no banco."
+    },
+    "trap": "A Lei do Superendividamento (Lei 14.181/2021) incluiu crédito responsável entre os direitos básicos. Não confunda prazo de arrependimento: são 7 dias, não 10.",
+    "vade": "Vade Mecum: CDC, art. 6º, IV, XI e XII; arts. 49, 54-B, 54-C e 54-D. A alternativa D está incompleta no arquivo e deve ser conferida no PDF original.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: A. Alternativa D truncada no banco de questões; conferir PDF original."
+  },
+  "41-47": {
+    "title": "Prazo para arquivamento do contrato social",
+    "subject": "Direito Empresarial",
+    "correct": "D",
+    "summary": "O ato constitutivo deve ser levado a registro no prazo de 30 dias para que seus efeitos retroajam à data da assinatura. Se o requerimento for apresentado depois, o registro só produz efeitos a partir do deferimento, e o administrador pode responder por perdas e danos pela demora.",
+    "basis": "Código Civil, art. 1.151, caput e §§ 1º e 2º; arts. 985 e 986.",
+    "correctReason": "A alternativa D está correta. O contrato foi assinado em 17/04/2023 e apresentado à Junta em 22/05/2023, depois do prazo de 30 dias. O art. 1.151, § 2º, prevê responsabilidade por perdas e danos do administrador que deixar de requerer o registro no prazo legal.",
+    "alternatives": {
+      "A": "INCORRETA. O requerimento de inscrição pode ser feito por qualquer sócio ou interessado, nos termos do art. 1.151, § 1º, não sendo ato exclusivo do administrador.",
+      "B": "INCORRETA. O prazo de 30 dias contado da assinatura não se encerrou em 16 de junho. O requerimento foi apresentado após o prazo legal.",
+      "C": "INCORRETA. O deferimento posterior não retroage à data da assinatura quando o requerimento é apresentado fora do prazo de 30 dias. Os efeitos contam do deferimento.",
+      "D": "CORRETA. O administrador pode responder por perdas e danos pela demora no requerimento do arquivamento, conforme art. 1.151, § 2º."
+    },
+    "trap": "O prazo de 30 dias importa para dois efeitos: registro dentro do prazo retroage à assinatura; fora dele, efeitos a partir do deferimento e possível responsabilidade do administrador.",
+    "vade": "Vade Mecum: Código Civil, art. 1.151, §§ 1º e 2º; arts. 985 e 986.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: D."
+  },
+  "41-48": {
+    "title": "Limitação dos poderes do preposto perante terceiros",
+    "subject": "Direito Empresarial",
+    "correct": "A",
+    "summary": "As limitações aos poderes do gerente somente podem ser opostas a terceiros se estiverem arquivadas e averbadas no Registro Público de Empresas Mercantis, salvo prova de que o terceiro tinha conhecimento delas.",
+    "basis": "Código Civil, arts. 1.172, 1.173 e 1.174.",
+    "correctReason": "A alternativa A está correta. O art. 1.174 do Código Civil determina que as limitações contidas nos poderes do gerente, para serem opostas a terceiros, dependem do arquivamento e averbação do instrumento no Registro Público de Empresas Mercantis, ressalvada a prova de que o terceiro as conhecia.",
+    "alternatives": {
+      "A": "CORRETA. A limitação de poderes do gerente deve ser arquivada e averbada no Registro Público de Empresas Mercantis para ser oponível a terceiros, ressalvada a hipótese legal de conhecimento efetivo.",
+      "B": "INCORRETA. O registro exigido é o Registro Público de Empresas Mercantis, perante a Junta Comercial, e não o Registro de Títulos e Documentos.",
+      "C": "INCORRETA. A modificação ou revogação dos poderes também deve observar a publicidade registral para produzir efeitos perante terceiros.",
+      "D": "INCORRETA. O empresário não responde indistintamente por atos praticados fora dos poderes quando o terceiro conhecia a limitação. A publicidade e o conhecimento efetivo da restrição são relevantes para a oponibilidade."
+    },
+    "trap": "Não confunda os registros: limitações aos poderes do gerente são arquivadas e averbadas no Registro Público de Empresas Mercantis, não no Registro de Títulos e Documentos.",
+    "vade": "Vade Mecum: Código Civil, arts. 1.172, 1.173 e 1.174.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: A."
   }
 }
