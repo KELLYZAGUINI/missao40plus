@@ -5372,5 +5372,345 @@
     "trap": "Não confunda a regra sobre fiança com a classificação do crime. O art. 24-A, § 2º, estabelece que, em caso de prisão em flagrante, apenas a autoridade judicial pode conceder fiança. Isso não significa que o crime seja inafiançável.",
     "vade": "Vade Mecum: Lei 11.340/2006 (Lei Maria da Penha) → arts. 24-A e 41. Confira também o art. 24-A, § 2º, sobre a concessão de fiança em caso de prisão em flagrante.",
     "status": "Fundamentação conferida na Lei 11.340/2006. Gabarito cadastrado na base oficial da prova: A."
+  },
+  "40-61": {
+    "title": "Corrupção ativa consumada",
+    "subject": "Direito Penal",
+    "correct": "D",
+    "summary": "Patrícia ofereceu vantagem indevida a funcionário público para influenciar o resultado da licitação. O crime de corrupção ativa se consuma com o oferecimento ou promessa, ainda que o servidor recuse e nenhum valor seja pago.",
+    "basis": "Código Penal, art. 333: oferecer ou prometer vantagem indevida a funcionário público para determiná-lo a praticar, omitir ou retardar ato de ofício.",
+    "correctReason": "A proposta foi dirigida ao servidor e tinha por finalidade influenciar a licitação. O verbo oferecer já consuma o delito; não é necessário pagamento nem aceitação.",
+    "alternatives": {
+      "A": "INCORRETA. O pagamento não é requisito para a consumação; oferecer a vantagem já basta.",
+      "B": "INCORRETA. Corrupção passiva (art. 317) é crime praticado pelo funcionário público; Patrícia é particular.",
+      "C": "INCORRETA. A corrupção ativa não exige recebimento da vantagem e, no caso, o oferecimento foi efetivo.",
+      "D": "CORRETA. Houve oferecimento de vantagem indevida para influenciar ato de ofício, consumando o art. 333."
+    },
+    "trap": "Atenção: corrupção ativa é crime formal. Não confunda oferecer/prometter (art. 333) com solicitar/receber vantagem pelo funcionário (art. 317).",
+    "vade": "Vade Mecum: Código Penal, arts. 317 e 333.",
+    "status": "Fundamentação elaborada com base no enunciado e no gabarito cadastrado: D."
+  },
+  "40-62": {
+    "title": "Lesão corporal culposa e Juizado Especial Criminal",
+    "subject": "Direito Penal",
+    "correct": "A",
+    "summary": "O enunciado afirma que o médico agiu sem dolo. A perda do membro é resultado grave, mas a modalidade culposa tem pena própria de detenção de dois meses a um ano, permitindo o enquadramento como infração de menor potencial ofensivo.",
+    "basis": "Código Penal, art. 129, § 6º (lesão corporal culposa). Lei 9.099/1995, arts. 61 e 89.",
+    "correctReason": "A gravidade do resultado não transforma automaticamente a conduta culposa em lesão dolosa gravíssima. Para fins de competência e benefícios, considera-se a pena cominada à modalidade culposa, sem prejuízo da análise das circunstâncias concretas.",
+    "alternatives": {
+      "A": "CORRETA. A lesão é culposa; a pena máxima é de um ano, cabendo ao JECRIM e, em tese, institutos da Lei 9.099/95.",
+      "B": "INCORRETA. A perda de membro descreve resultado gravíssimo na modalidade dolosa, mas o enunciado exclui o dolo.",
+      "C": "INCORRETA. Não se trata de lesão dolosa grave. A suspensão condicional do processo também exige os requisitos do art. 89.",
+      "D": "INCORRETA. Repete a confusão entre resultado gravíssimo doloso e lesão culposa."
+    },
+    "trap": "A FGV tenta fazer você classificar o crime apenas pelo resultado. Primeiro identifique o elemento subjetivo: dolo ou culpa.",
+    "vade": "Vade Mecum: Código Penal, art. 129, especialmente § 6º; Lei 9.099/1995, arts. 61 e 89.",
+    "status": "Fundamentação elaborada com base no enunciado e no gabarito cadastrado: A."
+  },
+  "40-63": {
+    "title": "Legitimidade concorrente nos crimes contra a honra de servidor público",
+    "subject": "Direito Penal / Processo Penal",
+    "correct": "C",
+    "summary": "Quando o crime contra a honra é praticado contra funcionário público em razão das funções, há legitimidade concorrente: o ofendido pode oferecer queixa-crime ou representar para que o Ministério Público ofereça denúncia.",
+    "basis": "Código Penal, art. 145, parágrafo único. Súmula 714 do STF.",
+    "correctReason": "A ofensa atribuiu a Luís Vicente a prática de peculato no exercício da função pública. A Súmula 714 do STF reconhece legitimidade concorrente do ofendido, mediante queixa, e do Ministério Público, condicionada à representação.",
+    "alternatives": {
+      "A": "INCORRETA. A ação privada não é a única via nessa hipótese.",
+      "B": "INCORRETA. A representação é possível, mas não elimina a legitimidade do ofendido para ajuizar queixa.",
+      "C": "CORRETA. O ofendido pode escolher entre queixa-crime e representação ao Ministério Público.",
+      "D": "INCORRETA. A imunidade parlamentar material não é automática para qualquer ocupante de cargo político; depende dos limites constitucionais e do nexo com o mandato. O caso não autoriza essa conclusão."
+    },
+    "trap": "Memorize a Súmula 714 do STF: legitimidade concorrente do ofendido e do Ministério Público, mediante representação.",
+    "vade": "Vade Mecum: Código Penal, art. 145, parágrafo único; Constituição Federal, art. 29, VIII, e art. 53; Súmula 714 do STF.",
+    "status": "Fundamentação elaborada com base no enunciado e no gabarito cadastrado: C."
+  },
+  "40-64": {
+    "title": "Prisão domiciliar para gestante presa preventivamente",
+    "subject": "Direito Processual Penal",
+    "correct": "C",
+    "summary": "A gestação autoriza, em regra, a substituição da prisão preventiva por domiciliar, observadas as exceções legais. A quantidade de droga e a transnacionalidade, isoladamente, não afastam automaticamente a proteção.",
+    "basis": "Código de Processo Penal, art. 318, IV; art. 318-A. Lei 13.257/2016. STF, HC coletivo 143.641.",
+    "correctReason": "Vanessa está grávida e responde por crime sem violência ou grave ameaça. A regra do art. 318-A prevê substituição da preventiva por domiciliar para gestante, salvo hipóteses excepcionais, como crime com violência/grave ameaça ou contra descendente. O enunciado não informa exceção desse tipo.",
+    "alternatives": {
+      "A": "INCORRETA. Quantidade e transnacionalidade não constituem, por si sós, impedimento legal automático.",
+      "B": "INCORRETA. A lei não exige que a gravidez esteja no nono mês.",
+      "C": "CORRETA. A natureza não violenta do delito e a gestação autorizam a substituição, observadas as exceções legais.",
+      "D": "INCORRETA. Não é necessária gravidez de risco."
+    },
+    "trap": "Não confunda prisão domiciliar com absolvição ou liberdade irrestrita: é substituição da prisão preventiva, sujeita às condições judiciais.",
+    "vade": "Vade Mecum: CPP, arts. 318, IV, e 318-A.",
+    "status": "Fundamentação elaborada com base no enunciado e no gabarito cadastrado: C."
+  },
+  "40-65": {
+    "title": "Doença mental superveniente à condenação",
+    "subject": "Direito Penal / Execução Penal",
+    "correct": "A",
+    "summary": "Se a doença mental grave surge durante a execução da pena, depois da condenação definitiva, o juiz da execução pode substituir a pena por medida de segurança, nos termos da legislação penal.",
+    "basis": "Código Penal, art. 41; Lei de Execução Penal, art. 183.",
+    "correctReason": "A incapacidade surgiu após dois anos de cumprimento da pena. Não se discute a imputabilidade no momento do crime; trata-se de doença mental superveniente à condenação, cabendo a conversão na execução.",
+    "alternatives": {
+      "A": "CORRETA. O art. 41 do CP prevê recolhimento do condenado a hospital de custódia ou tratamento ambulatorial, e a LEP disciplina a substituição na execução.",
+      "B": "INCORRETA. Revisão criminal não é a via adequada para doença surgida depois do fato e da condenação.",
+      "C": "INCORRETA. O incidente de insanidade para aferir imputabilidade ao tempo do crime não resolve doença superveniente durante a execução.",
+      "D": "INCORRETA. Prisão domiciliar não é a medida legal específica para essa hipótese."
+    },
+    "trap": "A pergunta destaca quando surgiu a doença: antes/durante o processo é diferente de depois da condenação, na execução.",
+    "vade": "Vade Mecum: Código Penal, art. 41; Lei 7.210/1984, art. 183.",
+    "status": "Fundamentação elaborada com base no enunciado e no gabarito cadastrado: A."
+  },
+  "40-66": {
+    "title": "Nulidade por uso indevido de algemas no Tribunal do Júri",
+    "subject": "Direito Processual Penal",
+    "correct": "B",
+    "summary": "O réu foi mantido algemado sem justificativa concreta e o Ministério Público usou essa circunstância como argumento de autoridade perante os jurados. A defesa deve arguir nulidade posterior à pronúncia.",
+    "basis": "CPP, art. 474, § 3º; art. 478, I; Súmula Vinculante 11 do STF.",
+    "correctReason": "O uso de algemas em plenário só é permitido em situações excepcionais, justificadas por escrito. Além disso, a referência ao uso de algemas como argumento de autoridade é vedada pelo art. 478, I, do CPP.",
+    "alternatives": {
+      "A": "INCORRETA. A consequência processual é nulidade do julgamento, não absolvição automática.",
+      "B": "CORRETA. Deve ser arguida nulidade posterior à pronúncia, diante do uso injustificado de algemas e da exploração do fato pelo Ministério Público.",
+      "C": "INCORRETA. A manifestação ministerial é expressamente vedada pelo art. 478, I.",
+      "D": "INCORRETA. Há nulidade quando violadas as regras legais e constitucionais sobre algemas e argumento de autoridade."
+    },
+    "trap": "Duas violações diferentes aparecem juntas: algemas sem necessidade concreta e uso delas como argumento perante os jurados.",
+    "vade": "Vade Mecum: CPP, arts. 474, § 3º, e 478, I; Súmula Vinculante 11 do STF.",
+    "status": "Fundamentação elaborada com base no enunciado e no gabarito cadastrado: B."
+  },
+  "40-67": {
+    "title": "Hipóteses legais de interceptação telefônica",
+    "subject": "Direito Processual Penal",
+    "correct": "A",
+    "summary": "A interceptação telefônica não é admitida quando o fato investigado constitui infração penal punida, no máximo, com detenção. O delito descrito tem pena de detenção.",
+    "basis": "Constituição Federal, art. 5º, XII; Lei 9.296/1996, art. 2º, III.",
+    "correctReason": "A Lei 9.296/1996 exige, entre outros requisitos, que o fato investigado constitua infração penal punida com reclusão. Como a atividade ilícita de telecomunicações do enunciado é punida com detenção, a interceptação é incabível.",
+    "alternatives": {
+      "A": "CORRETA. A lei veda interceptação para infração punida com detenção.",
+      "B": "INCORRETA. A vedação não decorre da pena mínima de dois anos, mas da espécie de pena prevista.",
+      "C": "INCORRETA. O delegado pode representar pela interceptação, conforme art. 3º da Lei 9.296/96.",
+      "D": "INCORRETA. O contraditório é diferido nessa medida cautelar sigilosa; sua ausência prévia não gera, por si só, nulidade."
+    },
+    "trap": "Decore o requisito objetivo do art. 2º, III: crime punido com reclusão. Detenção não autoriza interceptação.",
+    "vade": "Vade Mecum: Lei 9.296/1996, arts. 2º, III, e 3º.",
+    "status": "Fundamentação elaborada com base no enunciado e no gabarito cadastrado: A."
+  },
+  "40-68": {
+    "title": "Recurso contra rejeição de queixa no Juizado Especial Criminal",
+    "subject": "Direito Processual Penal",
+    "correct": "B",
+    "summary": "A infração tem pena máxima de um mês e multa, enquadrando-se na competência do Juizado Especial Criminal. Da rejeição da queixa cabe apelação, no prazo de dez dias, com razões e pedido já apresentados ao próprio Juizado.",
+    "basis": "Lei 9.099/1995, arts. 60, 61 e 82.",
+    "correctReason": "O exercício arbitrário das próprias razões sem violência ou grave ameaça, na forma narrada, é infração de menor potencial ofensivo. O art. 82 prevê apelação contra rejeição da denúncia ou queixa, interposta no prazo de dez dias, por petição escrita contendo razões e pedido.",
+    "alternatives": {
+      "A": "INCORRETA. O recurso em sentido estrito não é o previsto para essa hipótese no JECRIM.",
+      "B": "CORRETA. Cabe apelação no Juizado, já acompanhada das razões dirigidas à Turma Recursal.",
+      "C": "INCORRETA. O processo tramita no Juizado, não na Vara Criminal comum.",
+      "D": "INCORRETA. Não cabe recurso em sentido estrito."
+    },
+    "trap": "No JECRIM, contra rejeição da queixa, lembre do art. 82: apelação em dez dias, com razões na própria petição.",
+    "vade": "Vade Mecum: Lei 9.099/1995, arts. 61 e 82.",
+    "status": "Fundamentação elaborada com base no enunciado e no gabarito cadastrado: B."
+  },
+  "40-69": {
+    "title": "Retorno voluntário ao trabalho e aposentadoria por incapacidade",
+    "subject": "Direito Previdenciário",
+    "correct": "C",
+    "summary": "A incapacidade decorreu de acidente do trabalho, hipótese em que não se exige carência. Entretanto, se o aposentado por incapacidade permanente retorna voluntariamente à atividade, sua aposentadoria é automaticamente cancelada a partir do retorno.",
+    "basis": "Lei 8.213/1991, arts. 26, II, e 46.",
+    "correctReason": "O acidente de trabalho afasta a exigência de carência para o benefício. O ponto decisivo da questão é o art. 46: o retorno voluntário à atividade do aposentado por incapacidade permanente determina o cancelamento automático do benefício desde a data do retorno.",
+    "alternatives": {
+      "A": "INCORRETA. Não há carência de 24 meses; em acidente do trabalho, a carência é dispensada.",
+      "B": "INCORRETA. O acréscimo de 25% previsto no art. 45, e não 50%, depende de assistência permanente de outra pessoa.",
+      "C": "CORRETA. O retorno voluntário ao trabalho cancela automaticamente a aposentadoria desde a data do retorno.",
+      "D": "INCORRETA. A progressão ou agravamento de doença/lesão preexistente à filiação pode gerar direito, conforme art. 42, § 2º, quando a incapacidade sobrevém após a filiação."
+    },
+    "trap": "Pegadinha em dois pontos: acidente do trabalho dispensa carência; retorno voluntário cancela o benefício. O adicional de assistência é 25%, não 50%.",
+    "vade": "Vade Mecum: Lei 8.213/1991, arts. 26, II, 42, § 2º, 45 e 46.",
+    "status": "Fundamentação elaborada com base no enunciado e no gabarito cadastrado: C."
+  },
+  "40-70": {
+    "title": "Carência do auxílio-reclusão",
+    "subject": "Direito Previdenciário",
+    "correct": "A",
+    "summary": "O auxílio-reclusão exige carência de 24 contribuições mensais. Manoel recolheu apenas 12 contribuições antes da prisão, de modo que o dependente não preenche o requisito, ainda que seja filho menor de 21 anos.",
+    "basis": "Lei 8.213/1991, art. 25, IV; art. 80.",
+    "correctReason": "O filho de 19 anos é, em regra, dependente previdenciário. Contudo, o segurado não cumpriu a carência de 24 contribuições exigida para o auxílio-reclusão. A prisão em regime fechado atende ao requisito relativo ao regime, mas não supre a carência.",
+    "alternatives": {
+      "A": "CORRETA. Apenas 12 contribuições não alcançam a carência de 24 meses.",
+      "B": "INCORRETA. Filho não emancipado menor de 21 anos integra a primeira classe de dependentes.",
+      "C": "INCORRETA. O exercício de atividade remunerada pelo segurado recluso em regime fechado não gera, por si só, perda do benefício pelo dependente, observadas as regras legais.",
+      "D": "INCORRETA. É necessária documentação que comprove o efetivo recolhimento à prisão, além dos demais requisitos."
+    },
+    "trap": "Não confunda idade de 18 com 21 anos para filho dependente. Nesta questão, a barreira é a carência de 24 contribuições.",
+    "vade": "Vade Mecum: Lei 8.213/1991, arts. 16, I, 25, IV, e 80.",
+    "status": "Fundamentação elaborada com base no enunciado e no gabarito cadastrado: A."
+  },
+  "40-71": {
+    "title": "Fim da vigência da norma coletiva e vedação à ultratividade",
+    "subject": "Direito do Trabalho",
+    "correct": "B",
+    "summary": "Encerrada a vigência da convenção coletiva, a vantagem nela prevista não continua automaticamente incorporada aos contratos. A CLT veda a ultratividade das normas coletivas.",
+    "basis": "CLT, art. 614, § 3º; Constituição Federal, art. 7º, XXVI.",
+    "correctReason": "A convenção tinha prazo de dois anos e terminou em outubro de 2023. Sem renovação, o adicional previsto exclusivamente na norma coletiva deixa de ser exigível com o fim da vigência, não havendo incorporação automática.",
+    "alternatives": {
+      "A": "INCORRETA. Não há direito adquirido à manutenção automática da cláusula coletiva após o término da vigência.",
+      "B": "CORRETA. Sem renovação, os trabalhadores deixam de ter direito à vantagem prevista apenas na norma expirada.",
+      "C": "INCORRETA. A homologação pelo Ministério do Trabalho não é requisito para prorrogar ou incorporar a cláusula.",
+      "D": "INCORRETA. A vantagem não se incorpora automaticamente aos contratos dos empregados ativos."
+    },
+    "trap": "A FGV cobra a vedação à ultratividade: norma coletiva não continua produzindo efeitos automaticamente após o prazo.",
+    "vade": "Vade Mecum: CLT, art. 614, § 3º.",
+    "status": "Fundamentação elaborada com base no enunciado e no gabarito cadastrado: B."
+  },
+  "40-72": {
+    "title": "Hipóteses de saque do FGTS",
+    "subject": "Direito do Trabalho",
+    "correct": "A",
+    "summary": "Os três trabalhadores podem movimentar a conta vinculada: Alexandre tem mais de 70 anos; Reginaldo aposentou-se; e Maurício foi dispensado sem justa causa.",
+    "basis": "Lei 8.036/1990, art. 20, I, III e XV.",
+    "correctReason": "A lei autoriza saque em caso de aposentadoria, dispensa sem justa causa e quando o trabalhador tiver idade igual ou superior a 70 anos. Cada personagem se enquadra em uma hipótese legal distinta.",
+    "alternatives": {
+      "A": "CORRETA. Os três se enquadram em hipóteses legais de movimentação da conta.",
+      "B": "INCORRETA. A idade de Alexandre permite o saque, e a dispensa sem justa causa de Maurício também.",
+      "C": "INCORRETA. Alexandre pode sacar por ter mais de 70 anos.",
+      "D": "INCORRETA. Reginaldo também pode sacar por aposentadoria, e Alexandre por idade."
+    },
+    "trap": "Não confunda pedido de demissão com a hipótese de saque por idade: mesmo tendo pedido demissão, Alexandre tem mais de 70 anos e pode movimentar a conta.",
+    "vade": "Vade Mecum: Lei 8.036/1990, art. 20, especialmente incisos I, III e XV.",
+    "status": "Fundamentação elaborada com base no enunciado e no gabarito cadastrado: A."
+  },
+  "40-73": {
+    "title": "Prescrição bienal do trabalhador rural",
+    "subject": "Direito do Trabalho",
+    "correct": "C",
+    "summary": "A Constituição aplica ao trabalhador rural a prescrição de cinco anos quanto aos créditos trabalhistas, limitada a dois anos após a extinção do contrato. A ação foi ajuizada depois do prazo bienal.",
+    "basis": "Constituição Federal, art. 7º, XXIX.",
+    "correctReason": "O contrato terminou em janeiro de 2021. O trabalhador tinha até janeiro de 2023 para ajuizar a reclamação. Como ajuizou em novembro de 2023, ultrapassou o prazo de dois anos, devendo ser acolhida a prescrição bienal se arguida.",
+    "alternatives": {
+      "A": "INCORRETA. Não existe regra geral de início da prescrição apenas após prestação de contas para trabalhador rural.",
+      "B": "INCORRETA. O prazo de cinco anos não elimina o limite de dois anos após o fim do contrato.",
+      "C": "CORRETA. A ação foi ajuizada após o prazo bienal constitucional.",
+      "D": "INCORRETA. A prescrição não depende de quitação sindical das verbas rescisórias."
+    },
+    "trap": "Memorize os dois limites do art. 7º, XXIX: cinco anos de créditos, observado o prazo máximo de dois anos após o término do contrato.",
+    "vade": "Vade Mecum: Constituição Federal, art. 7º, XXIX.",
+    "status": "Fundamentação elaborada com base no enunciado e no gabarito cadastrado: C."
+  },
+  "40-74": {
+    "title": "Teletrabalho no estágio",
+    "subject": "Direito do Trabalho",
+    "correct": "D",
+    "summary": "A legislação do estágio não estabelece proibição geral ao teletrabalho. A modalidade pode ser ajustada entre as partes, desde que preservados os requisitos do estágio, o acompanhamento efetivo e as atividades compatíveis com o plano de estágio.",
+    "basis": "Lei 11.788/2008, arts. 1º, 3º e 7º; CLT, arts. 75-A e seguintes, quando aplicáveis ao regime de teletrabalho.",
+    "correctReason": "O fato de Olívia realizar atividades em domicílio não descaracteriza automaticamente o estágio. Devem ser mantidos o vínculo educativo, o termo de compromisso, a supervisão e a compatibilidade das tarefas com sua formação.",
+    "alternatives": {
+      "A": "INCORRETA. Não existe incompatibilidade absoluta entre estágio e teletrabalho.",
+      "B": "INCORRETA. A lei não exige autorização prévia do juiz do trabalho para essa modalidade.",
+      "C": "INCORRETA. O teletrabalho não é reservado exclusivamente a estagiário com deficiência.",
+      "D": "CORRETA. A modalidade pode ser ajustada pelas partes, respeitados os requisitos legais do estágio."
+    },
+    "trap": "O estágio exige finalidade educativa e supervisão; não exige, como regra geral, presença física diária no estabelecimento.",
+    "vade": "Vade Mecum: Lei 11.788/2008, arts. 1º, 3º e 7º; CLT, arts. 75-A a 75-E.",
+    "status": "Fundamentação elaborada com base no enunciado e no gabarito cadastrado: D. Conferir a redação integral da alternativa no PDF original, pois o texto armazenado está truncado."
+  },
+  "40-75": {
+    "title": "Nulidade da cláusula de reserva na terceirização",
+    "subject": "Direito do Trabalho",
+    "correct": "D",
+    "summary": "É nula de pleno direito a cláusula contratual que proíbe a empresa tomadora de contratar diretamente o trabalhador ao término do contrato de prestação de serviços.",
+    "basis": "Lei 6.019/1974, art. 11, parágrafo único.",
+    "correctReason": "A cláusula pretende impedir que a tomadora contrate o trabalhador após o período em que ele prestou serviços. A Lei 6.019/74 declara nula de pleno direito cláusula que proíba a contratação direta do trabalhador pela tomadora.",
+    "alternatives": {
+      "A": "INCORRETA. A concordância das partes não valida cláusula que a lei declara nula.",
+      "B": "INCORRETA. A lei não prevê chancela sindical para validar essa restrição.",
+      "C": "INCORRETA. A previsão em acordo coletivo não afasta a nulidade legal da cláusula de reserva descrita.",
+      "D": "CORRETA. A cláusula é nula de pleno direito, conforme art. 11, parágrafo único."
+    },
+    "trap": "Quando a lei declara a cláusula nula, a autonomia privada ou a concordância das partes não a salva.",
+    "vade": "Vade Mecum: Lei 6.019/1974, art. 11, parágrafo único.",
+    "status": "Fundamentação elaborada com base no enunciado e no gabarito cadastrado: D."
+  },
+  "40-76": {
+    "title": "Impugnação à sentença de liquidação",
+    "subject": "Direito Processual do Trabalho",
+    "correct": "D",
+    "summary": "Após a garantia da execução ou a penhora dos bens, a parte pode apresentar impugnação à sentença de liquidação no prazo de cinco dias, nos termos da CLT.",
+    "basis": "CLT, art. 884, caput e § 3º.",
+    "correctReason": "A parte já se manifestou sobre os cálculos na fase de liquidação. Após a garantia do juízo, a CLT prevê impugnação à sentença de liquidação em cinco dias, observados os limites da matéria e a preclusão do que já foi discutido.",
+    "alternatives": {
+      "A": "INCORRETA. Embargos à execução exigem garantia do juízo e não substituem a medida específica do § 3º para discutir a sentença de liquidação.",
+      "B": "INCORRETA. A lei prevê a impugnação após a garantia, embora matérias já preclusas não possam ser reabertas.",
+      "C": "INCORRETA. Não se pode rediscutir a sentença de conhecimento nessa fase.",
+      "D": "CORRETA. A impugnação é apresentada em cinco dias após a garantia da execução ou penhora."
+    },
+    "trap": "Na execução trabalhista, atenção ao momento: garantia do juízo/penhora e prazo de cinco dias para impugnar a sentença de liquidação.",
+    "vade": "Vade Mecum: CLT, art. 884, especialmente § 3º.",
+    "status": "Fundamentação elaborada com base no enunciado e no gabarito cadastrado: D."
+  },
+  "40-77": {
+    "title": "Exceção de incompetência territorial trabalhista",
+    "subject": "Direito Processual do Trabalho",
+    "correct": "C",
+    "summary": "A exceção de incompetência territorial deve ser apresentada no prazo de cinco dias a contar da notificação, antes da audiência, em peça que sinalize a existência da exceção.",
+    "basis": "CLT, art. 800; art. 775.",
+    "correctReason": "A prestação de serviços ocorreu em São Paulo, e a empresa pretende deslocar o processo para essa localidade. A exceção deve ser apresentada no prazo de cinco dias contado da notificação, antes da audiência. Os prazos processuais trabalhistas são contados em dias úteis.",
+    "alternatives": {
+      "A": "INCORRETA. Não se pode aguardar até a audiência.",
+      "B": "INCORRETA. O prazo legal é de cinco dias, não dez.",
+      "C": "CORRETA. O prazo é de cinco dias úteis, contados da notificação, antes da audiência.",
+      "D": "INCORRETA. A regra geral de competência territorial considera o local da prestação dos serviços, e não simplesmente o domicílio atual do trabalhador."
+    },
+    "trap": "Art. 800 da CLT: cinco dias contados da notificação, antes da audiência. Não confunda com o prazo para contestação.",
+    "vade": "Vade Mecum: CLT, arts. 651, 775 e 800.",
+    "status": "Fundamentação elaborada com base no enunciado e no gabarito cadastrado: C."
+  },
+  "40-78": {
+    "title": "Ausência das partes na audiência de instrução",
+    "subject": "Direito Processual do Trabalho",
+    "correct": "C",
+    "summary": "Como a defesa já foi recebida e a audiência de instrução foi designada para depoimentos pessoais, a ausência injustificada das partes pode produzir confissão ficta quanto à matéria de fato, se houve intimação expressa para depor.",
+    "basis": "CLT, art. 844; Súmula 74, I, do TST; Súmula 9 do TST.",
+    "correctReason": "O processo não deve ser arquivado simplesmente porque o reclamante faltou à audiência de instrução depois de recebida a defesa. A ausência à audiência em que deveriam prestar depoimento, após intimação com essa cominação, gera confissão ficta para a parte ausente. Com ambos ausentes, o julgamento observa os efeitos processuais e a distribuição do ônus da prova.",
+    "alternatives": {
+      "A": "INCORRETA. Não há regra de redesignação automática da audiência.",
+      "B": "INCORRETA. A confissão não é aplicada apenas ao autor se ambas as partes foram intimadas e faltaram.",
+      "C": "CORRETA. O julgamento deve considerar a confissão ficta e a distribuição do ônus da prova.",
+      "D": "INCORRETA. O arquivamento é consequência típica da ausência do reclamante à audiência inicial, não desta situação após recebida a defesa."
+    },
+    "trap": "Pegadinha: audiência inicial e audiência de instrução não têm as mesmas consequências. Após contestação, a falta do autor não gera automaticamente arquivamento.",
+    "vade": "Vade Mecum: CLT, art. 844; Súmulas 9 e 74 do TST.",
+    "status": "Fundamentação elaborada com base no enunciado e no gabarito cadastrado: C. A aplicação concreta da confissão pressupõe intimação expressa para depoimento pessoal."
+  },
+  "40-79": {
+    "title": "Agravo de instrumento contra denegação de recurso de revista",
+    "subject": "Direito Processual do Trabalho",
+    "correct": "B",
+    "summary": "Quando o recurso de revista tem seu seguimento negado pelo juízo de admissibilidade, a parte deve interpor agravo de instrumento para destrancá-lo, observados os requisitos legais.",
+    "basis": "CLT, art. 897, alínea b.",
+    "correctReason": "O recurso de revista já foi interposto e não foi admitido. A medida adequada para impugnar a decisão que nega seguimento é o agravo de instrumento, dirigido ao tribunal competente para examinar o destrancamento.",
+    "alternatives": {
+      "A": "INCORRETA. Recurso de revista é o recurso cujo seguimento foi negado; não é a medida contra a decisão denegatória.",
+      "B": "CORRETA. Cabe agravo de instrumento para destrancar o recurso de revista.",
+      "C": "INCORRETA. Recurso extraordinário não é a via para atacar a decisão que não admite o recurso de revista na origem.",
+      "D": "INCORRETA. Agravo de petição é próprio da fase de execução."
+    },
+    "trap": "Guarde a lógica: se o recurso não foi admitido, use o recurso cabível para destrancá-lo. Na Justiça do Trabalho, art. 897, b, da CLT.",
+    "vade": "Vade Mecum: CLT, art. 897, alínea b.",
+    "status": "Fundamentação elaborada com base no enunciado e no gabarito cadastrado: B."
+  },
+  "40-80": {
+    "title": "Custas processuais no acordo judicial",
+    "subject": "Direito Processual do Trabalho",
+    "correct": "A",
+    "summary": "Havendo acordo antes da sentença e silêncio das partes sobre as custas, estas são divididas igualmente. A alíquota é de 2% sobre o valor do acordo, observada a dispensa do beneficiário da justiça gratuita quanto à sua parte.",
+    "basis": "CLT, art. 789, § 3º; art. 790-A e art. 790-B, conforme aplicabilidade.",
+    "correctReason": "A regra do art. 789, § 3º, determina que, no acordo, as custas sejam divididas igualmente entre as partes, salvo ajuste diverso. Como o acordo silenciou, aplica-se a divisão legal. O trabalhador beneficiário da gratuidade fica dispensado do recolhimento de sua parcela, nos termos da disciplina legal e constitucional aplicável.",
+    "alternatives": {
+      "A": "CORRETA. Custas de 2% sobre o valor do acordo, divididas igualmente, com dispensa do beneficiário da gratuidade quanto à sua parte.",
+      "B": "INCORRETA. A alíquota não é 10%, e a lei não transfere automaticamente tudo à ré.",
+      "C": "INCORRETA. O silêncio não atribui integralmente as custas ao autor; a regra é divisão igual.",
+      "D": "INCORRETA. A base de cálculo, em acordo, é o valor do acordo, e não 5% do valor da causa."
+    },
+    "trap": "Em acordo sem previsão sobre custas: 2% sobre o valor do acordo e divisão igualitária. Depois verifique a gratuidade.",
+    "vade": "Vade Mecum: CLT, art. 789, § 3º; art. 790-A.",
+    "status": "Fundamentação elaborada com base no enunciado e no gabarito cadastrado: A."
   }
 }
