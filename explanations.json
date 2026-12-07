@@ -9656,5 +9656,141 @@
     "trap": "Jornada acima de 6h: intervalo de 1h, salvo redução coletiva válida. Concedeu 15 min? Faltam 45 min.",
     "vade": "Vade: CLT, art. 71, caput e § 4º.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-73": {
+    "title": "Repouso remunerado após aborto não criminoso",
+    "subject": "Direito do Trabalho",
+    "correct": "B",
+    "basis": "CLT, art. 395.",
+    "summary": "Em caso de aborto não criminoso, comprovado por atestado médico oficial, a empregada tem direito a repouso remunerado de duas semanas, assegurado o retorno à função que ocupava.",
+    "correctReason": "Eduarda sofreu aborto espontâneo na sexta semana. O art. 395 da CLT garante repouso remunerado de duas semanas em caso de aborto não criminoso comprovado por atestado médico oficial.",
+    "alternatives": {
+      "A": "INCORRETA. O prazo legal não é de 30 dias.",
+      "B": "CORRETA. A CLT assegura repouso remunerado de duas semanas.",
+      "C": "INCORRETA. Não se aplica o prazo da licença-paternidade.",
+      "D": "INCORRETA. Há previsão expressa no art. 395 da CLT."
+    },
+    "trap": "Aborto não criminoso: duas semanas de repouso remunerado, com atestado médico oficial.",
+    "vade": "Vade: CLT, art. 395.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-74": {
+    "title": "Prescrição durante suspensão do contrato por auxílio-doença",
+    "subject": "Direito do Trabalho",
+    "correct": "A",
+    "basis": "CLT, art. 11; OJ 375 da SDI-1 do TST; Constituição Federal, art. 7º, XXIX.",
+    "summary": "A suspensão do contrato de trabalho por benefício previdenciário não impede, por si só, a fluência da prescrição trabalhista, salvo impossibilidade absoluta de acesso ao Judiciário.",
+    "correctReason": "Giovana está limitada para o trabalho, mas conserva capacidade para os atos da vida civil e pode acessar a Justiça. Conforme OJ 375 da SDI-1 do TST, a suspensão do contrato por auxílio-doença ou aposentadoria por invalidez não impede a fluência da prescrição quinquenal, salvo impossibilidade absoluta de acesso ao Judiciário.",
+    "alternatives": {
+      "A": "CORRETA. A prescrição pode fluir durante a suspensão do contrato, pois não há incapacidade absoluta para acessar a Justiça.",
+      "B": "INCORRETA. A concessão do benefício previdenciário não inicia automaticamente prazo bienal de prescrição; o contrato continua suspenso.",
+      "C": "INCORRETA. O prazo não é trintenário; aplica-se a prescrição trabalhista constitucional.",
+      "D": "INCORRETA. A suspensão do contrato não impede automaticamente a prescrição; é necessária impossibilidade absoluta de acesso à Justiça."
+    },
+    "trap": "Auxílio-doença suspende o contrato, mas não paralisa automaticamente a prescrição. Exceção: impossibilidade absoluta de acesso à Justiça.",
+    "vade": "Vade: CLT, art. 11; OJ 375 da SDI-1 do TST; CF, art. 7º, XXIX.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-75": {
+    "title": "Discriminação de gênero e limite legal para carregamento de peso",
+    "subject": "Direito do Trabalho",
+    "correct": "C",
+    "basis": "CLT, arts. 373-A, I e II, e 390; Lei 9.029/1995.",
+    "summary": "É proibida discriminação por sexo em anúncios, promoção e exigência de teste de gravidez. Contudo, a CLT estabelece limite de peso para trabalho muscular da mulher, ressalvada a utilização de aparelhos mecânicos.",
+    "correctReason": "As exigências para Lígia, Paula e Geórgia são discriminatórias: preferência masculina em vaga, preterição por gravidez e exigência de teste de gravidez. Para Sílvia, a exigência pode ser legítima porque a CLT, art. 390, limita o peso que a mulher pode remover individualmente sem auxílio mecânico a 20 kg em trabalho contínuo e 25 kg em trabalho ocasional; a vaga exige 30 kg sem meios mecânicos.",
+    "alternatives": {
+      "A": "INCORRETA. O poder diretivo não autoriza discriminação de gênero ou exigência de teste de gravidez.",
+      "B": "INCORRETA. Nem toda exigência é ilícita: o limite legal de peso pode justificar a restrição descrita para a atividade de Sílvia.",
+      "C": "CORRETA. Os casos de Lígia, Paula e Geórgia são discriminatórios; a exigência de Sílvia é justificável pelo limite de peso do art. 390 da CLT.",
+      "D": "INCORRETA. A preferência masculina para chefe de cozinha também é ilícita; não é justificável por exigência natural do mercado."
+    },
+    "trap": "Teste de gravidez e preferência por homens são vedados. Mas art. 390 da CLT limita peso sem auxílio mecânico.",
+    "vade": "Vade: CLT, arts. 373-A e 390; Lei 9.029/1995.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-76": {
+    "title": "Ônus da prova na equiparação salarial",
+    "subject": "Direito do Trabalho",
+    "correct": "A",
+    "basis": "CLT, art. 461, §§ 1º e 5º; CLT, art. 818; CPC, art. 373, II; Súmula 6 do TST.",
+    "summary": "Na equiparação salarial, cabe ao empregador provar fatos impeditivos, modificativos ou extintivos, como diferença de produtividade ou perfeição técnica e diferença de tempo de serviço superior ao limite legal.",
+    "correctReason": "A autora demonstra identidade de função e trabalho de igual valor. A empresa alega diferença de perfeição técnica e diferença de tempo de serviço superior a quatro anos. Esses fatos são impeditivos da equiparação e o ônus de prová-los é da empregadora, conforme art. 818 da CLT e art. 373, II, do CPC.",
+    "alternatives": {
+      "A": "CORRETA. A empresa deve provar os fatos impeditivos que alegou, inclusive diferença de perfeição técnica e tempo de serviço superior a quatro anos.",
+      "B": "INCORRETA. O ônus dos dois fatos impeditivos é da empresa, não dividido entre empresa e empregada.",
+      "C": "INCORRETA. A empregada não precisa provar a inexistência de fatos impeditivos alegados pela empresa.",
+      "D": "INCORRETA. A empresa é quem deve provar fatos impeditivos, modificativos ou extintivos da equiparação."
+    },
+    "trap": "Equiparação: empresa prova fato impeditivo, como maior produtividade, perfeição técnica ou diferença de tempo superior ao limite legal.",
+    "vade": "Vade: CLT, arts. 461 e 818; CPC, art. 373, II; Súmula 6 do TST.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-77": {
+    "title": "Competência da Justiça do Trabalho para contribuições previdenciárias",
+    "subject": "Direito Processual do Trabalho",
+    "correct": "D",
+    "basis": "Constituição Federal, art. 114, VIII; Súmula Vinculante 53 do STF; Súmula 368 do TST.",
+    "summary": "A Justiça do Trabalho executa de ofício contribuições previdenciárias decorrentes das sentenças que proferir e dos acordos homologados, mas não julga ação autônoma para cobrar contribuições não recolhidas durante todo o contrato.",
+    "correctReason": "A Justiça do Trabalho é competente para executar contribuições previdenciárias incidentes sobre parcelas objeto de condenação ou acordo homologado. Não possui competência para ação autônoma cujo objeto exclusivo seja cobrar contribuições não recolhidas durante o contrato, conforme Súmula Vinculante 53 do STF.",
+    "alternatives": {
+      "A": "INCORRETA. A Justiça do Trabalho não é competente para todos os pedidos descritos, pois há exceção quanto à cobrança autônoma de contribuições previdenciárias.",
+      "B": "INCORRETA. A Justiça do Trabalho é competente para indenização por dano moral decorrente da relação de trabalho, conforme art. 114, VI, da CF.",
+      "C": "INCORRETA. A Justiça do Trabalho julga dissídios decorrentes do exercício do direito de greve, conforme art. 114, II, da CF.",
+      "D": "CORRETA. A Justiça do Trabalho não pode cobrar contribuições previdenciárias relativas a todo o contrato sem que decorram de suas próprias decisões."
+    },
+    "trap": "JT executa contribuição sobre condenação/acordo que proferiu; não cobra contribuição autônoma de todo o contrato.",
+    "vade": "Vade: Constituição Federal, art. 114, II, VI e VIII; Súmula Vinculante 53 do STF.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-78": {
+    "title": "Parcelamento do débito na execução trabalhista pelo CPC",
+    "subject": "Direito Processual do Trabalho",
+    "correct": "B",
+    "basis": "Código de Processo Civil, art. 916; CLT, art. 889; aplicação subsidiária conforme compatibilidade.",
+    "summary": "O executado pode requerer parcelamento mediante depósito de 30% do valor em execução, acrescido de custas e honorários, e pagamento do restante em até seis parcelas mensais com correção e juros de 1% ao mês.",
+    "correctReason": "O art. 916 do CPC prevê depósito inicial de 30% do valor em execução, acrescido de custas e honorários, e pagamento do restante em até seis parcelas mensais, corrigidas e acrescidas de juros de 1% ao mês. A questão informa ausência de oposição do credor e aplicação subsidiária do CPC.",
+    "alternatives": {
+      "A": "INCORRETA. O CPC não prevê cinco parcelas iguais; exige entrada de 30% e saldo em até seis parcelas.",
+      "B": "CORRETA. Reproduz os requisitos do art. 916 do CPC.",
+      "C": "INCORRETA. O parcelamento não depende de o cálculo homologado ter sido apresentado pelo executado.",
+      "D": "INCORRETA. A entrada não é de 50%, e o saldo não é pago necessariamente em três parcelas."
+    },
+    "trap": "Parcelamento do art. 916: 30% de entrada + até 6 parcelas mensais, correção e juros de 1%.",
+    "vade": "Vade: CPC, art. 916; CLT, art. 889.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-79": {
+    "title": "Ausência de prevenção na produção antecipada de provas",
+    "subject": "Direito Processual do Trabalho",
+    "correct": "B",
+    "basis": "Código de Processo Civil, art. 381, § 3º; CLT, art. 769.",
+    "summary": "A produção antecipada de provas não previne a competência do juízo para a ação principal. A reclamação trabalhista será livremente distribuída.",
+    "correctReason": "A ação de produção antecipada de prova tem finalidade probatória e não previne o juízo para a ação principal, conforme art. 381, § 3º, do CPC. Assim, a reclamação para anular a justa causa será livremente distribuída entre as Varas do Trabalho competentes.",
+    "alternatives": {
+      "A": "INCORRETA. A produção antecipada de provas não torna prevento o juízo para a ação principal.",
+      "B": "CORRETA. A reclamação trabalhista será livremente distribuída, conforme art. 381, § 3º, do CPC.",
+      "C": "INCORRETA. O juízo que colheu a prova não fica impedido de julgar a ação principal; não há prevenção nem suspeição automática.",
+      "D": "INCORRETA. Não cabe distribuição por dependência, nem suspeição automática do magistrado que colheu a prova."
+    },
+    "trap": "Produção antecipada de prova não previne o juízo para a ação principal.",
+    "vade": "Vade: CPC, art. 381, § 3º; CLT, art. 769.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-80": {
+    "title": "Responsabilidade trabalhista do sócio retirante e prazo de dois anos",
+    "subject": "Direito do Trabalho",
+    "correct": "A",
+    "basis": "CLT, art. 10-A, caput e incisos; Código Civil, art. 1.003, parágrafo único.",
+    "summary": "O sócio retirante responde subsidiariamente por obrigações trabalhistas relativas ao período em que integrou a sociedade, desde que a ação seja ajuizada até dois anos depois da averbação da alteração contratual.",
+    "correctReason": "A retirada foi averbada em dezembro de 2021 e a reclamação foi ajuizada em outubro de 2023, dentro do prazo de dois anos. Soraya integrou a sociedade durante parte do contrato de Joana, podendo responder subsidiariamente, observada a ordem legal de preferência.",
+    "alternatives": {
+      "A": "CORRETA. A reclamação foi ajuizada dentro de dois anos da averbação da saída, permitindo responsabilização subsidiária da ex-sócia.",
+      "B": "INCORRETA. O prazo é contado da averbação da alteração contratual, não do início da execução.",
+      "C": "INCORRETA. Entre a averbação em dezembro de 2021 e o ajuizamento em outubro de 2023 não decorreram dois anos completos.",
+      "D": "INCORRETA. A responsabilidade do sócio retirante não é ilimitada nem pode ser exigida a qualquer tempo; há prazo e ordem de preferência."
+    },
+    "trap": "Sócio retirante: dois anos contados da averbação até o ajuizamento da ação, e responsabilidade subsidiária em ordem legal.",
+    "vade": "Vade: CLT, art. 10-A; Código Civil, art. 1.003, parágrafo único.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
