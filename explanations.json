@@ -7072,5 +7072,141 @@
     "trap": "Execução provisória trabalhista: pode avançar até a penhora, mas não permite levantamento do dinheiro antes do trânsito em julgado.",
     "vade": "Vade: CLT, art. 899, caput.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-1": {
+    "title": "Garantias de defesa no processo disciplinar da OAB",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "C",
+    "basis": "Lei 8.906/1994, art. 73, §§ 1º e 2º; Código de Ética e Disciplina, arts. 59 e seguintes.",
+    "summary": "A gravidade da infração não autoriza eliminar fases essenciais da defesa no processo disciplinar da OAB.",
+    "correctReason": "O processo disciplinar deve assegurar defesa prévia, razões finais e defesa oral. A infração ser considerada leve não permite ao relator suprimir oportunidades de defesa.",
+    "alternatives": {
+      "A": "INCORRETA. A defesa oral não substitui defesa prévia nem razões finais.",
+      "B": "INCORRETA. O presidente não pode simplesmente homologar o parecer e aplicar censura fora do procedimento legal.",
+      "C": "CORRETA. A gravidade da infração não permite reduzir garantias processuais nem suprimir etapas de defesa.",
+      "D": "INCORRETA. A sanção mais branda não convalida a supressão de oportunidades legais de defesa."
+    },
+    "trap": "Processo disciplinar da OAB também exige contraditório e ampla defesa em suas etapas legais.",
+    "vade": "Vade: Estatuto da OAB, art. 73; Código de Ética e Disciplina, arts. 59 e seguintes.",
+    "status": "Fundamentação individualizada conforme o gabarito cadastrado."
+  },
+  "43-2": {
+    "title": "Uso de inteligência artificial e responsabilidade ética do advogado",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "C",
+    "basis": "Lei 8.906/1994, arts. 34, XIV, 36, I, e 36, parágrafo único.",
+    "summary": "O advogado continua responsável pelo conteúdo das peças que assina, mesmo quando utiliza inteligência artificial.",
+    "correctReason": "A deturpação de doutrina e jurisprudência em peça processual pode configurar infração disciplinar. A sanção é censura, conversível em advertência reservada sem registro quando presente circunstância atenuante.",
+    "alternatives": {
+      "A": "INCORRETA. O uso de IA não elimina a responsabilidade profissional pelo conteúdo apresentado.",
+      "B": "INCORRETA. A sanção indicada para a conduta é censura, não suspensão.",
+      "C": "CORRETA. Cabe censura, passível de conversão em advertência em ofício reservado, sem registro, se houver atenuante.",
+      "D": "INCORRETA. A reincidência não transforma automaticamente a conduta em hipótese de exclusão."
+    },
+    "trap": "IA não substitui o dever de conferir citações. O advogado responde pela peça que apresenta ao Judiciário.",
+    "vade": "Vade: Estatuto da OAB, arts. 34, XIV, e 36, I e parágrafo único.",
+    "status": "Fundamentação individualizada conforme o gabarito cadastrado."
+  },
+  "43-3": {
+    "title": "Comunicação reservada do advogado com preso sem procuração",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "D",
+    "basis": "Lei 8.906/1994, art. 7º, III.",
+    "summary": "O advogado tem direito de comunicar-se pessoal e reservadamente com cliente preso, mesmo sem procuração.",
+    "correctReason": "O art. 7º, III, garante comunicação pessoal e reservada com cliente preso, detido ou recolhido em estabelecimento civil ou militar, mesmo sem procuração.",
+    "alternatives": {
+      "A": "INCORRETA. A gravidade do crime não autoriza impedir a comunicação reservada.",
+      "B": "INCORRETA. O Estatuto dispensa procuração para essa comunicação.",
+      "C": "INCORRETA. A amizade entre advogado e cliente não configura, por si só, conflito impeditivo.",
+      "D": "CORRETA. O advogado pode comunicar-se reservadamente com o preso mesmo sem procuração."
+    },
+    "trap": "Prerrogativa essencial: conversar reservadamente com preso, mesmo sem procuração.",
+    "vade": "Vade: Estatuto da OAB, art. 7º, III.",
+    "status": "Fundamentação individualizada conforme o gabarito cadastrado."
+  },
+  "43-4": {
+    "title": "Impedimento de deputado federal para advogar contra a Caixa",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "C",
+    "basis": "Lei 8.906/1994, arts. 27, 28, I e II, e 30, II.",
+    "summary": "Deputado federal é impedido de advogar contra empresas públicas, mas não possui incompatibilidade total apenas por exercer mandato parlamentar.",
+    "correctReason": "Como deputado federal, Pedro está impedido de advogar contra a Caixa Econômica Federal, empresa pública federal. Pode atuar em causas que não envolvam as entidades listadas no art. 30, II. Se eleito presidente da Câmara, membro da Mesa, passa à incompatibilidade do art. 28, I.",
+    "alternatives": {
+      "A": "INCORRETA. Presidente da Mesa do Legislativo fica incompatibilizado, inclusive para causas particulares.",
+      "B": "INCORRETA. O impedimento alcança causas próprias e de terceiros contra as entidades listadas.",
+      "C": "CORRETA. Deputado federal é impedido de advogar contra a Caixa, mas pode atuar em causas que não envolvam as entidades protegidas.",
+      "D": "INCORRETA. O mandato de deputado gera impedimento, não incompatibilidade total."
+    },
+    "trap": "Membro do Legislativo: impedimento contra entes públicos; membro da Mesa: incompatibilidade.",
+    "vade": "Vade: Estatuto da OAB, arts. 27, 28 e 30.",
+    "status": "Fundamentação individualizada conforme o gabarito cadastrado."
+  },
+  "43-5": {
+    "title": "Liberação de bens bloqueados para honorários e defesa",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "A",
+    "basis": "Lei 8.906/1994, art. 24-A.",
+    "summary": "Em caso de bloqueio universal do patrimônio do cliente, o advogado pode requerer a liberação de até 20% dos bens para honorários e reembolso de gastos com a defesa.",
+    "correctReason": "O art. 24-A permite requerer a liberação de até 20% dos bens bloqueados para pagamento de honorários e reembolso de gastos com a defesa.",
+    "alternatives": {
+      "A": "CORRETA. O limite legal é de até 20% dos bens bloqueados para honorários e despesas da defesa.",
+      "B": "INCORRETA. A liberação não se limita ao reembolso de despesas; também abrange honorários.",
+      "C": "INCORRETA. O bloqueio patrimonial não elimina o direito previsto no art. 24-A.",
+      "D": "INCORRETA. A natureza alimentar dos honorários não autoriza liberar todo o patrimônio bloqueado."
+    },
+    "trap": "Memorize 20%: não é liberação integral nem apenas reembolso.",
+    "vade": "Vade: Estatuto da OAB, art. 24-A.",
+    "status": "Fundamentação individualizada conforme o gabarito cadastrado."
+  },
+  "43-6": {
+    "title": "Questão anulada — publicidade e informação jurídica na internet",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "ANULADA",
+    "basis": "Questão anulada pela banca.",
+    "summary": "Questão anulada: não pontuar como acerto ou erro.",
+    "correctReason": "Questão anulada. O aplicativo não deve exigir resposta nem pontuar.",
+    "alternatives": {
+      "A": "NÃO APLICÁVEL — questão anulada.",
+      "B": "NÃO APLICÁVEL — questão anulada.",
+      "C": "NÃO APLICÁVEL — questão anulada.",
+      "D": "NÃO APLICÁVEL — questão anulada."
+    },
+    "trap": "Questão anulada: não entra na pontuação.",
+    "vade": "Conferir registro de anulação no caderno oficial.",
+    "status": "ANULADA — não pontuar."
+  },
+  "43-7": {
+    "title": "Habeas corpus pode ser impetrado por qualquer pessoa",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "B",
+    "basis": "Lei 8.906/1994, art. 1º, § 1º; CF, art. 5º, LXVIII; CPP, art. 654.",
+    "summary": "A impetração de habeas corpus não é atividade privativa da advocacia. Qualquer pessoa pode impetrar em favor próprio ou de terceiro.",
+    "correctReason": "O art. 1º, § 1º, do Estatuto exclui o habeas corpus das atividades privativas da advocacia. O CPP também permite que qualquer pessoa impetre o remédio.",
+    "alternatives": {
+      "A": "INCORRETA. Habeas corpus não é atividade privativa de advogado.",
+      "B": "CORRETA. Afonso, mesmo leigo, pode impetrar habeas corpus em favor de Rodrigo.",
+      "C": "INCORRETA. Não é necessário comprovar ausência de advogado disponível.",
+      "D": "INCORRETA. A gravidade do crime não impede a impetração por leigo."
+    },
+    "trap": "Habeas corpus: qualquer pessoa pode impetrar, sem advogado.",
+    "vade": "Vade: Estatuto da OAB, art. 1º, § 1º; CF, art. 5º, LXVIII; CPP, art. 654.",
+    "status": "Fundamentação individualizada conforme o gabarito cadastrado."
+  },
+  "43-8": {
+    "title": "Espaço compartilhado por sociedade unipessoal de advocacia",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "A",
+    "basis": "Lei 8.906/1994, arts. 15 e 16; Provimento CFOAB 170/2016.",
+    "summary": "A sociedade unipessoal pode utilizar espaço compartilhado, desde que preservados o sigilo profissional e a independência da advocacia.",
+    "correctReason": "O Estatuto permite sede em espaço individual ou compartilhado, respeitadas as hipóteses de sigilo profissional.",
+    "alternatives": {
+      "A": "CORRETA. Espaço compartilhado é permitido se preservados sigilo e regras éticas.",
+      "B": "INCORRETA. O advogado não pode integrar simultaneamente sociedade de advogados e sociedade unipessoal na mesma área territorial.",
+      "C": "INCORRETA. A denominação deve conter o nome do titular e a expressão Sociedade Individual de Advocacia.",
+      "D": "INCORRETA. A personalidade jurídica decorre do registro dos atos constitutivos no Conselho Seccional da OAB, não no Conselho Federal."
+    },
+    "trap": "Coworking jurídico é permitido com sigilo; registro da sociedade é na Seccional.",
+    "vade": "Vade: Estatuto da OAB, arts. 15 e 16; Provimento CFOAB 170/2016.",
+    "status": "Fundamentação individualizada conforme o gabarito cadastrado."
   }
 }
