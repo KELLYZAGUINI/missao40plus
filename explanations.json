@@ -10880,5 +10880,141 @@
     "trap": "Execução penal: agravo em execução em 5 dias (Súmula 700 STF). HC pode coexistir se houver constrangimento ilegal.",
     "vade": "Vade: LEP, art. 197; Súmula 700 do STF.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-65": {
+    "title": "Ação penal no crime de injúria simples",
+    "subject": "Direito Penal",
+    "correct": "B",
+    "basis": "Código Penal, arts. 140 e 145, caput; CPP, art. 30.",
+    "summary": "A injúria simples é, em regra, crime de ação penal privada, iniciada por queixa-crime do ofendido ou de seu representante legal.",
+    "correctReason": "Túlio chamou Felícia de “assassina”, ofendendo sua dignidade. Trata-se de injúria simples, cuja ação penal é privada, conforme art. 145, caput, do CP. O Ministério Público não possui legitimidade para oferecer denúncia sem hipótese legal de ação pública.",
+    "alternatives": {
+      "A": "INCORRETA. A injúria simples não se torna automaticamente de ação pública incondicionada por ocorrer entre cônjuges.",
+      "B": "CORRETA. A ação penal é privada, cabendo alegar ilegitimidade do Ministério Público para oferecer denúncia.",
+      "C": "INCORRETA. A injúria simples não é de ação pública condicionada à representação, e conversa informal não altera a natureza da ação.",
+      "D": "INCORRETA. A questão não trata de representação, pois a regra é ação penal privada."
+    },
+    "trap": "Injúria simples: ação penal privada. Não confunda com lesão corporal em violência doméstica.",
+    "vade": "Vade: Código Penal, arts. 140 e 145; CPP, art. 30.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-66": {
+    "title": "Medidas protetivas para criança vítima de violência doméstica e familiar",
+    "subject": "Direito da Criança e do Adolescente",
+    "correct": "C",
+    "basis": "Lei 14.344/2022 (Lei Henry Borel), arts. 2º, 15, 16 e 20; ECA, arts. 18-A e 18-B.",
+    "summary": "A Lei Henry Borel prevê medidas protetivas de urgência para crianças e adolescentes vítimas de violência doméstica e familiar, inclusive proibição de contato e aproximação do agressor.",
+    "correctReason": "Joaquim sofreu castigos físicos imoderados praticados pelo pai. A Lei 14.344/2022 protege crianças e adolescentes de violência doméstica e familiar e autoriza medidas como afastamento do agressor, proibição de aproximação e contato com a vítima.",
+    "alternatives": {
+      "A": "INCORRETA. Há legislação específica para proteção de crianças e adolescentes vítimas de violência doméstica e familiar.",
+      "B": "INCORRETA. Não é necessário destituir previamente o poder familiar ou a guarda para requerer medidas protetivas.",
+      "C": "CORRETA. Cabe requerer medida protetiva de proibição de contato e aproximação com base na Lei Henry Borel.",
+      "D": "INCORRETA. A Lei Maria da Penha protege mulheres; o caso de Joaquim é regido pela lei específica de proteção de crianças e adolescentes."
+    },
+    "trap": "Criança vítima de violência doméstica: Lei Henry Borel (Lei 14.344/2022), não analogia à Maria da Penha.",
+    "vade": "Vade: Lei 14.344/2022, arts. 15, 16 e 20; ECA, arts. 18-A e 18-B.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-67": {
+    "title": "Quebra da cadeia de custódia e confiabilidade do nexo causal",
+    "subject": "Direito Processual Penal",
+    "correct": "B",
+    "basis": "Código de Processo Penal, arts. 158-A a 158-F; Constituição Federal, art. 5º, LIV e LV.",
+    "summary": "A quebra da cadeia de custódia compromete a confiabilidade e integridade da prova, devendo ser avaliada sua aptidão para demonstrar o nexo causal, sem gerar nulidade automática de todo o processo.",
+    "correctReason": "Os alimentos foram recolhidos no mesmo invólucro e a perícia não conseguiu determinar se a contaminação ocorreu antes ou depois da coleta. Como não é possível repetir o exame, a quebra da cadeia de custódia compromete a confiabilidade da prova quanto ao nexo entre o pastel oferecido por Caim e a morte de Abel.",
+    "alternatives": {
+      "A": "INCORRETA. A necropsia demonstra a causa médica da morte, mas não resolve a confiabilidade da prova sobre qual alimento causou o resultado.",
+      "B": "CORRETA. A falha na cadeia de custódia impede estabelecer com segurança o nexo causal entre o alimento oferecido por Caim e a morte.",
+      "C": "INCORRETA. A quebra da cadeia de custódia não gera automaticamente nulidade absoluta de todo o processo nem contamina todas as provas.",
+      "D": "INCORRETA. A consequência não é necessariamente desentranhamento automático; deve-se avaliar a confiabilidade e o valor probatório da evidência."
+    },
+    "trap": "Cadeia de custódia: a falha compromete a confiabilidade da prova, mas não gera nulidade automática de todo o processo.",
+    "vade": "Vade: CPP, arts. 158-A a 158-F.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-68": {
+    "title": "Desaforamento do julgamento pelo Tribunal do Júri",
+    "subject": "Direito Processual Penal",
+    "correct": "D",
+    "basis": "Código de Processo Penal, arts. 427 e 428.",
+    "summary": "O desaforamento permite transferir o julgamento do Júri para outra comarca quando houver dúvida sobre a imparcialidade dos jurados, risco à segurança pessoal do acusado ou excesso de serviço que provoque demora excessiva.",
+    "correctReason": "A repercussão local e as ameaças de populares contra Flávia indicam risco à imparcialidade dos jurados e à segurança da acusada. O meio processual adequado é o pedido de desaforamento, conforme art. 427 do CPP.",
+    "alternatives": {
+      "A": "INCORRETA. O incidente de deslocamento de competência para a Justiça Federal tem pressupostos próprios ligados a grave violação de direitos humanos e não é a via do caso.",
+      "B": "INCORRETA. Revisão criminal é ação autônoma posterior ao trânsito em julgado da condenação.",
+      "C": "INCORRETA. Não há incompetência territorial originária; busca-se transferir o local do julgamento por risco à imparcialidade ou segurança.",
+      "D": "CORRETA. O pedido de desaforamento é o instrumento adequado para transferir o julgamento do Júri a outra comarca."
+    },
+    "trap": "Ameaças e risco à imparcialidade do Júri = desaforamento, art. 427 CPP.",
+    "vade": "Vade: Código de Processo Penal, arts. 427 e 428.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-69": {
+    "title": "Período de graça após demissão e aposentadoria por incapacidade permanente",
+    "subject": "Direito Previdenciário",
+    "correct": "A",
+    "basis": "Lei 8.213/1991, arts. 15, II e §§ 1º e 2º, 42 e 43.",
+    "summary": "O segurado empregado mantém a qualidade de segurado por 12 meses após cessar as contribuições, independentemente de demissão por justa causa. Durante esse período, pode obter aposentadoria por incapacidade permanente se preencher os requisitos.",
+    "correctReason": "Joana trabalhou por cinco anos e foi dispensada. Mesmo após a justa causa, mantém a qualidade de segurada por 12 meses após cessar as contribuições, conforme art. 15, II. O acidente ocorreu seis meses depois, dentro do período de graça. A incapacidade permanente para qualquer atividade pode gerar aposentadoria por incapacidade permanente.",
+    "alternatives": {
+      "A": "CORRETA. O acidente ocorreu dentro do período de graça de 12 meses, e a incapacidade permanente pode gerar aposentadoria.",
+      "B": "INCORRETA. A dispensa por justa causa não elimina a qualidade de segurada nem o período de graça.",
+      "C": "INCORRETA. Não é necessário recolher como facultativa se ainda está no período de graça.",
+      "D": "INCORRETA. O período de graça do empregado é, em regra, 12 meses, não três."
+    },
+    "trap": "Justa causa não elimina o período de graça. Empregado mantém qualidade de segurado por 12 meses após cessar contribuições.",
+    "vade": "Vade: Lei 8.213/1991, arts. 15, II, e 42.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-70": {
+    "title": "Estabilidade acidentária após acidente de trajeto",
+    "subject": "Direito Previdenciário",
+    "correct": "D",
+    "basis": "Lei 8.213/1991, arts. 19, 21, IV, d, e 118; Súmula 378, II, do TST.",
+    "summary": "O acidente de trajeto é equiparado a acidente do trabalho. Após cessação do benefício acidentário, o empregado tem garantia provisória de emprego por 12 meses, em regra.",
+    "correctReason": "Sílvia sofreu acidente no retorno ao posto de trabalho após entrega, situação equiparada a acidente do trabalho. Recebeu benefício por incapacidade temporária por um ano e recuperou-se. Após a cessação do benefício acidentário, tem estabilidade provisória de 12 meses, conforme art. 118 da Lei 8.213/1991 e Súmula 378, II, do TST.",
+    "alternatives": {
+      "A": "INCORRETA. Sílvia recuperou a capacidade laboral, não preenchendo requisito para aposentadoria por incapacidade permanente.",
+      "B": "INCORRETA. O auxílio-acidente exige sequela consolidada com redução da capacidade para o trabalho habitual; o enunciado informa recuperação plena.",
+      "C": "INCORRETA. Durante o benefício previdenciário por incapacidade temporária, o contrato fica suspenso e o benefício é pago pelo INSS após os primeiros 15 dias, não o salário integral pelo empregador.",
+      "D": "CORRETA. O acidente de trajeto equiparado e o benefício acidentário geram estabilidade de 12 meses após a cessação."
+    },
+    "trap": "Acidente de trajeto + benefício acidentário = estabilidade de 12 meses após a alta, mesmo com recuperação plena.",
+    "vade": "Vade: Lei 8.213/1991, arts. 21, IV, d, e 118; Súmula 378, II, do TST.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-71": {
+    "title": "Teletrabalho para aprendizes e estagiários",
+    "subject": "Direito do Trabalho",
+    "correct": "A",
+    "basis": "CLT, art. 75-B, § 6º; Lei 11.788/2008, arts. 3º e 10; CLT, arts. 428 e seguintes.",
+    "summary": "A CLT permite que aprendizes e estagiários realizem atividades em regime de teletrabalho, observadas as regras próprias de cada vínculo.",
+    "correctReason": "O art. 75-B, § 6º, da CLT prevê expressamente a possibilidade de aprendizes e estagiários exercerem atividades em regime de teletrabalho. Como todos têm 18 anos, não há necessidade de autorização dos pais ou responsáveis.",
+    "alternatives": {
+      "A": "CORRETA. A CLT permite expressamente teletrabalho para aprendizes e estagiários.",
+      "B": "INCORRETA. A lei não proíbe teletrabalho para estagiários.",
+      "C": "INCORRETA. A lei não proíbe teletrabalho para aprendizes.",
+      "D": "INCORRETA. Com 18 anos, são plenamente capazes e não precisam de autorização dos pais."
+    },
+    "trap": "Aprendiz e estagiário podem trabalhar remotamente. A lei prevê expressamente no art. 75-B, § 6º.",
+    "vade": "Vade: CLT, art. 75-B, § 6º; Lei 11.788/2008.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-72": {
+    "title": "Multa por atraso na entrega dos documentos rescisórios",
+    "subject": "Direito do Trabalho",
+    "correct": "D",
+    "basis": "CLT, art. 477, §§ 6º e 8º.",
+    "summary": "O empregador deve entregar documentos que comprovem a comunicação da extinção contratual e pagar as verbas rescisórias em até dez dias. O atraso na entrega dos documentos também pode gerar multa equivalente ao salário do empregado.",
+    "correctReason": "A empresa pagou as verbas rescisórias em cinco dias, mas entregou as guias para FGTS e seguro-desemprego somente 60 dias após o término do aviso. O art. 477, § 6º, exige pagamento e entrega dos documentos no prazo de dez dias. O descumprimento gera multa do § 8º, equivalente ao salário do trabalhador.",
+    "alternatives": {
+      "A": "INCORRETA. O pagamento tempestivo das verbas não afasta a multa pelo atraso na entrega dos documentos rescisórios.",
+      "B": "INCORRETA. A multa não é de 50% das verbas; corresponde ao salário do empregado, conforme art. 477, § 8º.",
+      "C": "INCORRETA. A lei não determina pagamento em dobro das verbas rescisórias.",
+      "D": "CORRETA. O atraso na entrega dos documentos rescisórios gera multa equivalente ao salário do empregado."
+    },
+    "trap": "Prazo de 10 dias inclui pagamento e entrega dos documentos. Atraso gera multa de um salário.",
+    "vade": "Vade: CLT, art. 477, §§ 6º e 8º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
