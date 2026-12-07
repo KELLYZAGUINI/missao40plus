@@ -3488,5 +3488,95 @@
     "vade": "Vade Mecum: Lei 9.784/1999 → art. 64-B; Lei 11.417/2006 → art. 9º; STF, Súmula Vinculante 44. A paginação varia conforme a edição.",
     "example": "O STF acolhe reclamação porque um Município exigiu exame psicotécnico sem lei. Em concurso posterior, a mesma autoridade repete a ilegalidade. O candidato pode pedir reconsideração e invocar o art. 64-B, que impõe adequação e prevê responsabilização pessoal.",
     "status": "Fundamentação conferida na Lei 9.784/1999, Lei 11.417/2006 e Súmula Vinculante 44 do STF. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "39-31": {
+    "title": "Alienação de bens móveis da Administração: leilão",
+    "subject": "Direito Administrativo",
+    "correct": "A",
+    "summary": "A alienação de bens móveis da Administração Pública, depois de justificado o interesse público e realizada avaliação prévia, deve ocorrer, em regra, por licitação na modalidade leilão. A Lei 14.133/2021 não exige que a modalidade seja escolhida conforme o valor do bem.",
+    "basis": "Lei 14.133/2021, art. 76, caput: a alienação de bens da Administração Pública exige interesse público devidamente justificado e avaliação prévia. Art. 76, II: tratando-se de bens móveis, a alienação dependerá de licitação na modalidade leilão, ressalvadas as hipóteses legais de dispensa. Art. 6º, XL: define leilão como modalidade para alienação de bens imóveis ou de bens móveis inservíveis ou legalmente apreendidos a quem oferecer o maior lance.",
+    "correctReason": "Os computadores antigos ainda funcionam, mas não têm utilidade para a Secretaria. São bens móveis inservíveis para o órgão, e o processo já demonstrou interesse público e avaliação. A regra do art. 76, II, é a alienação por leilão. O valor de avaliação não define a modalidade, ao contrário do que ocorria em parte do regime anterior.",
+    "alternatives": {
+      "A": "CORRETA. A alienação de bens móveis da Administração, em regra, depende de leilão, conforme art. 76, II, da Lei 14.133/2021.",
+      "B": "INCORRETA. A exigência de autorização legislativa específica é prevista para alienação de bens imóveis, não para bens móveis. A modalidade também não é concorrência.",
+      "C": "INCORRETA. A inexigibilidade não é a regra para alienação de bens móveis. O procedimento ordinário é leilão, ressalvadas hipóteses legais de dispensa.",
+      "D": "INCORRETA. A Lei 14.133/2021 não vincula a modalidade de alienação de bens móveis ao valor de avaliação. A regra é o leilão."
+    },
+    "trap": "Não confunda a antiga regra de modalidade conforme valor com a Lei 14.133/2021. Para alienar bens móveis, a regra é leilão, independentemente do valor.",
+    "vade": "Vade Mecum: Lei 14.133/2021 → arts. 6º, XL, e 76, caput e II. A paginação varia conforme a edição.",
+    "example": "Uma Secretaria substitui computadores antigos que ainda funcionam, mas não serão mais utilizados. Depois de justificar o interesse público e avaliar os bens, deve promover leilão para aliená-los, salvo hipótese legal de dispensa.",
+    "status": "Fundamentação conferida na Lei 14.133/2021. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "39-32": {
+    "title": "Inexigibilidade de licitação para locação de imóvel singular",
+    "subject": "Direito Administrativo",
+    "correct": "D",
+    "summary": "A locação de imóvel cujas características de instalações e localização tornem necessária sua escolha pode ser contratada por inexigibilidade de licitação. A Administração deve comprovar a inexistência de imóveis públicos vagos e disponíveis, justificar a singularidade e a vantagem da escolha, e realizar avaliação prévia do bem, do estado de conservação, dos custos de adaptação e do prazo de amortização dos investimentos.",
+    "basis": "Lei 14.133/2021, art. 74, V: é inexigível a licitação para aquisição ou locação de imóvel cujas características de instalações e localização tornem necessária sua escolha. Art. 74, § 5º, I: exige avaliação prévia do bem, estado de conservação, custos de adaptações quando imprescindíveis e prazo de amortização dos investimentos. Inciso II: certificação da inexistência de imóveis públicos vagos e disponíveis. Inciso III: justificativas que demonstrem singularidade do imóvel e vantagem para a Administração.",
+    "correctReason": "O prédio fica ao lado do hospital municipal e possui características específicas que o tornam necessário para instalar a Secretaria de Saúde. O processo já certificou a inexistência de imóveis públicos vagos, demonstrou singularidade e vantagem. A contratação é por inexigibilidade, e a avaliação deve abranger o estado de conservação, custos de adaptações e prazo de amortização dos investimentos, conforme § 5º, I.",
+    "alternatives": {
+      "A": "INCORRETA. A hipótese é de inexigibilidade, não dispensa. A Lei 14.133/2021 classifica a locação de imóvel singular no art. 74, V.",
+      "B": "INCORRETA. Não há exigência de autorização legislativa da Câmara Municipal para a locação singular por inexigibilidade. A lei exige os elementos do art. 74, § 5º.",
+      "C": "INCORRETA. A alternativa fala em dispensa e omite o prazo de amortização dos investimentos, requisito expresso do art. 74, § 5º, I.",
+      "D": "CORRETA. A locação deve ocorrer por inexigibilidade e a avaliação deve abranger bem, conservação, adaptações necessárias e prazo de amortização dos investimentos."
+    },
+    "trap": "Imóvel singular = inexigibilidade (art. 74, V), não dispensa. Decore o § 5º: avaliação, conservação, adaptações, amortização; inexistência de imóvel público disponível; singularidade e vantagem.",
+    "vade": "Vade Mecum: Lei 14.133/2021 → art. 74, V e § 5º, I a III. A paginação varia conforme a edição.",
+    "example": "A Prefeitura precisa instalar uma unidade de saúde em imóvel ao lado do hospital, com características únicas. Pode contratar por inexigibilidade, desde que comprove a singularidade, a vantagem e avalie conservação, adaptações e amortização dos investimentos.",
+    "status": "Fundamentação conferida na Lei 14.133/2021. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "39-33": {
+    "title": "Efeitos do acordo de leniência na Lei Anticorrupção",
+    "subject": "Direito Administrativo",
+    "correct": "C",
+    "summary": "O acordo de leniência da Lei 12.846/2013 isenta a pessoa jurídica da publicação extraordinária da decisão condenatória e da sanção de proibição de receber incentivos, subsídios, subvenções, doações ou empréstimos públicos. Também reduz em até dois terços o valor da multa. Não afasta a obrigação de reparar integralmente o dano causado.",
+    "basis": "Lei 12.846/2013, art. 16, § 2º: a celebração do acordo de leniência isentará a pessoa jurídica das sanções previstas no art. 6º, II, e no art. 19, IV, e reduzirá em até 2/3 o valor da multa aplicável. Art. 6º, II: publicação extraordinária da decisão condenatória. Art. 19, IV: proibição de receber incentivos, subsídios, subvenções, doações ou empréstimos de órgãos ou entidades públicas e instituições financeiras públicas ou controladas pelo Poder Público. Art. 16, § 3º: o acordo não exime a obrigação de reparar integralmente o dano causado.",
+    "correctReason": "A sociedade praticou ato lesivo em licitações e contratos e celebrou acordo de leniência. O art. 16, § 2º, prevê isenção da publicação extraordinária da decisão condenatória (art. 6º, II) e da proibição de receber incentivos públicos (art. 19, IV), além de redução da multa em até dois terços. A reparação integral do dano permanece obrigatória, conforme § 3º.",
+    "alternatives": {
+      "A": "INCORRETA. O acordo não extingue a obrigação de reparar integralmente o dano ao erário, conforme art. 16, § 3º. Também não há redução automática pela metade.",
+      "B": "INCORRETA. A obrigação de ressarcimento integral permanece, e a suspensão ou interdição parcial das atividades não está entre as sanções isentadas pelo art. 16, § 2º.",
+      "C": "CORRETA. O acordo isenta a publicação extraordinária da decisão condenatória e reduz a multa em até dois terços, além de isentar a proibição de receber incentivos públicos.",
+      "D": "INCORRETA. O acordo não isenta a multa administrativa; reduz seu valor em até dois terços. A lei não condiciona a manutenção das atividades a programa de integridade no prazo de 90 dias como efeito automático."
+    },
+    "trap": "Memorize o art. 16, § 2º: isenta publicação extraordinária (art. 6º, II) e proibição de receber incentivos (art. 19, IV); reduz multa até 2/3; não afasta reparação integral do dano.",
+    "vade": "Vade Mecum: Lei 12.846/2013 → arts. 6º, II; 16, §§ 2º e 3º; e 19, IV. A paginação varia conforme a edição.",
+    "example": "Uma empresa celebra acordo de leniência e colabora efetivamente com a investigação. Pode deixar de sofrer publicação extraordinária da condenação e proibição de receber incentivos públicos, além de obter redução de até dois terços da multa, mas ainda deve reparar integralmente o dano.",
+    "status": "Fundamentação conferida na Lei 12.846/2013. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "39-34": {
+    "title": "Autorização legislativa para PPP com contraprestação pública superior a 70%",
+    "subject": "Direito Administrativo",
+    "correct": "A",
+    "summary": "A concessão patrocinada em parceria público-privada cuja remuneração do parceiro privado seja paga em mais de 70% pela Administração Pública depende de autorização legislativa específica. Como o enunciado indica que 75% da remuneração será pública, a exigência incide.",
+    "basis": "Lei 11.079/2004, art. 2º, § 1º: concessão patrocinada é concessão de serviços ou obras públicas que envolve, além da tarifa dos usuários, contraprestação pecuniária do parceiro público. Art. 10, § 3º: concessões patrocinadas em que mais de 70% da remuneração do parceiro privado for paga pela Administração Pública dependem de autorização legislativa específica. Art. 10, caput: a contratação deve ser precedida de licitação.",
+    "correctReason": "A concessão é patrocinada e a Administração pagará 75% da remuneração do parceiro privado. O percentual supera o limite de 70% previsto no art. 10, § 3º, da Lei 11.079/2004. Portanto, a contratação depende de autorização legislativa específica.",
+    "alternatives": {
+      "A": "CORRETA. Mais de 70% da remuneração pública em concessão patrocinada exige autorização legislativa específica, conforme art. 10, § 3º.",
+      "B": "INCORRETA. A sociedade privada não pode simplesmente formalizar o contrato sem a observância dos requisitos legais, licitação e autorização legislativa específica.",
+      "C": "INCORRETA. A contraprestação pública não precisa ser exclusivamente por ordem bancária. A Lei 11.079/2004, art. 6º, admite diferentes formas de contraprestação.",
+      "D": "INCORRETA. A Lei 11.079/2004 admite garantias das obrigações pecuniárias contraídas pela Administração Pública, conforme art. 8º."
+    },
+    "trap": "O número que resolve a questão é 70%. Se a Administração paga mais de 70% da remuneração do parceiro privado em concessão patrocinada, exige-se autorização legislativa específica.",
+    "vade": "Vade Mecum: Lei 11.079/2004 → arts. 2º, § 1º; 6º; 8º; e 10, § 3º. A paginação varia conforme a edição.",
+    "example": "Em PPP patrocinada, se a Administração pagará 75% da remuneração do parceiro privado, a licitação e o contrato dependem de autorização legislativa específica, pois foi superado o limite de 70%.",
+    "status": "Fundamentação conferida na Lei 11.079/2004. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "39-35": {
+    "title": "Princípio da prevenção diante de risco ambiental conhecido",
+    "subject": "Direito Ambiental",
+    "correct": "B",
+    "summary": "O princípio da prevenção aplica-se quando os riscos e impactos ambientais são conhecidos ou cientificamente identificáveis. O princípio da precaução incide diante de incerteza científica relevante sobre a possibilidade ou a extensão do dano. Como o processo comprovou que a indústria comprometeria a capacidade de suporte e causaria poluição atmosférica, o fundamento é a prevenção.",
+    "basis": "Constituição Federal, art. 225, caput e § 1º, IV: direito ao meio ambiente ecologicamente equilibrado e dever do Poder Público de exigir estudo prévio de impacto ambiental para obra ou atividade potencialmente causadora de significativa degradação. Lei 6.938/1981, art. 4º, I e VI: preservação e restauração da qualidade ambiental e preservação do equilíbrio ecológico. Princípios ambientais da prevenção (risco conhecido) e da precaução (incerteza científica).",
+    "correctReason": "A indústria de cimento gera materiais particulados e seria instalada em área já saturada. O estudo demonstrou que o projeto comprometeria a capacidade de suporte e causaria grave poluição atmosférica. Como o risco é conhecido e há elementos seguros sobre a ocorrência do dano, aplica-se o princípio da prevenção, justificando o indeferimento da licença.",
+    "alternatives": {
+      "A": "INCORRETA. O princípio da precaução não exige certeza científica conclusiva; aplica-se justamente diante de incerteza científica e risco de dano grave ou irreversível.",
+      "B": "CORRETA. O princípio da prevenção incide quando o risco é conhecido e há dados que permitem antecipar a ocorrência de impacto ambiental.",
+      "C": "INCORRETA. Desenvolvimento sustentável busca compatibilizar proteção ambiental e desenvolvimento econômico; não é o princípio específico que fundamenta a decisão diante de risco conhecido.",
+      "D": "INCORRETA. O princípio do poluidor-pagador impõe internalização dos custos ambientais, mas não é o fundamento específico para negar licença por risco conhecido."
+    },
+    "trap": "Prevenção = risco conhecido; precaução = incerteza científica. Poluidor-pagador = internalização dos custos ambientais. Desenvolvimento sustentável = conciliação entre desenvolvimento e proteção ambiental.",
+    "vade": "Vade Mecum: Constituição Federal → art. 225, caput e § 1º, IV; Lei 6.938/1981 → art. 4º, I e VI. A paginação varia conforme a edição.",
+    "example": "Se estudos demonstram que uma fábrica lançará partículas em área já saturada, com poluição previsível, o órgão aplica prevenção e pode negar a licença. Se ainda há incerteza científica sobre risco grave, pode incidir a precaução.",
+    "status": "Fundamentação conferida na Constituição Federal, na Lei 6.938/1981 e nos princípios gerais do Direito Ambiental. Gabarito definitivo do caderno Tipo 1: B."
   }
 }
