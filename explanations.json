@@ -4675,5 +4675,22 @@
     "trap": "A diferença está entre cobertura jornalística e transmissão ao vivo. A primeira é permitida; a segunda, por rádio e televisão, é vedada.",
     "vade": "Vade Mecum: Lei 9.504/1997 (Lei das Eleições), art. 36-A, III e § 1º.",
     "status": "Fundamentação conferida no texto atualizado da Lei 9.504/1997. A letra do gabarito foi mantida conforme o banco; gabarito definitivo da edição ainda pendente."
+  },
+  "40-20": {
+    "title": "Omissão da prestação de contas e diplomação",
+    "subject": "Direito Eleitoral",
+    "correct": "A",
+    "summary": "A ausência de apresentação das contas eleitorais no prazo impede a diplomação do candidato eleito enquanto a omissão persistir.",
+    "basis": "Lei 9.504/1997, art. 29, § 2º; Resolução-TSE 23.607/2019, art. 83: a inobservância do prazo para encaminhamento das prestações de contas impede a diplomação das eleitas ou dos eleitos enquanto perdurar a omissão.",
+    "correctReason": "João foi eleito, mas não apresentou as contas. A consequência imediata prevista na norma eleitoral é o impedimento à diplomação enquanto não cessar a omissão.",
+    "alternatives": {
+      "A": "CORRETA. A falta de encaminhamento das contas no prazo impede a diplomação enquanto perdurar a omissão, conforme art. 83 da Resolução-TSE 23.607/2019.",
+      "B": "INCORRETA. A norma não prevê diplomação com reservas como solução para a omissão total da prestação de contas.",
+      "C": "INCORRETA. Não se trata apenas de multa; a legislação prevê expressamente o impedimento à diplomação enquanto persistir a omissão.",
+      "D": "INCORRETA. A norma não substitui a prestação de contas por compromisso de apresentação futura como condição suficiente para diplomar o candidato."
+    },
+    "trap": "Atenção à diferença entre contas apresentadas com irregularidades e contas não apresentadas. Aqui há omissão total, e a consequência expressa é impedir a diplomação enquanto ela durar.",
+    "vade": "Vade Mecum: Lei 9.504/1997, art. 29, § 2º; Resolução-TSE 23.607/2019, art. 83. Consulte a legislação eleitoral compilada do TSE.",
+    "status": "Fundamentação conferida na legislação e na resolução oficial do TSE. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
   }
 }
