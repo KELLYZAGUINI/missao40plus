@@ -6800,5 +6800,141 @@
     "trap": "Lei mais benéfica retroage mesmo com trânsito em julgado. Memorize a competência: depois do trânsito, quem aplica é o juiz da execução penal.",
     "vade": "Vade Mecum: Constituição Federal, art. 5º, XL; Código Penal, art. 2º, parágrafo único; LEP, art. 66, I; Súmula 611 do STF.",
     "status": "Fundamentação individualizada. Gabarito cadastrado: C."
+  },
+  "41-65": {
+    "title": "Apelação no Juizado Especial Criminal",
+    "subject": "Direito Processual Penal",
+    "correct": "A",
+    "summary": "Das sentenças proferidas pelo Juizado Especial Criminal cabe apelação à Turma Recursal, no prazo de dez dias, por petição escrita que deve conter as razões e o pedido.",
+    "basis": "Lei 9.099/1995, art. 61 (infrações de menor potencial ofensivo); art. 82, caput e § 1º.",
+    "correctReason": "A alternativa A está correta. O desacato tem pena máxima de dois anos e, portanto, é infração de menor potencial ofensivo, sujeita ao Juizado Especial Criminal. Contra a sentença cabe apelação no prazo de dez dias, já acompanhada das razões e do pedido, conforme art. 82 da Lei 9.099/1995.",
+    "alternatives": {
+      "A": "CORRETA. No Juizado Especial Criminal, a apelação é interposta em dez dias, por petição escrita com razões e pedido.",
+      "B": "INCORRETA. O prazo de cinco dias e a apresentação posterior das razões não correspondem ao procedimento recursal do Juizado Especial Criminal.",
+      "C": "INCORRETA. O recurso cabível é chamado apelação, e não recurso inominado, embora seja dirigido à Turma Recursal.",
+      "D": "INCORRETA. O prazo não é de cinco dias nem há prazo separado de três dias para as razões. Aplica-se o prazo único de dez dias."
+    },
+    "trap": "No JECrim, memorize: apelação em 10 dias, com razões e pedido na própria petição. Não confunda com o procedimento comum.",
+    "vade": "Vade Mecum: Lei 9.099/1995, arts. 61 e 82, caput e § 1º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: A."
+  },
+  "41-66": {
+    "title": "Sistema processual penal acusatório",
+    "subject": "Direito Processual Penal",
+    "correct": "A",
+    "summary": "O sistema acusatório separa as funções de acusar, defender e julgar, assegura ao acusado posição de sujeito de direitos e preserva a imparcialidade do julgador.",
+    "basis": "Constituição Federal, art. 5º, LIV, LV e LVII; art. 129, I; Código de Processo Penal, art. 3º-A.",
+    "correctReason": "A alternativa A está correta. O enunciado descreve órgão de acusação distinto do Judiciário, acusado como sujeito de direitos, juiz natural e presunção de inocência. Esses são traços do sistema acusatório, no qual as funções de acusar e julgar são separadas.",
+    "alternatives": {
+      "A": "CORRETA. A separação entre acusação e julgamento, com garantias processuais ao acusado, caracteriza o sistema acusatório.",
+      "B": "INCORRETA. No sistema inquisitivo, as funções de acusar e julgar se concentram ou se confundem, e o acusado não ocupa a mesma posição de sujeito processual protegida pelo modelo acusatório.",
+      "C": "INCORRETA. O sistema misto combina uma fase investigatória de caráter inquisitivo com uma fase processual acusatória. O enunciado enfatiza as características do sistema acusatório.",
+      "D": "INCORRETA. Sistema consensual é categoria relacionada a soluções negociadas no processo penal, não à estrutura de separação das funções processuais descrita."
+    },
+    "trap": "O ponto decisivo é a separação das funções: quem acusa não julga. Juiz natural, presunção de inocência e acusado como sujeito de direitos reforçam o modelo acusatório.",
+    "vade": "Vade Mecum: Constituição Federal, arts. 5º, LIV, LV e LVII, e 129, I; CPP, art. 3º-A.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: A."
+  },
+  "41-67": {
+    "title": "Soberania dos veredictos e qualificadora reconhecida pelo Júri",
+    "subject": "Direito Processual Penal",
+    "correct": "C",
+    "summary": "O Conselho de Sentença decide sobre materialidade, autoria e qualificadoras submetidas aos jurados. A apelação não autoriza o Tribunal a simplesmente substituir a decisão dos jurados sobre qualificadora reconhecida, salvo hipótese legal de decisão manifestamente contrária à prova dos autos, com as consequências próprias do art. 593, § 3º, do CPP.",
+    "basis": "Constituição Federal, art. 5º, XXXVIII, c (soberania dos veredictos); Código de Processo Penal, arts. 483, 492, I, b, e 593, III, d, e § 3º.",
+    "correctReason": "A alternativa C está correta. As duas qualificadoras foram quesitadas e reconhecidas pelo Conselho de Sentença. A soberania dos veredictos impede que o Tribunal, em simples julgamento da apelação, substitua a decisão dos jurados e afaste uma qualificadora reconhecida, sem observar a via e os limites do art. 593, III, d, e § 3º, do CPP.",
+    "alternatives": {
+      "A": "INCORRETA. A sentença proferida pelo juiz-presidente do Tribunal do Júri é recorrível por apelação, nas hipóteses do art. 593, III, do CPP.",
+      "B": "INCORRETA. O enunciado informa que o Conselho reconheceu autoria e materialidade; a defesa pede absolvição por ausência de provas, mas a resposta adequada da assistente é destacar os limites da revisão da decisão dos jurados e a soberania dos veredictos.",
+      "C": "CORRETA. O Tribunal não pode simplesmente afastar qualificadora reconhecida pelos jurados fora dos limites do controle recursal próprio do Júri.",
+      "D": "INCORRETA. O juiz-presidente não pode reconhecer agravantes de ofício sem que tenham sido debatidas em plenário, conforme art. 492, I, b, do CPP. A agravante deve ter sido alegada nos debates."
+    },
+    "trap": "No Júri, separe o que é decisão dos jurados e o que é aplicação da pena pelo juiz-presidente. A soberania dos veredictos limita a substituição do julgamento pelo Tribunal.",
+    "vade": "Vade Mecum: Constituição Federal, art. 5º, XXXVIII, c; CPP, arts. 483, 492, I, b, e 593, III, d, e § 3º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: C."
+  },
+  "41-68": {
+    "title": "Perdão do ofendido e indivisibilidade da ação penal privada",
+    "subject": "Direito Processual Penal",
+    "correct": "A",
+    "summary": "Na ação penal privada, o perdão concedido a um dos querelados aproveita a todos, salvo ao querelado que o recusar. A regra decorre dos princípios da indivisibilidade e da disponibilidade.",
+    "basis": "Código Penal, arts. 105 e 106; Código de Processo Penal, arts. 48, 49 e 51.",
+    "correctReason": "A alternativa A está correta. A queixa foi proposta contra Francisco e Alfredo. Como a ação penal privada é indivisível, o perdão concedido a um dos querelados aproveita aos demais, desde que aceito, nos termos do art. 51 do CPP. A disponibilidade permite ao querelante conceder perdão, mas seus efeitos respeitam a indivisibilidade.",
+    "alternatives": {
+      "A": "CORRETA. O perdão é manifestação do princípio da disponibilidade, e sua extensão aos demais querelados decorre da indivisibilidade da ação penal privada.",
+      "B": "INCORRETA. A ação penal privada não é divisível para permitir que o perdão produza efeitos apenas em relação a um dos querelados, ressalvada a recusa individual.",
+      "C": "INCORRETA. Legalidade e presunção de inocência não explicam o efeito extensivo do perdão concedido a um dos querelados.",
+      "D": "INCORRETA. Ne bis in idem e individualização da pena não são os princípios centrais para resolver o efeito do perdão na queixa-crime."
+    },
+    "trap": "Perdão na ação privada: disponibilidade permite perdoar; indivisibilidade faz o perdão aproveitar a todos os querelados, salvo quem o recusar.",
+    "vade": "Vade Mecum: Código Penal, arts. 105 e 106; CPP, arts. 48, 49 e 51.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: A."
+  },
+  "41-69": {
+    "title": "Auxílio-acidente após consolidação das lesões",
+    "subject": "Direito Previdenciário",
+    "correct": "A",
+    "summary": "O auxílio-acidente é benefício indenizatório devido ao segurado empregado que, após a consolidação das lesões decorrentes de acidente de qualquer natureza, apresenta sequela permanente que reduz sua capacidade para o trabalho habitual.",
+    "basis": "Lei 8.213/1991, art. 86, caput e §§ 1º e 2º; art. 21, IV, d (acidente no percurso).",
+    "correctReason": "A alternativa A está correta. Antônio sofreu acidente no trajeto de retorno à residência, equiparado a acidente do trabalho. Após a alta e o retorno ao trabalho, permaneceu com sequelas que reduziram sua capacidade laborativa. Nessa situação, é devido auxílio-acidente, de natureza indenizatória, nos termos do art. 86 da Lei 8.213/1991.",
+    "alternatives": {
+      "A": "CORRETA. A sequela consolidada que reduz a capacidade para o trabalho habitual gera direito ao auxílio-acidente, mesmo que o segurado retorne ao trabalho.",
+      "B": "INCORRETA. O benefício por incapacidade temporária é devido durante a incapacidade temporária para o trabalho. O enunciado informa que Antônio recebeu alta e retornou, permanecendo apenas com redução da capacidade.",
+      "C": "INCORRETA. O pecúlio previdenciário não é o benefício aplicável ao caso e foi extinto para as hipóteses gerais há décadas.",
+      "D": "INCORRETA. O abono de permanência em serviço não é benefício devido por sequela de acidente e não corresponde à situação narrada."
+    },
+    "trap": "Auxílio-acidente não exige afastamento permanente do trabalho: é indenização pela redução da capacidade após consolidação das lesões. Pode ser recebido mesmo com retorno ao emprego.",
+    "vade": "Vade Mecum: Lei 8.213/1991, arts. 21, IV, d, e 86, caput e §§ 1º e 2º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: A."
+  },
+  "41-70": {
+    "title": "Filiação obrigatória ao regime próprio do servidor efetivo",
+    "subject": "Direito Previdenciário",
+    "correct": "D",
+    "summary": "O servidor titular de cargo efetivo da União é segurado obrigatório do Regime Próprio de Previdência Social da União, não podendo optar por permanecer no RGPS em razão de sua antiga atividade autônoma.",
+    "basis": "Constituição Federal, art. 40, caput; Lei 8.112/1990, art. 183; Lei 8.213/1991, art. 12 (segurados do RGPS e exclusão do servidor vinculado a RPPS).",
+    "correctReason": "A alternativa D está correta. Com a posse em cargo público efetivo federal, Humberto passa a integrar obrigatoriamente o regime próprio de previdência dos servidores titulares de cargo efetivo da União, conforme art. 40 da Constituição. A atividade anterior como autônomo no RGPS não impede a filiação ao RPPS.",
+    "alternatives": {
+      "A": "INCORRETA. O servidor titular de cargo efetivo não permanece no RGPS como segurado empregado por opção; fica vinculado ao RPPS, ressalvadas hipóteses constitucionais específicas.",
+      "B": "INCORRETA. O tempo e a idade devem ser considerados conforme as regras do regime aplicável, mas não há concessão automática de benefício sem análise dos requisitos e da compensação entre regimes.",
+      "C": "INCORRETA. O tempo de contribuição anterior ao RGPS pode ser aproveitado no RPPS mediante contagem recíproca e compensação financeira, observadas as regras legais.",
+      "D": "CORRETA. A filiação ao RPPS decorre da titularidade de cargo efetivo federal e é obrigatória."
+    },
+    "trap": "Servidor efetivo federal = RPPS. O tempo de contribuição anterior como autônomo não se perde: pode ser levado por contagem recíproca, com certidão de tempo de contribuição.",
+    "vade": "Vade Mecum: Constituição Federal, art. 40; Lei 8.112/1990, art. 183; Lei 8.213/1991, art. 12.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: D."
+  },
+  "41-71": {
+    "title": "Conceito legal de teletrabalho",
+    "subject": "Direito do Trabalho",
+    "correct": "D",
+    "summary": "Teletrabalho é a prestação de serviços fora das dependências do empregador, de maneira preponderante ou não, com uso de tecnologias de informação e comunicação, sem se confundir com trabalho externo.",
+    "basis": "Consolidação das Leis do Trabalho, art. 75-B, caput e §§ 1º e 2º; art. 75-C.",
+    "correctReason": "A alternativa D está correta. O art. 75-B da CLT define teletrabalho ou trabalho remoto como a prestação de serviços fora das dependências do empregador, de maneira preponderante ou não, com uso de tecnologias de informação e comunicação, que não configure trabalho externo.",
+    "alternatives": {
+      "A": "INCORRETA. A prestação em teletrabalho deve constar expressamente do contrato individual de trabalho, conforme art. 75-C da CLT.",
+      "B": "INCORRETA. A lei admite teletrabalho por jornada ou por produção ou tarefa. A modalidade não exclui necessariamente o controle de jornada.",
+      "C": "INCORRETA. O comparecimento, ainda que habitual, às dependências do empregador para atividades específicas que exijam presença não descaracteriza, por si só, o regime de teletrabalho.",
+      "D": "CORRETA. Reproduz os elementos centrais do conceito legal: trabalho fora das dependências, total ou parcialmente, com tecnologias de informação e comunicação, sem ser trabalho externo."
+    },
+    "trap": "Teletrabalho não significa nunca comparecer à empresa. A lei admite comparecimento para atividades específicas sem descaracterizar o regime; e a modalidade deve constar expressamente do contrato.",
+    "vade": "Vade Mecum: CLT, arts. 75-B, caput e §§ 1º e 2º, e 75-C.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: D."
+  },
+  "41-72": {
+    "title": "Acidente de trabalho durante viagem de capacitação",
+    "subject": "Direito do Trabalho",
+    "correct": "C",
+    "summary": "O acidente ocorrido em viagem a serviço ou para estudo financiado pela empresa pode ser equiparado a acidente do trabalho, mesmo fora do local e horário de trabalho. Porém, a estabilidade acidentária exige, em regra, afastamento superior a 15 dias e percepção do benefício acidentário, requisitos ausentes no caso.",
+    "basis": "Lei 8.213/1991, art. 21, IV, c; art. 118; Súmula 378, II, do TST.",
+    "correctReason": "A alternativa C está correta. Paulo estava em viagem para curso de capacitação promovido pelo empregador, situação equiparada a acidente do trabalho pelo art. 21, IV, c, da Lei 8.213/1991. Contudo, afastou-se por apenas 12 dias e retornou ao serviço, não preenchendo, em regra, os requisitos para a estabilidade de 12 meses do art. 118 e da Súmula 378, II, do TST.",
+    "alternatives": {
+      "A": "INCORRETA. O acidente pode ser equiparado a acidente do trabalho mesmo quando ocorre fora do local e horário de trabalho, pois Paulo estava em viagem a serviço/para capacitação de interesse do empregador.",
+      "B": "INCORRETA. Embora o evento seja equiparado a acidente do trabalho, o afastamento foi de apenas 12 dias. Em regra, não há estabilidade acidentária sem afastamento superior a 15 dias e percepção do benefício acidentário.",
+      "C": "CORRETA. É acidente do trabalho por equiparação, mas não gera estabilidade na situação descrita, pois o afastamento foi inferior a 15 dias.",
+      "D": "INCORRETA. O evento é sim equiparado a acidente do trabalho. A estabilidade não decorre automaticamente de qualquer acidente, sem os requisitos legais."
+    },
+    "trap": "Duas perguntas diferentes: o evento é acidente do trabalho por equiparação? Sim. Gera estabilidade? Não necessariamente: atenção ao afastamento superior a 15 dias e ao benefício acidentário.",
+    "vade": "Vade Mecum: Lei 8.213/1991, arts. 21, IV, c, e 118; Súmula 378, II, do TST.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: C."
   }
 }
