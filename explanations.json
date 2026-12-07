@@ -1976,5 +1976,95 @@
     "vade": "Vade Mecum: Constituição Federal → arts. 150, I, e 155, III; Código Tributário Nacional → arts. 97, III e IV, e 108, § 1º. A paginação varia conforme a edição.",
     "example": "O Estado não pode cobrar IPVA de um bem apenas porque ele se parece com um veículo tributável. Se a lei não prevê aquele bem como fato gerador, a Administração não pode criar a incidência por analogia.",
     "status": "Fundamentação conferida na Constituição Federal e no CTN. Gabarito definitivo do caderno Tipo 2: C."
+  },
+  "38-26": {
+    "title": "Consulta tributária tempestiva suspende juros e penalidades moratórias",
+    "subject": "Direito Tributário",
+    "correct": "C",
+    "summary": "A consulta tributária formulada pelo contribuinte dentro do prazo legal para pagamento impede a incidência dos encargos moratórios previstos no art. 161 do CTN enquanto estiver pendente. Assim, não incidem juros de mora, penalidades moratórias nem medidas de garantia previstas no dispositivo durante a pendência da consulta.",
+    "basis": "Código Tributário Nacional, art. 161, caput: crédito tributário não pago no vencimento é acrescido de juros de mora, sem prejuízo de penalidades e medidas de garantia. Art. 161, § 2º: o disposto no artigo não se aplica na pendência de consulta formulada pelo devedor dentro do prazo legal para pagamento do crédito. A consulta deve ser apresentada tempestivamente e observar a legislação do processo administrativo tributário aplicável.",
+    "correctReason": "Aguardente 100% Ltda. protocolou a consulta antes do vencimento do tributo. Como a consulta foi apresentada dentro do prazo legal para pagamento, incide o art. 161, § 2º, do CTN: enquanto pendente a consulta, não se aplicam os encargos do art. 161, inclusive juros de mora, penalidades moratórias e medidas de garantia nele previstas. A resposta final poderá exigir o pagamento do tributo, mas não autoriza aplicar retroativamente os encargos suspensos durante a consulta.",
+    "alternatives": {
+      "A": "INCORRETA. O art. 161, § 2º, afasta a incidência dos encargos moratórios do artigo durante a pendência de consulta tempestiva. Não correm juros de mora nesse período.",
+      "B": "INCORRETA. A simples conclusão da consulta em sentido contrário ao contribuinte não autoriza impor multa moratória pelo período em que a consulta tempestiva esteve pendente. O art. 161, § 2º, afasta a aplicação do artigo nesse intervalo.",
+      "C": "CORRETA. É a consequência do art. 161, § 2º: durante a pendência de consulta apresentada dentro do prazo, não incidem juros de mora nem as penalidades e medidas de garantia do art. 161.",
+      "D": "INCORRETA. O § 2º afasta a aplicação do art. 161 como um todo, incluindo as medidas de garantia nele previstas, durante a pendência da consulta tempestiva."
+    },
+    "trap": "O detalhe é a tempestividade. Consulta apresentada dentro do prazo legal para pagar afasta os encargos do art. 161 enquanto estiver pendente. Não confunda com consulta tardia, que não recebe essa proteção.",
+    "vade": "Vade Mecum: Código Tributário Nacional → art. 161, caput e § 2º. A paginação varia conforme a edição.",
+    "example": "Uma empresa consulta a Receita sobre a incidência do IPI antes do vencimento. Enquanto a consulta tempestiva estiver pendente, não correm juros de mora nem se aplicam as penalidades e medidas de garantia do art. 161 do CTN.",
+    "status": "Fundamentação conferida no Código Tributário Nacional, conforme redação vigente à época da prova. Gabarito definitivo do caderno Tipo 2: C."
+  },
+  "38-27": {
+    "title": "Imposto de Importação: alteração de alíquota por decreto e exceção à anterioridade",
+    "subject": "Direito Tributário",
+    "correct": "D",
+    "summary": "O Imposto de Importação é tributo extrafiscal e a Constituição permite ao Poder Executivo alterar suas alíquotas, dentro das condições e limites estabelecidos em lei. Além disso, o II é exceção aos princípios da anterioridade anual e nonagesimal, de modo que a majoração pode produzir efeitos imediatos após a publicação do decreto válido.",
+    "basis": "Constituição Federal, art. 153, I: compete à União instituir Imposto de Importação. Art. 153, § 1º: é facultado ao Poder Executivo, atendidas as condições e os limites estabelecidos em lei, alterar as alíquotas dos impostos previstos nos incisos I, II, IV e V. Art. 150, § 1º: excepciona o Imposto de Importação das anterioridades anual e nonagesimal. CTN, art. 21: o Poder Executivo pode alterar as alíquotas do II, observadas as condições e os limites legais.",
+    "correctReason": "O decreto foi editado pelo Poder Executivo Federal, que possui competência constitucional para alterar alíquotas do Imposto de Importação dentro dos limites legais. O II tem função extrafiscal e está excepcionado das anterioridades anual e nonagesimal. Assim, a majoração publicada em 20/04/2023 pode produzir efeitos imediatamente, incidindo no desembaraço de 30/04/2023.",
+    "alternatives": {
+      "A": "INCORRETA. A Constituição excepciona o II da legalidade estrita quanto à alteração de alíquotas, permitindo ao Executivo ajustá-las dentro dos limites e condições legais.",
+      "B": "INCORRETA. O II também é exceção à anterioridade nonagesimal, conforme art. 150, § 1º, da Constituição.",
+      "C": "INCORRETA. O II não precisa aguardar o exercício financeiro seguinte. É exceção tanto à anterioridade anual quanto à nonagesimal.",
+      "D": "CORRETA. A majoração por decreto e sua aplicação imediata são válidas, desde que observados os limites legais, pois o II é exceção à legalidade estrita e às anterioridades."
+    },
+    "trap": "Decore as exceções do Imposto de Importação: o Executivo pode alterar alíquotas nos limites legais (art. 153, § 1º) e o II não se submete às anterioridades anual nem nonagesimal (art. 150, § 1º).",
+    "vade": "Vade Mecum: Constituição Federal → arts. 150, § 1º, e 153, I e § 1º; Código Tributário Nacional → art. 21. A paginação varia conforme a edição.",
+    "example": "Se o Executivo aumenta por decreto a alíquota do Imposto de Importação dentro dos limites legais, a nova alíquota pode incidir sobre mercadorias cujo fato gerador ocorra após a publicação, sem aguardar o exercício seguinte ou 90 dias.",
+    "status": "Fundamentação conferida na Constituição Federal e no CTN. Gabarito definitivo do caderno Tipo 2: D."
+  },
+  "38-28": {
+    "title": "Atualização monetária do IPTU por decreto e isenção por lei",
+    "subject": "Direito Tributário",
+    "correct": "A",
+    "summary": "O Poder Executivo pode atualizar monetariamente a base de cálculo do IPTU por decreto, desde que se limite à aplicação de índice oficial de correção monetária. Porém, a concessão de isenção exige lei específica e não pode ser criada por decreto, ainda que tenha finalidade de política urbana e seja acompanhada de estimativa de impacto orçamentário.",
+    "basis": "Constituição Federal, art. 150, I: legalidade tributária. Art. 150, § 6º: qualquer subsídio, isenção, redução de base de cálculo, crédito presumido, anistia ou remissão relativos a impostos, taxas ou contribuições só pode ser concedido mediante lei específica. Código Tributário Nacional, art. 97, II e § 2º: somente a lei pode majorar tributo, não se considerando majoração a mera atualização monetária da base de cálculo. CTN, arts. 176 e 97, VI: isenção decorre de lei. STJ, Súmula 160: é vedado ao Município atualizar o IPTU por decreto em percentual superior ao índice oficial de correção monetária.",
+    "correctReason": "O decreto contém duas medidas distintas. A atualização do IPTU por índice oficial de correção monetária é válida, pois não representa majoração real do tributo. Já a isenção para imóveis residenciais do Centro depende de lei específica, conforme art. 150, § 6º, da Constituição e art. 176 do CTN. Como o decreto não é instrumento adequado para conceder isenção, a alternativa A está correta: ele poderia ser usado apenas para atualizar o valor do IPTU.",
+    "alternatives": {
+      "A": "CORRETA. O decreto pode promover mera atualização monetária do IPTU dentro do índice oficial, mas não pode criar isenção, que exige lei específica.",
+      "B": "INCORRETA. A função social da propriedade pode justificar política fiscal, mas não dispensa a exigência constitucional de lei específica para conceder isenção.",
+      "C": "INCORRETA. A isenção não pode ser concedida por decreto; por isso, não há uma isenção válida cuja eficácia dependa de anterioridade nonagesimal. A atualização monetária oficial também não representa aumento sujeito à noventena.",
+      "D": "INCORRETA. O decreto é instrumento hábil para mera atualização monetária dentro do índice oficial de correção, embora não possa conceder a isenção."
+    },
+    "trap": "Separe as duas medidas: atualizar pelo índice oficial = pode por decreto; conceder isenção = exige lei específica. Não confunda atualização monetária com aumento real da base de cálculo.",
+    "vade": "Vade Mecum: Constituição Federal → arts. 150, I e § 6º; CTN → arts. 97, II e § 2º, e 176. Jurisprudência: STJ, Súmula 160. A paginação varia conforme a edição.",
+    "example": "A Prefeitura pode corrigir o valor venal do IPTU por decreto apenas para acompanhar a inflação oficial. Para isentar imóveis residenciais de determinada região, precisa aprovar lei específica; decreto não basta.",
+    "status": "Fundamentação conferida na Constituição, no CTN e na Súmula 160 do STJ. Gabarito definitivo do caderno Tipo 2: A."
+  },
+  "38-29": {
+    "title": "Alíquotas progressivas da contribuição ao RPPS",
+    "subject": "Direito Tributário",
+    "correct": "D",
+    "summary": "A contribuição previdenciária dos servidores vinculados ao regime próprio de previdência social pode ter alíquotas progressivas de acordo com o valor da base de contribuição ou dos proventos. A progressividade concretiza o princípio da capacidade contributiva, desde que instituída por lei e observadas as condições constitucionais aplicáveis ao ente federativo.",
+    "basis": "Constituição Federal, art. 149, § 1º, com redação da EC 103/2019: União, Estados, Distrito Federal e Municípios instituirão, por meio de lei, contribuições para custeio de regime próprio de previdência social, cobradas dos servidores ativos, aposentados e pensionistas, que poderão ter alíquotas progressivas de acordo com o valor da base de contribuição ou dos proventos de aposentadoria e pensões. EC 103/2019, art. 36, II: para Estados, DF e Municípios, a aplicação da nova redação do art. 149 depende de referendo por lei de iniciativa privativa do respectivo Chefe do Executivo.",
+    "correctReason": "A Constituição permite que a contribuição ao RPPS tenha alíquotas progressivas conforme o valor da base de contribuição. José recebe remuneração maior que Márcio e, por isso, pode estar sujeito a alíquota maior, desde que a progressividade tenha sido instituída por lei e o Estado tenha referendado a alteração constitucional nos termos da EC 103/2019. O enunciado informa que a alteração foi feita por lei estadual.",
+    "alternatives": {
+      "A": "INCORRETA. Não é verdade que nenhum tributo incidente sobre renda ou proventos possa ter alíquotas progressivas. A Constituição admite expressamente progressividade para contribuições ao RPPS.",
+      "B": "INCORRETA. O art. 149, § 1º, autoriza expressamente alíquotas progressivas para contribuições destinadas ao custeio do regime próprio de previdência social.",
+      "C": "INCORRETA. A Constituição não exige progressividade obrigatória para todos os tributos estaduais. A progressividade é admitida para essa contribuição específica, de acordo com a base de contribuição.",
+      "D": "CORRETA. O art. 149, § 1º, permite alíquotas progressivas conforme o valor da base de contribuição ou dos proventos."
+    },
+    "trap": "A FGV testa o texto da EC 103/2019. Não diga que toda contribuição é progressiva nem que essa contribuição é proibida: o art. 149, § 1º, autoriza progressividade conforme o valor da base de contribuição. Para Estados, observe o referendo previsto no art. 36, II, da EC 103.",
+    "vade": "Vade Mecum: Constituição Federal → art. 149, § 1º; Emenda Constitucional 103/2019 → art. 36, II. A paginação varia conforme a edição.",
+    "example": "Um Estado aprova lei referendando a nova regra constitucional e estabelece alíquotas progressivas para o RPPS. Servidor com base contributiva maior pode pagar percentual maior, desde que respeitados os limites legais e constitucionais.",
+    "status": "Fundamentação conferida na Constituição Federal e na EC 103/2019. Gabarito definitivo do caderno Tipo 2: D."
+  },
+  "38-30": {
+    "title": "Delegação e avocação de competência administrativa",
+    "subject": "Direito Administrativo",
+    "correct": "D",
+    "summary": "A avocação é permitida em caráter excepcional, por motivos relevantes devidamente justificados, e deve ser temporária. A competência avocada precisa pertencer a órgão hierarquicamente inferior. Já a delegação pode ser feita a outros órgãos ou titulares, inclusive não subordinados, quando conveniente e inexistente impedimento legal.",
+    "basis": "Lei 9.784/1999, art. 11: a competência é irrenunciável, salvo delegação e avocação legalmente admitidas. Art. 12: a autoridade pode delegar parte da competência a outros órgãos ou titulares, ainda que não subordinados hierarquicamente, quando conveniente e sem impedimento legal. Art. 13: matérias exclusivas, edição de atos normativos e decisão de recursos não podem ser delegadas. Art. 14, § 2º: a delegação é revogável a qualquer tempo. Art. 15: a avocação temporária de competência de órgão hierarquicamente inferior é permitida excepcionalmente e por motivos relevantes devidamente justificados.",
+    "correctReason": "Januário pretende avocar competência atribuída a órgão hierarquicamente inferior. A Lei 9.784/1999, art. 15, permite a avocação temporária, desde que excepcional e fundada em motivos relevantes devidamente justificados. A alternativa D reproduz a regra legal. Josias, por sua vez, não pode delegar verbalmente nem apenas a órgão subordinado; a delegação deve ser formalizada e publicada.",
+    "alternatives": {
+      "A": "INCORRETA. A competência é irrenunciável (art. 11), e a delegação não pode ser verbal: o ato deve ser publicado no meio oficial, conforme art. 14. A delegação não depende de subordinação hierárquica.",
+      "B": "INCORRETA. O ato de delegação é revogável a qualquer tempo pela autoridade delegante, conforme art. 14, § 2º.",
+      "C": "INCORRETA. A delegação pode ser feita a órgãos ou titulares que não sejam hierarquicamente subordinados, conforme art. 12, desde que não exista impedimento legal.",
+      "D": "CORRETA. O art. 15 permite avocação temporária, em caráter excepcional e por motivos relevantes devidamente justificados, de competência atribuída a órgão hierarquicamente inferior."
+    },
+    "trap": "Não confunda delegação e avocação: delegação pode alcançar órgão não subordinado e é revogável; avocação só pode ser temporária, excepcional, justificada e de competência de órgão hierarquicamente inferior.",
+    "vade": "Vade Mecum: Lei 9.784/1999 → arts. 11 a 15, especialmente arts. 12, 14 e 15. A paginação varia conforme a edição.",
+    "example": "Se um órgão subordinado enfrenta situação excepcional de grande relevância, a autoridade superior pode avocar temporariamente a competência, desde que justifique a medida. Para delegar, pode escolher até órgão não subordinado, respeitados os limites legais.",
+    "status": "Fundamentação conferida na Lei 9.784/1999. Gabarito definitivo do caderno Tipo 2: D."
   }
 }
