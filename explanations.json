@@ -4172,5 +4172,95 @@
     "vade": "Vade Mecum: Lei 8.213/1991 → arts. 16, I, e 74, I e II. A paginação varia conforme a edição.",
     "example": "A esposa falece em 1º de março e o marido pede pensão em 30 de abril. Como o requerimento foi feito dentro de 90 dias, a pensão é devida desde 1º de março. Se pedisse após 90 dias, seria devida desde o requerimento.",
     "status": "Fundamentação conferida na Lei 8.213/1991, com redação da Lei 13.846/2019. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "39-71": {
+    "title": "Férias de membros da mesma família e empregado estudante menor",
+    "subject": "Direito do Trabalho",
+    "correct": "D",
+    "summary": "O empregado estudante menor de 18 anos tem direito de fazer coincidir suas férias com as férias escolares. Membros da mesma família que trabalham no mesmo estabelecimento também têm direito a férias no mesmo período, se assim desejarem e se isso não causar prejuízo ao serviço. Como o setor dos pais não tem outros funcionários, o empregador pode demonstrar prejuízo e negar a coincidência para eles, mas não pode retirar o direito escolar de Rita.",
+    "basis": "CLT, art. 136, caput e §§ 1º e 2º.",
+    "correctReason": "Rita tem 16 anos, é estudante e trabalha na empresa. Por isso, tem direito de fazer coincidir suas férias com as férias escolares, conforme art. 136, § 2º. Os pais também podem pedir férias no mesmo período por serem membros da mesma família, mas o § 1º condiciona esse direito à inexistência de prejuízo para o serviço. Como são os únicos responsáveis pelo setor de qualidade, a empresa pode negar o pedido deles se demonstrar prejuízo operacional.",
+    "alternatives": {
+      "A": "INCORRETA. O juiz não pode simplesmente determinar férias simultâneas para todos. O direito dos pais depende de não haver prejuízo ao serviço; Rita tem direito próprio pela condição de estudante menor.",
+      "B": "INCORRETA. A época das férias é, em regra, definida pelo empregador, conforme caput do art. 136, respeitados os direitos específicos dos §§ 1º e 2º.",
+      "C": "INCORRETA. Rita, por ser estudante menor de 18 anos, tem direito expresso de fazer coincidir as férias com o calendário escolar, conforme § 2º.",
+      "D": "CORRETA. Rita tem direito à coincidência com as férias escolares; os pais podem coincidir as férias com as dela se isso não prejudicar o serviço."
+    },
+    "trap": "§ 1º família = férias juntas se não houver prejuízo ao serviço; § 2º estudante menor de 18 = férias coincidentes com as escolares.",
+    "vade": "Vade Mecum: CLT → art. 136, caput e §§ 1º e 2º.",
+    "example": "Dois pais e a filha trabalham na mesma empresa. A filha tem 17 anos e estuda. Ela pode exigir férias nas férias escolares; os pais só conseguem o mesmo período se a ausência conjunta não prejudicar o serviço.",
+    "status": "Fundamentação conferida na CLT. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "39-72": {
+    "title": "Faltas justificadas: doação de sangue, comparecimento em juízo e falecimento de primo",
+    "subject": "Direito do Trabalho",
+    "correct": "B",
+    "summary": "A CLT permite ausência remunerada por um dia a cada 12 meses de trabalho em caso de doação voluntária de sangue devidamente comprovada. O comparecimento em juízo também justifica a ausência pelo tempo necessário, inclusive como testemunha. Falecimento de primo não está entre as hipóteses legais de licença remunerada. Durante auxílio por incapacidade temporária comum, o empregador paga os primeiros 15 dias; depois, o contrato fica suspenso e o INSS paga o benefício.",
+    "basis": "CLT, art. 473, I, IV e VIII; Lei 8.213/1991, art. 60, § 3º.",
+    "correctReason": "O segundo empregado tem direito a um dia de licença remunerada por doação voluntária de sangue devidamente comprovada, a cada 12 meses de trabalho, conforme art. 473, IV. O empregado que comparece como testemunha em audiência também tem ausência justificada pelo tempo necessário, nos termos do inciso VIII. O primo não está entre os parentes abrangidos pelo inciso I. O empregado em auxílio-doença comum recebe da empresa apenas os primeiros 15 dias, sem complementação legal obrigatória após esse período.",
+    "alternatives": {
+      "A": "INCORRETA. Primo não integra o rol de parentes do art. 473, I, da CLT para licença remunerada por falecimento, salvo se enquadrado na hipótese legal de dependente econômico declarado na CTPS.",
+      "B": "CORRETA. A doação voluntária de sangue, comprovada, assegura um dia de ausência remunerada a cada 12 meses de trabalho, conforme art. 473, IV.",
+      "C": "INCORRETA. Não existe obrigação geral de complementar o auxílio previdenciário até o salário integral após o 15º dia. A empresa paga os primeiros 15 dias; depois, o benefício é do INSS, salvo norma mais favorável.",
+      "D": "INCORRETA. O art. 473, VIII, permite ausência pelo tempo necessário para comparecimento a juízo, inclusive na condição de testemunha; não se limita à parte do processo."
+    },
+    "trap": "Doação de sangue = 1 dia a cada 12 meses; comparecimento a juízo = tempo necessário; primo não está no rol de falecimento; auxílio comum = empresa paga 15 primeiros dias, INSS depois.",
+    "vade": "Vade Mecum: CLT → art. 473, I, IV e VIII; Lei 8.213/1991 → art. 60, § 3º.",
+    "example": "Um empregado doa sangue voluntariamente e apresenta comprovante. Pode faltar um dia remunerado a cada 12 meses. Se for intimado como testemunha, também pode faltar pelo tempo necessário à audiência.",
+    "status": "Fundamentação conferida na CLT e na Lei 8.213/1991. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "39-73": {
+    "title": "Estabilidades: gestante, dirigente sindical e representante eleito da CIPA",
+    "subject": "Direito do Trabalho",
+    "correct": "B",
+    "summary": "A estabilidade gestante vai da confirmação da gravidez até cinco meses após o parto. O dirigente sindical tem garantia desde o registro da candidatura até um ano após o término do mandato, observados os requisitos legais. O representante dos empregados eleito para a CIPA tem garantia desde o registro da candidatura até um ano após o fim do mandato. O representante indicado pelo empregador não tem essa estabilidade.",
+    "basis": "ADCT, art. 10, II, a e b; CLT, arts. 165 e 543, § 3º.",
+    "correctReason": "A alternativa B apresenta corretamente os períodos da estabilidade gestante e das garantias do dirigente sindical e do membro eleito da CIPA. O membro indicado pelo empregador não possui a garantia constitucional, pois ela protege a representação eleita pelos empregados. A garantia do dirigente sindical também se inicia com o registro da candidatura e se estende até um ano após o mandato.",
+    "alternatives": {
+      "A": "INCORRETA. As estabilidades têm termos iniciais e finais diferentes. Gestante, CIPA e dirigente sindical possuem regras próprias.",
+      "B": "CORRETA. A gestante tem garantia até cinco meses após o parto; CIPA eleito e dirigente sindical têm garantia desde o registro da candidatura até um ano após o mandato.",
+      "C": "INCORRETA. O representante da CIPA indicado pelo empregador não possui estabilidade. A garantia protege o representante eleito pelos empregados.",
+      "D": "INCORRETA. O conhecimento do empregador sobre a gravidez não é requisito para a estabilidade."
+    },
+    "trap": "CIPA: estabilidade só para representante eleito pelos empregados, não para indicado pelo empregador. Gestante: confirmação da gravidez até 5 meses após parto. Dirigente sindical: registro da candidatura até 1 ano após mandato.",
+    "vade": "Vade Mecum: ADCT → art. 10, II, a e b; CLT → arts. 165 e 543, § 3º.",
+    "example": "Uma empregada descobre a gravidez depois da dispensa, mas a concepção ocorreu durante o contrato: a estabilidade pode ser reconhecida mesmo sem conhecimento do empregador. O membro da CIPA indicado pela empresa não tem a garantia do eleito pelos empregados.",
+    "status": "Fundamentação conferida no ADCT, na CLT e na jurisprudência do STF/TST. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "39-74": {
+    "title": "Afastamento por doença ocupacional: FGTS, reajuste salarial e perda das férias",
+    "subject": "Direito do Trabalho",
+    "correct": "A",
+    "summary": "Durante o afastamento por doença ocupacional equiparada a acidente de trabalho, o empregador deve continuar depositando FGTS e, no retorno, o empregado tem direito às vantagens concedidas à categoria durante sua ausência. Porém, se o afastamento em gozo de benefício previdenciário ultrapassa seis meses, ainda que descontínuos no mesmo período aquisitivo, o empregado perde o direito às férias daquele período, conforme art. 133, IV, da CLT.",
+    "basis": "Lei 8.036/1990, art. 15, § 5º; Lei 8.213/1991, arts. 20 e 21; CLT, arts. 133, IV, e 471.",
+    "correctReason": "Plínio ficou oito meses afastado em benefício decorrente de doença ocupacional, equiparada a acidente do trabalho. Por isso, o FGTS deveria continuar sendo depositado durante o afastamento. Ao retornar, tem direito ao reajuste espontâneo concedido à categoria, conforme art. 471 da CLT. Contudo, como o benefício durou mais de seis meses no período aquisitivo, perdeu o direito às férias daquele período, conforme art. 133, IV. Assim, a alternativa A está correta.",
+    "alternatives": {
+      "A": "CORRETA. Plínio tem direito aos depósitos do FGTS e ao reajuste salarial, mas perde as férias do período aquisitivo porque recebeu benefício previdenciário por mais de seis meses.",
+      "B": "INCORRETA. O período de afastamento por benefício previdenciário superior a seis meses, ainda que descontínuos, provoca perda do direito às férias daquele período aquisitivo.",
+      "C": "INCORRETA. O art. 471 assegura ao empregado afastado todas as vantagens atribuídas à categoria durante sua ausência, inclusive reajustes concedidos aos empregados ativos.",
+      "D": "INCORRETA. O FGTS continua obrigatório durante afastamento por acidente do trabalho ou doença ocupacional equiparada."
+    },
+    "trap": "Afastamento acidentário: FGTS continua e vantagens gerais são preservadas no retorno. Mas benefício previdenciário por mais de 6 meses no período aquisitivo = perda das férias daquele período.",
+    "vade": "Vade Mecum: CLT → arts. 133, IV, e 471; Lei 8.036/1990 → art. 15, § 5º; Lei 8.213/1991 → arts. 20 e 21.",
+    "example": "Um empregado fica oito meses afastado por doença ocupacional e recebe benefício acidentário. A empresa deve depositar FGTS e aplicar o reajuste concedido à categoria, mas ele perde as férias do período aquisitivo em que recebeu o benefício por mais de seis meses.",
+    "status": "Fundamentação conferida na CLT, na Lei do FGTS e na Lei 8.213/1991. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "39-75": {
+    "title": "Empregados excluídos do controle de jornada e direito a horas extras",
+    "subject": "Direito do Trabalho",
+    "correct": "B",
+    "summary": "Os três empregados descritos estão enquadrados em hipóteses de exclusão do regime geral de controle de jornada: teletrabalhador remunerado por produção, empregado externo cuja atividade é incompatível com fixação de horário e gerente que exerce cargo de gestão e recebe remuneração superior em pelo menos 40% ao salário efetivo. Em regra, não têm direito a horas extras.",
+    "basis": "CLT, art. 62, I, II, III e parágrafo único.",
+    "correctReason": "José é teletrabalhador remunerado por produção, hipótese do art. 62, III. Vanilda exerce atividade externa incompatível com controle de horário e a condição está anotada na CTPS e no registro, enquadrando-se no art. 62, I. Regina exerce função gerencial, com poder de comando sobre 45 pessoas, e recebe R$ 12 mil no total, 50% acima do salário-base de R$ 8 mil, superando o patamar de 40% do parágrafo único. Assim, os três estão excluídos do regime de jornada e, em regra, não recebem horas extras.",
+    "alternatives": {
+      "A": "INCORRETA. José está excluído do controle de jornada porque trabalha em teletrabalho por produção, conforme art. 62, III.",
+      "B": "CORRETA. José, Vanilda e Regina se enquadram nas hipóteses do art. 62, III, I e II, respectivamente, não estando sujeitos ao regime geral de horas extras.",
+      "C": "INCORRETA. Vanilda e Regina estão excluídas do controle de jornada, desde que preenchidos os requisitos legais descritos.",
+      "D": "INCORRETA. Regina está excluída como gerente e José está excluído por teletrabalho por produção."
+    },
+    "trap": "Art. 62: I = externo sem controle possível e anotação; II = gerente com poderes de gestão e remuneração pelo menos 40% superior; III = teletrabalho por produção ou tarefa. Não basta o título de gerente: precisa haver gestão e requisito remuneratório.",
+    "vade": "Vade Mecum: CLT → art. 62, I, II, III e parágrafo único.",
+    "example": "Um teletrabalhador pago por tarefa, um vendedor externo sem possibilidade de controle de horário e um gerente real com gratificação superior a 40% podem estar excluídos do regime de jornada.",
+    "status": "Fundamentação conferida na CLT, com redação da Lei 14.442/2022 para teletrabalho. Gabarito definitivo do caderno Tipo 1: B."
   }
 }
