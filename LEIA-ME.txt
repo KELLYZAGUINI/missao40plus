@@ -1,0 +1,26 @@
+MISSÃO 40+ — TREINAMENTO OAB
+
+O que foi incluído:
+- Banco de 800 questões extraídas das provas 37ª a 41ª e 43ª a 47ª, com enunciados e quatro alternativas preservados a partir do PDF fornecido.
+- Tipo de caderno identificado para cada edição: 37 tipo 1; 38 tipo 2; 39 tipo 1; 40 tipo 1; 41 tipo 4; 43 tipo 3; 44 tipo 1; 45 tipo 1; 46 tipo 1; 47 tipo 1.
+- Gabaritos correspondentes ao mesmo tipo de caderno. O arquivo fonte indica preliminar ou definitivo; questões anuladas na 43ª aparecem como ANULADA.
+- Leitura em voz alta, resposta por voz (quando suportada), feedback falado, caderno de erros e estatísticas locais.
+
+PENDÊNCIA IMPORTANTE:
+- A prova da 42ª edição está bloqueada. O texto do PDF veio com codificação de fonte incompatível com extração de texto e ainda não foi possível validar a transcrição por OCR. Não foram inventadas nem preenchidas questões dessa edição. O gabarito Tipo 1 está identificado, mas as 80 questões precisam ser transcritas e conferidas visualmente antes de liberar.
+- As questões da 47ª foram extraídas e associadas ao Tipo 1.
+- Os gabaritos de 37ª a 47ª foram cruzados pelo número de edição e tipo do caderno. O app usa o tipo de prova que consta no PDF de provas, não mistura com outro tipo.
+- O PDF de gabaritos não fornece comentários jurídicos individualizados. O aplicativo informa a letra e o status do gabarito, sem inventar artigos ou explicações específicas. Comentários jurídicos podem ser adicionados numa etapa separada, com verificação legal questão por questão.
+
+COMO PUBLICAR:
+1. Extraia a pasta deste ZIP.
+2. Abra https://app.netlify.com/drop
+3. Arraste a pasta `missao40plus` para a página.
+4. O Netlify gera um link público HTTPS terminado em netlify.app.
+5. Abra no Chrome do celular e permita o microfone.
+
+OBSERVAÇÕES:
+- A leitura em voz alta usa a voz disponível no navegador/aparelho.
+- A resposta por microfone depende de Web Speech Recognition, normalmente compatível com Chrome/Android, e da permissão de microfone.
+- O histórico é salvo localmente no navegador, sem sincronização entre dispositivos.
+- Para manter o banco de dados separado, não renomeie database.json nem o mova para fora da pasta.
