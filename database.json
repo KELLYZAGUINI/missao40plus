@@ -6276,7 +6276,7 @@
     "edition": 40,
     "type": 1,
     "color": "Branca",
-    "key_status": "Preliminar",
+    "key_status": "Definitivo",
     "source_proof_pdf_page_start": 75,
     "questions": [
       {
@@ -6405,7 +6405,7 @@
           }
         ],
         "raw_text": "Formalizou-se, no Tribunal Regional Eleitoral do Estado Alfa, a \nvacância de um dos cargos de juiz eleitoral, reservado \nconstitucionalmente à classe de advogados. De igual modo, no \nTribunal Regional Federal da Enésima Região, sediado na capital \ndo mesmo Estado Alfa, com jurisdição nos Estados Alfa, Beta e \nGama, foi também formalizada a vacância de um cargo de juiz \nfederal do Tribunal Regional Federal, destinado à advocacia nos \ntermos da Constituição Federal (quinto constitucional). \nNesse hipotético cenário, que demandará a produção de duas \nlistas de membros da advocacia para o futuro preenchimento dos \ncargos, assinale a afirmativa que descreve corretamente as \ncompetências dos órgãos da OAB. \nA) A lista para o preenchimento do cargo no TRE do Estado Alfa\nficará sob a incumbência do Conselho Seccional da OAB do \nrespectivo Estado, competindo ao Conselho Federal da OAB \nelaborar a lista para o preenchimento do cargo no TRF da \nEnésima Região. \nB) A lista para o preenchimento do cargo no TRE do Estado Alfa\nficará sob a incumbência do Conselho Seccional da OAB do \nrespectivo Estado, competindo aos Conselhos Seccionais da \nOAB dos Estados Alfa, Beta e Gama a elaboração conjunta da \nlista para o preenchimento do cargo no TRF da Enésima \nRegião. \nC) Uma vez que tanto a Justiça Eleitoral quanto a Justiça Federal\npertencem ao Poder Judiciário da União, competirá ao \nConselho Federal da OAB a elaboração das duas listas. \nD) Uma vez que tanto o TRE do Estado Alfa quanto a sede do TRF\nda Enésima Região estão situados no Estado Alfa, competirá \nao Conselho Seccional da OAB desse Estado a elaboração das \nduas listas.",
-        "answer": "A",
+        "answer": "ANULADA",
         "source_pdf_page": 76,
         "validated_options": true
       },
