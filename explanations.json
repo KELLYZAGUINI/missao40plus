@@ -86,5 +86,59 @@
     "example": "Exemplo prático: em uma petição, a advogada copia apenas parte de um acórdão e altera o sentido do entendimento do tribunal para fazer o juiz acreditar que existe precedente favorável. Isso não é simples interpretação jurídica: se houver deturpação deliberada para iludir o juiz, pode configurar a infração do art. 34, XIV. Se a advogada não tiver punição anterior, essa circunstância pode atenuar a sanção e permitir a conversão da censura em advertência reservada.",
     "vade": "Vade Mecum: Lei 8.906/1994 → art. 34, XIV; art. 36, I e parágrafo único; art. 37, § 1º (comparação com suspensão); art. 39 (multa); art. 40, II (atenuante); art. 42 (impedimento de exercer mandato na OAB). A paginação varia conforme a edição.",
     "status": "Questão 3 do XXXVII Exame, Tipo 1 (Branca), aplicada em 26/02/2023. Gabarito B conferido no caderno/gabarito definitivo. Fundamentação conferida no texto oficial da Lei 8.906/1994."
+  },
+  "37-4": {
+    "title": "Contrato de honorários: limite de atuação e acordo",
+    "subject": "Ética",
+    "correct": "D",
+    "summary": "As duas cláusulas são admissíveis em princípio. O Código de Ética exige que o contrato esclareça a extensão do patrocínio — inclusive se ficará limitado a determinado grau de jurisdição — e que trate da hipótese de encerramento por transação ou acordo. A cláusula que prevê honorários diferentes para essa hipótese não é automaticamente ilícita; o enunciado não afirma que haverá redução proibida dos honorários por solução extrajudicial.",
+    "basis": "Código de Ética e Disciplina da OAB (Resolução CFOAB 02/2015), art. 48, § 1º: o contrato deve indicar a extensão do patrocínio, esclarecendo se abrangerá todos os atos ou se ficará limitado a determinado grau de jurisdição, e deve dispor sobre a hipótese de transação ou acordo. Art. 48, § 5º: é vedada a diminuição dos honorários contratados em decorrência da solução do litígio por mecanismo adequado de solução extrajudicial.",
+    "correctReason": "A cláusula X delimita expressamente a atuação ao primeiro grau, exatamente uma possibilidade que o art. 48, § 1º, manda esclarecer no contrato. A cláusula W prevê honorários diferenciados caso haja acordo; o dispositivo exige que o contrato trate dessa hipótese. Como o enunciado não informa que o valor será reduzido em razão da solução extrajudicial, não se pode presumir a violação do § 5º. Portanto, ambas as cláusulas são válidas nos termos apresentados.",
+    "alternatives": {
+      "A": "INCORRETA. O art. 48, § 1º, permite e exige clareza sobre a extensão do patrocínio, inclusive a limitação a determinado grau de jurisdição. Também exige que o contrato trate da hipótese de transação ou acordo.",
+      "B": "INCORRETA. Acerta ao reconhecer que se pode prever honorários diferenciados para a hipótese de acordo, mas erra ao dizer que a limitação da atuação a um grau de jurisdição é vedada. O art. 48, § 1º, expressamente contempla essa delimitação.",
+      "C": "INCORRETA. A cláusula X é permitida. A cláusula W também não é automaticamente vedada: o § 1º exige previsão sobre acordo. Atenção ao § 5º: o que se proíbe é diminuir os honorários contratados em razão da solução extrajudicial, não simplesmente estipular previamente uma disciplina específica para a hipótese.",
+      "D": "CORRETA. As duas cláusulas, tal como descritas, são compatíveis com o art. 48, § 1º, do Código de Ética e Disciplina."
+    },
+    "trap": "A FGV explora a leitura incompleta do art. 48, § 1º. Muita gente confunde a obrigação de indicar o limite do patrocínio com uma proibição de limitar a atuação. E cuidado com o § 5º: não transforme a vedação à redução dos honorários por solução extrajudicial numa proibição genérica de prever honorários diferentes para acordo.",
+    "vade": "Vade Mecum: Código de Ética e Disciplina da OAB → Capítulo IX (Honorários Profissionais) → art. 48, especialmente §§ 1º e 5º. Confira também a Resolução CFOAB 02/2015. A paginação varia conforme a edição.",
+    "example": "No contrato, a advogada pode escrever que atuará somente até a sentença de primeiro grau e esclarecer previamente quanto será devido se as partes fizerem acordo. O cuidado é não reduzir os honorários já contratados apenas porque o conflito foi resolvido extrajudicialmente.",
+    "status": "Fundamentação conferida no Código de Ética e Disciplina da OAB. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "37-5": {
+    "title": "Vereador integrante da Mesa Diretora e incompatibilidade temporária",
+    "subject": "Ética",
+    "correct": "B",
+    "summary": "O mandato de vereador, isoladamente, gera impedimento parcial nos termos do Estatuto. Porém, ao integrar a Mesa Diretora do Poder Legislativo, Leandro passa a exercer atividade incompatível com a advocacia, com proibição total enquanto durar a função. Como a situação é temporária, deve ser licenciada/averbada sem excluí-lo da sociedade.",
+    "basis": "Lei 8.906/1994 (Estatuto da Advocacia), art. 28, I: a advocacia é incompatível com a atividade de membro da Mesa do Poder Legislativo. Art. 12, II: licencia-se o profissional que passa a exercer, em caráter temporário, atividade incompatível. Art. 16, § 2º, com redação da Lei 14.365/2022: o impedimento ou a incompatibilidade temporária não exclui o advogado da sociedade; a situação deve ser averbada no registro, sendo proibida a exploração de seu nome e imagem em favor da sociedade.",
+    "correctReason": "O dado decisivo não é apenas Leandro ser vereador, mas passar a integrar a Mesa Diretora da Câmara. O art. 28, I, inclui expressamente os membros da Mesa do Poder Legislativo entre as funções incompatíveis com a advocacia. Como o exercício será por um biênio, trata-se de incompatibilidade temporária: aplica-se o licenciamento do art. 12, II, com averbação na sociedade conforme o art. 16, § 2º. A sociedade pode continuar com Lucas, sem excluir Leandro do quadro societário por esse motivo.",
+    "alternatives": {
+      "A": "INCORRETA. A concentração das quotas e a transformação em sociedade unipessoal não são exigidas. O art. 16, § 2º, determina que a incompatibilidade temporária não exclui o advogado da sociedade; a situação deve ser averbada.",
+      "B": "CORRETA. A atividade na Mesa Diretora gera incompatibilidade total e temporária. O profissional deve licenciar-se, com averbação no registro da sociedade, que não precisa ser desfeita.",
+      "C": "INCORRETA. A incompatibilidade atinge o exercício profissional de Leandro enquanto durar a função, mas não impede automaticamente o funcionamento da sociedade com o outro sócio regularmente habilitado.",
+      "D": "INCORRETA. A vedação territorial da alternativa não é a consequência prevista para a hipótese. A regra aplicável é o licenciamento temporário e a averbação societária."
+    },
+    "trap": "A pegadinha é não distinguir o vereador comum do membro da Mesa Diretora. O mandato eletivo de vereador, por si só, está sujeito a impedimento parcial (art. 30, II); integrar a Mesa do Legislativo gera incompatibilidade total (art. 28, I).",
+    "vade": "Vade Mecum: Estatuto da Advocacia (Lei 8.906/1994) → arts. 12, II; 27; 28, I; 30, II; e 16, § 2º. Atenção à redação atualizada do art. 16, § 2º, pela Lei 14.365/2022. A paginação varia conforme a edição.",
+    "example": "Uma advogada eleita vereadora pode advogar, respeitado o impedimento legal contra determinadas pessoas e entidades. Se ela for escolhida para a Mesa Diretora da Câmara, passa a ficar totalmente incompatibilizada durante o período da função e deve regularizar o licenciamento e a averbação.",
+    "status": "Fundamentação conferida no Estatuto da Advocacia, considerada a redação vigente na data da prova e a atualização legislativa posterior. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "37-6": {
+    "title": "Advogado associado a mais de uma sociedade",
+    "subject": "Ética",
+    "correct": "C",
+    "summary": "O advogado pode associar-se a uma ou mais sociedades de advogados ou sociedades unipessoais de advocacia, com participação nos resultados e sem vínculo empregatício, desde que respeitadas as exigências legais. Portanto, é possível a associação simultânea descrita na alternativa C.",
+    "basis": "Lei 8.906/1994, art. 17-A, incluído pela Lei 14.365/2022: o advogado poderá associar-se a uma ou mais sociedades de advogados ou sociedades unipessoais de advocacia para prestação de serviços e participação nos resultados, sem que estejam presentes os requisitos legais de vínculo empregatício. Art. 17-B: o contrato de associação pode ser geral ou restrito a determinada causa ou trabalho e deve ser registrado no Conselho Seccional competente. Art. 15, § 4º: estabelece restrição para integrar mais de uma sociedade/constituir sociedade unipessoal ou integrar simultaneamente sociedade e unipessoal na mesma área territorial, distinção que não se confunde com a associação prevista no art. 17-A.",
+    "correctReason": "A questão cobra a diferença entre ser sócio/integrar uma sociedade e ser advogado associado. O art. 17-A autoriza expressamente a associação a uma ou mais sociedades, inclusive sociedades unipessoais, para prestar serviços e participar dos resultados. Assim, Jefferson pode associar-se simultaneamente a uma sociedade de advogados e a uma sociedade unipessoal.",
+    "alternatives": {
+      "A": "INCORRETA. O art. 17-A não limita a associação a apenas uma sociedade. A expressão legal é “uma ou mais sociedades de advogados ou sociedades unipessoais de advocacia”.",
+      "B": "INCORRETA. A associação a sociedade unipessoal é expressamente admitida pelo art. 17-A. A participação nos resultados, por si só, não configura vínculo empregatício; a lei permite essa forma de contratação desde que não estejam presentes os requisitos da relação de emprego.",
+      "C": "CORRETA. É possível associar-se simultaneamente a sociedade de advogados e a sociedade unipessoal, conforme autorização expressa do art. 17-A.",
+      "D": "INCORRETA. O art. 17-B permite que o contrato de associação tenha caráter geral ou se restrinja a determinada causa ou trabalho. Portanto, não é obrigatório que a associação seja ampla."
+    },
+    "trap": "A FGV tenta confundir o regime de sócio/integrante (art. 15, § 4º) com o regime de advogado associado (arts. 17-A e 17-B). Também tenta esconder no texto legal a expressão “uma ou mais” e a possibilidade de contrato limitado a uma causa.",
+    "vade": "Vade Mecum: Estatuto da Advocacia (Lei 8.906/1994) → art. 15, § 4º, para a distinção entre integração societária e associação; arts. 17-A e 17-B para a associação de advogados. Os arts. 17-A e 17-B foram incluídos pela Lei 14.365/2022. A paginação varia conforme a edição.",
+    "example": "Uma advogada pode ser sócia de seu próprio escritório e, em paralelo, celebrar contrato de associação para atuar em causas específicas de outro escritório, participando dos resultados. O contrato deve respeitar o art. 17-B e não pode reunir elementos que caracterizem vínculo de emprego.",
+    "status": "Fundamentação conferida na Lei 8.906/1994, com as alterações da Lei 14.365/2022. Gabarito definitivo do caderno Tipo 1: C."
   }
 }
