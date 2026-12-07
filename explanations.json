@@ -5712,5 +5712,141 @@
     "trap": "Em acordo sem previsão sobre custas: 2% sobre o valor do acordo e divisão igualitária. Depois verifique a gratuidade.",
     "vade": "Vade Mecum: CLT, art. 789, § 3º; art. 790-A.",
     "status": "Fundamentação elaborada com base no enunciado e no gabarito cadastrado: A."
+  },
+  "41-1": {
+    "title": "Consultoria jurídica verbal ou escrita e dispensa de mandato",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "B",
+    "summary": "A consultoria e a assessoria jurídicas podem ser prestadas verbalmente ou por escrito, conforme escolha do advogado e do cliente. Não dependem de procuração nem da formalização de contrato de honorários.",
+    "basis": "Lei 8.906/1994 (Estatuto da Advocacia), art. 5º, § 4º, incluído pela Lei 14.365/2022.",
+    "correctReason": "A alternativa B reproduz a regra do art. 5º, § 4º: consultoria e assessoria podem ser verbais ou escritas, a critério das partes, e independem de mandato e de contrato formal de honorários.",
+    "alternatives": {
+      "A": "INCORRETA. A lei não exige forma exclusivamente escrita nem contrato formal. O art. 5º, § 4º, permite a prestação verbal ou escrita e dispensa a formalização contratual.",
+      "B": "CORRETA. É exatamente a hipótese prevista no art. 5º, § 4º, do Estatuto: escolha da forma pelas partes, sem necessidade de procuração ou contrato formal de honorários.",
+      "C": "INCORRETA. Não há exigência de contrato escrito para registrar a concordância com a forma verbal. A lei permite a consultoria verbal sem essa formalidade.",
+      "D": "INCORRETA. A outorga de mandato é expressamente dispensada para consultoria e assessoria jurídicas, conforme art. 5º, § 4º."
+    },
+    "trap": "A FGV explora a diferença entre consultoria/assessoria e representação em juízo. Para prestar orientação jurídica, não é necessário mandato; a forma pode ser verbal ou escrita.",
+    "vade": "Vade Mecum: Lei 8.906/1994 (Estatuto da Advocacia), art. 5º, § 4º. Atenção à alteração promovida pela Lei 14.365/2022.",
+    "status": "Fundamentação conferida no texto atualizado do Estatuto da Advocacia. Gabarito cadastrado no banco: B."
+  },
+  "41-2": {
+    "title": "Reabilitação disciplinar e condenação criminal pelos mesmos fatos",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "B",
+    "summary": "A reabilitação disciplinar pode ser requerida após um ano do cumprimento da sanção, com prova de bom comportamento. Porém, se a sanção disciplinar decorreu também de condenação criminal, exige-se a correspondente reabilitação criminal.",
+    "basis": "Lei 8.906/1994 (Estatuto da Advocacia), art. 41; Código de Ética e Disciplina da OAB, art. 69 e §§ 1º a 4º.",
+    "correctReason": "Embora já tenha passado mais de um ano do cumprimento da suspensão, Daniel ainda está executando a pena criminal. Como os mesmos fatos deram origem à condenação penal, não basta o prazo disciplinar: é necessária a correspondente reabilitação criminal.",
+    "alternatives": {
+      "A": "INCORRETA. O decurso de um ano não torna a reabilitação automática nem irrecusável. É necessário comprovar bom comportamento e observar a exigência de reabilitação criminal quando a infração disciplinar também constitui crime.",
+      "B": "CORRETA. O art. 41 do Estatuto condiciona a reabilitação disciplinar, quando a sanção decorre também de condenação criminal, à correspondente reabilitação criminal. A execução da pena ainda está em curso.",
+      "C": "INCORRETA. A independência entre as instâncias não elimina a exigência específica do art. 41 quando a sanção disciplinar decorre também de condenação criminal.",
+      "D": "INCORRETA. O pedido deve ser apresentado ao Conselho Seccional em que foi aplicada a sanção, conforme art. 69, § 1º, do Código de Ética. Não é atribuição ordinária do Conselho Federal."
+    },
+    "trap": "Não confunda independência das instâncias com dispensa de requisito legal. O Estatuto prevê expressamente a reabilitação criminal correspondente quando a sanção disciplinar também decorre de condenação criminal.",
+    "vade": "Vade Mecum: Lei 8.906/1994 (Estatuto da Advocacia), art. 41; Código de Ética e Disciplina da OAB, art. 69, especialmente § 1º.",
+    "status": "Fundamentação conferida no Estatuto e no Código de Ética da OAB. Gabarito cadastrado no banco: B."
+  },
+  "41-3": {
+    "title": "Deveres éticos do advogado no exercício do mandato",
+    "subject": "Ética",
+    "correct": "D",
+    "summary": "No exercício do mandato, o advogado atua como patrono da parte e deve imprimir à causa a orientação que lhe pareça juridicamente adequada, sem se subordinar a intenções contrárias do cliente, procurando esclarecê-lo sobre a estratégia.",
+    "basis": "Código de Ética e Disciplina da OAB, art. 11; art. 2º, parágrafo único, II e VI.",
+    "correctReason": "A alternativa D corresponde ao art. 11 do Código de Ética: o advogado conduz tecnicamente a causa segundo a orientação que considere adequada, sem submissão a intenções contrárias do cliente, mas deve esclarecê-lo quanto à estratégia.",
+    "alternatives": {
+      "A": "INCORRETA. O advogado deve estimular conciliação e mediação, mas não pode negociar diretamente com a parte adversa que tenha patrono constituído sem o assentimento deste. A alternativa prevê apenas comunicação posterior, o que não basta. Fundamento: art. 2º, parágrafo único, VI, do CED.",
+      "B": "INCORRETA. O advogado deve atuar com destemor e independência, mas a referência a autoridades com as quais mantenha vínculos negociais ou familiares não descreve dever de atuação especial; vínculos que comprometam a independência exigem cautela e observância das regras de impedimento e conflito.",
+      "C": "INCORRETA. A função social da advocacia não autoriza política de cobrança abaixo da tabela da OAB como dever ético. O advogado deve observar os parâmetros de honorários e evitar aviltamento profissional.",
+      "D": "CORRETA. Reproduz a autonomia técnica prevista no art. 11 do CED: o advogado não se subordina a intenções contrárias do cliente quanto à orientação jurídica da causa, devendo esclarecer a estratégia."
+    },
+    "trap": "Atenção à diferença entre vontade do cliente e autonomia técnica do advogado. O cliente define seus interesses e decisões pessoais, mas o profissional não é obrigado a adotar estratégia juridicamente inadequada ou contrária à sua consciência técnica.",
+    "vade": "Vade Mecum: Código de Ética e Disciplina da OAB, arts. 2º, parágrafo único, e 11. Para conciliação e contato com a parte adversa, observe também o art. 2º, parágrafo único, VI.",
+    "status": "Fundamentação preliminar conferida no Código de Ética da OAB. Recomenda-se conferir a redação integral dos deveres do art. 2º na edição do Vade Mecum utilizada. Gabarito cadastrado: D."
+  },
+  "41-4": {
+    "title": "Diploma estrangeiro, inscrição na OAB e idoneidade moral",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "C",
+    "summary": "Quem concluiu Direito no exterior, seja brasileiro ou estrangeiro, precisa revalidar o diploma no Brasil e cumprir os demais requisitos do art. 8º do Estatuto, inclusive aprovação no Exame de Ordem e idoneidade moral.",
+    "basis": "Lei 8.906/1994 (Estatuto da Advocacia), art. 8º, II, IV, VI e § 2º; art. 8º, § 3º, quanto à declaração de inidoneidade moral.",
+    "correctReason": "Pedro é brasileiro, mas se graduou no Equador. O art. 8º, § 2º, exige revalidação do diploma estrangeiro para brasileiros e estrangeiros não graduados no Brasil. A revalidação não substitui o Exame de Ordem nem os demais requisitos de inscrição.",
+    "alternatives": {
+      "A": "INCORRETA. A nacionalidade brasileira não dispensa a revalidação do diploma obtido no exterior. O art. 8º, § 2º, aplica-se também ao brasileiro não graduado no Brasil.",
+      "B": "INCORRETA. O Estatuto não proíbe, por ser estrangeira, a inscrição de pessoa graduada no exterior. O diploma deve ser devidamente revalidado e os demais requisitos legais atendidos.",
+      "C": "CORRETA. Exige revalidação do diploma, aprovação no Exame de Ordem e preenchimento dos demais requisitos, inclusive idoneidade moral, conforme art. 8º.",
+      "D": "INCORRETA. A aprovação no Exame de Ordem não convalida diploma estrangeiro. A revalidação é requisito autônomo e anterior à inscrição."
+    },
+    "trap": "Não confunda nacionalidade com local de graduação. O critério do art. 8º, § 2º, é não ter sido graduado em Direito no Brasil; a revalidação do diploma não substitui o Exame de Ordem.",
+    "vade": "Vade Mecum: Lei 8.906/1994 (Estatuto da Advocacia), art. 8º, incisos II, IV e VI, e §§ 2º e 3º.",
+    "status": "Fundamentação conferida no texto atualizado do Estatuto da Advocacia. Gabarito cadastrado: C."
+  },
+  "41-5": {
+    "title": "Divulgação conjunta da advocacia com outra atividade",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "C",
+    "summary": "É vedada a divulgação de serviços de advocacia em conjunto com serviços de outra atividade profissional, ainda que os profissionais sejam casados ou compartilhem o mesmo imóvel.",
+    "basis": "Lei 8.906/1994 (Estatuto da Advocacia), art. 1º, § 3º; Código de Ética e Disciplina da OAB, arts. 39 e 40, IV.",
+    "correctReason": "A alternativa C está correta porque o Estatuto proíbe a divulgação da advocacia em conjunto com outra atividade. O CED também veda a divulgação de serviços advocatícios juntamente com os de outras atividades ou a indicação de vínculos entre elas. O vínculo conjugal não cria exceção.",
+    "alternatives": {
+      "A": "INCORRETA. O porte do outdoor não torna lícita a publicidade conjunta. Além disso, o art. 40, II, do CED veda o uso de outdoors na publicidade profissional.",
+      "B": "INCORRETA. Mesmo que tenha caráter informativo e seja discreta, a divulgação conjunta com outra atividade é vedada pelo art. 40, IV, do CED.",
+      "C": "CORRETA. A vedação à divulgação conjunta é expressa no art. 1º, § 3º, do Estatuto e no art. 40, IV, do CED.",
+      "D": "INCORRETA. Casamento, residência comum ou economia de despesas não excepcionam a proibição legal."
+    },
+    "trap": "A questão mistura duas regras: vedação de publicidade conjunta com outra atividade e proibição específica de outdoor. O fato de o anúncio ser pequeno ou informativo não afasta nenhuma dessas vedações.",
+    "vade": "Vade Mecum: Lei 8.906/1994, art. 1º, § 3º; Código de Ética e Disciplina da OAB, arts. 39 e 40, II e IV.",
+    "status": "Fundamentação conferida no Estatuto e no Código de Ética da OAB. Gabarito cadastrado: C."
+  },
+  "41-6": {
+    "title": "Acesso a investigação sigilosa e apresentação de procuração",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "A",
+    "summary": "O advogado pode examinar autos de flagrante e investigação mesmo sem procuração, mas, quando os autos estão sujeitos a sigilo, deve apresentar procuração. Diligências em andamento e ainda não documentadas podem ter acesso delimitado nos termos da lei.",
+    "basis": "Lei 8.906/1994 (Estatuto da Advocacia), art. 7º, XIV e §§ 10 e 11; Lei 13.245/2016.",
+    "correctReason": "A investigação foi expressamente descrita como integralmente sigilosa. Nessa hipótese, o art. 7º, § 10, exige procuração para o exercício do direito de acesso previsto no inciso XIV. Janete recebeu apenas um pedido verbal do investigado e não apresentou mandato.",
+    "alternatives": {
+      "A": "CORRETA. Em autos sujeitos a sigilo, o advogado deve apresentar procuração para exercer o direito de examinar os autos da investigação, conforme art. 7º, § 10, do Estatuto.",
+      "B": "INCORRETA. A regra geral de acesso sem procuração do art. 7º, XIV, sofre a ressalva expressa do § 10 para autos sujeitos a sigilo.",
+      "C": "INCORRETA. A autoridade pode restringir o acesso apenas aos elementos relacionados a diligências em andamento e ainda não documentados, quando houver risco à eficiência, eficácia ou finalidade da diligência. Não pode estender a restrição indiscriminadamente a elementos já documentados.",
+      "D": "INCORRETA. A lei não proíbe o fornecimento parcial quando a restrição se limita legitimamente a diligências em andamento e ainda não documentadas. O § 11 admite delimitação de acesso nessa hipótese."
+    },
+    "trap": "Memorize a combinação: regra geral, acesso sem procuração (art. 7º, XIV); autos sigilosos, exige procuração (§ 10); diligência em andamento ainda não documentada, pode haver restrição pontual (§ 11).",
+    "vade": "Vade Mecum: Lei 8.906/1994 (Estatuto da Advocacia), art. 7º, XIV e §§ 10 e 11.",
+    "status": "Fundamentação conferida no texto atualizado do Estatuto da Advocacia. Gabarito cadastrado: A."
+  },
+  "41-7": {
+    "title": "Responsabilidade solidária do advogado na lide temerária",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "B",
+    "summary": "Na lide temerária, o advogado somente responde solidariamente com o cliente se ficar demonstrado que agiu coligado com ele para lesar a parte contrária. Essa responsabilidade deve ser apurada em ação própria.",
+    "basis": "Lei 8.906/1994 (Estatuto da Advocacia), art. 32, caput e parágrafo único.",
+    "correctReason": "O enunciado informa que houve reconhecimento de lide temerária, mas a solidariedade do advogado não decorre automaticamente da improcedência nem da temeridade. É indispensável demonstrar a coligação entre advogado e cliente para prejudicar a parte contrária, em ação própria.",
+    "alternatives": {
+      "A": "INCORRETA. O art. 32, caput, prevê responsabilidade por dolo ou culpa, mas a hipótese específica de solidariedade na lide temerária depende de coligação com o cliente e apuração em ação própria, não nos próprios autos.",
+      "B": "CORRETA. Reproduz o parágrafo único do art. 32: responsabilidade solidária condicionada à coligação para lesar a parte contrária e apuração em ação própria.",
+      "C": "INCORRETA. O Estatuto prevê expressamente a responsabilidade solidária do advogado na lide temerária quando comprovada a coligação com o cliente.",
+      "D": "INCORRETA. Embora mencione a coligação, erra ao afirmar que a apuração ocorrerá nos próprios autos. A lei exige ação própria."
+    },
+    "trap": "A FGV testa dois requisitos cumulativos: prova da coligação para lesar a parte contrária e apuração em ação própria. A mera improcedência da ação ou o reconhecimento de temeridade não bastam para responsabilizar solidariamente o advogado.",
+    "vade": "Vade Mecum: Lei 8.906/1994 (Estatuto da Advocacia), art. 32, parágrafo único.",
+    "status": "Fundamentação conferida no texto atualizado do Estatuto da Advocacia. Gabarito cadastrado: B."
+  },
+  "41-8": {
+    "title": "Honorários de sucumbência do advogado empregado",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "A",
+    "summary": "Os honorários de sucumbência incluídos nas condenações pertencem ao advogado, inclusive quando atua como advogado empregado, ressalvadas as regras legais e os ajustes coletivos admitidos.",
+    "basis": "Lei 8.906/1994 (Estatuto da Advocacia), art. 21, caput; art. 18, quanto à relação de emprego e à independência técnica.",
+    "correctReason": "O art. 21 estabelece que, nas causas em que for parte o empregador ou pessoa por ele representada, os honorários de sucumbência são devidos aos advogados empregados. Por isso, a alternativa A está correta.",
+    "alternatives": {
+      "A": "CORRETA. O art. 21, caput, atribui ao advogado empregado os honorários de sucumbência nas causas em que atuar em favor do empregador ou de pessoa por ele representada.",
+      "B": "INCORRETA. O vínculo empregatício não obriga o advogado a prestar serviços particulares de interesse pessoal dos diretores. A atividade profissional deve respeitar o objeto da relação de emprego e a independência técnica.",
+      "C": "INCORRETA. A jornada de quatro horas diárias e vinte semanais é a regra do art. 20 para a jornada normal, mas pode haver dedicação exclusiva, como expressamente informado no enunciado. A alternativa ignora essa exceção.",
+      "D": "INCORRETA. Dedicação exclusiva não significa trabalho extraordinário gratuito. O Estatuto prevê remuneração do trabalho excedente nos termos legais, e a exclusividade diz respeito ao regime de jornada."
+    },
+    "trap": "Não confunda a jornada normal do advogado empregado com o regime de dedicação exclusiva. E lembre-se: honorários de sucumbência não se confundem com salário e pertencem ao advogado empregado, nos termos do art. 21.",
+    "vade": "Vade Mecum: Lei 8.906/1994 (Estatuto da Advocacia), arts. 18, 20 e 21. Confira também as disposições sobre dedicação exclusiva e jornada.",
+    "status": "Fundamentação conferida no Estatuto da Advocacia. Gabarito cadastrado: A."
   }
 }
