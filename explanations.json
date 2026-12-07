@@ -4851,5 +4851,175 @@
     "trap": "Associe o verbo ao instituto: aposentado por invalidez que recupera capacidade = reversão; demissão anulada = reintegração; retorno ao cargo anterior em hipóteses legais = recondução.",
     "vade": "Vade Mecum: Lei 8.112/1990, arts. 24 a 28, especialmente art. 25, I, §§ 1º e 3º.",
     "status": "Fundamentação conferida na Lei 8.112/1990 e no caderno oficial Tipo 1. Gabarito definitivo da OAB conferido."
+  },
+  "40-31": {
+    "title": "Dissolução compulsória na Lei Anticorrupção",
+    "subject": "Direito Administrativo",
+    "correct": "D",
+    "summary": "A dissolução compulsória da pessoa jurídica é sanção judicial prevista na Lei Anticorrupção quando a personalidade jurídica é habitualmente utilizada para facilitar ou promover ilícitos, ou quando a pessoa jurídica foi constituída para ocultar ou dissimular interesses ilícitos ou beneficiários.",
+    "basis": "Lei 12.846/2013, art. 19, III e § 1º, I e II: prevê a dissolução compulsória e delimita as hipóteses em que pode ser determinada.",
+    "correctReason": "O enunciado descreve atos lesivos à Administração Pública e pergunta especificamente quando pode ocorrer dissolução compulsória. A alternativa D reproduz as duas hipóteses do § 1º do art. 19.",
+    "alternatives": {
+      "A": "INCORRETA. A dissolução compulsória está expressamente prevista como sanção judicial no art. 19, III, da Lei 12.846/2013.",
+      "B": "INCORRETA. A lei não reserva a decretação ao STF nem exige risco ao sistema financeiro ou à soberania nacional.",
+      "C": "INCORRETA. A sanção existe no ordenamento e não se limita à suspensão ou interdição parcial das atividades.",
+      "D": "CORRETA. Reproduz os requisitos do art. 19, § 1º, I e II, da Lei Anticorrupção."
+    },
+    "trap": "Não confunda a dissolução compulsória da pessoa jurídica com a desconsideração da personalidade jurídica. A Lei Anticorrupção prevê a primeira como sanção judicial em hipóteses específicas.",
+    "vade": "Vade Mecum: Lei 12.846/2013 (Lei Anticorrupção), arts. 5º, 18 e 19, especialmente art. 19, § 1º.",
+    "status": "Fundamentação conferida na Lei 12.846/2013 e no caderno oficial Tipo 1. Gabarito definitivo da OAB conferido."
+  },
+  "40-32": {
+    "title": "Composição da comissão de processo disciplinar",
+    "subject": "Direito Administrativo",
+    "correct": "B",
+    "summary": "A comissão de processo administrativo disciplinar deve ser composta por três servidores estáveis. A nomeação de servidor que ainda não alcançou estabilidade torna irregular a composição da comissão.",
+    "basis": "Lei 8.112/1990, art. 149, caput: o processo disciplinar será conduzido por comissão composta de três servidores estáveis designados pela autoridade competente.",
+    "correctReason": "Alípio ocupa cargo efetivo, mas ainda não alcançou estabilidade. A lei exige estabilidade de todos os integrantes da comissão, e não apenas do presidente.",
+    "alternatives": {
+      "A": "INCORRETA. A responsabilidade administrativa é independente da criminal; a instauração de processo disciplinar não fica impedida pelo recebimento de denúncia criminal.",
+      "B": "CORRETA. A comissão deve ser formada por três servidores estáveis, conforme art. 149 da Lei 8.112/1990.",
+      "C": "INCORRETA. O processo administrativo disciplinar não é suspenso automaticamente pelo recebimento da denúncia penal.",
+      "D": "INCORRETA. A absolvição criminal só repercute na esfera administrativa em hipóteses específicas, como inexistência do fato ou negativa de autoria; absolvição por falta de provas não impõe necessariamente essa consequência."
+    },
+    "trap": "A palavra decisiva é “estáveis”. Ser servidor efetivo não significa, automaticamente, ter adquirido estabilidade.",
+    "vade": "Vade Mecum: Lei 8.112/1990, arts. 125, 126 e 149; para independência das instâncias, confira também o art. 935 do Código Civil.",
+    "status": "Fundamentação conferida na Lei 8.112/1990 e no caderno oficial Tipo 1. Gabarito definitivo da OAB conferido."
+  },
+  "40-33": {
+    "title": "Permissão de serviço público",
+    "subject": "Direito Administrativo",
+    "correct": "D",
+    "summary": "A permissão de serviço público é delegação a título precário, mediante licitação, a pessoa física ou jurídica que demonstre capacidade para prestar o serviço por sua conta e risco.",
+    "basis": "Lei 8.987/1995, art. 2º, IV: define permissão como delegação, a título precário, mediante licitação, feita a pessoa física ou jurídica que demonstre capacidade para seu desempenho, por sua conta e risco. Constituição Federal, art. 175: exige licitação para concessões e permissões.",
+    "correctReason": "A alternativa D reúne os elementos legais da permissão: pode ser delegada a pessoa física ou jurídica, mediante licitação, desde que tenha capacidade e assuma a prestação por sua conta e risco.",
+    "alternatives": {
+      "A": "INCORRETA. A lei não exige diálogo competitivo para toda permissão; o procedimento licitatório deve observar a legislação aplicável, sem imposição universal dessa modalidade.",
+      "B": "INCORRETA. A licitação é requisito expresso da permissão de serviço público.",
+      "C": "INCORRETA. A exigência de sociedade de propósito específico é associada a certas concessões, não é requisito geral da permissão.",
+      "D": "CORRETA. Reproduz a definição do art. 2º, IV, da Lei 8.987/1995."
+    },
+    "trap": "Memorize a diferença: permissão pode ser outorgada a pessoa física ou jurídica; concessão de serviço público, na definição legal, é feita a pessoa jurídica ou consórcio.",
+    "vade": "Vade Mecum: Constituição Federal, art. 175; Lei 8.987/1995, arts. 2º, IV, 4º e 40.",
+    "status": "Fundamentação conferida na Lei 8.987/1995 e no caderno oficial Tipo 1. Gabarito definitivo da OAB conferido."
+  },
+  "40-34": {
+    "title": "Disponibilidade de servidor estável após extinção do cargo",
+    "subject": "Direito Administrativo",
+    "correct": "D",
+    "summary": "Extinto o cargo ou declarada sua desnecessidade, o servidor estável fica em disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento em outro cargo.",
+    "basis": "Constituição Federal, art. 41, § 3º: extinto o cargo ou declarada sua desnecessidade, o servidor estável ficará em disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento em outro cargo.",
+    "correctReason": "Jamile adquiriu estabilidade e teve o cargo extinto. A Administração não pode simplesmente exonerá-la por esse motivo; deve colocá-la em disponibilidade até o adequado aproveitamento.",
+    "alternatives": {
+      "A": "INCORRETA. A estabilidade não assegura direito adquirido à permanência em cargo que venha a ser legalmente extinto.",
+      "B": "INCORRETA. O aproveitamento deve ocorrer em cargo compatível, observadas as exigências legais; não pode haver aproveitamento indiscriminado em atribuições e remuneração distintas.",
+      "C": "INCORRETA. A extinção do cargo não autoriza a exoneração pura e simples do servidor estável.",
+      "D": "CORRETA. É a consequência prevista no art. 41, § 3º, da Constituição."
+    },
+    "trap": "Estabilidade não impede a extinção do cargo. O que a Constituição garante é disponibilidade remunerada proporcionalmente até o adequado aproveitamento.",
+    "vade": "Vade Mecum: Constituição Federal, art. 41, § 3º; Lei 8.112/1990, arts. 30 e 31, para o aproveitamento no regime federal.",
+    "status": "Fundamentação conferida no texto constitucional e no caderno oficial Tipo 1. Gabarito definitivo da OAB conferido."
+  },
+  "40-35": {
+    "title": "Licença prévia no licenciamento ambiental",
+    "subject": "Direito Ambiental",
+    "correct": "A",
+    "summary": "A licença prévia é concedida na fase preliminar do planejamento, aprova localização e concepção, atesta viabilidade ambiental e estabelece requisitos e condicionantes para as etapas seguintes. Em regra, é sucedida pela licença de instalação.",
+    "basis": "Resolução CONAMA 237/1997, art. 8º, I: licença prévia concedida na fase preliminar do planejamento, aprovando localização e concepção, atestando viabilidade ambiental e estabelecendo requisitos básicos e condicionantes para as próximas fases. Art. 8º, II: licença de instalação autoriza a instalação conforme planos, programas e projetos aprovados.",
+    "correctReason": "O enunciado descreve exatamente a fase de planejamento, a aprovação da localização e concepção e a análise da viabilidade ambiental. Esses são os elementos da licença prévia.",
+    "alternatives": {
+      "A": "CORRETA. Identifica a licença prévia e sua sucessora ordinária, a licença de instalação.",
+      "B": "INCORRETA. A licença de instalação autoriza a implantação do empreendimento; não corresponde à fase preliminar descrita.",
+      "C": "INCORRETA. A Resolução CONAMA 237/1997 não define essa etapa como licença de funcionamento precedida de licença ambiental simplificada.",
+      "D": "INCORRETA. A licença de operação autoriza o funcionamento após verificação do cumprimento das licenças anteriores; não é a etapa inicial descrita."
+    },
+    "trap": "Decore a sequência clássica: LP aprova localização e viabilidade; LI autoriza instalar; LO autoriza operar.",
+    "vade": "Vade Mecum: Resolução CONAMA 237/1997, arts. 8º e 10; Lei 6.938/1981, art. 10.",
+    "status": "Fundamentação conferida na Resolução CONAMA 237/1997 e no caderno oficial Tipo 1. Gabarito definitivo da OAB conferido."
+  },
+  "40-36": {
+    "title": "Redução dos limites de unidade de conservação",
+    "subject": "Direito Ambiental",
+    "correct": "C",
+    "summary": "A desafetação ou redução dos limites de uma unidade de conservação somente pode ser feita mediante lei específica. Estudos técnicos e consulta pública não autorizam que a redução seja feita por decreto.",
+    "basis": "Lei 9.985/2000, art. 22, § 7º: a desafetação ou redução dos limites de uma unidade de conservação só pode ser feita mediante lei específica. O § 6º permite ampliação por instrumento normativo do mesmo nível hierárquico do que criou a unidade, observados os procedimentos legais.",
+    "correctReason": "A UC foi criada por decreto, mas o art. 22, § 7º, estabelece exigência específica de lei para redução ou desafetação. O fato de terem sido realizados estudos e consulta pública não substitui a forma legislativa exigida.",
+    "alternatives": {
+      "A": "INCORRETA. A lei não exige autorização conjunta dos órgãos ambientais estadual e federal para toda alteração; a regra decisiva para redução é a necessidade de lei específica.",
+      "B": "INCORRETA. Estudos e consulta pública não bastam para reduzir os limites por decreto.",
+      "C": "CORRETA. A redução dos limites ou desafetação depende de lei específica, conforme art. 22, § 7º, da Lei do SNUC.",
+      "D": "INCORRETA. A regra de simetria do instrumento não prevalece diante da exigência expressa do § 7º para redução e desafetação."
+    },
+    "trap": "Atenção à diferença: ampliação pode ocorrer por instrumento do mesmo nível hierárquico; redução ou desafetação exige lei específica.",
+    "vade": "Vade Mecum: Lei 9.985/2000 (SNUC), art. 22, §§ 2º, 5º, 6º e 7º; Constituição Federal, art. 225, § 1º, III.",
+    "status": "Fundamentação conferida na Lei 9.985/2000 e no caderno oficial Tipo 1. Gabarito definitivo da OAB conferido."
+  },
+  "40-37": {
+    "title": "Adultério e partilha de bens no divórcio",
+    "subject": "Direito Civil",
+    "correct": "B",
+    "summary": "A infidelidade viola dever conjugal, mas não provoca perda automática da meação. A discussão de culpa não é requisito para o divórcio e a partilha segue o regime de bens escolhido pelo casal.",
+    "basis": "Constituição Federal, art. 226, § 6º: o casamento civil pode ser dissolvido pelo divórcio. Código Civil, arts. 1.566, I (dever de fidelidade) e 1.658 (comunhão parcial: comunicam-se os bens adquiridos onerosamente durante o casamento, salvo exceções legais). A EC 66/2010 afastou requisitos de separação prévia e discussão de culpa como condição para o divórcio.",
+    "correctReason": "A traição pode representar violação do dever de fidelidade, mas não altera por si só o regime patrimonial. A partilha deve observar as regras da comunhão parcial, sem confisco da meação como punição por adultério.",
+    "alternatives": {
+      "A": "INCORRETA. O adultério não gera automaticamente indenização correspondente a parte dos bens comuns. Eventual responsabilidade civil exige pressupostos próprios e não se confunde com partilha.",
+      "B": "CORRETA. A culpa não é requisito para o divórcio e a divisão patrimonial segue o regime de bens.",
+      "C": "INCORRETA. O adultério não acarreta perda automática do direito à meação.",
+      "D": "INCORRETA. A infidelidade não determina, por si só, restrição do convívio parental; guarda e convivência são analisadas segundo o melhor interesse dos filhos."
+    },
+    "trap": "Não transforme violação de dever conjugal em sanção patrimonial automática. Divórcio e partilha são temas distintos: o primeiro não depende de culpa; a segunda segue o regime de bens.",
+    "vade": "Vade Mecum: Constituição Federal, art. 226, § 6º; Código Civil, arts. 1.566, I, 1.571, IV, e 1.658 a 1.666.",
+    "status": "Fundamentação conferida no texto constitucional e no Código Civil. Gabarito definitivo da OAB conferido."
+  },
+  "40-38": {
+    "title": "Estado de perigo como defeito do negócio jurídico",
+    "subject": "Direito Civil",
+    "correct": "C",
+    "summary": "Há estado de perigo quando alguém, para salvar a si ou pessoa da família de grave dano conhecido pela outra parte, assume obrigação excessivamente onerosa. O negócio é anulável, com prazo decadencial de quatro anos.",
+    "basis": "Código Civil, art. 156: define estado de perigo. Art. 171, II: negócios jurídicos são anuláveis por vício resultante de estado de perigo. Art. 178, II: prazo decadencial de quatro anos, contado do dia em que o negócio foi realizado.",
+    "correctReason": "Joaquim aceitou pagar valor exorbitante para salvar a filha de grave risco à vida, e o médico conhecia a situação. O conjunto corresponde ao estado de perigo, não à lesão.",
+    "alternatives": {
+      "A": "INCORRETA. Dolo exige artifício ou expediente malicioso para induzir ou manter alguém em erro; não é o defeito específico descrito no enunciado.",
+      "B": "INCORRETA. Lesão (art. 157) envolve premente necessidade ou inexperiência e prestação manifestamente desproporcional, mas o enunciado enfatiza grave dano a pessoa da família conhecido pela outra parte.",
+      "C": "CORRETA. O estado de perigo está no art. 156 e o prazo para anulação é de quatro anos, conforme art. 178, II.",
+      "D": "INCORRETA. “Estado de necessidade” é categoria distinta, especialmente relacionada à responsabilidade civil; o defeito do negócio jurídico aqui é estado de perigo e possui prazo decadencial."
+    },
+    "trap": "A palavra-chave é salvar pessoa da família de grave dano conhecido pela outra parte. Isso aponta para estado de perigo (art. 156), com prazo de quatro anos.",
+    "vade": "Vade Mecum: Código Civil, arts. 156, 171, II, e 178, II. Compare com lesão, art. 157.",
+    "status": "Fundamentação conferida no Código Civil e no caderno oficial Tipo 1. Gabarito definitivo da OAB conferido."
+  },
+  "40-39": {
+    "title": "Vício redibitório e perdas e danos",
+    "subject": "Direito Civil",
+    "correct": "C",
+    "summary": "Para reclamar perdas e danos em razão de vício redibitório, o adquirente deve demonstrar que o defeito era oculto e preexistente à tradição e que o alienante o conhecia. Se o vendedor desconhecia o vício, a consequência legal é mais restrita.",
+    "basis": "Código Civil, arts. 441 e 443: o vício oculto que torna a coisa imprópria ao uso ou reduz seu valor autoriza redibição ou abatimento; se o alienante conhecia o vício, responde pela restituição do valor e perdas e danos. Art. 444: a responsabilidade subsiste se a coisa perecer por vício oculto já existente ao tempo da tradição.",
+    "correctReason": "André quer indenização por perdas e danos, não apenas redibição ou abatimento. Pelo art. 443, para obter perdas e danos deve provar que o vendedor conhecia o defeito, além da preexistência do vício.",
+    "alternatives": {
+      "A": "INCORRETA. A garantia legal por vícios redibitórios não depende de cláusula expressa de garantia contratual.",
+      "B": "INCORRETA. A preexistência do defeito é necessária, mas, para perdas e danos, não basta se o alienante desconhecia o vício.",
+      "C": "CORRETA. Para perdas e danos, o art. 443 exige que o alienante conhecesse o vício; também deve existir vício oculto preexistente.",
+      "D": "INCORRETA. A lei não exige cláusula contratual expressa de garantia para o regime legal de vícios redibitórios."
+    },
+    "trap": "Diferencie as consequências do art. 443: vendedor que conhecia o vício responde por perdas e danos; se não conhecia, restitui o valor recebido e despesas do contrato.",
+    "vade": "Vade Mecum: Código Civil, arts. 441 a 445, especialmente art. 443.",
+    "status": "Fundamentação conferida no Código Civil e no caderno oficial Tipo 1. Gabarito definitivo da OAB conferido."
+  },
+  "40-40": {
+    "title": "Impenhorabilidade do bem de família em execução trabalhista doméstica",
+    "subject": "Direito do Trabalho",
+    "correct": "B",
+    "summary": "O imóvel residencial próprio da entidade familiar é, em regra, impenhorável. A antiga exceção que permitia penhora por créditos de trabalhadores da própria residência foi revogada pela Lei Complementar 150/2015. Os móveis que guarnecem a casa também são protegidos, exceto obras de arte e adornos suntuosos.",
+    "basis": "Lei 8.009/1990, arts. 1º e 2º: impenhorabilidade do imóvel residencial e dos móveis que guarnecem a casa, excluídos veículos, obras de arte e adornos suntuosos. O art. 3º, I, que previa exceção para créditos de trabalhadores da própria residência, foi revogado expressamente pelo art. 46 da LC 150/2015.",
+    "correctReason": "A execução decorre de créditos trabalhistas de empregada doméstica, mas a exceção específica do art. 3º, I, da Lei 8.009/1990 foi revogada em 2015. Assim, o imóvel único de Alzira permanece protegido, assim como os móveis da residência, ressalvadas as exceções do art. 2º.",
+    "alternatives": {
+      "A": "INCORRETA. Os móveis que guarnecem a residência também são protegidos, ressalvadas as exceções legais; não são penhoráveis independentemente do valor.",
+      "B": "CORRETA. Reproduz a proteção dos arts. 1º e 2º da Lei 8.009/1990 e considera a revogação da exceção relativa aos créditos de trabalhadores domésticos.",
+      "C": "INCORRETA. A penhora não é autorizada em qualquer hipótese; a regra é a impenhorabilidade, com exceções taxativas.",
+      "D": "INCORRETA. A má-fé do devedor não constitui, por si só, exceção geral à impenhorabilidade do bem de família prevista na Lei 8.009/1990."
+    },
+    "trap": "A pegadinha é lembrar da antiga exceção para créditos de trabalhadores da própria residência. Ela foi revogada pela LC 150/2015; não aplique a redação antiga da Lei 8.009/1990.",
+    "vade": "Vade Mecum: Lei 8.009/1990, arts. 1º, 2º e 3º; Lei Complementar 150/2015, art. 46 (revogação do art. 3º, I, da Lei 8.009/1990).",
+    "status": "Fundamentação conferida na Lei 8.009/1990 e na LC 150/2015, além do caderno oficial Tipo 1. Gabarito definitivo da OAB conferido."
   }
 }
