@@ -4609,89 +4609,89 @@
     "status": "Fundamentação confrontada com a Constituição e com a orientação do STF na ADI 5.539/GO, compatível com o gabarito do caderno Tipo 1. Gabarito: B."
   },
   "40-16": {
-    "title": "Mandado de segurança preventivo de parlamentar contra PEC ofensiva a cláusula pétrea",
+    "title": "Mandado de segurança contra PEC que viola cláusula pétrea",
     "subject": "Direito Constitucional",
     "correct": "D",
-    "summary": "Parlamentar pode impetrar mandado de segurança para proteger seu direito líquido e certo de participar de processo legislativo constitucionalmente regular, quando a proposta afronta limitação material ao poder de reforma.",
-    "basis": "Constituição Federal, art. 60, § 4º, II: não será objeto de deliberação proposta de emenda tendente a abolir o voto direto, secreto, universal e periódico. A jurisprudência do STF admite controle judicial preventivo, por mandado de segurança impetrado por parlamentar, em hipóteses excepcionais de violação às regras constitucionais do processo legislativo.",
-    "correctReason": "A PEC pretende substituir o voto secreto por voto aberto, atingindo cláusula pétrea. A via adequada, na hipótese descrita, é o mandado de segurança impetrado por parlamentar para impedir a tramitação inconstitucional.",
+    "summary": "Em situação excepcional, o STF admite controle judicial preventivo de proposta de emenda constitucional que afronta cláusula pétrea. A via reconhecida é o mandado de segurança impetrado por parlamentar, titular do direito ao devido processo legislativo.",
+    "basis": "Constituição Federal, art. 60, § 4º (limites materiais ao poder de reforma); art. 5º, LXIX (mandado de segurança). Jurisprudência do STF: MS 20.257/DF e MS 24.667/DF; controle preventivo excepcional de PEC manifestamente ofensiva a cláusula pétrea, com legitimidade restrita a parlamentares.",
+    "correctReason": "A proposta pretende substituir o voto secreto por voto aberto, atingindo o núcleo protegido do voto direto, secreto, universal e periódico, previsto no art. 60, § 4º, II. Na hipótese excepcional de PEC que afronta cláusula pétrea, o STF admite mandado de segurança preventivo por parlamentar para impedir a tramitação. A legitimidade é do parlamentar, e não de qualquer cidadão.",
     "alternatives": {
-      "A": "INCORRETA. ADI, em regra, pressupõe ato normativo já existente; não é a via adequada para impedir preventivamente a deliberação de uma PEC ainda em tramitação.",
-      "B": "INCORRETA. Embora questões interna corporis tenham espaço de autonomia, o STF admite controle quando há alegação de violação direta a regra constitucional do processo legislativo ou cláusula pétrea, mediante provocação de parlamentar.",
-      "C": "INCORRETA. A ADPF não é a via indicada para o controle preventivo descrito, havendo instrumento específico reconhecido na jurisprudência para a proteção do direito do parlamentar.",
-      "D": "CORRETA. O mandado de segurança pode ser impetrado por parlamentar para impedir a tramitação de proposta que viole limitações constitucionais ao poder de reforma."
+      "A": "INCORRETA. A ADI é instrumento de controle abstrato repressivo e, em regra, pressupõe ato normativo já existente. Não é a via adequada para impedir preventivamente a tramitação de PEC.",
+      "B": "INCORRETA. A matéria não fica imune ao controle judicial quando há alegação de violação direta a limite constitucional ao poder de reforma. O STF admite controle preventivo excepcional de PEC que afronta cláusula pétrea.",
+      "C": "INCORRETA. A ADPF também não é a via adequada para impedir a tramitação da PEC no cenário descrito. A jurisprudência do STF reconhece, excepcionalmente, o mandado de segurança parlamentar.",
+      "D": "CORRETA. O parlamentar pode impetrar mandado de segurança para proteger seu direito ao devido processo legislativo diante de PEC que viola cláusula pétrea. A legitimidade não é de qualquer cidadão, mas de parlamentar."
     },
-    "trap": "A banca cobra a exceção ao entendimento de que não há controle preventivo abstrato de constitucionalidade: parlamentar pode usar mandado de segurança para proteger o devido processo legislativo constitucional.",
-    "vade": "Vade Mecum: Constituição Federal, art. 60, § 4º, II; art. 5º, LXIX. Para a tese de controle preventivo, consulte a jurisprudência do STF sobre mandado de segurança parlamentar.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
+    "trap": "A pegadinha está na via processual e na legitimidade. Não é ADI nem ADPF: é mandado de segurança, em hipótese excepcional, ajuizado por parlamentar. Não confunda com controle abstrato posterior.",
+    "vade": "Vade Mecum: Constituição Federal, art. 60, § 4º, II, e art. 5º, LXIX. Para a jurisprudência, pesquise STF, MS 20.257/DF e MS 24.667/DF. A paginação varia conforme a edição.",
+    "status": "Fundamentação confrontada com a Constituição e com a jurisprudência do STF sobre controle preventivo excepcional de PEC. Gabarito: D."
   },
   "40-17": {
     "title": "Artigo 3º comum às Convenções de Genebra",
     "subject": "Direitos Humanos",
     "correct": "A",
-    "summary": "O artigo 3º comum às quatro Convenções de Genebra estabelece garantias humanitárias mínimas para conflitos armados sem caráter internacional que ocorram no território de um Estado-parte.",
-    "basis": "Artigo 3º comum às quatro Convenções de Genebra de 1949: aplica-se a conflito armado de caráter não internacional no território de uma das Altas Partes Contratantes e exige tratamento humano às pessoas que não participam diretamente das hostilidades ou estejam fora de combate.",
-    "correctReason": "A alternativa A reproduz o âmbito de aplicação do artigo 3º comum: conflito armado não internacional em território de Estado-parte. O dispositivo proíbe homicídio, tortura, tomada de reféns, tratamentos humilhantes e julgamentos sem garantias judiciais.",
+    "summary": "O artigo 3º comum às quatro Convenções de Genebra estabelece garantias humanitárias mínimas também para conflitos armados sem caráter internacional que ocorram no território de um Estado-parte.",
+    "basis": "Artigo 3º comum às quatro Convenções de Genebra de 12 de agosto de 1949, promulgadas no Brasil pelo Decreto 42.121/1957. O dispositivo trata expressamente de conflito armado sem caráter internacional no território de uma das Altas Partes Contratantes.",
+    "correctReason": "O próprio texto do artigo 3º comum determina sua aplicação quando houver conflito armado sem caráter internacional no território de uma das Altas Partes Contratantes. Ele exige tratamento humano às pessoas que não participam diretamente das hostilidades ou estejam fora de combate e proíbe, entre outras condutas, homicídios, tortura, tomada de reféns e tratamentos degradantes.",
     "alternatives": {
-      "A": "CORRETA. É o campo de aplicação expressamente previsto no artigo 3º comum às Convenções de Genebra.",
-      "B": "INCORRETA. O artigo 3º comum não determina cessar-fogo obrigatório pelo início de negociações.",
-      "C": "INCORRETA. O dispositivo não atribui ao Conselho de Segurança da ONU competência para julgar a legitimidade da guerra.",
-      "D": "INCORRETA. O artigo 3º comum não institui tribunal específico pela Assembleia-Geral da ONU."
+      "A": "CORRETA. Corresponde ao âmbito de aplicação expressamente previsto no artigo 3º comum: conflito armado sem caráter internacional no território de uma Parte Contratante.",
+      "B": "INCORRETA. O artigo 3º comum não estabelece obrigação automática de cessar-fogo quando se iniciam negociações. Seu objeto é fixar garantias humanitárias mínimas.",
+      "C": "INCORRETA. O dispositivo não atribui ao Conselho de Segurança da ONU competência para julgar a legitimidade da guerra ou impor sanções. Ele estabelece obrigações humanitárias às partes em conflito.",
+      "D": "INCORRETA. O artigo 3º comum não cria tribunal específico nem atribui essa função à Assembleia Geral da ONU. Seu texto prevê garantias mínimas de tratamento e a possibilidade de organismo humanitário imparcial oferecer serviços."
     },
-    "trap": "A palavra-chave é conflito armado não internacional. O artigo 3º comum fixa um piso humanitário mínimo, sem decidir a legitimidade política do conflito.",
-    "vade": "Vade Mecum: Convenções de Genebra de 12 de agosto de 1949, artigo 3º comum. Consulte a seção de tratados internacionais e Direito Internacional Humanitário.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
+    "trap": "A expressão 'conflito armado sem caráter internacional' é a chave. O artigo 3º comum não trata apenas de guerras entre Estados: também alcança conflitos internos que preencham seu âmbito de aplicação.",
+    "vade": "Vade Mecum: Decreto 42.121/1957, que promulga as Convenções de Genebra de 1949; localizar o artigo 3º comum em cada Convenção. A paginação varia conforme a edição.",
+    "status": "Fundamentação conferida no texto do artigo 3º comum, promulgado pelo Decreto 42.121/1957. Gabarito: A."
   },
   "40-18": {
-    "title": "Incidente de deslocamento de competência em grave violação de direitos humanos",
+    "title": "Incidente de deslocamento de competência",
     "subject": "Direitos Humanos",
     "correct": "B",
-    "summary": "O incidente de deslocamento de competência permite transferir para a Justiça Federal a investigação ou o julgamento de casos de grave violação de direitos humanos, para assegurar o cumprimento de obrigações internacionais assumidas pelo Brasil.",
-    "basis": "Constituição Federal, art. 109, § 5º: nas hipóteses de grave violação de direitos humanos, o Procurador-Geral da República pode suscitar perante o Superior Tribunal de Justiça, em qualquer fase do inquérito ou processo, incidente de deslocamento de competência para a Justiça Federal.",
-    "correctReason": "A notícia relata pedido da PGR ao STJ para deslocar investigações de homicídios de defensores de direitos humanos à Justiça Federal. Isso corresponde ao incidente de deslocamento de competência (IDC).",
+    "summary": "O incidente de deslocamento de competência permite transferir para a Justiça Federal a apuração e o julgamento de casos de grave violação de direitos humanos, para assegurar o cumprimento de obrigações decorrentes de tratados internacionais dos quais o Brasil seja parte.",
+    "basis": "Constituição Federal, art. 109, § 5º, incluído pela Emenda Constitucional 45/2004. O Procurador-Geral da República pode suscitar o incidente perante o Superior Tribunal de Justiça, em qualquer fase do inquérito ou processo.",
+    "correctReason": "A notícia descreve o deslocamento da apuração de homicídios de líderes de trabalhadores rurais da Justiça Estadual para a Justiça Federal, a pedido da PGR, diante de grave violação de direitos humanos. Esse é o incidente de deslocamento de competência previsto no art. 109, § 5º, da Constituição.",
     "alternatives": {
-      "A": "INCORRETA. ADPF é instrumento de controle concentrado de constitucionalidade, não mecanismo de deslocamento de competência criminal.",
-      "B": "CORRETA. É o IDC previsto no art. 109, § 5º, da Constituição.",
-      "C": "INCORRETA. Repercussão geral é técnica de seleção de recursos extraordinários no STF, sem relação com deslocamento de competência.",
-      "D": "INCORRETA. Ação popular busca anular atos lesivos ao patrimônio público, moralidade administrativa, meio ambiente e patrimônio histórico-cultural; não desloca investigação criminal."
+      "A": "INCORRETA. A ADPF é ação de controle concentrado de constitucionalidade, não o mecanismo constitucional de deslocamento de competência entre Justiça Estadual e Federal.",
+      "B": "CORRETA. É o incidente de deslocamento de competência (IDC), previsto no art. 109, § 5º, da Constituição, suscitado pelo PGR perante o STJ.",
+      "C": "INCORRETA. Repercussão geral é mecanismo de seleção de recursos extraordinários pelo STF e não transfere a competência para processar inquéritos ou ações penais.",
+      "D": "INCORRETA. A ação popular é instrumento de controle de atos lesivos ao patrimônio público, moralidade administrativa, meio ambiente e patrimônio histórico-cultural; não realiza deslocamento de competência criminal."
     },
-    "trap": "Identifique os elementos do IDC: grave violação de direitos humanos, pedido do PGR e decisão do STJ para deslocar à Justiça Federal.",
-    "vade": "Vade Mecum: Constituição Federal, art. 109, § 5º; consulte também o art. 5º, § 2º, sobre tratados de direitos humanos.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
+    "trap": "Decore o caminho institucional: grave violação de direitos humanos → PGR suscita → STJ decide → possível deslocamento para Justiça Federal.",
+    "vade": "Vade Mecum: Constituição Federal, art. 109, § 5º. A paginação varia conforme a edição.",
+    "status": "Fundamentação conferida no texto constitucional e compatível com o instituto aplicado no caso noticiado pelo STJ. Gabarito: B."
   },
   "40-19": {
     "title": "Cobertura jornalística das prévias partidárias",
     "subject": "Direito Eleitoral",
     "correct": "D",
     "summary": "As prévias partidárias podem receber cobertura dos meios de comunicação, mas é vedada a transmissão ao vivo por emissoras de rádio e televisão.",
-    "basis": "Lei 9.504/1997, art. 36-A, III e § 1º: permite a realização e a cobertura das prévias partidárias, mas veda sua transmissão ao vivo por emissoras de rádio e televisão.",
-    "correctReason": "A alternativa D está alinhada à vedação expressa do § 1º. A lei não proíbe toda cobertura jornalística; proíbe especificamente a transmissão ao vivo por rádio e TV.",
+    "basis": "Lei 9.504/1997, art. 36-A, III e § 1º. O inciso III admite a realização de prévias partidárias e a respectiva cobertura; o § 1º veda a transmissão ao vivo por emissoras de rádio e televisão, sem impedir a cobertura jornalística.",
+    "correctReason": "A lei diferencia cobertura jornalística de transmissão ao vivo. A imprensa pode cobrir as prévias, mas rádio e televisão não podem transmiti-las ao vivo. Por isso, a alternativa D é a correta.",
     "alternatives": {
-      "A": "INCORRETA. A lei não obsta toda cobertura das prévias; o art. 36-A, III, admite a realização e divulgação de prévias e o § 1º ressalva a cobertura dos meios de comunicação.",
-      "B": "INCORRETA. A cobertura é possível, mas a transmissão ao vivo por rádio e televisão é expressamente vedada.",
-      "C": "INCORRETA. A lei não cria uma autorização exclusiva para transmissão de imagens ao vivo; faz justamente o contrário quanto a rádio e TV.",
-      "D": "CORRETA. Reproduz a vedação específica do art. 36-A, § 1º, da Lei das Eleições."
+      "A": "INCORRETA. A lei não proíbe a cobertura das prévias partidárias. O art. 36-A, III, admite a realização das prévias e a cobertura dos meios de comunicação.",
+      "B": "INCORRETA. A cobertura é permitida, mas a transmissão ao vivo por emissoras de rádio e televisão é expressamente vedada pelo § 1º.",
+      "C": "INCORRETA. A regra não autoriza apenas imagens ao vivo; ao contrário, proíbe a transmissão ao vivo por rádio e televisão.",
+      "D": "CORRETA. Reproduz a vedação do art. 36-A, § 1º, da Lei 9.504/1997."
     },
-    "trap": "A diferença está entre cobertura jornalística e transmissão ao vivo. A primeira é permitida; a segunda, por rádio e televisão, é vedada.",
-    "vade": "Vade Mecum: Lei 9.504/1997 (Lei das Eleições), art. 36-A, III e § 1º.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
+    "trap": "Não confunda 'cobertura' com 'transmissão ao vivo'. A cobertura jornalística é permitida; o ao vivo em rádio e TV é proibido.",
+    "vade": "Vade Mecum: Lei 9.504/1997, art. 36-A, III e § 1º. A paginação varia conforme a edição.",
+    "status": "Fundamentação conferida na Lei 9.504/1997 e compatível com o gabarito do caderno Tipo 1. Gabarito: D."
   },
   "40-20": {
-    "title": "Omissão da prestação de contas e diplomação",
+    "title": "Ausência de prestação de contas e diplomação",
     "subject": "Direito Eleitoral",
     "correct": "A",
-    "summary": "A ausência de apresentação das contas eleitorais no prazo impede a diplomação do candidato eleito enquanto a omissão persistir.",
-    "basis": "Lei 9.504/1997, art. 29, § 2º; Resolução-TSE 23.607/2019, art. 83: a inobservância do prazo para encaminhamento das prestações de contas impede a diplomação das eleitas ou dos eleitos enquanto perdurar a omissão.",
-    "correctReason": "João foi eleito, mas não apresentou as contas. A consequência imediata prevista na norma eleitoral é o impedimento à diplomação enquanto não cessar a omissão.",
+    "summary": "A ausência de prestação de contas de campanha impede a diplomação do candidato eleito enquanto perdurar a omissão, conforme a Lei das Eleições.",
+    "basis": "Lei 9.504/1997, art. 29, § 2º: a inobservância do prazo para encaminhamento das prestações de contas impede a diplomação dos eleitos enquanto perdurar. Também se aplica o art. 11, § 7º, quanto à quitação eleitoral e à apresentação de contas.",
+    "correctReason": "João foi eleito, mas não apresentou as contas de campanha. A consequência legal é o impedimento da diplomação enquanto persistir a omissão. Não se trata de diplomação com reservas nem de simples multa que não afete a diplomação.",
     "alternatives": {
-      "A": "CORRETA. A falta de encaminhamento das contas no prazo impede a diplomação enquanto perdurar a omissão, conforme art. 83 da Resolução-TSE 23.607/2019.",
-      "B": "INCORRETA. A norma não prevê diplomação com reservas como solução para a omissão total da prestação de contas.",
-      "C": "INCORRETA. Não se trata apenas de multa; a legislação prevê expressamente o impedimento à diplomação enquanto persistir a omissão.",
-      "D": "INCORRETA. A norma não substitui a prestação de contas por compromisso de apresentação futura como condição suficiente para diplomar o candidato."
+      "A": "CORRETA. A falta de prestação de contas impede a diplomação enquanto perdurar a omissão, conforme art. 29, § 2º, da Lei 9.504/1997.",
+      "B": "INCORRETA. A lei não prevê diplomação 'com reservas' como solução para a ausência de prestação de contas.",
+      "C": "INCORRETA. A consequência não se limita a multa. A Lei das Eleições prevê expressamente impedimento à diplomação enquanto não regularizada a situação.",
+      "D": "INCORRETA. A lei não substitui a prestação de contas por compromisso futuro. É necessário apresentar as contas à Justiça Eleitoral."
     },
-    "trap": "Atenção à diferença entre contas apresentadas com irregularidades e contas não apresentadas. Aqui há omissão total, e a consequência expressa é impedir a diplomação enquanto ela durar.",
-    "vade": "Vade Mecum: Lei 9.504/1997, art. 29, § 2º; Resolução-TSE 23.607/2019, art. 83. Consulte a legislação eleitoral compilada do TSE.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
+    "trap": "A banca quer que você diferencie irregularidade na prestação de contas de ausência total de prestação. O art. 29, § 2º, é direto: sem apresentar as contas no prazo, a diplomação fica impedida enquanto persistir a omissão.",
+    "vade": "Vade Mecum: Lei 9.504/1997, art. 29, § 2º; confira também art. 11, § 7º. A paginação varia conforme a edição.",
+    "status": "Fundamentação conferida na Lei 9.504/1997 e em orientação jurisprudencial do TSE sobre condição para diplomação. Gabarito: A."
   },
   "40-21": {
     "title": "Jurisdição brasileira em contrato internacional",
