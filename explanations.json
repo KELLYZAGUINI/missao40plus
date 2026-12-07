@@ -1616,5 +1616,95 @@
     "vade": "Não há artigo a localizar para fins de gabarito, pois a questão foi anulada pela banca.",
     "example": "No simulado, a questão deve aparecer como ANULADA e não contar como erro ou acerto por alternativa.",
     "status": "ANULADA no gabarito definitivo."
+  },
+  "38-6": {
+    "title": "Licenciamento da inscrição na OAB por doença mental curável",
+    "subject": "Ética",
+    "correct": "D",
+    "summary": "O advogado licencia-se quando sofre doença mental considerada curável. O cancelamento, por sua vez, ocorre em hipóteses como pedido do profissional, exclusão, morte, exercício definitivo de atividade incompatível ou perda de requisito de inscrição. Doença mental curável é causa específica de licenciamento, não de cancelamento.",
+    "basis": "Lei 8.906/1994 (Estatuto da Advocacia), art. 11: prevê as hipóteses de cancelamento da inscrição. Art. 12, I: licenciamento a pedido por motivo justificado. Art. 12, II: exercício temporário de atividade incompatível. Art. 12, III: doença mental considerada curável.",
+    "correctReason": "Alex passou a sofrer doença mental curável. O art. 12, III, prevê expressamente o licenciamento nessa hipótese. O pedido de licenciamento sem motivação não basta; doença física incurável não está entre as hipóteses do art. 12; e atividade incompatível em caráter definitivo gera cancelamento, não licenciamento.",
+    "alternatives": {
+      "A": "INCORRETA. O pedido de licenciamento exige motivo justificado, conforme art. 12, I. Não basta requerimento sem motivação.",
+      "B": "INCORRETA. O Estatuto não prevê doença física incurável como causa específica de licenciamento no art. 12. A hipótese legal é doença mental considerada curável.",
+      "C": "INCORRETA. O exercício de atividade incompatível em caráter definitivo leva ao cancelamento da inscrição, conforme art. 11, IV; o licenciamento é para incompatibilidade temporária.",
+      "D": "CORRETA. O art. 12, III, prevê licenciamento do profissional que sofrer doença mental considerada curável."
+    },
+    "trap": "Não confunda cancelamento e licenciamento. Definitiva incompatibilidade = cancelamento (art. 11, IV); incompatibilidade temporária = licenciamento (art. 12, II); doença mental curável = licenciamento (art. 12, III).",
+    "vade": "Vade Mecum: Estatuto da Advocacia (Lei 8.906/1994) → arts. 11 e 12. A paginação varia conforme a edição.",
+    "example": "Se um advogado passa a exercer cargo público incompatível com a advocacia apenas durante um período, pode licenciar-se. Se a incompatibilidade for definitiva, a inscrição deve ser cancelada. Se desenvolver doença mental considerada curável, o Estatuto prevê licenciamento.",
+    "status": "Fundamentação conferida no Estatuto da Advocacia. Gabarito definitivo do caderno Tipo 2: D."
+  },
+  "38-7": {
+    "title": "Liberação de até 20% de bens bloqueados para honorários: exceção da Lei de Drogas",
+    "subject": "Ética",
+    "correct": "B",
+    "summary": "O Estatuto da Advocacia permite liberar até 20% do patrimônio universalmente bloqueado do cliente para pagamento de honorários e reembolso de despesas de defesa. A regra, porém, ressalva expressamente causas relacionadas a crimes previstos na Lei de Drogas. Por isso, a advogada de Roberto, acusado de crime contra o sistema financeiro, pode requerer a liberação; a exceção impede a liberação para Luiz, acusado de tráfico.",
+    "basis": "Lei 8.906/1994 (Estatuto da Advocacia), art. 24-A, incluído pela Lei 14.365/2022: no bloqueio universal do patrimônio do cliente, garante-se ao advogado liberação de até 20% dos bens bloqueados para honorários e reembolso de gastos com a defesa, ressalvadas as causas relacionadas a crimes da Lei 11.343/2006 e observado o art. 243, parágrafo único, da Constituição. §§ 1º a 4º: pedido em autos apartados, apresentação do contrato e possibilidade de adjudicação ou venda em hasta pública de bens não financeiros para satisfação dos honorários.",
+    "correctReason": "Luiz responde por tráfico de drogas, hipótese expressamente excluída do art. 24-A. Roberto responde por crime contra o sistema financeiro nacional, que não está abrangido pela exceção. Assim, Teresa pode requerer a liberação de até 20% dos bens bloqueados de Roberto para honorários e reembolso das despesas de defesa, mediante apresentação do contrato e observância do procedimento legal.",
+    "alternatives": {
+      "A": "INCORRETA. A exceção legal alcança causas relacionadas a crimes da Lei de Drogas. Luiz responde por tráfico, de modo que não se aplica a liberação do art. 24-A.",
+      "B": "CORRETA. Roberto responde por crime contra o sistema financeiro, não abrangido pela exceção da Lei de Drogas. A advogada pode requerer até 20% para honorários e despesas de defesa.",
+      "C": "INCORRETA. A possibilidade de venda em hasta pública prevista no art. 24-A, § 4º, também está sujeita à exceção do caput. Não se pode usar a venda para contornar a vedação nas causas de tráfico.",
+      "D": "INCORRETA. O art. 24-A, § 4º, permite ao advogado optar pela adjudicação do próprio bem ou por sua venda em hasta pública para satisfação dos honorários, nos casos em que a regra de liberação se aplica."
+    },
+    "trap": "A exceção é decisiva: o art. 24-A exclui causas relacionadas a crimes da Lei de Drogas. Não memorize apenas “20%”: lembre-se de quem fica fora da regra. Crime financeiro não é a exceção; tráfico é.",
+    "vade": "Vade Mecum: Estatuto da Advocacia (Lei 8.906/1994) → art. 24-A, caput e §§ 1º a 5º; Constituição Federal → art. 243, parágrafo único; Lei 11.343/2006. A paginação varia conforme a edição.",
+    "example": "Se o patrimônio de cliente acusado de crime financeiro é bloqueado universalmente, a advogada pode pedir até 20% para honorários e despesas, apresentando o contrato. Se o cliente responde por tráfico de drogas, a exceção do art. 24-A impede a liberação.",
+    "status": "Fundamentação conferida no Estatuto da Advocacia, com redação da Lei 14.365/2022. Gabarito definitivo do caderno Tipo 2: B."
+  },
+  "38-8": {
+    "title": "Licenciamento por doença mental curável e cancelamento por incompatibilidade definitiva",
+    "subject": "Ética",
+    "correct": "D",
+    "summary": "O advogado que sofre doença mental considerada curável deve ser licenciado. O cancelamento ocorre em hipóteses diferentes, como exercício definitivo de atividade incompatível. O licenciamento também pode ocorrer a pedido, mas somente por motivo justificado.",
+    "basis": "Lei 8.906/1994 (Estatuto da Advocacia), art. 11: hipóteses de cancelamento da inscrição, incluindo exercício definitivo de atividade incompatível (inciso IV). Art. 12: hipóteses de licenciamento, incluindo pedido por motivo justificado (inciso I), exercício temporário de atividade incompatível (inciso II) e doença mental considerada curável (inciso III).",
+    "correctReason": "Alex passou a sofrer doença mental curável, situação expressamente prevista no art. 12, III, como causa de licenciamento. Não se trata de cancelamento, pois a condição é considerada curável e o Estatuto prevê a manutenção da inscrição em situação de licença.",
+    "alternatives": {
+      "A": "INCORRETA. O pedido de licenciamento não é livre de motivação: o art. 12, I, exige motivo justificado.",
+      "B": "INCORRETA. A doença física incurável não é a hipótese descrita no art. 12, III. O dispositivo trata de doença mental considerada curável.",
+      "C": "INCORRETA. O exercício definitivo de atividade incompatível gera cancelamento da inscrição, conforme art. 11, IV, e não licenciamento.",
+      "D": "CORRETA. O art. 12, III, prevê expressamente o licenciamento por doença mental considerada curável."
+    },
+    "trap": "O enunciado repete a distinção entre art. 11 e art. 12: cancelamento para situações definitivas; licenciamento para situações temporárias ou doença mental curável.",
+    "vade": "Vade Mecum: Estatuto da Advocacia (Lei 8.906/1994) → arts. 11 e 12. A paginação varia conforme a edição.",
+    "example": "Um advogado com doença mental considerada curável pode ser licenciado enquanto durar a situação. Já se assumir definitivamente atividade incompatível com a advocacia, a inscrição será cancelada.",
+    "status": "Fundamentação conferida no Estatuto da Advocacia. Gabarito definitivo do caderno Tipo 2: D."
+  },
+  "38-9": {
+    "title": "Herbert Hart: influência da moral sobre o Direito",
+    "subject": "Filosofia do Direito",
+    "correct": "A",
+    "summary": "Para Herbert Hart, a moral pode influenciar o Direito por meio da legislação e do processo judicial. Em alguns sistemas jurídicos, os critérios últimos de validade incorporam expressamente princípios de justiça ou valores morais substantivos. Isso é compatível com o positivismo jurídico hartiano, que distingue conceitualmente Direito e moral, mas reconhece relações contingentes entre eles.",
+    "basis": "Fundamento filosófico: H. L. A. Hart, O Conceito de Direito, capítulo IX, especialmente a discussão sobre Direito e moral. Hart reconhece várias formas de conexão entre Direito e moral, incluindo influência da moral sobre a legislação e a decisão judicial e a incorporação de princípios morais aos critérios de validade jurídica em certos sistemas.",
+    "correctReason": "A alternativa A apresenta as formas de influência descritas por Hart: a moral pode influenciar a legislação e o processo judicial; além disso, a regra de reconhecimento de determinado sistema pode incorporar critérios morais substantivos, como princípios de justiça. Isso não significa que Direito e moral sejam necessariamente idênticos, mas que podem relacionar-se de diversas maneiras.",
+    "alternatives": {
+      "A": "CORRETA. Reproduz a explicação de Hart sobre a influência da moral por meio da legislação e do processo judicial, inclusive pela incorporação de critérios morais nos critérios de validade do sistema.",
+      "B": "INCORRETA. Hart não limita a influência da moral à religião ou à atuação de autoridades religiosas. A análise é institucional e conceitual, envolvendo legislação e critérios jurídicos de validade.",
+      "C": "INCORRETA. A ciência pode gerar questões morais, mas essa não é a explicação específica apresentada por Hart para a relação entre Direito e moral no trecho cobrado.",
+      "D": "INCORRETA. Hart não sustenta que padrões morais sejam incorporados espontânea e automaticamente ao Direito pela natureza das coisas. A incorporação depende de práticas e critérios reconhecidos pelo sistema jurídico."
+    },
+    "trap": "Não confunda Hart com jusnaturalismo. Ele é positivista e distingue Direito e moral, mas admite conexões contingentes: a moral pode influenciar leis, decisões judiciais e até os critérios de validade reconhecidos em determinado sistema.",
+    "vade": "Não há artigo de lei para memorizar. Consulte Filosofia do Direito: H. L. A. Hart, O Conceito de Direito, capítulo IX (Direito e moral). A paginação varia conforme a tradução e a edição.",
+    "example": "Uma Constituição pode exigir que leis respeitem a dignidade humana e a igualdade. Nesse sistema, critérios morais passam a integrar os critérios jurídicos de validade por decisão institucional e reconhecimento jurídico, não por incorporação automática da moral.",
+    "status": "Fundamentação conferida na obra O Conceito de Direito, de H. L. A. Hart. Gabarito definitivo do caderno Tipo 2: A."
+  },
+  "38-10": {
+    "title": "Michel Foucault: função corretiva do castigo disciplinar",
+    "subject": "Filosofia do Direito",
+    "correct": "A",
+    "summary": "Em Vigiar e Punir, Michel Foucault explica que o castigo disciplinar tem função essencialmente corretiva: busca reduzir os desvios em relação à norma, por meio de mecanismos de vigilância, exercício, exame e normalização. Não se confunde com a pena criminal retributiva nem com indenização civil.",
+    "basis": "Fundamento filosófico: Michel Foucault, Vigiar e Punir, Parte III (Disciplina), capítulo sobre os recursos para o bom adestramento e a sanção normalizadora. Foucault descreve o castigo disciplinar como mecanismo de correção dos desvios e normalização dos comportamentos em relação à regra institucional.",
+    "correctReason": "O trecho afirma que a penalidade disciplinar incide sobre tudo o que se afasta da regra. Para Foucault, sua função é reduzir os desvios e corrigir o comportamento, por meio de exercícios e normalização. Portanto, a alternativa A corresponde à finalidade do castigo disciplinar.",
+    "alternatives": {
+      "A": "CORRETA. O castigo disciplinar procura reduzir os desvios e corrigir o indivíduo em relação à norma, conforme a análise de Foucault.",
+      "B": "INCORRETA. Prevenir crimes é finalidade tradicional atribuída à pena criminal, não a função específica do castigo disciplinar descrito por Foucault.",
+      "C": "INCORRETA. A expiação da culpa e o arrependimento remetem a concepções retributivas ou morais da pena, não à sanção normalizadora disciplinar.",
+      "D": "INCORRETA. A indenização da vítima é função reparatória do Direito Civil, não a finalidade do castigo disciplinar."
+    },
+    "trap": "A palavra-chave é “desvios”. Para Foucault, a sanção disciplinar corrige e normaliza comportamentos. Não confunda com punição criminal para prevenir crimes, expiação moral ou indenização civil.",
+    "vade": "Não há artigo de lei para memorizar. Consulte Filosofia do Direito: Michel Foucault, Vigiar e Punir, Parte III, especialmente o capítulo sobre sanção normalizadora. A paginação varia conforme a edição.",
+    "example": "Em uma instituição, um aluno que descumpre regras recebe exercícios e acompanhamento para ajustar sua conduta ao padrão esperado. O mecanismo disciplinar não busca indenizar alguém nem apenas retribuir a culpa; busca corrigir e normalizar o comportamento.",
+    "status": "Fundamentação conferida na obra Vigiar e Punir, de Michel Foucault. Gabarito definitivo do caderno Tipo 2: A."
   }
 }
