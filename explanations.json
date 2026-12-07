@@ -8568,5 +8568,141 @@
     "trap": "Suspensão preventiva: ouvir antes; processo disciplinar deve terminar em até 90 dias.",
     "vade": "Vade: Estatuto da OAB, art. 70, § 3º.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-9": {
+    "title": "Submissão de todos à lei civil em John Locke",
+    "subject": "Filosofia do Direito",
+    "correct": "A",
+    "basis": "John Locke, Segundo Tratado sobre o Governo Civil, especialmente capítulos XI e XIII.",
+    "summary": "Na sociedade política de Locke, todos se submetem às leis estabelecidas pelo Poder Legislativo, inclusive os próprios legisladores.",
+    "correctReason": "Locke sustenta que ninguém na sociedade civil está acima da lei. O Legislativo deve atuar segundo leis promulgadas e conhecidas, e seus integrantes também se submetem às normas que produzem.",
+    "alternatives": {
+      "A": "CORRETA. Todas as pessoas, inclusive parlamentares, estão submetidas às leis da sociedade civil.",
+      "B": "INCORRETA. Os governantes não ficam fora do pacto nem estão dispensados de obedecer às leis.",
+      "C": "INCORRETA. Autoridades religiosas que vivem na sociedade civil também se submetem às leis civis.",
+      "D": "INCORRETA. Parlamentares e magistrados não possuem isenção geral de obediência às leis."
+    },
+    "trap": "Locke: ninguém está acima da lei, nem mesmo quem a produz.",
+    "vade": "Revisão: Locke, Segundo Tratado sobre o Governo Civil, capítulos XI e XIII.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-10": {
+    "title": "Interpretação extensiva do conceito constitucional de casa",
+    "subject": "Direito Constitucional",
+    "correct": "D",
+    "basis": "Constituição Federal, art. 5º, XI; Código Penal, art. 150, § 4º; jurisprudência do STF sobre inviolabilidade domiciliar.",
+    "summary": "O conceito constitucional de casa é amplo e inclui compartimentos privados não abertos ao público, como quarto de hotel ocupado pelo indivíduo.",
+    "correctReason": "Para proteger a intimidade e a vida privada, o conceito de casa deve ser interpretado de modo a abranger o quarto de hotel efetivamente ocupado como residência temporária. A interpretação extensiva permite incluir esse espaço na garantia do art. 5º, XI.",
+    "alternatives": {
+      "A": "INCORRETA. A interpretação meramente gramatical não resolve a extensão constitucional do conceito de casa.",
+      "B": "INCORRETA. A interpretação restritiva reduziria indevidamente a proteção constitucional.",
+      "C": "INCORRETA. Não se trata de interpretação autêntica, mas de interpretação extensiva do conceito constitucional.",
+      "D": "CORRETA. A noção de casa abrange o quarto de hotel utilizado como espaço privado de moradia."
+    },
+    "trap": "Casa, para a inviolabilidade constitucional, não é apenas imóvel próprio: pode incluir quarto de hotel ocupado.",
+    "vade": "Vade: Constituição Federal, art. 5º, XI; Código Penal, art. 150, § 4º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-11": {
+    "title": "Vedação de recursos públicos para hospitais privados lucrativos",
+    "subject": "Direito Constitucional",
+    "correct": "C",
+    "basis": "Constituição Federal, arts. 197, 199, §§ 1º e 2º, e 198.",
+    "summary": "A assistência à saúde é livre à iniciativa privada, mas é vedada a destinação de recursos públicos para auxílios ou subvenções a instituições privadas com fins lucrativos.",
+    "correctReason": "O art. 199, § 2º, da Constituição veda expressamente a destinação de recursos públicos para auxílios ou subvenções às instituições privadas com fins lucrativos. O Estado pode ampliar a rede pública, mas não subsidiar hospitais privados lucrativos como descrito.",
+    "alternatives": {
+      "A": "INCORRETA. Não existe percentual máximo geral de gastos que torne possível a subvenção proibida pelo art. 199, § 2º.",
+      "B": "INCORRETA. A autonomia estadual não afasta as limitações constitucionais à destinação de recursos públicos.",
+      "C": "CORRETA. É vedado destinar recursos públicos a auxílios ou subvenções de hospitais privados com fins lucrativos.",
+      "D": "INCORRETA. A saúde é matéria de competência comum e não exclusiva da União."
+    },
+    "trap": "Hospital privado com fins lucrativos: não pode receber auxílio ou subvenção pública, conforme art. 199, § 2º.",
+    "vade": "Vade: Constituição Federal, arts. 197, 198 e 199, §§ 1º e 2º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-12": {
+    "title": "Competência da Justiça Estadual para ação contra sociedade de economia mista federal",
+    "subject": "Direito Constitucional",
+    "correct": "D",
+    "basis": "Constituição Federal, art. 109, I; Súmula 42 do STJ.",
+    "summary": "Ações contra sociedades de economia mista federais são julgadas, em regra, pela Justiça Estadual, pois elas não estão incluídas na competência federal do art. 109, I.",
+    "correctReason": "A sociedade de economia mista, ainda que tenha a União como acionista majoritária, não integra a lista de entidades que atraem automaticamente a competência da Justiça Federal. A ação de responsabilidade civil deve tramitar na Justiça Estadual.",
+    "alternatives": {
+      "A": "INCORRETA. A participação indireta da União no capital da sociedade não basta para atrair a competência federal.",
+      "B": "INCORRETA. A competência estadual decorre diretamente da Constituição e da natureza da sociedade de economia mista, não de foro definido na lei de criação.",
+      "C": "INCORRETA. Não existe competência originária do TRF para ação civil comum contra sociedade de economia mista.",
+      "D": "CORRETA. A ação deve ser proposta na Justiça Estadual, conforme art. 109, I, e Súmula 42 do STJ."
+    },
+    "trap": "Empresa pública federal: Justiça Federal. Sociedade de economia mista federal: em regra, Justiça Estadual.",
+    "vade": "Vade: Constituição Federal, art. 109, I; Súmula 42 do STJ.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-13": {
+    "title": "ADCT como parâmetro de controle de constitucionalidade",
+    "subject": "Direito Constitucional",
+    "correct": "C",
+    "basis": "Constituição Federal, ADCT; art. 102, I, a; Lei 9.868/1999.",
+    "summary": "As normas do ADCT têm estatura constitucional e podem servir como parâmetro para o controle de constitucionalidade de leis estaduais e federais.",
+    "correctReason": "O ADCT integra a Constituição Federal e possui hierarquia constitucional. Assim, lei estadual que contrarie norma vigente do ADCT pode ser objeto de ação direta de inconstitucionalidade, desde que atendidos os requisitos de legitimidade e cabimento.",
+    "alternatives": {
+      "A": "INCORRETA. O ADCT não possui hierarquia meramente legal; integra o texto constitucional.",
+      "B": "INCORRETA. As normas do ADCT não são apenas supralegais: possuem estatura constitucional.",
+      "C": "CORRETA. O ADCT é parâmetro constitucional apto a fundamentar ADI contra lei estadual.",
+      "D": "INCORRETA. Não há revogação tácita de norma constitucional por lei estadual infraconstitucional."
+    },
+    "trap": "ADCT não é lei comum: tem hierarquia constitucional e serve como parâmetro de controle.",
+    "vade": "Vade: Constituição Federal, ADCT; art. 102, I, a.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-14": {
+    "title": "Emenda parlamentar que aumenta despesa em projeto de iniciativa reservada",
+    "subject": "Direito Constitucional",
+    "correct": "D",
+    "basis": "Constituição Federal, arts. 61, § 1º, II, a, e 63, I.",
+    "summary": "É vedado aumento de despesa por emenda parlamentar em projetos de lei de iniciativa exclusiva do Presidente da República, ressalvadas hipóteses constitucionais específicas.",
+    "correctReason": "O projeto trata da remuneração de cargos do Poder Executivo, matéria de iniciativa privativa do Presidente. O art. 63, I, veda aumento da despesa prevista nos projetos de iniciativa exclusiva do Chefe do Executivo, tornando inconstitucional a emenda que amplia o aumento a outros cargos.",
+    "alternatives": {
+      "A": "INCORRETA. O Congresso pode emendar projetos, mas há limites constitucionais para aumento de despesa em matérias de iniciativa reservada.",
+      "B": "INCORRETA. Quórum de aprovação não sana a violação à vedação do art. 63, I.",
+      "C": "INCORRETA. A remuneração não precisa ser alterada por medida provisória; o problema é a emenda que aumenta a despesa.",
+      "D": "CORRETA. A emenda parlamentar aumenta despesa em projeto de iniciativa privativa do Presidente, violando o art. 63, I."
+    },
+    "trap": "Projeto de iniciativa reservada: parlamentar pode emendar, mas não aumentar despesa nas hipóteses vedadas pelo art. 63.",
+    "vade": "Vade: Constituição Federal, arts. 61, § 1º, II, a, e 63, I.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-15": {
+    "title": "Igual hierarquia das normas constitucionais originárias",
+    "subject": "Direito Constitucional",
+    "correct": "D",
+    "basis": "Constituição Federal, arts. 1º a 250 e ADCT; princípio da unidade da Constituição; jurisprudência do STF sobre normas constitucionais originárias.",
+    "summary": "Normas constitucionais originárias, sejam material ou formalmente constitucionais, possuem a mesma hierarquia normativa.",
+    "correctReason": "A classificação entre normas materialmente e formalmente constitucionais não cria hierarquia entre normas constitucionais originárias. Ambas integram a Constituição e possuem o mesmo nível hierárquico; eventuais tensões devem ser resolvidas por interpretação sistemática e harmonização.",
+    "alternatives": {
+      "A": "INCORRETA. Norma formalmente constitucional não tem hierarquia legal inferior às normas materialmente constitucionais.",
+      "B": "INCORRETA. Nem toda norma formalmente constitucional é materialmente constitucional pelo conteúdo; a classificação distingue forma e matéria.",
+      "C": "INCORRETA. Norma formalmente constitucional não recebe status supralegal, mas constitucional.",
+      "D": "CORRETA. Ambas as normas originárias têm estatura constitucional e a mesma hierarquia normativa."
+    },
+    "trap": "Material e formal classificam o conteúdo e a forma, não criam níveis hierárquicos dentro da Constituição.",
+    "vade": "Revisão: princípio da unidade da Constituição e classificação das normas constitucionais.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-16": {
+    "title": "Requisição administrativa de bem privado sem dano",
+    "subject": "Direito Constitucional",
+    "correct": "B",
+    "basis": "Constituição Federal, art. 5º, XXV.",
+    "summary": "Em caso de iminente perigo público, a autoridade competente pode usar propriedade particular, assegurada indenização ulterior apenas se houver dano.",
+    "correctReason": "A tempestade e o risco à continuidade do hospital municipal caracterizam iminente perigo público. O Município podia requisitar o gerador. Como o bem foi utilizado sem sofrer dano, não há indenização devida, pois o art. 5º, XXV, prevê indenização ulterior se houver dano.",
+    "alternatives": {
+      "A": "INCORRETA. A indenização não é automática; depende da ocorrência de dano ao bem requisitado.",
+      "B": "CORRETA. Sem dano, não há indenização, conforme a parte final do art. 5º, XXV.",
+      "C": "INCORRETA. Havendo dano decorrente da requisição, a Constituição assegura indenização ulterior.",
+      "D": "INCORRETA. A requisição pode ser realizada pela autoridade competente de qualquer ente federativo, conforme a situação de perigo público."
+    },
+    "trap": "Requisição administrativa: perigo público iminente; indenização posterior somente se houver dano.",
+    "vade": "Vade: Constituição Federal, art. 5º, XXV.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
