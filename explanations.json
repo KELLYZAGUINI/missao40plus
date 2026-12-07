@@ -5984,5 +5984,141 @@
     "trap": "A palavra-chave é “imediatamente”. Não invente prazo de 72 horas e não admita exceção baseada apenas na gravidade do crime ou na periculosidade do preso.",
     "vade": "Vade Mecum: Constituição Federal, art. 5º, LXII; Código de Processo Penal, art. 306, caput.",
     "status": "Fundamentação constitucional e processual penal individualizada. Gabarito cadastrado: B."
+  },
+  "41-17": {
+    "title": "Direitos dos trabalhadores migrantes indocumentados",
+    "subject": "Direitos Humanos",
+    "correct": "B",
+    "summary": "Os direitos humanos fundamentais e a proteção contra discriminação alcançam todas as pessoas sob a jurisdição do Estado, inclusive migrantes em situação migratória irregular. A irregularidade documental não autoriza exploração trabalhista nem negação de direitos básicos.",
+    "basis": "Convenção Americana sobre Direitos Humanos, arts. 1.1 e 24; Declaração Americana dos Direitos e Deveres do Homem; Corte Interamericana de Direitos Humanos, Opinião Consultiva OC-18/03 (condição jurídica e direitos dos migrantes indocumentados).",
+    "correctReason": "A alternativa B está correta. Como Estado integrante da OEA e parte da Convenção Americana, o Brasil deve respeitar e garantir os direitos das pessoas sob sua jurisdição sem discriminação. A Corte Interamericana reconhece que trabalhadores migrantes indocumentados têm direitos trabalhistas decorrentes da relação de trabalho, em igualdade e sem discriminação.",
+    "alternatives": {
+      "A": "INCORRETA. A ausência de ratificação da Convenção específica sobre trabalhadores migrantes não afasta a aplicação dos instrumentos gerais do sistema interamericano de direitos humanos, dos quais o Brasil participa.",
+      "B": "CORRETA. O dever de respeitar e garantir direitos e o princípio da igualdade e não discriminação protegem também trabalhadores migrantes indocumentados.",
+      "C": "INCORRETA. A situação migratória irregular não elimina o direito de acesso à Justiça nacional. O trabalhador pode buscar tutela judicial no Brasil.",
+      "D": "INCORRETA. O acesso às instâncias nacional e internacional não é livremente simultâneo. A petição ao sistema interamericano, em regra, exige o esgotamento dos recursos internos, conforme art. 46 da Convenção Americana, ressalvadas as exceções previstas."
+    },
+    "trap": "Não confunda falta de documento migratório com perda de direitos humanos ou trabalhistas. Também lembre que o sistema interamericano normalmente exige esgotamento dos recursos internos.",
+    "vade": "Vade Mecum: Convenção Americana sobre Direitos Humanos, arts. 1.1, 24 e 46. Complemento de Direitos Humanos: OC-18/03 da Corte Interamericana.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: B."
+  },
+  "41-18": {
+    "title": "Consulta prévia aos povos indígenas",
+    "subject": "Direitos Humanos",
+    "correct": "A",
+    "summary": "A Convenção 169 da OIT assegura consulta aos povos interessados, por procedimentos apropriados e por meio de suas instituições representativas, sempre que medidas legislativas ou administrativas possam afetá-los diretamente.",
+    "basis": "Convenção 169 da OIT, art. 6º, especialmente item 1, alínea a, e item 2; promulgada no Brasil pelo Decreto 10.088/2019, Anexo LXXII.",
+    "correctReason": "A alternativa A reproduz a regra do art. 6º da Convenção 169: os governos devem consultar os povos interessados, mediante procedimentos apropriados e por meio de suas instituições representativas, quando medidas legislativas ou administrativas forem suscetíveis de afetá-los diretamente. A consulta deve ocorrer de boa-fé e de maneira adequada às circunstâncias.",
+    "alternatives": {
+      "A": "CORRETA. Corresponde ao direito de consulta prévia previsto no art. 6º da Convenção 169 da OIT.",
+      "B": "INCORRETA. A finalidade supostamente benéfica da medida não dispensa a consulta. O dever existe quando a medida puder afetar diretamente os povos interessados.",
+      "C": "INCORRETA. A Convenção não cria a consulta como faculdade condicionada à demonstração posterior de prejuízo. O dever de consultar é prévio à adoção da medida suscetível de impacto direto.",
+      "D": "INCORRETA. A consulta deve ocorrer por meio das instituições representativas dos próprios povos. A Convenção não atribui à FUNAI representação exclusiva, nem considera as comunidades incapazes de se representar por não terem personalidade jurídica."
+    },
+    "trap": "A consulta é prévia, feita de boa-fé e por meio das instituições representativas. Medida com intenção positiva também exige consulta se puder afetar diretamente a comunidade.",
+    "vade": "Vade Mecum: Convenção 169 da OIT, art. 6º; Decreto 10.088/2019, Anexo LXXII. Leia também o art. 7º sobre participação e prioridades de desenvolvimento.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: A."
+  },
+  "41-19": {
+    "title": "Critérios de distribuição do Fundo Especial de Financiamento de Campanha",
+    "subject": "Direito Eleitoral",
+    "correct": "C",
+    "summary": "O FEFC é repassado aos partidos políticos, que distribuem os recursos aos candidatos conforme critérios definidos pela direção partidária competente e divulgados publicamente.",
+    "basis": "Lei 9.504/1997, art. 16-C, especialmente § 7º; Resolução TSE 23.605/2019, com alterações posteriores, sobre gestão e distribuição do FEFC.",
+    "correctReason": "A alternativa C está correta. Os recursos do FEFC são disponibilizados aos diretórios nacionais dos partidos, e a distribuição aos candidatos deve observar critérios definidos pela direção executiva nacional, aprovados pela instância partidária competente e divulgados publicamente.",
+    "alternatives": {
+      "A": "INCORRETA. A distribuição não precisa ser isonômica em parcelas iguais entre todos os candidatos. O partido deve seguir critérios previamente estabelecidos e publicizados.",
+      "B": "INCORRETA. O TSE não encaminha os recursos diretamente a cada candidato. O FEFC é entregue aos partidos, que realizam a distribuição conforme as regras legais.",
+      "C": "CORRETA. Os partidos recebem os recursos e os distribuem segundo critérios definidos previamente pela direção partidária competente e divulgados publicamente.",
+      "D": "INCORRETA. Não existe regra geral que determine priorizar candidatos que já concorreram anteriormente. A distribuição deve respeitar os critérios legais e partidários previamente estabelecidos."
+    },
+    "trap": "FEFC não é repassado diretamente pelo TSE ao candidato e não exige divisão igualitária. O partido distribui conforme critérios prévios, aprovados e divulgados.",
+    "vade": "Vade Mecum: Lei 9.504/1997, art. 16-C, especialmente § 7º. Confira a Resolução TSE 23.605/2019 e suas alterações.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: C."
+  },
+  "41-20": {
+    "title": "Recurso contra expedição de diploma e inelegibilidade constitucional",
+    "subject": "Direito Eleitoral",
+    "correct": "B",
+    "summary": "A inelegibilidade reflexa por parentesco está prevista diretamente na Constituição. Após a diplomação, pode ser discutida por recurso contra expedição de diploma quando se tratar de inelegibilidade constitucional ou falta de condição de elegibilidade.",
+    "basis": "Constituição Federal, art. 14, § 7º (inelegibilidade reflexa); Código Eleitoral, art. 262 (recurso contra expedição de diploma).",
+    "correctReason": "A alternativa B está correta. A irmã da governadora é parente consanguínea de segundo grau e, em regra, fica alcançada pela inelegibilidade reflexa do art. 14, § 7º, no território de jurisdição da titular do Executivo, salvo as exceções constitucionais. Como se trata de inelegibilidade de natureza constitucional, pode ser arguida por recurso contra expedição de diploma, nos termos do art. 262 do Código Eleitoral.",
+    "alternatives": {
+      "A": "INCORRETA. Não ocorre preclusão absoluta quando a discussão envolve inelegibilidade de natureza constitucional, que pode fundamentar recurso contra expedição de diploma.",
+      "B": "CORRETA. O recurso contra expedição de diploma é cabível para discutir inelegibilidade constitucional, como a prevista no art. 14, § 7º, da Constituição.",
+      "C": "INCORRETA. A ação de impugnação de mandato eletivo possui fundamentos próprios, previstos no art. 14, § 10, da Constituição: abuso do poder econômico, corrupção ou fraude. Não é a via indicada para a hipótese de inelegibilidade constitucional apresentada.",
+      "D": "INCORRETA. Não existe recurso inominado genérico contra a proclamação dos eleitos para essa finalidade. O instrumento específico indicado é o recurso contra expedição de diploma."
+    },
+    "trap": "Separe os instrumentos: AIME combate abuso do poder econômico, corrupção ou fraude; RCED pode discutir inelegibilidade constitucional e falta de condição de elegibilidade.",
+    "vade": "Vade Mecum: Constituição Federal, art. 14, §§ 7º e 10; Código Eleitoral, art. 262. Observe o parentesco até o segundo grau e o território de jurisdição.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: B."
+  },
+  "41-21": {
+    "title": "Transferência da execução de pena estrangeira ao Brasil",
+    "subject": "Direito Internacional",
+    "correct": "B",
+    "summary": "A transferência da execução de pena imposta no exterior depende dos requisitos previstos na Lei de Migração e em tratado ou promessa de reciprocidade. Para produzir efeitos no Brasil, a sentença penal estrangeira deve ser previamente homologada pelo Superior Tribunal de Justiça.",
+    "basis": "Lei 13.445/2017 (Lei de Migração), arts. 100 a 102; Constituição Federal, art. 105, I, i (competência do STJ para homologação de decisões estrangeiras).",
+    "correctReason": "A alternativa B está correta. A transferência da execução da pena exige sentença estrangeira transitada em julgado e homologação pelo STJ, órgão constitucionalmente competente para homologar decisões estrangeiras. A manifestação administrativa do Ministério da Justiça sobre os pressupostos formais não substitui a homologação judicial necessária.",
+    "alternatives": {
+      "A": "INCORRETA. A competência para homologar sentença estrangeira é do Superior Tribunal de Justiça, não do STF. Além disso, a sentença deve estar transitada em julgado.",
+      "B": "CORRETA. Exige-se homologação pelo STJ de sentença penal estrangeira transitada em julgado, observados os requisitos legais e convencionais para a transferência da execução.",
+      "C": "INCORRETA. A transferência não dispensa a homologação judicial da sentença estrangeira quando necessária para que produza efeitos no Brasil.",
+      "D": "INCORRETA. Além de não dispensar a homologação, a transferência não se funda em sentença ainda sem trânsito em julgado."
+    },
+    "trap": "Guarde a competência: homologação de decisão estrangeira é do STJ, não do STF. A transferência da execução não se confunde com extradição.",
+    "vade": "Vade Mecum: Constituição Federal, art. 105, I, i; Lei 13.445/2017, arts. 100 a 102. Confira os requisitos específicos da transferência de execução de pena.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: B."
+  },
+  "41-22": {
+    "title": "Renúncia expressa à nacionalidade brasileira",
+    "subject": "Direito Constitucional",
+    "correct": "A",
+    "summary": "Após a EC 131/2023, a perda da nacionalidade brasileira pode decorrer de pedido expresso de renúncia perante autoridade brasileira competente, desde que a renúncia não gere situação de apatridia. A pessoa poderá readquirir a nacionalidade brasileira originária, nos termos da lei.",
+    "basis": "Constituição Federal, art. 12, § 4º, II, e § 5º, com redação dada pela Emenda Constitucional 131/2023.",
+    "correctReason": "A alternativa A está correta. A Constituição passou a prever a perda da nacionalidade por pedido expresso de renúncia perante autoridade brasileira competente, ressalvada a hipótese de a renúncia ocasionar apatridia. A renúncia deve ser expressa; não há perda tácita pelo simples fato de possuir outra nacionalidade.",
+    "alternatives": {
+      "A": "CORRETA. A renúncia expressa, apresentada perante autoridade brasileira competente, pode gerar a declaração de perda da nacionalidade, desde que não produza apatridia.",
+      "B": "INCORRETA. A Constituição exige pedido expresso de renúncia. Não há perda tácita pelo simples exercício de outra nacionalidade.",
+      "C": "INCORRETA. O § 5º assegura que a renúncia à nacionalidade originária não impede sua readquisição, nos termos da lei.",
+      "D": "INCORRETA. A renúncia é admitida, desde que não acarrete situação de apatridia. A existência de outra nacionalidade, no caso, afasta esse impedimento."
+    },
+    "trap": "A EC 131/2023 mudou a regra. Não confunda aquisição de outra nacionalidade com perda automática: agora a hipótese é pedido expresso de renúncia, sem gerar apatridia.",
+    "vade": "Vade Mecum: Constituição Federal, art. 12, § 4º, II, e § 5º. Confira a redação atualizada pela EC 131/2023.",
+    "status": "Fundamentação constitucional individualizada. Gabarito cadastrado: A."
+  },
+  "41-23": {
+    "title": "Tramitação do projeto da Lei de Diretrizes Orçamentárias",
+    "subject": "Direito Financeiro",
+    "correct": "C",
+    "summary": "Os projetos de leis orçamentárias, inclusive o projeto da LDO, são apreciados pelas duas Casas do Congresso Nacional na forma do regimento comum e devem ser examinados por comissão mista permanente de Deputados e Senadores.",
+    "basis": "Constituição Federal, art. 166, caput e § 1º, I.",
+    "correctReason": "A alternativa C está correta. O art. 166, § 1º, I, determina a existência de comissão mista permanente de Senadores e Deputados para examinar e emitir parecer sobre os projetos relativos ao plano plurianual, às diretrizes orçamentárias, ao orçamento anual e aos créditos adicionais.",
+    "alternatives": {
+      "A": "INCORRETA. O projeto não é encaminhado diretamente ao Plenário para votação única sem a etapa constitucional de exame e parecer da comissão mista.",
+      "B": "INCORRETA. Não há tramitação sucessiva autônoma primeiro na Câmara e depois no Senado como descrito. O processo orçamentário segue o regime especial do art. 166 da Constituição.",
+      "C": "CORRETA. A Comissão Mista de Planos, Orçamentos Públicos e Fiscalização examina e emite parecer sobre o PLDO.",
+      "D": "INCORRETA. A Constituição atribui essa análise à comissão mista orçamentária, não à Comissão de Constituição e Justiça da Câmara."
+    },
+    "trap": "Em matéria orçamentária, lembre da comissão mista formada por Deputados e Senadores. Não confunda com a CCJ nem com tramitação legislativa ordinária.",
+    "vade": "Vade Mecum: Constituição Federal, art. 166, especialmente caput e § 1º, I.",
+    "status": "Fundamentação constitucional individualizada. Gabarito cadastrado: C."
+  },
+  "41-24": {
+    "title": "Lei orçamentária no primeiro ano de mandato municipal",
+    "subject": "Direito Financeiro",
+    "correct": "A",
+    "summary": "No primeiro ano do mandato, o novo prefeito executa a lei orçamentária aprovada na gestão anterior, pois o orçamento do exercício já foi elaborado e aprovado no ciclo orçamentário precedente. O PPA, a LDO e a LOA seguem prazos e vigências próprios.",
+    "basis": "Constituição Federal, arts. 165 e 166; princípio da anualidade orçamentária e regras do ciclo orçamentário. A questão informa que a Lei Orgânica Municipal reproduz os prazos constitucionais.",
+    "correctReason": "A alternativa A está correta conforme o gabarito cadastrado. O prefeito que inicia o mandato na primeira semana do exercício não elabora uma nova LOA para substituir a que já está em vigor. No primeiro ano, deve executar o orçamento aprovado no exercício anterior, preparado e encaminhado pelo antecessor.",
+    "alternatives": {
+      "A": "CORRETA. A LOA do primeiro exercício do novo mandato foi elaborada e aprovada no ciclo orçamentário anterior, durante a gestão precedente, e deve ser executada pelo novo prefeito.",
+      "B": "INCORRETA. O PPA é instituído por lei, não por decreto, e sua vigência não corresponde aos quatro anos subsequentes à edição indicada na alternativa.",
+      "C": "INCORRETA. O prazo de 31 de outubro indicado não corresponde ao prazo constitucional federal para encaminhamento da LOA. A questão determina observar os prazos constitucionais reproduzidos na Lei Orgânica.",
+      "D": "PENDENTE DE CONFERÊNCIA. O texto da alternativa D está truncado no arquivo database.json, impedindo a análise integral de seu conteúdo. Não completar ou presumir o texto ausente."
+    },
+    "trap": "Atenção ao primeiro ano de mandato: o orçamento já foi aprovado no exercício anterior. Não confunda o primeiro ano do mandato com o primeiro ano de vigência de um PPA recém-elaborado.",
+    "vade": "Vade Mecum: Constituição Federal, arts. 165 e 166. Para fechar a análise de todas as alternativas, conferir a alternativa D no PDF original da 41ª prova, pois o texto cadastrado está incompleto.",
+    "status": "Fundamentação parcial: alternativa D está truncada no banco de questões. Gabarito cadastrado: A. Conferir PDF original antes de marcar a explicação como final."
   }
 }
