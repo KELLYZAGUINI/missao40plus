@@ -1184,5 +1184,95 @@
     "vade": "Vade Mecum: Código de Processo Penal → arts. 28-A, §§ 5º a 8º e 14; 577; e 581, XXV. A paginação varia conforme a edição.",
     "example": "O Ministério Público oferece ANPP, o investigado concorda e o juiz recusa homologação. A acusação e o investigado podem interpor recurso em sentido estrito para questionar a decisão, desde que demonstrem interesse recursal.",
     "status": "Fundamentação conferida no CPP, especialmente art. 581, XXV, e art. 28-A. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "37-66": {
+    "title": "Perempção na ação penal privada por ausência de pedido de condenação",
+    "subject": "Processo Penal",
+    "correct": "C",
+    "summary": "Na ação penal exclusivamente privada, ocorre perempção quando o querelante deixa de formular pedido de condenação nas alegações finais. A expressão genérica “que seja feita a melhor justiça”, sem pedido de condenação ou manifestação equivalente, não demonstra a vontade de obter a condenação das quereladas.",
+    "basis": "Código de Processo Penal, art. 60, III: nos crimes de ação privada, considera-se perempta a ação quando o querelante deixa de comparecer, sem motivo justificado, a ato em que deva estar presente, ou deixa de formular pedido de condenação nas alegações finais. Art. 61: a extinção da punibilidade pode ser declarada de ofício em qualquer fase do processo, quando reconhecida.",
+    "correctReason": "Sérgio ajuizou ação penal privada por dano. Ao final da instrução, o advogado não pediu a condenação nem ratificou de modo inequívoco a pretensão condenatória; limitou-se a pedir que fosse feita a melhor justiça. O art. 60, III, exige pedido de condenação nas alegações finais. A omissão configura perempção e extingue a punibilidade.",
+    "alternatives": {
+      "A": "INCORRETA. O perdão do ofendido exige manifestação de vontade de perdoar e aceitação do querelado, nos termos dos arts. 51 e seguintes do CPP. A ausência de pedido condenatório nas alegações finais configura perempção, não perdão.",
+      "B": "INCORRETA. Renúncia é ato anterior ao exercício do direito de queixa, conforme art. 104 do Código Penal e art. 49 do CPP. A queixa já foi proposta e recebida; o problema ocorre na fase final do processo.",
+      "C": "CORRETA. A ausência de pedido de condenação nas alegações finais é hipótese expressa de perempção no art. 60, III, do CPP.",
+      "D": "INCORRETA. Retratação não é a figura aplicável. A lei prevê perempção quando o querelante deixa de formular pedido de condenação nas alegações finais."
+    },
+    "trap": "Não confunda renúncia, perdão e perempção. Renúncia vem antes da queixa; perdão ocorre depois do ajuizamento e depende de aceitação; perempção é sanção processual por inércia ou omissão do querelante, inclusive falta de pedido condenatório nas alegações finais.",
+    "vade": "Vade Mecum: Código de Processo Penal → arts. 49, 51, 60, III, e 61; Código Penal → art. 104. A paginação varia conforme a edição.",
+    "example": "Em ação penal privada, o querelante apresenta queixa, acompanha a instrução, mas nas alegações finais apenas pede “justiça”, sem requerer condenação nem demonstrar de forma equivalente a pretensão condenatória. Pode ocorrer perempção, com extinção da punibilidade.",
+    "status": "Fundamentação conferida no Código de Processo Penal. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "37-67": {
+    "title": "Competência do Tribunal do Júri e foro previsto apenas na Constituição estadual",
+    "subject": "Processo Penal",
+    "correct": "A",
+    "summary": "O crime doloso contra a vida é julgado pelo Tribunal do Júri do local do fato. O foro por prerrogativa de função previsto exclusivamente na Constituição estadual não prevalece sobre a competência constitucional do Júri, conforme a Súmula Vinculante 45 do STF.",
+    "basis": "Constituição Federal, art. 5º, XXXVIII, d: reconhece a competência do Tribunal do Júri para julgamento dos crimes dolosos contra a vida. Art. 125, § 1º: a Constituição estadual define a competência dos tribunais estaduais, dentro dos limites constitucionais. STF, Súmula Vinculante 45: a competência constitucional do Tribunal do Júri prevalece sobre foro por prerrogativa de função estabelecido exclusivamente pela Constituição estadual. CPP, art. 70: em regra, a competência territorial é determinada pelo lugar em que se consumar a infração.",
+    "correctReason": "Gregório é defensor público e o foro indicado decorre apenas da Constituição do Estado do Rio de Janeiro. O homicídio foi praticado em Salvador e não tem relação com o exercício do cargo. Como se trata de crime doloso contra a vida, prevalece a competência do Tribunal do Júri do local do fato, em Salvador/BA, conforme a Súmula Vinculante 45.",
+    "alternatives": {
+      "A": "CORRETA. O Tribunal do Júri da Comarca de Salvador é competente porque o crime doloso contra a vida ocorreu naquela comarca e o foro estadual não afasta a competência constitucional do Júri.",
+      "B": "INCORRETA. O Tribunal de Justiça da Bahia não recebe competência apenas porque o crime ocorreu no Estado. A competência é do Tribunal do Júri, em razão da natureza do delito.",
+      "C": "INCORRETA. O foro não se desloca para o Rio de Janeiro, pois o crime foi praticado em Salvador e a prerrogativa estadual não prevalece sobre a competência constitucional do Júri.",
+      "D": "INCORRETA. O foro por prerrogativa previsto na Constituição estadual não afasta a competência do Tribunal do Júri para crime doloso contra a vida, conforme SV 45."
+    },
+    "trap": "A FGV testa a Súmula Vinculante 45: foro previsto só na Constituição estadual não prevalece sobre o Júri. Para homicídio, o Júri julga no local do crime, salvo prerrogativa prevista diretamente na Constituição Federal, o que não é o caso.",
+    "vade": "Vade Mecum: Constituição Federal → arts. 5º, XXXVIII, d, e 125, § 1º; Código de Processo Penal → art. 70. Jurisprudência: STF, Súmula Vinculante 45. A paginação varia conforme a edição.",
+    "example": "Um agente público tem foro previsto apenas na Constituição do seu Estado, mas pratica homicídio em outra unidade da Federação, sem relação com o cargo. O julgamento cabe ao Tribunal do Júri do local do crime.",
+    "status": "Fundamentação conferida na Constituição Federal, no CPP e na Súmula Vinculante 45 do STF. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "37-68": {
+    "title": "Intimação do acusado para contrarrazões ao recurso contra rejeição da denúncia",
+    "subject": "Processo Penal",
+    "correct": "C",
+    "summary": "Quando o Ministério Público interpõe recurso em sentido estrito contra a rejeição da denúncia, o acusado deve ser intimado para apresentar contrarrazões. A nomeação de defensor dativo não substitui essa intimação pessoal do denunciado, conforme a Súmula 707 do STF.",
+    "basis": "Código de Processo Penal, art. 588: após as razões do recurso em sentido estrito, o recorrido é chamado a apresentar contrarrazões. Constituição Federal, art. 5º, LV: assegura contraditório e ampla defesa. STF, Súmula 707: constitui nulidade a falta de intimação do denunciado para oferecer contrarrazões ao recurso interposto da rejeição da denúncia, não suprindo a omissão a nomeação de defensor dativo.",
+    "correctReason": "O Ministério Público recorreu da rejeição da denúncia por falta de justa causa. Antes de remeter os autos ao Tribunal, o juízo deve garantir que Antônio seja intimado para apresentar contrarrazões. A Súmula 707 do STF estabelece que essa intimação é indispensável e não pode ser substituída pela simples nomeação de defensor dativo.",
+    "alternatives": {
+      "A": "INCORRETA. A nomeação de defensor público, sem a intimação do acusado, não supre a garantia reconhecida na Súmula 707 do STF.",
+      "B": "INCORRETA. A nomeação de defensor dativo também não supre a falta de intimação do acusado. É justamente o que estabelece a Súmula 707.",
+      "C": "CORRETA. O denunciado deve ser intimado para apresentar contrarrazões ao recurso interposto contra a rejeição da denúncia.",
+      "D": "INCORRETA. A remessa imediata ao Tribunal, sem assegurar contraditório ao acusado, gera nulidade processual."
+    },
+    "trap": "Não basta nomear defensor público ou dativo. A Súmula 707 do STF exige intimação do próprio denunciado para oferecer contrarrazões ao recurso contra a rejeição da denúncia.",
+    "vade": "Vade Mecum: Código de Processo Penal → art. 588. Constituição Federal → art. 5º, LV. Jurisprudência: STF, Súmula 707. A paginação varia conforme a edição.",
+    "example": "O juiz rejeita a denúncia e o Ministério Público interpõe RESE. Antes de enviar o processo ao Tribunal, o acusado precisa ser intimado para apresentar contrarrazões; se isso não ocorrer, há nulidade.",
+    "status": "Fundamentação conferida no CPP e na Súmula 707 do STF. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "37-69": {
+    "title": "Questão anulada pela banca",
+    "subject": "Direito Penal",
+    "correct": "ANULADA",
+    "summary": "A questão 69 do 37º Exame, caderno Tipo 1, foi anulada no gabarito definitivo da FGV. Não há alternativa correta a ser marcada.",
+    "basis": "Gabarito definitivo da FGV/OAB para o 37º Exame, caderno Tipo 1: questão 69 anulada.",
+    "correctReason": "Questão anulada. Para fins de pontuação, não deve ser considerada como acerto ou erro de alternativa.",
+    "alternatives": {
+      "A": "Não se aplica: questão anulada.",
+      "B": "Não se aplica: questão anulada.",
+      "C": "Não se aplica: questão anulada.",
+      "D": "Não se aplica: questão anulada."
+    },
+    "trap": "Não perca tempo tentando memorizar uma letra como correta: a banca anulou a questão.",
+    "vade": "Não há artigo a localizar para fins de gabarito, pois a questão foi anulada pela banca.",
+    "example": "No simulado, a questão deve aparecer como ANULADA e não contar como erro do aluno.",
+    "status": "ANULADA no gabarito definitivo."
+  },
+  "37-70": {
+    "title": "Redução de salário e jornada por acordo coletivo",
+    "subject": "Direito do Trabalho",
+    "correct": "A",
+    "summary": "A Constituição admite redução salarial por negociação coletiva, e a CLT exige que, se o acordo coletivo ou a convenção coletiva pactuar redução de salário ou jornada, haja cláusula de proteção dos empregados contra dispensa imotivada durante a vigência do instrumento coletivo.",
+    "basis": "Constituição Federal, art. 7º, VI: irredutibilidade salarial, salvo o disposto em convenção ou acordo coletivo. Art. 7º, XIII: duração do trabalho e compensação de horários mediante negociação coletiva, nos termos constitucionais. CLT, art. 611-A, caput: convenção e acordo coletivo prevalecem sobre a lei nas matérias legalmente previstas, respeitados os limites constitucionais. Art. 611-A, § 3º: se pactuada cláusula que reduza salário ou jornada, o instrumento coletivo deverá prever proteção dos empregados contra dispensa imotivada durante sua vigência.",
+    "correctReason": "O sindicato e a empresa podem pactuar redução salarial e de jornada por acordo coletivo, mas precisam prever a proteção contra dispensa imotivada durante o período de vigência. O art. 611-A, § 3º, menciona expressamente tanto convenção coletiva quanto acordo coletivo. Por isso, a alternativa A está correta.",
+    "alternatives": {
+      "A": "CORRETA. O art. 611-A, § 3º, da CLT exige cláusula de proteção contra dispensa imotivada durante a vigência do instrumento quando houver redução de salário ou jornada.",
+      "B": "INCORRETA. A CLT não exige duração mínima de dois anos. O art. 614, § 3º, limita a vigência dos instrumentos coletivos a até dois anos, vedada a ultratividade; não impõe prazo mínimo.",
+      "C": "INCORRETA. A Constituição permite redução salarial por negociação coletiva, conforme art. 7º, VI. A redução não é automaticamente inconstitucional, desde que observados os requisitos legais e constitucionais.",
+      "D": "INCORRETA. A proteção do art. 611-A, § 3º, aplica-se tanto a acordo coletivo quanto a convenção coletiva. A lei não restringe a redução apenas à convenção."
+    },
+    "trap": "Não confunda acordo coletivo com convenção coletiva: ambos podem pactuar redução salarial/jornada e ambos precisam prever proteção contra dispensa imotivada durante a vigência do instrumento. Memorize o § 3º do art. 611-A.",
+    "vade": "Vade Mecum: Constituição Federal → art. 7º, VI e XIII; CLT → arts. 611-A, caput e § 3º, e 614, § 3º. A paginação varia conforme a edição.",
+    "example": "Uma empresa e o sindicato profissional negociam redução temporária de 20% da jornada e do salário. O acordo pode ser válido, mas deve incluir cláusula protegendo os empregados contra dispensa sem justa causa durante sua vigência.",
+    "status": "Fundamentação conferida na Constituição Federal e na CLT. Gabarito definitivo do caderno Tipo 1: A."
   }
 }
