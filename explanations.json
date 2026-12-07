@@ -4524,89 +4524,89 @@
     "status": "Fundamentação filosófica confrontada com a obra indicada e com comentário jurídico da questão. Gabarito: C."
   },
   "40-11": {
-    "title": "Efeitos da súmula vinculante sobre o Poder Legislativo",
+    "title": "Efeito vinculante da súmula vinculante e Poder Legislativo",
     "subject": "Direito Constitucional",
     "correct": "B",
-    "summary": "A súmula vinculante obriga os demais órgãos do Poder Judiciário e a Administração Pública direta e indireta. Ela não impede o Congresso Nacional de exercer sua função típica de legislar.",
-    "basis": "Constituição Federal, art. 103-A, caput: efeito vinculante em relação aos demais órgãos do Poder Judiciário e à Administração Pública direta e indireta. A função legislativa típica do Congresso não fica vinculada como se fosse órgão administrativo.",
-    "correctReason": "O Congresso pode aprovar lei em sentido contrário à orientação sumulada. A nova lei poderá ser submetida a controle de constitucionalidade, mas a súmula não paralisa nem vincula o processo legislativo em si.",
+    "summary": "A súmula vinculante obriga os demais órgãos do Poder Judiciário e a Administração Pública direta e indireta, mas não impede o Poder Legislativo de exercer sua função típica de legislar. O Congresso pode aprovar lei em sentido contrário, sujeita ao controle de constitucionalidade.",
+    "basis": "Constituição Federal, art. 103-A, caput e § 1º; Lei 11.417/2006, art. 2º. O efeito vinculante alcança os demais órgãos do Judiciário e a Administração Pública direta e indireta, nas esferas federal, estadual e municipal.",
+    "correctReason": "A súmula vinculante não paralisa nem retira do Congresso Nacional a competência legislativa. O Poder Legislativo, no exercício de sua função típica, pode editar lei contrária ao entendimento sumulado; essa lei poderá ser submetida a controle de constitucionalidade. Por isso, a alternativa B está correta.",
     "alternatives": {
-      "A": "INCORRETA. A súmula também vincula a Administração Pública direta e indireta, não apenas o Judiciário.",
-      "B": "CORRETA. O efeito vinculante do art. 103-A não alcança o exercício da função legislativa típica do Congresso Nacional.",
-      "C": "INCORRETA. A súmula vinculante não é mera orientação: possui força obrigatória para os órgãos e entidades expressamente indicados na Constituição.",
-      "D": "INCORRETA. A alternativa tenta estender a vinculação a todos os Poderes indistintamente. O texto constitucional delimita os destinatários e não inclui o Legislativo em sua função típica de legislar."
+      "A": "INCORRETA. A súmula vinculante não se limita aos órgãos do Judiciário. O art. 103-A também vincula a Administração Pública direta e indireta.",
+      "B": "CORRETA. O efeito vinculante não alcança o Poder Legislativo no exercício de sua função típica de legislar. O Congresso mantém a competência para inovar no ordenamento, sem imunidade ao controle de constitucionalidade.",
+      "C": "INCORRETA. A súmula vinculante não é mera orientação facultativa: possui caráter impositivo para os destinatários definidos no art. 103-A, caput.",
+      "D": "INCORRETA. A alternativa amplia indevidamente os destinatários da vinculação ao incluir o poder de legislar. O texto constitucional não submete a atividade legislativa típica ao efeito vinculante."
     },
-    "trap": "Separe função legislativa típica de função administrativa. O Legislativo não fica impedido de editar lei contrária à súmula, mas a Administração Pública está vinculada.",
-    "vade": "Vade Mecum: Constituição Federal, art. 103-A; Lei 11.417/2006, especialmente arts. 2º e 7º.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
+    "trap": "A pegadinha é confundir a Administração Pública com o Poder Legislativo. A Administração fica vinculada; o Legislativo não fica impedido de legislar em sentido diverso no exercício de sua função típica.",
+    "vade": "Vade Mecum: Constituição Federal, art. 103-A, caput e § 1º; Lei 11.417/2006, art. 2º. A paginação varia conforme a edição.",
+    "status": "Fundamentação conferida no texto constitucional e na Lei 11.417/2006, compatível com o gabarito do caderno Tipo 1. Gabarito: B."
   },
   "40-12": {
-    "title": "Universalidade do acesso ao SUS",
+    "title": "Acesso universal aos serviços do SUS",
     "subject": "Direito Constitucional",
     "correct": "D",
-    "summary": "O SUS é orientado pela universalidade e pela igualdade de acesso. O atendimento não depende de contribuição previdenciária, vínculo de trabalho ou nacionalidade brasileira.",
-    "basis": "Constituição Federal, arts. 6º e 196: saúde é direito de todos e dever do Estado. Lei 8.080/1990, art. 2º, § 1º, assegura acesso universal e igualitário; art. 7º, I e IV, prevê universalidade e igualdade de acesso e assistência.",
-    "correctReason": "José precisa de atendimento de saúde, e a ausência de documento ou de vínculo previdenciário não pode ser usada para negar o acesso ao SUS. A saúde é direito universal, não benefício previdenciário contributivo.",
+    "summary": "O direito à saúde é universal e igualitário. O atendimento pelo SUS não depende de nacionalidade brasileira, vínculo de trabalho ou contribuição previdenciária.",
+    "basis": "Constituição Federal, arts. 6º e 196; Lei 8.080/1990, art. 7º, I (universalidade de acesso aos serviços de saúde em todos os níveis de assistência).",
+    "correctReason": "José precisa de atendimento de urgência e não pode ter o acesso ao SUS condicionado à apresentação de documento, à nacionalidade brasileira, à condição de trabalhador ou à contribuição previdenciária. A saúde é direito de todos e dever do Estado, com acesso universal e igualitário.",
     "alternatives": {
-      "A": "INCORRETA. O SUS não exige contribuição ao sistema previdenciário; essa confusão mistura saúde pública com benefícios contributivos da Previdência.",
-      "B": "INCORRETA. Não é necessário comprovar condição de trabalhador para receber atendimento pelo SUS.",
-      "C": "INCORRETA. O direito à saúde é assegurado a todos, e não somente a brasileiros natos ou naturalizados.",
-      "D": "CORRETA. O atendimento é universal e igualitário, independentemente de nacionalidade, emprego ou contribuição previdenciária."
+      "A": "INCORRETA. O SUS não é um sistema restrito a contribuintes da Previdência Social. Essa exigência contraria a universalidade do art. 196 da Constituição.",
+      "B": "INCORRETA. A condição de trabalhador não é requisito para atendimento pelo SUS. O direito à saúde não depende de vínculo empregatício.",
+      "C": "INCORRETA. A Constituição assegura o direito à saúde a todos, sem restringi-lo aos brasileiros natos ou naturalizados. A universalidade alcança também estrangeiros.",
+      "D": "CORRETA. O atendimento pelo SUS deve ser universal e igualitário, independentemente de nacionalidade, trabalho ou contribuição previdenciária. Fundamentos: CF, art. 196, e Lei 8.080/1990, art. 7º, I."
     },
-    "trap": "Não confunda SUS com INSS. Saúde é direito universal; Previdência Social possui lógica contributiva.",
-    "vade": "Vade Mecum: Constituição Federal, arts. 6º e 196; Lei 8.080/1990, arts. 2º e 7º, I e IV.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
+    "trap": "Não confunda SUS com Previdência Social. A saúde é direito universal; a contribuição previdenciária não é condição para receber atendimento.",
+    "vade": "Vade Mecum: Constituição Federal, arts. 6º e 196; Lei 8.080/1990, art. 7º, I. A paginação varia conforme a edição.",
+    "status": "Fundamentação conferida na Constituição Federal e na Lei 8.080/1990, compatível com o gabarito do caderno Tipo 1. Gabarito: D."
   },
   "40-13": {
-    "title": "Prazo do estado de defesa",
+    "title": "Prazo de duração do estado de defesa",
     "subject": "Direito Constitucional",
     "correct": "B",
-    "summary": "O estado de defesa não pode durar mais de 30 dias e pode ser prorrogado uma única vez, por igual período, se persistirem as razões que justificaram sua decretação.",
-    "basis": "Constituição Federal, art. 136, § 2º: duração máxima de 30 dias, prorrogável uma vez por igual período se persistirem as razões da decretação.",
-    "correctReason": "A calamidade de grandes proporções na natureza pode justificar estado de defesa, mas a Constituição fixa limite temporal objetivo. A alternativa B reproduz esse limite.",
+    "summary": "O estado de defesa não pode durar mais de 30 dias e admite uma única prorrogação, por igual período, se persistirem as razões que justificaram sua decretação.",
+    "basis": "Constituição Federal, art. 136, § 2º. O decreto deve indicar o tempo de duração e as áreas abrangidas, nos termos do § 1º.",
+    "correctReason": "A Constituição estabelece limite temporal objetivo: até 30 dias, com possibilidade de uma única prorrogação por mais 30 dias, desde que persistam as razões que justificaram a medida. A alternativa B reproduz o art. 136, § 2º.",
     "alternatives": {
-      "A": "INCORRETA. O Presidente não tem liberdade para fixar qualquer prazo; a duração está limitada diretamente pela Constituição.",
-      "B": "CORRETA. É a regra expressa do art. 136, § 2º, da Constituição.",
-      "C": "INCORRETA. A Constituição não usa como limite uma sessão legislativa para o estado de defesa.",
-      "D": "INCORRETA. O Congresso exerce controle político sobre a medida, mas não escolhe discricionariamente o prazo em substituição ao limite constitucional."
+      "A": "INCORRETA. O Presidente não tem discricionariedade para ultrapassar os limites constitucionais. O prazo máximo e a única prorrogação estão fixados no art. 136, § 2º.",
+      "B": "CORRETA. É o limite expresso no art. 136, § 2º: duração máxima de 30 dias, prorrogável uma vez por igual período se persistirem as razões.",
+      "C": "INCORRETA. A Constituição não utiliza o conceito de sessão legislativa como limite de duração do estado de defesa.",
+      "D": "INCORRETA. O Congresso Nacional exerce controle político sobre o decreto, mas não define discricionariamente o prazo. O limite temporal está na própria Constituição."
     },
-    "trap": "Não confunda estado de defesa com estado de sítio. Para o estado de defesa, memorize 30 dias + uma prorrogação por mais 30.",
-    "vade": "Vade Mecum: Constituição Federal, art. 136, especialmente §§ 1º a 7º.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
+    "trap": "Não confunda estado de defesa com estado de sítio. Para o estado de defesa, memorize: 30 dias + uma prorrogação por mais 30, se persistirem os motivos.",
+    "vade": "Vade Mecum: Constituição Federal, art. 136, especialmente §§ 1º e 2º. Para comparação, leia também os arts. 137 a 139 (estado de sítio). A paginação varia conforme a edição.",
+    "status": "Fundamentação conferida no texto constitucional atualizado e compatível com o gabarito do caderno Tipo 1. Gabarito: B."
   },
   "40-14": {
-    "title": "Urgência constitucional em projeto de lei de iniciativa presidencial",
+    "title": "Pedido de urgência em projeto de lei de iniciativa do Presidente",
     "subject": "Direito Constitucional",
     "correct": "B",
-    "summary": "O Presidente da República pode solicitar urgência para apreciação de projeto de sua iniciativa. Cada Casa deve se manifestar sucessivamente em até 45 dias, sob pena de sobrestamento das demais deliberações, ressalvadas as exceções constitucionais.",
-    "basis": "Constituição Federal, art. 64, §§ 1º e 2º: o Presidente pode solicitar urgência para apreciação de projetos de sua iniciativa; se cada Casa não se manifestar no prazo de 45 dias, ficam sobrestadas as demais deliberações legislativas da respectiva Casa, com as exceções do próprio dispositivo.",
-    "correctReason": "A matéria é cidadania e o Presidente quer acelerar projeto de lei de sua iniciativa. A via constitucional descrita é o pedido de urgência do art. 64, §§ 1º e 2º, com prazo sucessivo de 45 dias em cada Casa.",
+    "summary": "O Presidente da República pode solicitar urgência para projeto de lei de sua iniciativa. Se cada Casa não deliberar sucessivamente em até 45 dias, ocorre sobrestamento das demais deliberações legislativas da respectiva Casa, ressalvadas as matérias com prazo constitucional determinado.",
+    "basis": "Constituição Federal, art. 64, caput e §§ 1º a 4º. O pedido de urgência constitucional do § 1º é cabível para projeto de iniciativa do Presidente da República; o § 2º prevê o prazo sucessivo de 45 dias por Casa e o sobrestamento.",
+    "correctReason": "Como o projeto é de iniciativa do Presidente, ele pode solicitar urgência. A Câmara dos Deputados e, depois, o Senado Federal têm até 45 dias cada um para deliberar; vencido o prazo, ficam sobrestadas as demais deliberações da respectiva Casa, com as exceções constitucionais. A alternativa B está correta.",
     "alternatives": {
-      "A": "INCORRETA. Medida provisória exige relevância e urgência e não produz automaticamente o efeito descrito de trancar toda a pauta sem as ressalvas constitucionais. Além disso, o enunciado pergunta pela via de urgência para projeto de lei.",
-      "B": "CORRETA. Descreve o regime de urgência constitucional para projeto de iniciativa do Presidente da República.",
-      "C": "INCORRETA. A iniciativa de PEC não é necessária para pedir urgência a projeto de lei presidencial; são procedimentos legislativos distintos.",
-      "D": "INCORRETA. Lei delegada depende de resolução do Congresso que especifique conteúdo e termos da delegação; não é a via de urgência descrita."
+      "A": "INCORRETA. Medida provisória não é a via constitucional indicada para qualquer projeto sobre cidadania; além disso, a pauta não fica automaticamente trancada em todos os termos descritos. A questão oferece a via específica do pedido de urgência para projeto de iniciativa presidencial.",
+      "B": "CORRETA. Reproduz o art. 64, §§ 1º e 2º: o Presidente pode pedir urgência em projeto de sua iniciativa e cada Casa dispõe sucessivamente de até 45 dias, sob pena de sobrestamento das demais deliberações daquela Casa, ressalvadas as exceções constitucionais.",
+      "C": "INCORRETA. Não é necessário iniciar processo de emenda constitucional para solicitar urgência. A Constituição autoriza o pedido para projeto de lei de iniciativa do Presidente.",
+      "D": "INCORRETA. A lei delegada depende de delegação do Congresso, mas não é a via descrita para acelerar projeto de lei ordinária ou complementar de iniciativa presidencial. A urgência constitucional está disciplinada no art. 64."
     },
-    "trap": "A expressão “projeto de iniciativa do Presidente” aponta para o art. 64. Não confunda urgência constitucional de projeto de lei com medida provisória ou lei delegada.",
-    "vade": "Vade Mecum: Constituição Federal, arts. 61, § 1º, e 64, §§ 1º e 2º; para comparar, arts. 62 e 68.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
+    "trap": "A FGV cobra o detalhe dos 45 dias sucessivos: primeiro a Câmara, depois o Senado. O sobrestamento atinge as deliberações da respectiva Casa, e não significa que o Congresso inteiro fica automaticamente impedido de votar qualquer matéria.",
+    "vade": "Vade Mecum: Constituição Federal, art. 64, caput e §§ 1º a 4º. A paginação varia conforme a edição.",
+    "status": "Fundamentação conferida no texto constitucional atualizado e compatível com o gabarito do caderno Tipo 1. Gabarito: B."
   },
   "40-15": {
     "title": "Destinação dos emolumentos cartorários",
     "subject": "Direito Constitucional",
     "correct": "B",
-    "summary": "As custas e os emolumentos judiciais devem ser destinados exclusivamente ao custeio dos serviços afetos às atividades específicas da Justiça. Não podem ser desviados para financiar política pública federal estranha a essa finalidade.",
-    "basis": "Constituição Federal, art. 98, § 2º: as custas e emolumentos serão destinados exclusivamente ao custeio dos serviços afetos às atividades específicas da Justiça.",
-    "correctReason": "A lei descrita retira parte da arrecadação e a direciona a políticas públicas federais de educação, finalidade estranha ao custeio dos serviços da Justiça. Isso contraria a destinação constitucional vinculada.",
+    "summary": "A arrecadação relacionada aos serviços notariais e de registro não pode ser desviada para custear políticas públicas genéricas sem relação com o sistema de Justiça. O STF admite destinação a estruturas do Judiciário e a órgãos ou funções essenciais à Justiça, mas não a despesas gerais de educação.",
+    "basis": "Constituição Federal, arts. 145, II, e 236, § 2º. STF: ADI 5.539/GO, Plenário, rel. Min. Gilmar Mendes, julgamento em 21/06/2022, DJe 13/07/2022. O STF considerou inconstitucional destinar parcela dos emolumentos a fundos ou despesas não vinculados à estrutura do Judiciário ou às funções essenciais à Justiça.",
+    "correctReason": "A lei hipotética destina parte dos valores a políticas públicas federais de educação, finalidade genérica e estranha ao custeio da estrutura do Poder Judiciário ou de órgãos e funções essenciais à Justiça. A jurisprudência do STF admite repasses para o sistema de Justiça, mas não para custear despesas públicas gerais desvinculadas dessas funções. Por isso, a alternativa B é a correta.",
     "alternatives": {
-      "A": "INCORRETA. A natureza pública da receita não autoriza o legislador a ignorar a destinação específica imposta pela Constituição.",
-      "B": "CORRETA. A destinação a políticas públicas de educação não corresponde ao custeio dos serviços afetos às atividades específicas da Justiça.",
-      "C": "INCORRETA. A limitação constitucional não depende de a destinação ocorrer no âmbito estadual ou federal; a finalidade constitucional é específica.",
-      "D": "INCORRETA. O art. 98, § 2º, vincula os valores ao custeio dos serviços da Justiça, e não genericamente à Seguridade Social."
+      "A": "INCORRETA. Não basta afirmar que os valores são recursos públicos e que a lei pode lhes dar qualquer destinação. A natureza tributária e a referibilidade da taxa impõem limites à destinação.",
+      "B": "CORRETA. A destinação a políticas públicas gerais de educação não se enquadra no financiamento da estrutura do Judiciário ou de funções essenciais à Justiça. A orientação é compatível com a ADI 5.539/GO.",
+      "C": "INCORRETA. A competência da União para editar normas gerais sobre emolumentos não autoriza destinar a arrecadação a qualquer finalidade pública. A finalidade da destinação continua sujeita aos limites constitucionais.",
+      "D": "INCORRETA. A Constituição não determina que os emolumentos sejam destinados ao custeio da seguridade social. O parâmetro é a relação com os serviços notariais, o poder de polícia e as funções do sistema de Justiça."
     },
-    "trap": "A pegadinha está em dizer que, por serem recursos públicos, poderiam financiar qualquer política pública. O art. 98, § 2º, traz destinação constitucional específica.",
-    "vade": "Vade Mecum: Constituição Federal, art. 98, § 2º; para contexto, art. 236 sobre serviços notariais e de registro.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
+    "trap": "Cuidado com a afirmação genérica de que emolumentos são dinheiro público e, por isso, podem financiar qualquer política pública. O STF distingue o financiamento do sistema de Justiça de despesas públicas gerais.",
+    "vade": "Vade Mecum: Constituição Federal, arts. 145, II, e 236, § 2º. Jurisprudência para revisão: STF, ADI 5.539/GO, rel. Min. Gilmar Mendes, julgamento em 21/06/2022. A paginação varia conforme a edição.",
+    "status": "Fundamentação confrontada com a Constituição e com a orientação do STF na ADI 5.539/GO, compatível com o gabarito do caderno Tipo 1. Gabarito: B."
   },
   "40-16": {
     "title": "Mandado de segurança preventivo de parlamentar contra PEC ofensiva a cláusula pétrea",
