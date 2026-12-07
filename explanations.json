@@ -8432,5 +8432,141 @@
     "trap": "Cartão britânico (horários uniformes) gera presunção relativa contra a empresa; horários variáveis, em regra, são válidos. Pagamento do 13º é ônus do empregador.",
     "vade": "Vade: CLT, art. 818; CPC, art. 373, II; Súmula 338, I e III, do TST.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-1": {
+    "title": "Advocacia contra literal disposição de lei e presunção de boa-fé",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "C",
+    "basis": "Lei 8.906/1994, art. 34, VI; art. 34, XIV (conforme enquadramento disciplinar aplicável); Código de Ética e Disciplina, art. 2º, parágrafo único.",
+    "summary": "Advogar contra literal disposição de lei pode configurar infração, mas presume-se a boa-fé quando a tese se funda na inconstitucionalidade, injustiça da lei ou em pronunciamento judicial anterior.",
+    "correctReason": "O Estatuto prevê presunção de boa-fé quando a atuação contrária à literalidade da lei estiver fundamentada na inconstitucionalidade, na injustiça da lei ou em pronunciamento judicial anterior. A alternativa C reproduz essa ressalva.",
+    "alternatives": {
+      "A": "INCORRETA. A conduta possui relevância jurídico-disciplinar, não sendo automaticamente irrelevante.",
+      "B": "INCORRETA. A multa não é a sanção isolada prevista como regra para essa infração.",
+      "C": "CORRETA. A presunção de boa-fé pode ser reconhecida quando a tese se fundamenta na inconstitucionalidade ou injustiça da lei, ou em pronunciamento judicial anterior.",
+      "D": "INCORRETA. A ampla defesa dos interesses do cliente não elimina os deveres éticos nem a relevância disciplinar da conduta."
+    },
+    "trap": "Advogar contra a lei não é sempre falta: a boa-fé pode ser presumida se houver fundamento de inconstitucionalidade, injustiça ou precedente.",
+    "vade": "Vade: Estatuto da OAB, art. 34; Código de Ética, art. 2º, parágrafo único.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-2": {
+    "title": "Advogado diretor jurídico de empresa pública em regime concorrencial",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "B",
+    "basis": "Lei 8.906/1994, arts. 28, III e § 2º, e 29.",
+    "summary": "Dirigentes de órgãos jurídicos da Administração Pública exercem exclusivamente a advocacia vinculada à função durante a investidura.",
+    "correctReason": "Roberto foi investido como diretor jurídico de empresa pública. O art. 29 do Estatuto determina que dirigentes de órgãos jurídicos da Administração Pública direta, indireta e fundacional ficam exclusivamente legitimados para a advocacia vinculada à função que exercem, durante a investidura.",
+    "alternatives": {
+      "A": "INCORRETA. A situação não configura incompatibilidade total nos termos do art. 28, especialmente diante da exceção do § 2º para empresas que exploram atividade econômica em regime de concorrência.",
+      "B": "CORRETA. Como dirigente de órgão jurídico, Roberto só pode exercer advocacia vinculada à função durante a investidura.",
+      "C": "INCORRETA. A restrição do art. 29 é mais ampla do que a vedação de atuar contra a Fazenda Pública empregadora.",
+      "D": "INCORRETA. A natureza criminal dos casos particulares não afasta a regra de exclusividade do art. 29."
+    },
+    "trap": "Diretor jurídico da Administração: advocacia vinculada ao cargo, não atuação autônoma paralela.",
+    "vade": "Vade: Estatuto da OAB, arts. 28, III e § 2º, e 29.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-3": {
+    "title": "Sociedade de advocacia não pode exercer atividade comercial",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "B",
+    "basis": "Lei 8.906/1994, arts. 15 e 16; Regulamento Geral da OAB, arts. 37 e seguintes.",
+    "summary": "Sociedade de advocacia não pode ter objeto estranho à advocacia nem admitir sócio que não seja advogado regularmente inscrito na OAB.",
+    "correctReason": "A sociedade criada por Gustavo mistura comércio e advocacia, inclui sócios não advogados e pretende funcionar como sociedade empresária registrada na Junta Comercial. O Estatuto exige registro na OAB e restringe a sociedade a advogados, sem objeto mercantil estranho à profissão.",
+    "alternatives": {
+      "A": "INCORRETA. Sócios de sociedade de advocacia devem ser advogados regularmente inscritos na OAB.",
+      "B": "CORRETA. A sociedade não pode combinar advocacia com atividade comercial nem admitir sócios não advogados.",
+      "C": "INCORRETA. Não é permitida a inclusão de atividades estranhas à advocacia no objeto social.",
+      "D": "INCORRETA. Sociedade de advocacia não é registrada na Junta Comercial como sociedade empresária comum."
+    },
+    "trap": "Sociedade de advocacia: só advogados, objeto profissional e registro na OAB. Não misture comércio.",
+    "vade": "Vade: Estatuto da OAB, arts. 15 e 16.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-4": {
+    "title": "Termo de ajustamento de conduta no processo disciplinar da OAB",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "A",
+    "basis": "Provimento CFOAB 200/2020; Estatuto da OAB, art. 58; Código de Ética e Disciplina.",
+    "summary": "O termo de ajustamento de conduta pode ser celebrado em infração punível com censura, desde que não tenha havido repercussão negativa à advocacia ou à dignidade da profissão, observados os requisitos do provimento.",
+    "correctReason": "O TAC é admitido para infrações puníveis com censura quando preenchidos os requisitos do Provimento 200/2020, incluindo ausência de repercussão negativa à imagem da advocacia. O enunciado descreve a hipótese de cabimento.",
+    "alternatives": {
+      "A": "CORRETA. A infração punível com censura pode admitir TAC se o fato não gerou repercussão negativa à advocacia e os demais requisitos forem observados.",
+      "B": "INCORRETA. Suspensão preventiva não é consequência automática da instauração do processo disciplinar e exige requisitos próprios.",
+      "C": "INCORRETA. O recurso contra arquivamento liminar segue as regras do Estatuto e do Regulamento Geral; não cabe automaticamente ao Conselho Federal como descrito.",
+      "D": "INCORRETA. A designação de relator para instrução não exige oitiva prévia do representado; a defesa será assegurada nas fases processuais seguintes."
+    },
+    "trap": "TAC na OAB: infração punível com censura e sem repercussão negativa à advocacia, observados os requisitos do Provimento 200/2020.",
+    "vade": "Vade: Provimento CFOAB 200/2020; Estatuto da OAB, art. 58.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-5": {
+    "title": "Acordo do cliente sem anuência do advogado e honorários",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "C",
+    "basis": "Lei 8.906/1994, art. 24, § 4º; Código de Ética e Disciplina, arts. 48 e seguintes.",
+    "summary": "Acordo feito pelo cliente com a parte contrária, sem aquiescência do advogado, não prejudica os honorários convencionados nem os concedidos por sucumbência.",
+    "correctReason": "O art. 24, § 4º, do Estatuto estabelece que o acordo feito pelo cliente com a parte contrária, salvo aquiescência do profissional, não prejudica os honorários convencionados ou os concedidos por sentença.",
+    "alternatives": {
+      "A": "INCORRETA. O cliente não pode renunciar unilateralmente a honorários que pertencem ao advogado e prejudicá-lo por acordo sem sua anuência.",
+      "B": "INCORRETA. O acordo não retira o direito aos honorários convencionados; a proteção legal abrange honorários contratuais e sucumbenciais.",
+      "C": "CORRETA. Gomes mantém o direito aos honorários convencionados e sucumbenciais, pois o acordo não o prejudica sem sua aquiescência.",
+      "D": "INCORRETA. O advogado não precisa primeiro anular o acordo para preservar seu direito aos honorários."
+    },
+    "trap": "Acordo cliente-parte contrária sem anuência do advogado não elimina honorários contratuais ou sucumbenciais.",
+    "vade": "Vade: Estatuto da OAB, art. 24, § 4º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-6": {
+    "title": "Carteira da OAB como documento de identidade civil",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "B",
+    "basis": "Lei 8.906/1994, art. 13; Decreto 9.278/2018, art. 2º; normas de identificação civil aplicáveis.",
+    "summary": "A carteira profissional da OAB constitui prova de identidade civil para todos os fins legais.",
+    "correctReason": "O art. 13 do Estatuto determina que a carteira de identidade profissional expedida pela OAB constitui prova de identidade civil para todos os fins legais. Portanto, pode ser utilizada para identificação em voo doméstico.",
+    "alternatives": {
+      "A": "INCORRETA. A carteira da OAB tem validade como documento de identidade civil.",
+      "B": "CORRETA. O documento constitui prova de identidade civil para todos os fins legais, inclusive identificação em viagem nacional.",
+      "C": "INCORRETA. O Estatuto não exige apresentação conjunta de outro documento civil.",
+      "D": "INCORRETA. A validade não fica restrita ao exercício profissional em fóruns e tribunais."
+    },
+    "trap": "Carteira da OAB é documento de identidade civil para todos os fins legais.",
+    "vade": "Vade: Estatuto da OAB, art. 13.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-7": {
+    "title": "Acesso do advogado a investigação sigilosa e necessidade de procuração",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "C",
+    "basis": "Lei 8.906/1994, art. 7º, XIV e §§ 10 e 11; Súmula Vinculante 14 do STF.",
+    "summary": "Em investigação sigilosa, o advogado precisa de procuração para examinar autos em que haja sigilo, e o acesso pode ser limitado quanto a diligências em andamento ainda não documentadas, quando houver risco à investigação.",
+    "correctReason": "O art. 7º, § 10, exige procuração para exame de autos sujeitos a sigilo. O § 11 permite delimitar o acesso a elementos relacionados a diligências em andamento e ainda não documentados, quando houver risco à eficiência, eficácia ou finalidade da investigação. A alternativa C descreve a regra.",
+    "alternatives": {
+      "A": "INCORRETA. Em investigação sigilosa, é exigida procuração; além disso, pode haver restrição de diligências em andamento não documentadas.",
+      "B": "INCORRETA. A procuração é necessária para acesso a autos sigilosos e existem limitações legais específicas.",
+      "C": "CORRETA. Exige procuração e admite restrição apenas quanto a diligências em andamento e ainda não documentadas, nas condições legais.",
+      "D": "INCORRETA. A restrição não pode alcançar diligências já encerradas e devidamente documentadas."
+    },
+    "trap": "SV 14: acesso ao que já está documentado; sigilo pode exigir procuração e diligências em curso podem ser protegidas.",
+    "vade": "Vade: Estatuto da OAB, art. 7º, XIV e §§ 10 e 11; Súmula Vinculante 14 do STF.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-8": {
+    "title": "Suspensão preventiva do advogado e prazo para concluir processo disciplinar",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "C",
+    "basis": "Lei 8.906/1994, art. 70, § 3º.",
+    "summary": "A suspensão preventiva exige repercussão prejudicial à dignidade da advocacia e o advogado deve ser ouvido em sessão especial antes da decisão. O processo disciplinar deve ser concluído em até 90 dias.",
+    "correctReason": "O art. 70, § 3º, permite suspensão preventiva quando a repercussão do fato prejudicar a dignidade da advocacia, mas exige notificação e sessão especial para ouvir o advogado antes da decisão. O processo deve ser concluído no prazo máximo de 90 dias, não 180.",
+    "alternatives": {
+      "A": "INCORRETA. O prazo máximo é de 90 dias, e a oitiva deve ocorrer antes da decisão de suspensão.",
+      "B": "INCORRETA. A suspensão preventiva não dispensa a notificação e a oitiva do advogado.",
+      "C": "CORRETA. O procedimento foi irregular porque a oitiva deve anteceder a suspensão e o prazo máximo é de 90 dias.",
+      "D": "INCORRETA. O prazo de 180 dias não é o previsto no Estatuto; além disso, a oitiva posterior não atende à garantia legal."
+    },
+    "trap": "Suspensão preventiva: ouvir antes; processo disciplinar deve terminar em até 90 dias.",
+    "vade": "Vade: Estatuto da OAB, art. 70, § 3º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
