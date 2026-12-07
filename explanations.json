@@ -194,5 +194,95 @@
     "vade": "Não há dispositivo legal no Vade Mecum para memorizar. Consulte Filosofia do Direito: Kant, Fundamentação da Metafísica dos Costumes, segunda seção, fórmula da humanidade (Akademie 4:429). Para revisão, diferencie as ideias de Aristóteles e Hegel apresentadas nas demais alternativas.",
     "example": "Em uma relação profissional, tratar alguém apenas como ferramenta para obter lucro viola a ideia kantiana de dignidade. A pessoa deve ser respeitada como sujeito autônomo, e não usada simplesmente como instrumento.",
     "status": "Fundamentação conferida na obra filosófica de Kant e na identificação das referências clássicas das demais alternativas. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "37-11": {
+    "title": "Ação Declaratória de Constitucionalidade e controvérsia judicial relevante",
+    "subject": "Direito Constitucional",
+    "correct": "D",
+    "summary": "Quando uma lei federal está sendo aplicada de forma divergente por juízes e tribunais, gerando controvérsia judicial relevante, o instrumento adequado para obter pronunciamento vinculante que confirme sua constitucionalidade e estabilize a interpretação é a Ação Declaratória de Constitucionalidade (ADC).",
+    "basis": "Constituição Federal, art. 102, I, a: compete ao STF processar e julgar originariamente a ADC de lei ou ato normativo federal. Art. 102, § 2º: as decisões definitivas de mérito em ADC produzem eficácia contra todos e efeito vinculante. Lei 9.868/1999, art. 14, III: a petição inicial deve demonstrar a existência de controvérsia judicial relevante sobre a aplicação da norma.",
+    "correctReason": "O enunciado descreve exatamente a finalidade da ADC: lei federal em vigor, decisões judiciais conflitantes e insegurança jurídica. A ADC busca confirmar a compatibilidade da norma com a Constituição e produzir decisão com eficácia geral e efeito vinculante, sem retirar a lei do ordenamento.",
+    "alternatives": {
+      "A": "INCORRETA. A ADI busca declarar a inconstitucionalidade de lei ou ato normativo. O objetivo narrado é o oposto: confirmar a constitucionalidade da lei federal e uniformizar a orientação.",
+      "B": "INCORRETA. A representação de inconstitucionalidade é instrumento do controle abstrato estadual, previsto no art. 125, § 2º, da Constituição, voltado a leis ou atos normativos estaduais ou municipais em face da Constituição Estadual.",
+      "C": "INCORRETA. A ADPF tem objeto e pressupostos próprios, voltados a evitar ou reparar lesão a preceito fundamental, quando não houver outro meio eficaz. O caso apresenta o instrumento específico para controvérsia judicial relevante sobre lei federal: ADC.",
+      "D": "CORRETA. A ADC é cabível para afastar a insegurança decorrente de controvérsia judicial relevante sobre a aplicação de lei federal."
+    },
+    "trap": "A palavra-chave é “sem retirar a lei do mundo jurídico”. A questão não quer expulsar a norma, mas confirmar sua constitucionalidade e uniformizar a aplicação. Controvérsia judicial relevante + lei federal = ADC.",
+    "vade": "Vade Mecum: Constituição Federal → art. 102, I, a, e § 2º; Lei 9.868/1999 → arts. 13 e 14, especialmente inciso III. A paginação varia conforme a edição.",
+    "example": "Uma lei federal é considerada constitucional por alguns tribunais e inconstitucional por outros. Um legitimado pode propor ADC no STF para que a Corte decida, com eficácia geral e efeito vinculante, se a lei é constitucional.",
+    "status": "Fundamentação conferida na Constituição Federal e na Lei 9.868/1999. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "37-12": {
+    "title": "Mandado de Injunção Coletivo por associação",
+    "subject": "Direito Constitucional",
+    "correct": "B",
+    "summary": "A ausência de lei regulamentadora que inviabiliza o exercício de direito constitucional pode ser enfrentada por Mandado de Injunção. A associação legalmente constituída e em funcionamento há mais de um ano, com finalidade estatutária pertinente, tem legitimidade para impetrar Mandado de Injunção Coletivo em favor de seus associados.",
+    "basis": "Constituição Federal, art. 5º, LXXI: concede-se mandado de injunção quando a falta de norma regulamentadora inviabilizar o exercício de direitos e liberdades constitucionais e prerrogativas inerentes à nacionalidade, soberania e cidadania. Lei 13.300/2016, art. 12, III: legitima organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, com pertinência temática estatutária, dispensada autorização especial. Constituição Federal, art. 102, I, q: compete ao STF julgar MI quando a elaboração da norma regulamentadora for atribuição dos órgãos federais ali indicados, inclusive o Congresso Nacional.",
+    "correctReason": "A associação preenche os requisitos do art. 12, III, da Lei 13.300/2016: está constituída e em funcionamento há mais de um ano, possui previsão estatutária de atuação em defesa dos associados e busca assegurar direito pertinente à sua finalidade. Como a omissão é atribuída ao Congresso Nacional, a competência é do STF. A via adequada é o MI coletivo.",
+    "alternatives": {
+      "A": "INCORRETA. A Constituição e a Lei 13.300/2016 admitem expressamente o Mandado de Injunção Coletivo. Não é necessário que cada associado impetre ação individual.",
+      "B": "CORRETA. A associação atende ao requisito temporal e à pertinência temática do art. 12, III, da Lei 13.300/2016. O MI coletivo pode ser ajuizado em nome próprio para proteger os direitos dos associados.",
+      "C": "INCORRETA. A omissão legislativa não obriga o titular do direito a aguardar indefinidamente a edição da lei. O Mandado de Injunção existe justamente para enfrentar a inviabilidade causada pela falta de norma regulamentadora.",
+      "D": "INCORRETA. A ação civil pública não é o instrumento constitucional específico para suprir omissão normativa que inviabiliza o exercício de direito fundamental. A via adequada é o Mandado de Injunção."
+    },
+    "trap": "A FGV testa a legitimidade ativa coletiva e o prazo mínimo de um ano. Memorize: associação legalmente constituída + funcionamento há pelo menos um ano + pertinência com a finalidade estatutária = legitimidade para MI coletivo, sem autorização especial.",
+    "vade": "Vade Mecum: Constituição Federal → art. 5º, LXXI, e art. 102, I, q; Lei 13.300/2016 → arts. 2º, 3º, 12, III, e 13. A paginação varia conforme a edição.",
+    "example": "Uma emenda constitucional cria direito de determinada categoria, mas sua fruição depende de lei que o Congresso não edita. Associação da categoria, em funcionamento há mais de um ano e com finalidade estatutária pertinente, pode impetrar MI coletivo para buscar viabilizar o direito de seus associados.",
+    "status": "Fundamentação conferida na Constituição Federal e na Lei 13.300/2016. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "37-13": {
+    "title": "Fixação dos subsídios dos vereadores",
+    "subject": "Direito Constitucional",
+    "correct": "A",
+    "summary": "A fixação dos subsídios dos vereadores compete à própria Câmara Municipal, por meio de lei, para a legislatura subsequente. O valor deve respeitar os limites percentuais máximos vinculados ao subsídio dos deputados estaduais, que variam conforme a população do Município.",
+    "basis": "Constituição Federal, art. 29, VI: os subsídios dos vereadores são fixados pelas respectivas Câmaras Municipais em cada legislatura para a subsequente, observados os limites máximos das alíneas a a f, que variam de 20% a 75% do subsídio dos deputados estaduais conforme a população municipal. Art. 29, VII, e art. 29-A: limites adicionais relacionados à despesa municipal e à folha de pagamento.",
+    "correctReason": "A Câmara Municipal é o órgão competente para fixar os subsídios dos vereadores, respeitando a anterioridade da legislatura subsequente e os limites percentuais definidos no art. 29, VI, da Constituição. A alternativa A é a única que reconhece a competência da Câmara e a variação do teto conforme a população.",
+    "alternatives": {
+      "A": "CORRETA. Reproduz a regra do art. 29, VI: competência da Câmara Municipal e limites percentuais que variam de acordo com a população do Município.",
+      "B": "INCORRETA. A iniciativa não é privativa do Prefeito. O art. 29, VI, atribui a fixação dos subsídios dos vereadores à respectiva Câmara Municipal.",
+      "C": "INCORRETA. Não há liberdade para superar os limites constitucionais vinculados aos subsídios dos deputados estaduais. O teto percentual deve ser observado, além dos demais limites constitucionais.",
+      "D": "INCORRETA. A competência não é comum à Câmara e ao Prefeito. A Constituição atribui a fixação à Câmara Municipal e estabelece vinculação percentual ao subsídio dos deputados estaduais."
+    },
+    "trap": "Atenção a três pontos: quem fixa? A Câmara Municipal. Quando? Em uma legislatura para a subsequente. Qual limite? Percentual máximo do subsídio dos deputados estaduais, conforme a população do Município.",
+    "vade": "Vade Mecum: Constituição Federal → art. 29, VI e VII, e art. 29-A. Leia as alíneas a a f do inciso VI para memorizar os percentuais por faixa populacional. A paginação varia conforme a edição.",
+    "example": "Se a Câmara aprova hoje os subsídios dos vereadores para a legislatura seguinte, precisa observar o teto percentual correspondente à população municipal. O Prefeito não substitui a Câmara nessa competência.",
+    "status": "Fundamentação conferida no texto constitucional e na jurisprudência do STF sobre a competência da Câmara Municipal. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "37-14": {
+    "title": "Assistência religiosa em hospital privado",
+    "subject": "Direito Constitucional",
+    "correct": "B",
+    "summary": "O direito à assistência religiosa alcança pessoas internadas em hospitais públicos e privados e assegura acesso a representantes de todas as confissões religiosas, desde que haja concordância do paciente ou, nas hipóteses legais, de seus familiares. O hospital deve respeitar as normas internas necessárias à segurança e às condições do paciente, mas não pode negar o atendimento apenas por diferença de crença.",
+    "basis": "Constituição Federal, art. 5º, VII: é assegurada, nos termos da lei, a prestação de assistência religiosa nas entidades civis e militares de internação coletiva. Lei 9.982/2000, art. 1º: assegura aos religiosos de todas as confissões acesso a hospitais da rede pública ou privada para atendimento religioso aos internados, em comum acordo com estes ou com familiares quando o paciente não estiver no gozo de suas faculdades mentais. Art. 2º: o atendimento deve observar as normas internas e não pôr em risco o paciente ou a segurança do ambiente.",
+    "correctReason": "Carlos está internado em hospital privado e solicita atendimento por líder religioso de sua própria crença. A Lei 9.982/2000 abrange expressamente hospitais públicos e privados e religiosos de todas as confissões. O hospital pode exigir observância das regras de segurança e funcionamento, mas não pode negar a assistência apenas porque a religião é diferente daquela adotada pela instituição.",
+    "alternatives": {
+      "A": "INCORRETA. O hospital não pode negar a assistência por diferença religiosa. O art. 1º da Lei 9.982/2000 garante o acesso de religiosos de todas as confissões.",
+      "B": "CORRETA. A assistência religiosa deve ser assegurada também em hospital privado e pode ser prestada por representante de crença diferente daquela adotada pela instituição, respeitadas as condições legais e de segurança.",
+      "C": "INCORRETA. A lei não condiciona o direito a uma autorização anterior para sacerdotes de outras religiões. O pedido do paciente, conforme a lei, é suficiente para assegurar o acesso.",
+      "D": "INCORRETA. A autonomia privada do hospital não é absoluta. A instituição está sujeita à Constituição e à Lei 9.982/2000."
+    },
+    "trap": "A palavra que resolve a questão é “todas as confissões”. Não confunda a possibilidade de o hospital impor regras de segurança com uma autorização para discriminar ou impedir assistência por diferença religiosa.",
+    "vade": "Vade Mecum: Constituição Federal → art. 5º, VII; Lei 9.982/2000 → arts. 1º e 2º. A paginação varia conforme a edição.",
+    "example": "Uma paciente internada em hospital confessional pode solicitar visita de líder de religião diversa. O hospital deve permitir o atendimento, desde que sejam observadas as regras de acesso, higiene, segurança e proteção da paciente.",
+    "status": "Fundamentação conferida na Constituição Federal e na Lei 9.982/2000. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "37-15": {
+    "title": "Princípio da simetria e quórum para lei ordinária estadual",
+    "subject": "Direito Constitucional",
+    "correct": "C",
+    "summary": "Os Estados possuem autonomia para se organizar, mas devem observar as normas constitucionais de reprodução obrigatória, inclusive as regras estruturantes do processo legislativo. A Constituição estadual não pode exigir maioria absoluta para aprovar lei ordinária quando o modelo federal estabelece a regra geral da maioria dos votos, presente a maioria absoluta dos membros.",
+    "basis": "Constituição Federal, art. 25, caput e § 1º: os Estados organizam-se e regem-se pelas Constituições e leis que adotarem, observados os princípios da Constituição Federal. Art. 47: salvo disposição constitucional em contrário, as deliberações são tomadas por maioria dos votos, presente a maioria absoluta dos membros. Art. 69: lei complementar exige maioria absoluta. STF: ADI 5.003/SC e ADI 7.436/SP, sobre limites à criação estadual de quóruns qualificados e aplicação do princípio da simetria.",
+    "correctReason": "A proposta pretende elevar o quórum de aprovação de lei ordinária estadual para maioria absoluta, afastando o modelo federal. O processo legislativo estadual deve observar as normas centrais de reprodução obrigatória e o princípio da simetria. A autonomia estadual não autoriza criar obstáculos procedimentais incompatíveis com o desenho constitucional federal.",
+    "alternatives": {
+      "A": "INCORRETA. A autonomia estadual não é total. O poder constituinte decorrente deve respeitar os princípios e as normas constitucionais de reprodução obrigatória, inclusive as regras centrais do processo legislativo.",
+      "B": "INCORRETA. O problema não é apenas facilitar o processo legislativo. A Constituição estadual não pode alterar livremente o modelo constitucional federal, seja para facilitar, seja para dificultar a aprovação de leis ordinárias fora das hipóteses constitucionalmente autorizadas.",
+      "C": "CORRETA. A alteração é inconstitucional por violar o princípio da simetria e o modelo federal de processo legislativo, especialmente o art. 47 da Constituição.",
+      "D": "INCORRETA. A Constituição Federal não impede que o Governador tenha iniciativa para propor emenda à Constituição estadual. A invalidade decorre do conteúdo da proposta, não da impossibilidade geral de iniciativa do Chefe do Executivo."
+    },
+    "trap": "A FGV coloca a autonomia federativa como isca. Lembre-se: autonomia não significa soberania. Estados têm poder de auto-organização, mas devem respeitar os princípios constitucionais de reprodução obrigatória e o desenho federal do processo legislativo.",
+    "vade": "Vade Mecum: Constituição Federal → arts. 25, caput e § 1º; 47; 60 (para comparar o processo de emenda federal); e 69. Para jurisprudência, consulte STF, ADI 5.003/SC e ADI 7.436/SP. A paginação varia conforme a edição.",
+    "example": "Se a Constituição Federal estabelece maioria simples como regra para leis ordinárias, o Estado não pode criar, sem autorização constitucional, uma exigência geral de maioria absoluta para dificultar a aprovação dessas leis.",
+    "status": "Fundamentação conferida na Constituição Federal e em precedentes do STF sobre simetria e processo legislativo. Gabarito definitivo do caderno Tipo 1: C."
   }
 }
