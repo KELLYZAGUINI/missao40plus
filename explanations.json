@@ -2498,5 +2498,77 @@
     "vade": "Vade Mecum: Código de Processo Civil → arts. 1.021, 1.030, I, a e § 2º, e 1.035. A paginação varia conforme a edição.",
     "example": "O STF decide que uma questão constitucional não tem repercussão geral. A vice-presidência do tribunal local nega seguimento a recurso extraordinário sobre o mesmo tema. A parte interpõe agravo interno e demonstra que seu caso possui distinção relevante.",
     "status": "Fundamentação conferida no Código de Processo Civil e na orientação do STF sobre o art. 1.030, § 2º. Gabarito definitivo do caderno Tipo 2: C."
+  },
+  "38-56": {
+    "title": "Audiência de conciliação: desinteresse unilateral não dispensa comparecimento",
+    "subject": "Processo Civil",
+    "correct": "D",
+    "summary": "A audiência de conciliação ou mediação só deixa de ser realizada quando ambas as partes manifestam expressamente desinteresse, ou quando a autocomposição não é admitida. Se apenas o autor manifesta desinteresse e o réu deseja a audiência, ela deve ser realizada. A ausência injustificada de qualquer das partes configura ato atentatório à dignidade da justiça e pode gerar multa.",
+    "basis": "Código de Processo Civil, art. 334, § 4º, I: a audiência não será realizada se ambas as partes manifestarem expressamente desinteresse na composição consensual. Art. 334, § 8º: o não comparecimento injustificado do autor ou do réu à audiência é considerado ato atentatório à dignidade da justiça e sancionado com multa de até 2% da vantagem econômica pretendida ou do valor da causa, revertida à União ou ao Estado.",
+    "correctReason": "Luíza manifestou desinteresse na inicial, mas Ricardo declarou interesse na audiência. A dispensa exige manifestação expressa de ambas as partes, conforme art. 334, § 4º, I. Portanto, a audiência deve ocorrer. Se Luíza não comparecer sem justificativa, poderá receber multa de até 2%, conforme § 8º.",
+    "alternatives": {
+      "A": "INCORRETA. A manifestação unilateral do autor não dispensa a audiência. O art. 334, § 4º, I, exige desinteresse expresso de ambas as partes.",
+      "B": "INCORRETA. Comparecer à audiência não obriga a parte a fazer acordo. A autocomposição é voluntária; o dever é comparecer, não aceitar proposta.",
+      "C": "INCORRETA. A ausência injustificada não leva à extinção do processo por falta de interesse processual. A consequência específica é a multa por ato atentatório à dignidade da justiça.",
+      "D": "CORRETA. A audiência deve ocorrer porque o réu manifestou interesse; a ausência injustificada da autora pode gerar multa, conforme art. 334, § 8º."
+    },
+    "trap": "A audiência só é dispensada quando ambos manifestam desinteresse. Uma parte sozinha não pode cancelar. Comparecer não significa aceitar acordo; faltar sem justificativa pode gerar multa de até 2%.",
+    "vade": "Vade Mecum: Código de Processo Civil → art. 334, §§ 4º, I, e 8º. A paginação varia conforme a edição.",
+    "example": "A autora marca na inicial que não quer conciliação, mas o réu pede audiência. O juiz deve designá-la. Se a autora faltar sem justificativa, pode ser multada; se comparecer, pode recusar a proposta e seguir com o processo.",
+    "status": "Fundamentação conferida no Código de Processo Civil. Gabarito definitivo do caderno Tipo 2: D."
+  },
+  "38-58": {
+    "title": "Omissão de socorro pelo condutor envolvido em acidente",
+    "subject": "Direito Penal",
+    "correct": "A",
+    "summary": "Mesmo que o condutor não tenha causado o acidente e o resultado morte decorra de culpa exclusiva da vítima ou de causa independente, ele pode responder pelo crime autônomo de omissão de socorro se, estando envolvido no acidente com vítima e podendo fazê-lo, deixar de prestar ou providenciar auxílio. A omissão de socorro não exige que o agente tenha causado o acidente.",
+    "basis": "Código de Trânsito Brasileiro, art. 304, redação vigente na data da prova: deixar o condutor do veículo, na ocasião do acidente, de prestar imediato socorro à vítima, ou, não podendo fazê-lo diretamente, por justa causa, deixar de solicitar auxílio da autoridade pública. Art. 302, § 1º, III: causa de aumento do homicídio culposo no trânsito quando o agente deixa de prestar socorro, se podia fazê-lo sem risco pessoal. Código Penal, art. 13, § 1º: a superveniência de causa relativamente independente exclui a imputação quando, por si só, produziu o resultado. O crime do art. 304 do CTB é autônomo e omissivo próprio.",
+    "correctReason": "Bruno dirigia corretamente e o acidente foi provocado pela manobra irregular de André, que estava alcoolizado. A morte decorreu da eletrocussão por fio rompido, não de conduta culposa de Bruno na direção. A concausa independente afasta a imputação do homicídio culposo. Contudo, Bruno estava envolvido no acidente com vítima e, podendo solicitar auxílio no posto policial que avistou, deixou de fazê-lo. Por isso, responde pelo crime autônomo de omissão de socorro do art. 304 do CTB.",
+    "alternatives": {
+      "A": "CORRETA. A culpa exclusiva da vítima e a causa independente afastam o homicídio culposo, mas não eliminam o dever autônomo de prestar ou providenciar socorro. Bruno pode responder pelo art. 304 do CTB.",
+      "B": "INCORRETA. A concausa independente pode afastar o homicídio culposo, mas a violenta emoção não torna atípica a omissão de socorro. O art. 304 é delito autônomo.",
+      "C": "INCORRETA. Não há homicídio culposo imputável a Bruno, pois ele conduzia dentro das regras e a morte decorreu de eletrocussão por fio rompido, causa independente. Também não cabe a majorante vinculada ao homicídio culposo.",
+      "D": "INCORRETA. Não há base para imputar homicídio culposo, pois o acidente decorreu da conduta da vítima e a causa da morte foi independente. O delito cabível é a omissão de socorro."
+    },
+    "trap": "Separe o resultado do acidente do dever de assistência. A culpa exclusiva da vítima ou uma concausa independente pode afastar homicídio culposo, mas não elimina o dever do condutor envolvido de prestar ou providenciar socorro.",
+    "vade": "Vade Mecum: Código de Trânsito Brasileiro → arts. 302, § 1º, III, e 304 (considere a redação vigente em 26/02/2023); Código Penal → art. 13, § 1º. A paginação varia conforme a edição.",
+    "example": "Um motorista é envolvido em acidente causado por outro condutor. A vítima morre por causa independente, mas o primeiro motorista, podendo chamar ajuda, vai embora sem comunicar às autoridades. Mesmo sem responder pela morte, pode responder por omissão de socorro.",
+    "status": "Fundamentação conferida no CTB e no Código Penal, considerando a redação vigente na data da prova. Gabarito definitivo do caderno Tipo 2: A."
+  },
+  "38-59": {
+    "title": "Suspensão condicional da pena em violência doméstica",
+    "subject": "Direito Penal",
+    "correct": "B",
+    "summary": "A Lei Maria da Penha impede a aplicação de institutos despenalizadores da Lei 9.099/1995, como transação penal e suspensão condicional do processo. Essa vedação não se confunde com a suspensão condicional da pena (sursis), prevista no Código Penal, que pode ser concedida se presentes seus requisitos legais.",
+    "basis": "Código Penal, art. 77: a execução da pena privativa de liberdade não superior a dois anos pode ser suspensa, pelo período de dois a quatro anos, desde que preenchidos os requisitos legais. Lei 11.340/2006 (Lei Maria da Penha), art. 41: aos crimes praticados com violência doméstica e familiar contra a mulher não se aplica a Lei 9.099/1995. STJ, Súmula 536: a suspensão condicional do processo e a transação penal não se aplicam aos delitos sujeitos ao rito da Lei Maria da Penha. STJ, Súmula 588: a prática de crime ou contravenção penal contra a mulher com violência ou grave ameaça no ambiente doméstico impede a substituição da pena privativa de liberdade por restritiva de direitos.",
+    "correctReason": "Luís Alberto é primário e recebeu pena de oito meses de detenção, em regime inicial aberto. A pena não supera dois anos e, em tese, pode ser suspensa pelo sursis, se preenchidos os demais requisitos do art. 77 do CP. A vedação da Lei Maria da Penha alcança a suspensão condicional do processo e a transação penal, não a suspensão condicional da pena após condenação. A substituição por restritiva de direitos é vedada pela Súmula 588 do STJ quando há violência ou grave ameaça contra mulher no ambiente doméstico.",
+    "alternatives": {
+      "A": "INCORRETA. A substituição da pena privativa de liberdade por restritiva de direitos é vedada quando o crime envolve violência ou grave ameaça contra mulher no ambiente doméstico, conforme Súmula 588 do STJ.",
+      "B": "CORRETA. O sursis da pena, previsto no art. 77 do CP, pode ser pleiteado após a condenação, desde que preenchidos seus requisitos. Ele não se confunde com a suspensão condicional do processo vedada pela Lei Maria da Penha.",
+      "C": "INCORRETA. A suspensão condicional do processo é vedada nos delitos sujeitos à Lei Maria da Penha, conforme art. 41 da Lei 11.340/2006 e Súmula 536 do STJ.",
+      "D": "INCORRETA. A substituição por multa também é forma de substituição da pena privativa de liberdade, sujeita às limitações legais e jurisprudenciais. O benefício cabível, no caso, é o sursis da pena."
+    },
+    "trap": "Atenção aos nomes parecidos: suspensão condicional do processo (antes da condenação) é vedada pela Súmula 536/STJ; suspensão condicional da pena, ou sursis (depois da condenação), pode ser aplicada se preenchidos os requisitos do art. 77 do CP.",
+    "vade": "Vade Mecum: Código Penal → art. 77; Lei 11.340/2006 → art. 41. Jurisprudência: STJ, Súmulas 536 e 588. A paginação varia conforme a edição.",
+    "example": "Um réu primário é condenado a oito meses de detenção por lesão corporal em contexto de violência doméstica. Não pode receber suspensão condicional do processo nem substituição por restritiva de direitos, mas pode pleitear sursis da pena se preencher os requisitos do art. 77 do CP.",
+    "status": "Fundamentação conferida no Código Penal, na Lei Maria da Penha e nas Súmulas 536 e 588 do STJ. Gabarito definitivo do caderno Tipo 2: B."
+  },
+  "38-60": {
+    "title": "Erro de tipo inescusável: exclusão do dolo, com possível punição culposa",
+    "subject": "Direito Penal",
+    "correct": "B",
+    "summary": "Alan confundiu o gato doméstico com um filhote de animal selvagem, incorrendo em erro sobre elemento do tipo. Como deixou de adotar as cautelas exigíveis para identificar o animal, o erro é evitável ou inescusável: exclui o dolo, mas permite responsabilização por crime culposo se houver previsão legal.",
+    "basis": "Código Penal, art. 20, caput: o erro sobre elemento constitutivo do tipo legal de crime exclui o dolo, mas permite a punição por crime culposo, se previsto em lei. Art. 20, § 1º: erro plenamente justificado pelas circunstâncias pode excluir a culpabilidade quando o agente supõe situação de fato que, se existisse, tornaria a ação legítima; se o erro deriva de culpa e o fato é punível como crime culposo, não há isenção. Art. 18, II: crime culposo ocorre quando o agente dá causa ao resultado por imprudência, negligência ou imperícia.",
+    "correctReason": "Alan acreditava que o animal era um filhote de onça e que deveria removê-lo, mas não levou o animal ao Centro de Triagem, como era o procedimento adequado. A falta de cautela torna o erro evitável. Pelo art. 20 do CP, o erro sobre elemento do tipo exclui o dolo, mas admite punição culposa quando prevista em lei. Não se trata de erro de proibição nem de descriminante putativa plenamente justificada.",
+    "alternatives": {
+      "A": "INCORRETA. Não é erro de tipo permissivo: Alan não supôs situação fática que justificasse a conduta sob uma excludente de ilicitude. Ele se enganou sobre a espécie do animal.",
+      "B": "CORRETA. O erro é inescusável porque poderia ter sido evitado com as cautelas devidas. Exclui o dolo, mas permite punição culposa se houver tipo penal culposo previsto.",
+      "C": "INCORRETA. Para excluir dolo e culpa, o erro deve ser plenamente justificado pelas circunstâncias. O enunciado informa que Alan deixou de adotar o procedimento adequado, o que revela falta de cautela.",
+      "D": "INCORRETA. Não é erro de proibição, pois Alan não desconhecia a ilicitude da conduta; enganou-se sobre elemento fático do tipo, a espécie do animal."
+    },
+    "trap": "Erro de tipo x erro de proibição: erro sobre a espécie do animal = erro de tipo (art. 20); desconhecer que a conduta é proibida = erro de proibição (art. 21). Se o erro de tipo é evitável, exclui dolo, mas pode haver culpa se prevista.",
+    "vade": "Vade Mecum: Código Penal → arts. 18, II, e 20, caput e § 1º; compare com art. 21. A paginação varia conforme a edição.",
+    "example": "Um agente recolhe um animal achando que é silvestre, mas poderia ter identificado facilmente que era doméstico se tivesse observado sinais e seguido o procedimento técnico. O erro pode excluir o dolo, mas não necessariamente a culpa.",
+    "status": "Fundamentação conferida no Código Penal. Gabarito definitivo do caderno Tipo 2: B."
   }
 }
