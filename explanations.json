@@ -6528,5 +6528,141 @@
     "trap": "Não confunda os registros: limitações aos poderes do gerente são arquivadas e averbadas no Registro Público de Empresas Mercantis, não no Registro de Títulos e Documentos.",
     "vade": "Vade Mecum: Código Civil, arts. 1.172, 1.173 e 1.174.",
     "status": "Fundamentação individualizada. Gabarito cadastrado: A."
+  },
+  "41-49": {
+    "title": "Falência de empresário que alega ter encerrado atividades",
+    "subject": "Direito Empresarial",
+    "correct": "B",
+    "summary": "A cessação das atividades empresariais há mais de dois anos pode impedir a falência, mas deve ser comprovada por documento hábil do Registro Público de Empresas. A simples alegação de encerramento, sem cancelamento ou prova registral, não basta.",
+    "basis": "Lei 11.101/2005, arts. 1º, 94, I, e 96, VIII.",
+    "correctReason": "A alternativa B está correta. O art. 96, VIII, permite afastar o pedido de falência quando o requerido prova a cessação das atividades empresariais há mais de dois anos, por documento hábil do Registro Público de Empresas. Valério apenas alegou que encerrou as atividades em 2020 e não comprovou o cancelamento ou a situação registral. Assim, a alegação não impede, por si só, a decretação da falência, presentes os demais requisitos do art. 94, I.",
+    "alternatives": {
+      "A": "INCORRETA. A cessação de fato não transforma automaticamente o empresário em irregular. A situação deve ser examinada à luz do registro e da prova documental exigida pela Lei de Falências.",
+      "B": "CORRETA. Sem prova documental hábil da cessação das atividades há mais de dois anos, a defesa do art. 96, VIII, não fica demonstrada.",
+      "C": "INCORRETA. A alegação de encerramento há mais de dois anos não basta. A lei exige comprovação por documento hábil do Registro Público de Empresas.",
+      "D": "INCORRETA. O cancelamento do registro não é requisito absoluto para que a falência seja decretada. O ponto é a prova da cessação das atividades nos termos do art. 96, VIII."
+    },
+    "trap": "A banca cobra prova, não apenas a alegação de encerramento. Para afastar a falência pelo decurso de mais de dois anos, é necessário documento hábil do Registro Público de Empresas.",
+    "vade": "Vade Mecum: Lei 11.101/2005, arts. 94, I, e 96, VIII.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: B."
+  },
+  "41-50": {
+    "title": "Administrador em sociedade limitada unipessoal",
+    "subject": "Direito Empresarial",
+    "correct": "C",
+    "summary": "A sociedade limitada, inclusive unipessoal, pode designar administrador em ato separado, observadas as regras legais de nomeação e registro.",
+    "basis": "Código Civil, arts. 1.052, §§ 1º e 2º; 1.060; 1.061; e 1.062.",
+    "correctReason": "A alternativa C está correta. A possibilidade de designar administrador em ato separado é compatível com a sociedade limitada unipessoal e com a pluripessoal. A limitada unipessoal segue, no que couber, as disposições do contrato social e as regras da sociedade limitada, conforme art. 1.052, § 2º.",
+    "alternatives": {
+      "A": "INCORRETA. Reunião ou assembleia pressupõe deliberação de sócios e não é estrutura necessária à limitada unipessoal, na qual as decisões cabem ao sócio único.",
+      "B": "INCORRETA. O distrato como forma de dissolução pressupõe manifestação dos sócios em sociedade pluripessoal; na limitada unipessoal, a extinção não depende de distrato entre várias pessoas.",
+      "C": "CORRETA. O administrador pode ser nomeado no contrato social ou em ato separado, regra aplicável também à limitada unipessoal.",
+      "D": "INCORRETA. A solidariedade pela exata estimação dos bens conferidos ao capital social, prevista no art. 1.055, § 1º, pressupõe pluralidade de sócios e não se aplica da mesma forma à limitada unipessoal."
+    },
+    "trap": "Na limitada unipessoal, não há assembleia ou reunião de sócios como regra prática. A nomeação de administrador em ato separado continua possível.",
+    "vade": "Vade Mecum: Código Civil, arts. 1.052, §§ 1º e 2º, 1.060, 1.061 e 1.062.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: C."
+  },
+  "41-51": {
+    "title": "Competência do Juizado Especial para despejo para uso próprio",
+    "subject": "Direito Processual Civil",
+    "correct": "C",
+    "summary": "A Lei 9.099/1995 inclui expressamente entre as causas de menor complexidade a ação de despejo para uso próprio, que pode tramitar no Juizado Especial Cível.",
+    "basis": "Lei 9.099/1995, art. 3º, inciso III.",
+    "correctReason": "A alternativa C está correta. O art. 3º, III, da Lei 9.099/1995 atribui aos Juizados Especiais Cíveis competência para conciliar, processar e julgar a ação de despejo para uso próprio. A hipótese do enunciado corresponde exatamente à previsão legal.",
+    "alternatives": {
+      "A": "INCORRETA. A ação de despejo para uso próprio está expressamente incluída na competência do Juizado Especial Cível.",
+      "B": "INCORRETA. Nem toda ação de despejo está excluída dos Juizados. A lei prevê especificamente a ação de despejo para uso próprio.",
+      "C": "CORRETA. O despejo para uso próprio é hipótese expressa do art. 3º, III, da Lei 9.099/1995.",
+      "D": "INCORRETA. A lei não prevê genericamente todas as ações de despejo ou ações de natureza alimentar. A previsão específica é a ação de despejo para uso próprio."
+    },
+    "trap": "Não generalize: a lei não coloca qualquer ação de despejo no Juizado. A hipótese expressa é o despejo para uso próprio.",
+    "vade": "Vade Mecum: Lei 9.099/1995, art. 3º, III.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: C."
+  },
+  "41-52": {
+    "title": "Julgamento antecipado parcial do mérito e agravo de instrumento",
+    "subject": "Direito Processual Civil",
+    "correct": "A",
+    "summary": "O juiz pode julgar antecipadamente parte do mérito quando um dos pedidos ou parcela dele estiver incontroverso ou em condições de imediato julgamento. A decisão é interlocutória e impugnável por agravo de instrumento.",
+    "basis": "Código de Processo Civil, arts. 356, § 5º; 357, § 1º; 1.015, II.",
+    "correctReason": "A alternativa A está correta. O juiz julgou o pedido de divórcio e determinou o prosseguimento quanto aos alimentos, caracterizando julgamento antecipado parcial do mérito (art. 356). A decisão interlocutória que julga parcialmente o mérito é impugnável por agravo de instrumento, conforme § 5º do art. 356 e art. 1.015, II.",
+    "alternatives": {
+      "A": "CORRETA. A decisão interlocutória que julga parcialmente o mérito pode ser atacada por agravo de instrumento.",
+      "B": "INCORRETA. O CPC limita a três o número de testemunhas por fato e a dez no total, conforme art. 357, § 6º. A alternativa indica números diferentes.",
+      "C": "INCORRETA. O prazo comum para pedir esclarecimentos ou ajustes da decisão de saneamento é de cinco dias, não dez, conforme art. 357, § 1º.",
+      "D": "INCORRETA. O CPC admite expressamente o julgamento antecipado parcial do mérito. Não é necessário aguardar a instrução de todos os pedidos cumulados."
+    },
+    "trap": "Dois prazos e um recurso: saneamento pode ser ajustado em 5 dias; até 3 testemunhas por fato e 10 no total; julgamento parcial do mérito é atacado por agravo de instrumento.",
+    "vade": "Vade Mecum: CPC, arts. 356, § 5º, 357, §§ 1º e 6º, e 1.015, II.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: A."
+  },
+  "41-53": {
+    "title": "Impedimento do juiz que atuou no mesmo processo como membro do MP",
+    "subject": "Direito Processual Civil",
+    "correct": "D",
+    "summary": "É impedido de exercer a jurisdição o juiz que atuou no processo como membro do Ministério Público. O impedimento alcança a atuação no processo como um todo, não apenas a prolação da sentença.",
+    "basis": "Código de Processo Civil, art. 144, II; art. 146 (arguição de impedimento).",
+    "correctReason": "A alternativa D está correta. O art. 144, II, do CPC impede o juiz de exercer suas funções no processo em que interveio como membro do Ministério Público. A lei não estabelece prazo de dez anos para afastar o impedimento. Bernardo não pode praticar atos decisórios no processo em que atuou como promotor.",
+    "alternatives": {
+      "A": "INCORRETA. O decurso de mais de dez anos não afasta a hipótese legal de impedimento. A lei não prevê prazo de superação.",
+      "B": "INCORRETA. O impedimento não se limita à sentença. O juiz não pode proferir decisões interlocutórias no processo em que atuou como membro do MP.",
+      "C": "INCORRETA. Não há exceção que permita decisões interlocutórias, salvo tutela provisória. O impedimento alcança a atuação jurisdicional no processo.",
+      "D": "CORRETA. A atuação anterior como membro do Ministério Público no mesmo processo configura impedimento, vedando decisões interlocutórias e sentença."
+    },
+    "trap": "Impedimento é objetivo e não desaparece pelo tempo. Se o juiz atuou no mesmo processo como promotor, não pode atuar como juiz naquele processo.",
+    "vade": "Vade Mecum: CPC, art. 144, II, e art. 146.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: D."
+  },
+  "41-54": {
+    "title": "Assistência simples do sublocatário na ação de despejo",
+    "subject": "Direito Processual Civil",
+    "correct": "D",
+    "summary": "O terceiro que possui interesse jurídico em que uma das partes vença pode ingressar como assistente simples. O sublocatário tem relação jurídica própria com o locatário, mas sofre efeitos reflexos do resultado da ação de despejo entre locador e locatário.",
+    "basis": "Código de Processo Civil, arts. 119 e 121; Lei 8.245/1991, art. 15.",
+    "correctReason": "A alternativa D está correta. A relação discutida diretamente na ação de despejo é a locação entre Pedro e João. Luiz é sublocatário e tem interesse jurídico no resultado, pois a decisão pode repercutir em sua situação, mas não integra a mesma relação material entre locador e locatário. Por isso, sua intervenção é como assistente simples.",
+    "alternatives": {
+      "A": "INCORRETA. A alternativa identifica assistência litisconsorcial, mas a tutela de Luiz é indireta e sua relação jurídica não é a mesma discutida entre Pedro e João.",
+      "B": "INCORRETA. Embora conclua por assistência simples, justifica incorretamente dizendo que a relação material é a mesma. O sublocatário tem relação própria com o locatário.",
+      "C": "INCORRETA. Não há assistência litisconsorcial, pois Luiz não é titular da mesma relação jurídica material discutida entre locador e locatário.",
+      "D": "CORRETA. A assistência é simples porque o interesse jurídico do sublocatário é reflexo em relação à lide principal, sem identidade de relação material."
+    },
+    "trap": "A diferença está na relação jurídica: assistência simples = interesse jurídico reflexo; litisconsorcial = a decisão influencia relação jurídica da qual o assistente é titular diretamente discutida.",
+    "vade": "Vade Mecum: CPC, arts. 119 e 121. Confira a Lei 8.245/1991, art. 15, sobre sublocação.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: D."
+  },
+  "41-55": {
+    "title": "Requisitos da tutela de urgência",
+    "subject": "Direito Processual Civil",
+    "correct": "B",
+    "summary": "A tutela de urgência exige elementos que evidenciem simultaneamente a probabilidade do direito e o perigo de dano ou risco ao resultado útil do processo.",
+    "basis": "Código de Processo Civil, art. 300, caput e §§ 1º a 3º; art. 296.",
+    "correctReason": "A alternativa B está correta. O laudo médico demonstra o perigo de dano grave e iminente, enquanto a carteira do plano, a prova de adimplência e a negativa de cobertura contribuem para demonstrar a probabilidade do direito. Os dois requisitos do art. 300 devem estar presentes.",
+    "alternatives": {
+      "A": "INCORRETA. A probabilidade do direito, isoladamente, não basta para a tutela de urgência. Também é necessário perigo de dano ou risco ao resultado útil do processo.",
+      "B": "CORRETA. O art. 300 exige probabilidade do direito e perigo de dano ou risco ao resultado útil do processo.",
+      "C": "INCORRETA. A decisão que concede tutela de urgência deve ser fundamentada, inclusive quanto à presença dos requisitos legais. A urgência não dispensa motivação.",
+      "D": "INCORRETA. A estabilização prevista no art. 304 relaciona-se à tutela antecipada antecedente concedida e não impugnada por recurso. A negativa da tutela não gera estabilização e a decisão interlocutória é impugnável por agravo de instrumento."
+    },
+    "trap": "A tutela de urgência exige dois requisitos cumulativos: probabilidade do direito + perigo de dano ou risco ao resultado útil. Não basta apenas um deles.",
+    "vade": "Vade Mecum: CPC, arts. 300, 296, 298 e 1.015, I; art. 304 para a estabilização da tutela antecipada antecedente.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: B."
+  },
+  "41-56": {
+    "title": "Técnica de ampliação do colegiado em julgamento não unânime",
+    "subject": "Direito Processual Civil",
+    "correct": "B",
+    "summary": "Quando o resultado da apelação não for unânime, o julgamento terá prosseguimento com a convocação de outros julgadores, em número suficiente para permitir a inversão do resultado inicial, assegurado às partes o direito de sustentar oralmente.",
+    "basis": "Código de Processo Civil, art. 942, caput e §§ 1º e 2º.",
+    "correctReason": "A alternativa B está correta. O art. 942 determina a ampliação do colegiado quando o resultado da apelação for não unânime. O julgamento prossegue em sessão a ser designada com a presença de outros julgadores, convocados conforme o regimento interno, em número suficiente para possibilitar a inversão do resultado inicial.",
+    "alternatives": {
+      "A": "INCORRETA. O CPC/2015 substituiu os antigos embargos infringentes pela técnica de ampliação do colegiado do art. 942. Não se trata de recurso autônomo.",
+      "B": "CORRETA. Descreve o procedimento de ampliação do colegiado previsto no art. 942 do CPC.",
+      "C": "INCORRETA. O § 2º do art. 942 assegura às partes e a eventuais terceiros o direito de sustentar oralmente suas razões perante os novos julgadores.",
+      "D": "INCORRETA. A técnica não se aplica indistintamente a todos os procedimentos citados. O art. 942 prevê hipóteses específicas: apelação, ação rescisória quando o resultado for a rescisão da sentença, e agravo de instrumento nas condições legais; exclui, entre outros, IRDR, IAC e remessa necessária."
+    },
+    "trap": "Não chame de embargos infringentes: é técnica de ampliação do colegiado. Lembre também que há hipóteses específicas e que a sustentação oral é permitida perante os novos julgadores.",
+    "vade": "Vade Mecum: CPC, art. 942, caput e §§ 1º e 2º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: B."
   }
 }
