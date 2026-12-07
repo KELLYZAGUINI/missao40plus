@@ -9792,5 +9792,141 @@
     "trap": "Sócio retirante: dois anos contados da averbação até o ajuizamento da ação, e responsabilidade subsidiária em ordem legal.",
     "vade": "Vade: CLT, art. 10-A; Código Civil, art. 1.003, parágrafo único.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-1": {
+    "title": "Vedação à divulgação conjunta da advocacia com outra atividade",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "A",
+    "basis": "Lei 8.906/1994, art. 1º, § 3º; Código de Ética e Disciplina, arts. 39 e 40.",
+    "summary": "É vedada a divulgação da advocacia em conjunto com outra atividade, ainda que haja afinidade ou que a publicidade seja sóbria e feita em rede social.",
+    "correctReason": "A advocacia não pode ser divulgada em conjunto com consultoria empresarial. O art. 1º, § 3º, do Estatuto veda a divulgação da advocacia em conjunto com outra atividade. A restrição vale para panfletos e redes sociais.",
+    "alternatives": {
+      "A": "CORRETA. A divulgação conjunta da advocacia com qualquer outra atividade é vedada.",
+      "B": "INCORRETA. A proibição não depende do meio de divulgação; também alcança redes sociais.",
+      "C": "INCORRETA. A afinidade entre as atividades não autoriza sociedade ou divulgação conjunta com não advogado.",
+      "D": "INCORRETA. Sobriedade e ausência de indução a erro não afastam a vedação expressa."
+    },
+    "trap": "Não importa se é panfleto ou Instagram: advocacia não pode ser divulgada junto com consultoria empresarial.",
+    "vade": "Vade: Estatuto da OAB, art. 1º, § 3º; Código de Ética, arts. 39 e 40.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-2": {
+    "title": "Nulidade de atos privativos praticados por não inscrito ou advogado suspenso",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "A",
+    "basis": "Lei 8.906/1994, arts. 3º, 4º, parágrafo único, e 37; Código Civil, art. 166.",
+    "summary": "Consultoria jurídica e representação judicial são atividades privativas da advocacia. Atos praticados por pessoa não inscrita ou por advogado suspenso são nulos.",
+    "correctReason": "Helena não possui inscrição na OAB e André está suspenso. Ambos praticaram atos privativos da advocacia, que são nulos conforme art. 4º, parágrafo único, do Estatuto.",
+    "alternatives": {
+      "A": "CORRETA. Os atos privativos praticados por André durante a suspensão são nulos; a mesma nulidade alcança os atos de Helena sem inscrição.",
+      "B": "INCORRETA. A autorização do cliente não substitui a inscrição profissional exigida por lei.",
+      "C": "INCORRETA. Consultoria jurídica também é atividade privativa da advocacia, ainda que extrajudicial.",
+      "D": "INCORRETA. O conhecimento jurídico não autoriza pessoa sem inscrição a praticar atos privativos, nem torna os atos meramente anuláveis."
+    },
+    "trap": "Sem inscrição ou durante suspensão: atos privativos são nulos. Autorização do cliente não regulariza.",
+    "vade": "Vade: Estatuto da OAB, arts. 3º e 4º, parágrafo único.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-3": {
+    "title": "Incompatibilidade do titular de serventia extrajudicial",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "C",
+    "basis": "Lei 8.906/1994, art. 28, IV; art. 27.",
+    "summary": "O exercício de atividade notarial e de registro é incompatível com a advocacia, inclusive em causa própria.",
+    "correctReason": "Tarcísio assumiu titularidade de tabelionato e ofício de registro. O art. 28, IV, do Estatuto declara incompatíveis com a advocacia os ocupantes de cargos ou funções vinculados direta ou indiretamente a atividade notarial e de registro. A incompatibilidade é total.",
+    "alternatives": {
+      "A": "INCORRETA. Não existe autorização para advogar em causa própria durante a incompatibilidade.",
+      "B": "INCORRETA. O exercício da atividade notarial gera incompatibilidade total.",
+      "C": "CORRETA. A incompatibilidade impede o exercício da advocacia inclusive em causa própria.",
+      "D": "INCORRETA. Não se trata de mero impedimento contra certas entidades; é incompatibilidade total."
+    },
+    "trap": "Notário e registrador: incompatibilidade total, inclusive para causa própria.",
+    "vade": "Vade: Estatuto da OAB, arts. 27 e 28, IV.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-4": {
+    "title": "Jornada e adicional de horas extras do advogado empregado",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "C",
+    "basis": "Lei 8.906/1994, art. 20, caput e § 2º; CLT, art. 59.",
+    "summary": "A jornada do advogado empregado é de quatro horas contínuas por dia e vinte horas semanais, salvo dedicação exclusiva ou acordo/convenção coletiva. As horas extras têm adicional mínimo de 100%.",
+    "correctReason": "O art. 20 do Estatuto fixa jornada de quatro horas contínuas e vinte horas semanais, salvo dedicação exclusiva ou ajuste coletivo. O § 2º estabelece adicional mínimo de 100% para horas extras. O contrato de Jéssica, com dez horas por dia e adicional de 50%, contraria a regra legal descrita.",
+    "alternatives": {
+      "A": "INCORRETA. A jornada de 40 horas semanais não é automaticamente válida sem regime de dedicação exclusiva ou negociação coletiva, e o adicional de 50% é inferior ao mínimo legal do Estatuto.",
+      "B": "INCORRETA. A jornada diária não pode ser ampliada para dez horas apenas porque a semana tem quatro dias.",
+      "C": "CORRETA. A jornada regular não pode exceder quatro horas contínuas e o adicional de horas extras é de, no mínimo, 100%, salvo exceções legais.",
+      "D": "INCORRETA. A jornada de dez horas não é validada apenas pelo total semanal de 40 horas; a regra estatutária deve ser observada."
+    },
+    "trap": "Advogado empregado: 4 horas/dia e 20 horas/semana, salvo exceção legal; hora extra com adicional mínimo de 100%.",
+    "vade": "Vade: Estatuto da OAB, art. 20, caput e § 2º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-5": {
+    "title": "Quórum e prescrição da infração de falsa prova para inscrição na OAB",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "B",
+    "basis": "Lei 8.906/1994, arts. 34, XXVI, 38, II e parágrafo único, e 43.",
+    "summary": "A utilização de documento falso para obter inscrição na OAB constitui infração punível com exclusão, cuja aplicação exige manifestação favorável de dois terços dos membros do Conselho Seccional competente.",
+    "correctReason": "A conduta de Marcos corresponde à utilização de documento falso para inscrição nos quadros da OAB. A sanção de exclusão depende de manifestação favorável de dois terços dos membros do Conselho Seccional, conforme art. 38, II e parágrafo único.",
+    "alternatives": {
+      "A": "INCORRETA. A competência disciplinar originária é, em regra, do Conselho Seccional onde ocorreu a infração, não do Conselho Federal apenas pela gravidade.",
+      "B": "CORRETA. A exclusão exige quórum de dois terços dos membros do Conselho Seccional competente.",
+      "C": "INCORRETA. A conduta pode ensejar exclusão, não suspensão até apresentação de documento idôneo cumulada automaticamente com multa.",
+      "D": "INCORRETA. O prazo prescricional de cinco anos conta-se da constatação oficial do fato, e não necessariamente da data do último uso do documento."
+    },
+    "trap": "Exclusão da OAB: quórum de 2/3 do Conselho Seccional. Prescrição conta da constatação oficial da infração.",
+    "vade": "Vade: Estatuto da OAB, arts. 34, XXVI, 38, II e parágrafo único, e 43.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-6": {
+    "title": "Sigilo profissional do advogado mesmo após o fim da relação",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "A",
+    "basis": "Lei 8.906/1994, art. 7º, XIX; Código de Ética e Disciplina, arts. 35 a 38.",
+    "summary": "O advogado pode recusar-se a depor como testemunha sobre fato relacionado a pessoa de quem seja ou tenha sido advogado, mesmo quando autorizado pelo cliente.",
+    "correctReason": "O sigilo profissional persiste após o encerramento do mandato. O art. 7º, XIX, garante ao advogado o direito de recusar depoimento sobre fato relacionado a pessoa de quem seja ou tenha sido advogado, ainda que autorizado pelo ex-cliente.",
+    "alternatives": {
+      "A": "CORRETA. João pode recusar-se a depor mesmo que Pedro autorize ou solicite o depoimento.",
+      "B": "INCORRETA. A autorização do cliente não obriga o advogado a revelar informação protegida pelo sigilo.",
+      "C": "INCORRETA. A gravidade do crime não elimina o direito do advogado de resguardar o sigilo profissional.",
+      "D": "INCORRETA. O dever de sigilo e a prerrogativa de recusa permanecem após o fim da relação profissional."
+    },
+    "trap": "Sigilo não termina com o mandato. O advogado pode recusar depor sobre ex-cliente, mesmo autorizado.",
+    "vade": "Vade: Estatuto da OAB, art. 7º, XIX; Código de Ética, arts. 35 a 38.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-7": {
+    "title": "Direitos da advogada lactante no ambiente forense",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "D",
+    "basis": "Lei 8.906/1994, art. 7º-A, II; Lei 13.363/2016.",
+    "summary": "A advogada lactante tem direito de acesso a creche, onde houver, ou a local adequado ao atendimento das necessidades do bebê.",
+    "correctReason": "O art. 7º-A, II, do Estatuto assegura à advogada lactante, adotante ou que der à luz acesso a creche, onde houver, ou a local adequado para atender às necessidades do bebê.",
+    "alternatives": {
+      "A": "INCORRETA. A vaga reservada em garagem é direito da advogada gestante, não especificamente da lactante na hipótese descrita.",
+      "B": "INCORRETA. A suspensão de prazos processuais é direito da advogada que der à luz, desde que seja a única patrona e haja notificação, mas não é o direito específico pedido na questão.",
+      "C": "INCORRETA. A dispensa de detectores de metais e raios X é direito da advogada gestante, não da lactante.",
+      "D": "CORRETA. A advogada lactante tem direito a creche, onde houver, ou local adequado para atendimento do bebê."
+    },
+    "trap": "Diferencie: gestante tem preferência de vaga e acesso sem detector; lactante tem acesso a creche/local adequado.",
+    "vade": "Vade: Estatuto da OAB, art. 7º-A, II; Lei 13.363/2016.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-8": {
+    "title": "Impossibilidade de integrar sociedade de advogados e sociedade unipessoal na mesma Seccional",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "B",
+    "basis": "Lei 8.906/1994, art. 15, § 4º.",
+    "summary": "O advogado não pode integrar simultaneamente sociedade de advogados e sociedade unipessoal de advocacia com sede ou filial na mesma área territorial do Conselho Seccional.",
+    "correctReason": "Pedro já possui sociedade unipessoal registrada no Estado Alfa. Não pode integrar outra sociedade de advogados na mesma área territorial da Seccional, ainda que prometa evitar conflito de interesses. Deve encerrar ou alterar sua participação para aceitar o convite.",
+    "alternatives": {
+      "A": "INCORRETA. A vedação não depende de atuar nos mesmos processos ou de existir conflito concreto.",
+      "B": "CORRETA. Para integrar a sociedade de Abraão na mesma Seccional, Pedro deve deixar de manter a sociedade unipessoal.",
+      "C": "INCORRETA. Declaração de independência não afasta a proibição expressa do art. 15, § 4º.",
+      "D": "INCORRETA. A abertura de filial em outra área não resolve a vedação se a sociedade continuar com sede ou filial na mesma área territorial."
+    },
+    "trap": "A vedação é territorial e objetiva: não pode ter sociedade unipessoal e sociedade de advogados na mesma Seccional.",
+    "vade": "Vade: Estatuto da OAB, art. 15, § 4º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
