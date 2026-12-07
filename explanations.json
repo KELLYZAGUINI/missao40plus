@@ -2642,5 +2642,95 @@
     "vade": "Vade Mecum: Constituição Federal → art. 109, IX; Código de Processo Penal → art. 89; Código Penal → art. 7º, II, c. A paginação varia conforme a edição.",
     "example": "Se um crime ocorre em alto-mar dentro de navio brasileiro e a primeira parada após o fato é Recife, a Justiça Federal de Recife é competente. A cidade de partida e o destino final não alteram o critério do art. 89 do CPP.",
     "status": "Fundamentação conferida na Constituição Federal, no CPP e no Código Penal. Gabarito definitivo do caderno Tipo 2: C."
+  },
+  "38-66": {
+    "title": "Receptação e preço muito inferior ao valor de mercado",
+    "subject": "Direito Penal",
+    "correct": "A",
+    "summary": "Adquirir bem por preço muito inferior ao valor de mercado é circunstância relevante para indicar que o objeto pode ter origem criminosa. O Código Penal prevê expressamente que a desproporção entre valor e preço pode caracterizar receptação culposa, quando o agente deveria presumir a origem ilícita da coisa.",
+    "basis": "Código Penal, art. 180, caput: adquirir, receber, transportar, conduzir ou ocultar coisa que sabe ser produto de crime configura receptação dolosa. Art. 180, § 3º: adquirir ou receber coisa que, por sua natureza ou pela desproporção entre o valor e o preço, ou pela condição de quem oferece, deve presumir-se obtida por meio criminoso configura receptação culposa. Art. 180, § 5º: disciplina a isenção de pena em hipóteses específicas de receptação culposa, conforme o caso.",
+    "correctReason": "Mauro comprou celular de origem suspeita por valor muito inferior ao de mercado, sem nota fiscal e de pessoa desconhecida. A desproporção entre valor e preço é um dos sinais expressamente mencionados no art. 180, § 3º, do CP, capaz de indicar que o bem deveria ser presumido como produto de crime. O preço baixo não prova automaticamente o dolo, mas constitui indício relevante para a investigação e para a análise da receptação.",
+    "alternatives": {
+      "A": "CORRETA. A desproporção entre o valor de mercado e o preço pago é circunstância expressamente prevista no art. 180, § 3º, como elemento indicativo de receptação culposa.",
+      "B": "INCORRETA. A receptação não exige que o agente participe do crime antecedente. Basta adquirir, receber, transportar, conduzir ou ocultar coisa produto de crime, com os elementos subjetivos do tipo.",
+      "C": "INCORRETA. A ausência de nota fiscal não torna a aquisição automaticamente lícita nem impede a caracterização de receptação. A análise considera o conjunto de circunstâncias, inclusive preço e condição do vendedor.",
+      "D": "INCORRETA. A receptação pode ser culposa, conforme art. 180, § 3º. Não é necessário provar sempre conhecimento efetivo da origem criminosa para qualquer modalidade."
+    },
+    "trap": "Preço muito abaixo do mercado é sinal de alerta previsto no art. 180, § 3º. Para receptação dolosa, o agente sabe da origem criminosa; para culposa, as circunstâncias indicam que deveria presumir essa origem.",
+    "vade": "Vade Mecum: Código Penal → art. 180, caput e §§ 3º e 5º. A paginação varia conforme a edição.",
+    "example": "Uma pessoa compra celular novo por uma fração do preço normal, sem nota fiscal e de vendedor que não sabe explicar a origem. A desproporção pode indicar que ela deveria presumir a origem criminosa do bem, caracterizando receptação culposa.",
+    "status": "Fundamentação conferida no Código Penal. Gabarito definitivo do caderno Tipo 2: A."
+  },
+  "38-67": {
+    "title": "Embargos de terceiro contra sequestro de bem adquirido de boa-fé",
+    "subject": "Processo Penal",
+    "correct": "B",
+    "summary": "O terceiro que adquiriu onerosamente bem posteriormente sequestrado em investigação criminal pode opor embargos ao sequestro, alegando que o recebeu de boa-fé. O CPP prevê expressamente essa via para proteger terceiro adquirente oneroso de boa-fé.",
+    "basis": "Código de Processo Penal, art. 130, II: o sequestro poderá ser embargado pelo terceiro a quem os bens tenham sido transferidos a título oneroso, sob o fundamento de tê-los adquirido de boa-fé. Art. 131: disciplina as hipóteses de levantamento do sequestro. Art. 132: trata do sequestro de bens móveis quando cabível a medida.",
+    "correctReason": "Daniel comprou o imóvel de Sérgio por preço de mercado, antes da investigação e sem conhecer a origem ilícita dos valores usados na aquisição pelo antigo proprietário. Como terceiro adquirente a título oneroso e de boa-fé, pode opor embargos ao sequestro, nos termos do art. 130, II, do CPP, para demonstrar a boa-fé e requerer o levantamento da constrição.",
+    "alternatives": {
+      "A": "INCORRETA. O terceiro adquirente oneroso de boa-fé tem legitimidade expressa para embargar o sequestro, conforme art. 130, II, do CPP.",
+      "B": "CORRETA. O art. 130, II, permite ao terceiro a quem o bem foi transferido onerosamente embargar o sequestro com fundamento na boa-fé.",
+      "C": "INCORRETA. Mandado de segurança não é a via específica quando o CPP prevê embargos ao sequestro para o terceiro adquirente oneroso de boa-fé.",
+      "D": "INCORRETA. O terceiro não precisa demonstrar que o bem nunca teve qualquer relação com o acusado; deve demonstrar a aquisição onerosa e a boa-fé, nos termos do art. 130, II."
+    },
+    "trap": "Não confunda os fundamentos dos embargos: o acusado pode alegar que o bem não foi adquirido com proventos da infração (art. 130, I); o terceiro adquirente oneroso pode alegar boa-fé (art. 130, II).",
+    "vade": "Vade Mecum: Código de Processo Penal → arts. 125 a 132, especialmente art. 130, I e II. A paginação varia conforme a edição.",
+    "example": "Uma pessoa compra um imóvel por preço de mercado, registra a escritura e desconhece a origem criminosa do dinheiro do vendedor. Se o imóvel for sequestrado em investigação, pode opor embargos de terceiro alegando aquisição onerosa e boa-fé.",
+    "status": "Fundamentação conferida no Código de Processo Penal. Gabarito definitivo do caderno Tipo 2: B."
+  },
+  "38-68": {
+    "title": "Acesso policial a dados de celular sem autorização judicial",
+    "subject": "Processo Penal",
+    "correct": "C",
+    "summary": "Mandado de prisão não autoriza, por si só, busca e apreensão de aparelho celular nem acesso ao conteúdo de mensagens, fotos e arquivos armazenados. A apreensão e a análise de dados dependem de fundamento legal próprio e, em regra, de autorização judicial específica ou consentimento válido do titular. O acesso não autorizado pode tornar ilícitas as provas obtidas.",
+    "basis": "Constituição Federal, art. 5º, X e XII: proteção da intimidade, vida privada e sigilo de dados e comunicações, observadas as hipóteses legais de restrição. Código de Processo Penal, arts. 240 e 243: busca e apreensão dependem de mandado que indique os motivos, fins e local, com especificação do objeto da diligência. Marco Civil da Internet (Lei 12.965/2014), art. 7º, III: inviolabilidade e sigilo das comunicações privadas armazenadas, salvo por ordem judicial. Jurisprudência do STJ: acesso ao conteúdo de celular apreendido sem autorização judicial ou consentimento válido viola a intimidade e pode gerar prova ilícita.",
+    "correctReason": "Os policiais cumpriram mandado de prisão contra Roberto, mas o aparelho encontrado sobre a mesa pertencia a Gustavo, terceiro que não era alvo da ordem. O mandado de prisão não autorizava a busca do telefone nem o acesso às mensagens e arquivos. Como não houve autorização judicial específica ou consentimento válido, a análise do conteúdo violou a intimidade e produziu prova ilícita, que deve ser desentranhada, assim como as provas derivadas sem fonte independente.",
+    "alternatives": {
+      "A": "INCORRETA. O fato de o celular estar desbloqueado ou com a tela acesa não equivale a consentimento válido para vasculhar todo o conteúdo. A autorização para prender Roberto não autorizava acesso ao aparelho de Gustavo.",
+      "B": "INCORRETA. O encontro fortuito de provas não legitima uma busca originariamente ilegal. A descoberta casual só pode ser aproveitada se a diligência inicial for lícita e o acesso observar os limites legais.",
+      "C": "CORRETA. O mandado de prisão não autorizava busca e acesso ao conteúdo do celular de terceiro. Sem autorização judicial específica ou consentimento válido, a prova é ilícita.",
+      "D": "INCORRETA. A polícia não pode acessar livremente dados armazenados em celular apenas porque o aparelho foi encontrado no local do cumprimento de mandado de prisão. A intimidade e o sigilo de dados permanecem protegidos."
+    },
+    "trap": "Não confunda mandado de prisão com mandado de busca e apreensão. A ordem para prender uma pessoa não autoriza abrir e vasculhar o celular de terceiro. Aparelho desbloqueado não significa consentimento.",
+    "vade": "Vade Mecum: Constituição Federal → art. 5º, X e XII; CPP → arts. 240 e 243; Marco Civil da Internet (Lei 12.965/2014) → art. 7º, III. A paginação varia conforme a edição.",
+    "example": "A polícia vai cumprir mandado de prisão e encontra um celular desbloqueado pertencente a outra pessoa. Sem autorização judicial específica ou consentimento válido, não pode abrir conversas e arquivos para investigar; a prova obtida pode ser considerada ilícita.",
+    "status": "Fundamentação conferida na Constituição, no CPP, no Marco Civil da Internet e na jurisprudência sobre acesso a dados de celular. Gabarito definitivo do caderno Tipo 2: C."
+  },
+  "38-69": {
+    "title": "Salário-maternidade da empregada doméstica sem carência",
+    "subject": "Direito Previdenciário",
+    "correct": "A",
+    "summary": "A empregada doméstica é segurada obrigatória do RGPS e tem direito ao salário-maternidade independentemente de carência. Sete contribuições são suficientes para demonstrar filiação e qualidade de segurada, mas não existe número mínimo de contribuições a cumprir para esse benefício na categoria de empregada doméstica.",
+    "basis": "Lei 8.213/1991, art. 11, II: considera segurada obrigatória a pessoa que presta serviço de natureza contínua a pessoa ou família, no âmbito residencial desta, em atividades sem fins lucrativos, como empregada doméstica. Art. 26, VI, na redação vigente na data da prova: independe de carência a concessão do salário-maternidade para seguradas empregada, trabalhadora avulsa e empregada doméstica. Art. 71: salário-maternidade devido à segurada durante 120 dias, observadas as condições legais.",
+    "correctReason": "Maria trabalha como empregada doméstica e possui sete contribuições. O art. 26, VI, da Lei 8.213/1991, na redação aplicável ao exame, dispensa carência para salário-maternidade da empregada doméstica. Portanto, ela tem direito ao benefício se mantida a qualidade de segurada e preenchidos os demais requisitos, sem necessidade de completar dez contribuições.",
+    "alternatives": {
+      "A": "CORRETA. A empregada doméstica tem direito ao salário-maternidade independentemente de carência, conforme art. 26, VI, da Lei 8.213/1991.",
+      "B": "INCORRETA. O prazo de dez contribuições não se aplica à empregada doméstica. A lei dispensa carência para essa categoria.",
+      "C": "INCORRETA. O benefício não exige doze contribuições da empregada doméstica. O art. 26, VI, afasta a carência.",
+      "D": "INCORRETA. Não há carência de quinze contribuições para salário-maternidade da empregada doméstica. A lei dispensa carência."
+    },
+    "trap": "Não confunda empregada doméstica com contribuinte individual ou facultativa. Para empregada doméstica, o salário-maternidade independe de carência (art. 26, VI). A qualidade de segurada e os demais requisitos continuam relevantes.",
+    "vade": "Vade Mecum: Lei 8.213/1991 → arts. 11, II; 26, VI; e 71. Atenção: a questão cobra a redação vigente em 26/02/2023. A paginação varia conforme a edição.",
+    "example": "Uma trabalhadora doméstica com sete contribuições fica grávida. Ela não precisa completar dez ou quinze contribuições para receber salário-maternidade, pois a categoria está dispensada de carência pelo art. 26, VI.",
+    "status": "Fundamentação conferida na redação da Lei 8.213/1991 vigente na data da prova. Gabarito definitivo do caderno Tipo 2: A."
+  },
+  "38-70": {
+    "title": "Sócio administrador remunerado como segurado obrigatório contribuinte individual",
+    "subject": "Direito Previdenciário",
+    "correct": "B",
+    "summary": "O sócio administrador que exerce atividade de direção e recebe remuneração pelo trabalho (pró-labore) é segurado obrigatório do RGPS na categoria de contribuinte individual. A filiação decorre do exercício remunerado da atividade, não de opção pessoal, e não se confunde com a condição de empregado.",
+    "basis": "Lei 8.213/1991, art. 11, V, f: enquadra como contribuinte individual o diretor não empregado, o sócio-gerente e o sócio cotista que recebam remuneração decorrente de seu trabalho na empresa, entre outras pessoas. Lei 8.212/1991, art. 12, V, f: regra correspondente de filiação obrigatória. Decreto 3.048/1999, art. 9º, V: regulamenta o enquadramento do contribuinte individual.",
+    "correctReason": "Manoel exerce a administração da sociedade e recebe pró-labore mensal pelo trabalho. O art. 11, V, f, da Lei 8.213/1991 enquadra o sócio gerente/administrador remunerado como segurado obrigatório contribuinte individual. A filiação ao RGPS é obrigatória, independentemente de ele desejar ou não contribuir.",
+    "alternatives": {
+      "A": "INCORRETA. Manoel não é segurado facultativo, pois exerce atividade remunerada que o enquadra como segurado obrigatório. O facultativo só se filia se não estiver abrangido por atividade obrigatória.",
+      "B": "CORRETA. O sócio administrador que recebe remuneração decorrente do trabalho na empresa é contribuinte individual, conforme art. 11, V, f, da Lei 8.213/1991.",
+      "C": "INCORRETA. A condição de sócio não o torna segurado especial. Essa categoria é voltada a trabalhadores rurais em regime de economia familiar e hipóteses legais específicas.",
+      "D": "INCORRETA. O pró-labore não transforma automaticamente o sócio administrador em empregado. Na ausência de vínculo empregatício, o enquadramento é contribuinte individual."
+    },
+    "trap": "Pró-labore é remuneração pelo trabalho do sócio administrador. Recebe pró-labore = segurado obrigatório contribuinte individual. Não é facultativo, empregado automaticamente nem segurado especial.",
+    "vade": "Vade Mecum: Lei 8.213/1991 → art. 11, V, f; Lei 8.212/1991 → art. 12, V, f; Decreto 3.048/1999 → art. 9º, V. A paginação varia conforme a edição.",
+    "example": "Uma sócia administra a empresa e recebe pró-labore mensal. Mesmo sem carteira assinada, ela é segurada obrigatória do RGPS como contribuinte individual e deve recolher contribuição previdenciária.",
+    "status": "Fundamentação conferida na Lei 8.213/1991, Lei 8.212/1991 e Decreto 3.048/1999. Gabarito definitivo do caderno Tipo 2: B."
   }
 }
