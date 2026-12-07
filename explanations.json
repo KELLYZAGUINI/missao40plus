@@ -8024,5 +8024,141 @@
     "trap": "Liquidação provisória é possível enquanto há recurso; não confunda liquidação com levantamento definitivo do valor.",
     "vade": "Vade: CPC, art. 512.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-57": {
+    "title": "Extraterritorialidade da lei penal brasileira por personalidade ativa",
+    "subject": "Direito Penal",
+    "correct": "C",
+    "basis": "Código Penal, art. 7º, II, b, e § 2º.",
+    "summary": "A lei penal brasileira pode alcançar crime praticado no exterior por brasileiro, desde que preenchidas as condições legais da extraterritorialidade condicionada.",
+    "correctReason": "Rodrigo é brasileiro e praticou homicídio no exterior. O art. 7º, II, b, prevê extraterritorialidade condicionada para crimes praticados por brasileiro fora do país. O § 2º estabelece requisitos, entre eles o ingresso do agente no território nacional e a dupla tipicidade. O enunciado informa que o fato também é crime nos Estados Unidos e que Rodrigo retornou ao Brasil.",
+    "alternatives": {
+      "A": "INCORRETA. O princípio da bandeira aplica-se a crimes praticados em aeronaves ou embarcações brasileiras nas condições legais, não ao fato descrito.",
+      "B": "INCORRETA. A nacionalidade estrangeira da vítima não impede a aplicação da lei brasileira pelo princípio da personalidade ativa, que considera a nacionalidade do autor.",
+      "C": "CORRETA. A personalidade ativa permite extraterritorialidade condicionada para crime praticado por brasileiro no exterior, preenchidos os requisitos do art. 7º, § 2º.",
+      "D": "INCORRETA. O princípio da defesa/proteção não impede a extraterritorialidade; o art. 7º prevê hipóteses expressas de aplicação da lei brasileira a fatos no exterior."
+    },
+    "trap": "Brasileiro que pratica crime no exterior: art. 7º, II, b, do CP. Confira as condições do § 2º.",
+    "vade": "Vade: Código Penal, art. 7º, II, b, e § 2º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-58": {
+    "title": "Dano qualificado contra patrimônio de entidade pública",
+    "subject": "Direito Penal",
+    "correct": "C",
+    "basis": "Código Penal, art. 163, parágrafo único, III.",
+    "summary": "Destruir, inutilizar ou deteriorar coisa alheia pertencente a patrimônio público protegido pelo tipo configura dano qualificado.",
+    "correctReason": "A viatura policial é bem integrante do patrimônio público. Ao quebrar dolosamente o vidro, Rodrigo deteriorou coisa alheia pertencente a entidade pública, incidindo a qualificadora do art. 163, parágrafo único, III, do Código Penal.",
+    "alternatives": {
+      "A": "INCORRETA. O ato não configura terrorismo; falta o enquadramento nos elementos específicos da Lei 13.260/2016.",
+      "B": "INCORRETA. Não é dano simples, pois o objeto pertence ao patrimônio público.",
+      "C": "CORRETA. O dano doloso a bem pertencente a Estado ou entidade pública enquadra-se na forma qualificada.",
+      "D": "INCORRETA. A conduta é típica e constitui crime, não mero ilícito civil."
+    },
+    "trap": "Dano em viatura pública: confira a qualificadora do art. 163, parágrafo único, III.",
+    "vade": "Vade: Código Penal, art. 163, parágrafo único, III.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-59": {
+    "title": "Erro de tipo essencial sobre a coisa subtraída",
+    "subject": "Direito Penal",
+    "correct": "A",
+    "basis": "Código Penal, art. 20, caput.",
+    "summary": "Quem pega bicicleta alheia acreditando sinceramente que é a própria age em erro sobre elemento do tipo, a coisa ser alheia.",
+    "correctReason": "João acreditava estar pegando sua própria bicicleta. O erro recai sobre elemento constitutivo do furto: a coisa ser alheia. Trata-se de erro de tipo essencial, que exclui o dolo, conforme art. 20 do Código Penal.",
+    "alternatives": {
+      "A": "CORRETA. O engano sobre a identidade da bicicleta e a crença de que era própria recaem sobre elemento essencial do tipo de furto.",
+      "B": "INCORRETA. Erro acidental não exclui o dolo e recai sobre circunstância secundária; aqui o erro recai sobre elemento essencial do crime.",
+      "C": "INCORRETA. Não há perigo atual que justifique a subtração para salvar direito próprio ou alheio; não é estado de necessidade.",
+      "D": "INCORRETA. Erro de proibição envolve desconhecimento da ilicitude; João acreditava que a bicicleta era sua, confundindo a realidade do fato."
+    },
+    "trap": "Erro sobre ser coisa própria ou alheia = erro de tipo essencial, não erro de proibição.",
+    "vade": "Vade: Código Penal, art. 20, caput.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-60": {
+    "title": "Nexo causal e homicídio doloso consumado",
+    "subject": "Direito Penal",
+    "correct": "C",
+    "basis": "Código Penal, arts. 13, caput e § 1º, e 121.",
+    "summary": "Se a infecção hospitalar foi agravada pela ingestão do veneno e não produziu a morte por si só, permanece o nexo causal entre a conduta dolosa e o resultado morte.",
+    "correctReason": "A infecção não foi causa superveniente relativamente independente que, por si só, produziu a morte. O enunciado afirma que foi agravada pela ingestão do veneno. Assim, a conduta de Sara permanece causa do resultado, respondendo por homicídio doloso consumado.",
+    "alternatives": {
+      "A": "INCORRETA. Não houve tentativa, pois a vítima morreu e o resultado é imputável à conduta que iniciou a cadeia causal.",
+      "B": "INCORRETA. A intenção de matar caracteriza dolo, não culpa.",
+      "C": "CORRETA. O veneno agravou a infecção que levou à morte, mantendo o nexo causal e a imputação do homicídio consumado.",
+      "D": "INCORRETA. A agente atuou com intenção de matar, não havendo mero resultado preterdoloso de lesão seguida de morte."
+    },
+    "trap": "Causa superveniente só exclui imputação do resultado quando, por si só, produz a morte. Se a conduta inicial contribuiu para o resultado, o nexo pode permanecer.",
+    "vade": "Vade: Código Penal, arts. 13, caput e § 1º, e 121.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-61": {
+    "title": "Substituição da pena e reincidência em crime culposo",
+    "subject": "Direito Penal",
+    "correct": "D",
+    "basis": "Código Penal, art. 44, I, II e § 3º.",
+    "summary": "A reincidência anterior em crime culposo não é, por si só, impeditivo da substituição, mas a nova infração dolosa cometida com violência à pessoa impede a substituição da pena privativa de liberdade.",
+    "correctReason": "O art. 44, I, do CP exige que o crime doloso não tenha sido cometido com violência ou grave ameaça à pessoa. A lesão corporal grave descrita é dolosa e envolve violência, impedindo a substituição. A reincidência anterior culposa não é o obstáculo decisivo.",
+    "alternatives": {
+      "A": "INCORRETA. A reincidência anterior culposa não é o único critério; a violência do novo crime doloso já impede a substituição.",
+      "B": "INCORRETA. Embora a reincidência em crime culposo não impeça por si só, o novo delito doloso foi cometido com violência à pessoa.",
+      "C": "INCORRETA. A reincidência não impede automaticamente toda substituição; o impedimento aqui decorre da violência do crime doloso atual.",
+      "D": "CORRETA. A reincidência culposa não é obstáculo, mas a violência do novo delito doloso impede a substituição, conforme art. 44, I."
+    },
+    "trap": "Atenção: reincidência em crime culposo não é o impedimento. O problema é o novo crime doloso praticado com violência.",
+    "vade": "Vade: Código Penal, art. 44, I, II e § 3º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-62": {
+    "title": "Responsabilidade do partícipe por excesso do coautor",
+    "subject": "Direito Penal",
+    "correct": "D",
+    "basis": "Código Penal, arts. 29 e 30.",
+    "summary": "O agente responde pelo crime que quis praticar em concurso, mas não pelo excesso doloso do comparsa que não integrou seu plano nem era previsível nas circunstâncias.",
+    "correctReason": "Moisés combinou apenas o furto e não sabia que Ateneu portava arma ou pretendia matar a empregada. O homicídio foi excesso de Ateneu, sem dolo ou participação de Moisés. Moisés responde pelo furto, conforme art. 29 do CP, observada a culpabilidade individual.",
+    "alternatives": {
+      "A": "INCORRETA. Moisés participou do plano de furto e contribuiu aguardando com o carro para a fuga; sua conduta é punível.",
+      "B": "INCORRETA. Não há coautoria no homicídio, pois Moisés não conhecia nem aderiu à conduta de Ateneu.",
+      "C": "INCORRETA. O furto não se converte em furto qualificado pelo resultado morte para Moisés quando o resultado decorre de excesso doloso não abrangido por sua participação.",
+      "D": "CORRETA. Moisés responde pelo furto que combinou e para o qual contribuiu, não pelo homicídio praticado sem seu conhecimento."
+    },
+    "trap": "Concurso de pessoas não significa responsabilidade automática por tudo. Cada agente responde conforme dolo e participação; excesso pessoal do comparsa não se comunica automaticamente.",
+    "vade": "Vade: Código Penal, arts. 29 e 30.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-63": {
+    "title": "Discriminação racial no acesso ao emprego e ação penal",
+    "subject": "Direito Penal",
+    "correct": "D",
+    "basis": "Lei 7.716/1989, art. 4º; Constituição Federal, art. 5º, XLII; Código de Processo Penal, art. 24.",
+    "summary": "Impedir acesso a emprego em empresa privada por discriminação racial configura crime de racismo, sujeito à ação penal pública incondicionada.",
+    "correctReason": "A conduta de Vera, ao impedir Leda de prosseguir no processo seletivo por sua cor de pele, enquadra-se no art. 4º da Lei 7.716/1989. A persecução é de ação penal pública incondicionada, devendo o fato ser comunicado à autoridade policial ou ao Ministério Público.",
+    "alternatives": {
+      "A": "INCORRETA. O acordo de não persecução penal não é proposto pelo advogado à pessoa jurídica; além disso, crimes de racismo são incompatíveis com o benefício, conforme art. 28-A, § 2º, IV, do CPP.",
+      "B": "INCORRETA. A ação penal para o crime descrito é pública incondicionada, não privada.",
+      "C": "INCORRETA. A ação penal privada subsidiária só cabe diante de inércia do Ministério Público após o prazo legal, não diretamente como primeira medida; a competência depende do caso e não é automaticamente federal.",
+      "D": "CORRETA. O crime de racismo é de ação penal pública incondicionada; cabe comunicar o fato à polícia e/ou ao Ministério Público."
+    },
+    "trap": "Racismo: ação penal pública incondicionada. ANPP não se aplica a crime de racismo.",
+    "vade": "Vade: Lei 7.716/1989, art. 4º; CF, art. 5º, XLII; CPP, art. 28-A, § 2º, IV.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-64": {
+    "title": "Lei Maria da Penha após o término do relacionamento",
+    "subject": "Direito Penal",
+    "correct": "A",
+    "basis": "Lei 11.340/2006, arts. 5º, III, e 41; Código de Processo Penal, art. 28-A, § 2º, IV; Súmula 536 do STJ.",
+    "summary": "A Lei Maria da Penha aplica-se à violência em relação íntima de afeto mesmo após o término do relacionamento. Não cabem transação penal, suspensão condicional do processo ou ANPP nos crimes abrangidos pela lei.",
+    "correctReason": "O art. 5º, III, da Lei Maria da Penha alcança relação íntima de afeto em que o agressor conviva ou tenha convivido com a ofendida, independentemente de coabitação. O término do namoro não afasta a proteção. O art. 41 e a jurisprudência vedam os benefícios da Lei 9.099/1995; o ANPP também é vedado nos crimes praticados no âmbito de violência doméstica ou familiar contra a mulher.",
+    "alternatives": {
+      "A": "CORRETA. A lei se aplica mesmo após o término da relação, e não cabe ANPP nem os benefícios despenalizadores da Lei 9.099/1995.",
+      "B": "INCORRETA. O término do relacionamento não exclui a Lei Maria da Penha quando o fato decorre de relação íntima de afeto.",
+      "C": "INCORRETA. A retratação prevista no art. 16 da Lei Maria da Penha não se aplica indistintamente; a lesão corporal em contexto doméstico é de ação penal pública incondicionada, conforme Súmula 542 do STJ.",
+      "D": "INCORRETA. A Lei Maria da Penha pode incidir após o término do relacionamento, afastando os benefícios da Lei 9.099/1995."
+    },
+    "trap": "Ex-companheiro também pode praticar violência doméstica. Lesão corporal doméstica é ação pública incondicionada e não cabe ANPP.",
+    "vade": "Vade: Lei 11.340/2006, arts. 5º, III, e 41; CPP, art. 28-A, § 2º, IV; Súmulas 536 e 542 do STJ.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
