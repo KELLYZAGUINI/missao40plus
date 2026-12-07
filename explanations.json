@@ -9928,5 +9928,141 @@
     "trap": "A vedação é territorial e objetiva: não pode ter sociedade unipessoal e sociedade de advogados na mesma Seccional.",
     "vade": "Vade: Estatuto da OAB, art. 15, § 4º.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-9": {
+    "title": "Contrato social como pacto de associação política em Rousseau",
+    "subject": "Filosofia do Direito",
+    "correct": "B",
+    "basis": "Jean-Jacques Rousseau, Do Contrato Social, Livro I, capítulo VI.",
+    "summary": "Rousseau propõe um pacto pelo qual cada pessoa se une a todos e, ao obedecer à vontade geral, permanece livre como parte do corpo político.",
+    "correctReason": "O trecho apresenta a formulação clássica do contrato social: cada indivíduo associa-se aos demais, submetendo-se à vontade geral e recebendo proteção comum, sem perder a liberdade política como membro do soberano.",
+    "alternatives": {
+      "A": "INCORRETA. Luta de classes é conceito associado ao materialismo histórico de Marx, não à teoria de Rousseau.",
+      "B": "CORRETA. O fragmento descreve o pacto ou contrato social de Rousseau.",
+      "C": "INCORRETA. União das Nações não é a forma de associação política apresentada no texto.",
+      "D": "INCORRETA. Utilitarismo de regras é corrente ética distinta, ligada à avaliação das regras por suas consequências."
+    },
+    "trap": "Rousseau: associação política por contrato social e vontade geral.",
+    "vade": "Revisão: Rousseau, Do Contrato Social, Livro I, capítulo VI.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-10": {
+    "title": "Interpretação restritiva, especificadora e extensiva",
+    "subject": "Filosofia do Direito",
+    "correct": "C",
+    "basis": "Teoria da interpretação jurídica: métodos restritivo, especificador e extensivo.",
+    "summary": "A interpretação restritiva reduz o alcance literal da norma; a especificadora delimita seu sentido; a extensiva amplia o alcance para abranger situação não expressa literalmente, mas compatível com a finalidade normativa.",
+    "correctReason": "No caso I, cães-guia são excluídos da proibição geral de animais, reduzindo o alcance da norma: interpretação restritiva. No II, o Tribunal mantém o sentido dentro do texto legal, delimitando seu alcance: especificadora. No III, estende a licença-maternidade à mãe adotiva: interpretação extensiva.",
+    "alternatives": {
+      "A": "INCORRETA. A sequência não é extensiva, teleológica e axiológica.",
+      "B": "INCORRETA. A primeira interpretação é restritiva e a terceira é extensiva, não axiológica.",
+      "C": "CORRETA. A sequência é restritiva, especificadora e extensiva.",
+      "D": "INCORRETA. A primeira não é especificadora; é restritiva, pois exclui cães-guia do alcance da proibição."
+    },
+    "trap": "Restritiva reduz; especificadora delimita; extensiva amplia para hipótese não expressa, mas abrangida pela finalidade.",
+    "vade": "Revisão: métodos de interpretação jurídica — restritiva, especificadora e extensiva.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-11": {
+    "title": "Ações afirmativas e igualdade material no acesso à pós-graduação",
+    "subject": "Direito Constitucional",
+    "correct": "C",
+    "basis": "Constituição Federal, arts. 3º, III e IV, 5º, caput, e 206, I; STF, ADPF 186; Lei 12.711/2012, com alterações.",
+    "summary": "A igualdade material permite ações afirmativas temporárias para superar desigualdades históricas e promover inclusão de grupos vulnerabilizados.",
+    "correctReason": "O sistema de cotas busca corrigir desigualdades históricas e concretizar a igualdade material. A adoção de vantagens temporárias e proporcionais para grupos determinados é compatível com a Constituição e com a jurisprudência do STF sobre ações afirmativas.",
+    "alternatives": {
+      "A": "INCORRETA. Ações afirmativas podem ser aplicadas também em programas de pós-graduação, desde que respeitados os parâmetros constitucionais.",
+      "B": "INCORRETA. A autonomia universitária não permite discricionariedade ilimitada nem critérios arbitrários.",
+      "C": "CORRETA. Ações afirmativas promovem igualdade material e superação de desigualdades históricas.",
+      "D": "INCORRETA. A isonomia não exige tratamento idêntico em situações desiguais; admite medidas de inclusão."
+    },
+    "trap": "Igualdade material permite tratar desigualmente para reduzir desigualdades históricas, com medidas proporcionais e temporárias.",
+    "vade": "Vade: CF, arts. 3º, III e IV, 5º e 206, I; STF, ADPF 186.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-12": {
+    "title": "Lei municipal que impede estabelecimentos do mesmo ramo na mesma área",
+    "subject": "Direito Constitucional",
+    "correct": "D",
+    "basis": "Constituição Federal, arts. 1º, IV, 170, IV, e 30, I; Súmula Vinculante 49 do STF.",
+    "summary": "Lei municipal que impede instalação de estabelecimentos comerciais do mesmo ramo em determinada área viola a livre concorrência.",
+    "correctReason": "A lei municipal exige distância mínima de mil metros entre estabelecimentos semelhantes. Essa restrição territorial impede a concorrência entre agentes econômicos e viola o art. 170, IV, da Constituição. A Súmula Vinculante 49 declara inconstitucional lei municipal que impede a instalação de estabelecimentos do mesmo ramo em determinada área.",
+    "alternatives": {
+      "A": "INCORRETA. A autonomia municipal deve respeitar os princípios constitucionais da ordem econômica.",
+      "B": "INCORRETA. Municípios podem editar leis complementares quando a Constituição e a legislação local assim preveem; o problema não é a espécie legislativa.",
+      "C": "INCORRETA. Não há hierarquia abstrata entre lei federal e municipal para resolver o caso; a questão é a violação direta à livre concorrência.",
+      "D": "CORRETA. A restrição geográfica viola a livre concorrência, conforme Súmula Vinculante 49."
+    },
+    "trap": "Distância mínima entre concorrentes do mesmo ramo, imposta por lei municipal, viola a livre concorrência.",
+    "vade": "Vade: CF, arts. 170, IV, e 30, I; Súmula Vinculante 49 do STF.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-13": {
+    "title": "Prioridade etária no pagamento de precatório não alimentar",
+    "subject": "Direito Constitucional",
+    "correct": "B",
+    "basis": "Constituição Federal, art. 100, §§ 1º e 2º.",
+    "summary": "A prioridade especial por idade prevista na Constituição refere-se a créditos de natureza alimentícia e exige idade igual ou superior a 60 anos, observados os limites constitucionais.",
+    "correctReason": "Joana tem 58 anos e Marcos 56, e ambos possuem créditos não alimentares. Não há prioridade etária para nenhum deles: os precatórios devem observar a ordem cronológica de apresentação. A preferência especial do art. 100, § 2º, exige crédito alimentar e idade mínima de 60 anos, entre outros requisitos.",
+    "alternatives": {
+      "A": "INCORRETA. A Constituição estabelece ordem cronológica de apresentação dos precatórios, inclusive para créditos não alimentares.",
+      "B": "CORRETA. Como ambos têm menos de 60 anos e os créditos não são alimentares, devem seguir a ordem cronológica.",
+      "C": "INCORRETA. A idade inferior a 60 anos não gera preferência especial, e a prioridade não significa pagamento imediato.",
+      "D": "INCORRETA. Joana tem apenas 58 anos e seu crédito não é alimentar; não possui preferência etária sobre Marcos."
+    },
+    "trap": "Prioridade especial: crédito alimentar + idade mínima de 60 anos (ou doença grave/deficiência, nos termos constitucionais).",
+    "vade": "Vade: Constituição Federal, art. 100, §§ 1º e 2º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-14": {
+    "title": "Competência legislativa residual dos Estados",
+    "subject": "Direito Constitucional",
+    "correct": "A",
+    "basis": "Constituição Federal, art. 25, § 1º.",
+    "summary": "Aos Estados são reservadas as competências que não lhes sejam vedadas pela Constituição, incluindo a competência legislativa residual.",
+    "correctReason": "O tema não está atribuído expressamente à União, aos Municípios ou ao Distrito Federal em competência específica. Aplica-se o art. 25, § 1º, que reserva aos Estados as competências que não lhes sejam vedadas pela Constituição.",
+    "alternatives": {
+      "A": "CORRETA. A competência residual pertence aos Estados, conforme art. 25, § 1º.",
+      "B": "INCORRETA. A competência privativa da União está enumerada no art. 22; a hipótese não foi atribuída expressamente à União.",
+      "C": "INCORRETA. A omissão não transforma automaticamente a matéria em interesse local municipal.",
+      "D": "INCORRETA. Não existe necessidade de autorização do Congresso Nacional para exercício da competência residual estadual."
+    },
+    "trap": "Competência residual: o que não foi atribuído nem vedado fica com os Estados.",
+    "vade": "Vade: Constituição Federal, art. 25, § 1º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-15": {
+    "title": "ADPF como via de controle de lei pré-constitucional",
+    "subject": "Direito Constitucional",
+    "correct": "D",
+    "basis": "Constituição Federal, art. 102, § 1º; Lei 9.882/1999, arts. 1º e 4º, § 1º; jurisprudência do STF.",
+    "summary": "A ADI não é cabível para impugnar lei anterior à Constituição vigente. A ADPF pode ser utilizada para discutir a recepção ou não recepção de norma pré-constitucional, observada a subsidiariedade.",
+    "correctReason": "A Lei 1.079/1950 é anterior à Constituição de 1988. A questão é de recepção ou não recepção, não de inconstitucionalidade superveniente. A via adequada é ADPF, e o STF não admite fungibilidade automática com ADI quando há erro grosseiro.",
+    "alternatives": {
+      "A": "INCORRETA. A ADI não é cabível contra lei pré-constitucional apenas porque ela continua produzindo efeitos.",
+      "B": "INCORRETA. A fungibilidade entre ADI e ADPF não é automática nem admitida em qualquer caso.",
+      "C": "INCORRETA. ADC também não é via adequada para lei pré-constitucional, pois pressupõe lei ou ato normativo posterior à Constituição.",
+      "D": "CORRETA. ADI não é a via adequada; cabe ADPF, e o erro grosseiro afasta fungibilidade automática."
+    },
+    "trap": "Lei anterior à Constituição: discute-se recepção, por ADPF; não ADI.",
+    "vade": "Vade: CF, art. 102, § 1º; Lei 9.882/1999, arts. 1º e 4º, § 1º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-16": {
+    "title": "Perda da nacionalidade após aquisição voluntária de outra nacionalidade",
+    "subject": "Direito Constitucional",
+    "correct": "A",
+    "basis": "Constituição Federal, art. 12, § 4º, II, e § 5º, com redação da EC 131/2023.",
+    "summary": "Após a EC 131/2023, a aquisição de outra nacionalidade não provoca perda automática da nacionalidade brasileira. A perda depende de pedido expresso de renúncia, desde que não gere apatridia.",
+    "correctReason": "Mariana adquiriu voluntariamente outra nacionalidade, mas não apresentou pedido expresso de renúncia à brasileira. A EC 131/2023 alterou o art. 12, § 4º, II, exigindo pedido expresso perante autoridade brasileira competente e vedando renúncia que produza apatridia.",
+    "alternatives": {
+      "A": "CORRETA. Sem pedido expresso de renúncia, Mariana mantém a nacionalidade brasileira.",
+      "B": "INCORRETA. Não é necessário comunicar previamente que deseja manter a nacionalidade; a perda depende de pedido expresso de renúncia.",
+      "C": "INCORRETA. A perda não decorre da falta de exercício de direitos civis ou políticos no Brasil.",
+      "D": "INCORRETA. A aquisição voluntária de outra nacionalidade não gera mais perda automática após a EC 131/2023."
+    },
+    "trap": "EC 131/2023: outra nacionalidade não retira automaticamente a brasileira. Exige renúncia expressa.",
+    "vade": "Vade: Constituição Federal, art. 12, § 4º, II, e § 5º; EC 131/2023.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
