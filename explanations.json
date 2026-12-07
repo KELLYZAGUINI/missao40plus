@@ -10472,5 +10472,141 @@
     "trap": "Vaga de garagem para estranho: regra proíbe; exceção exige autorização expressa na convenção.",
     "vade": "Vade: Código Civil, art. 1.331, § 1º.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-41": {
+    "title": "Dados pessoais sensíveis de saúde e compartilhamento sem consentimento",
+    "subject": "Direito Digital / Proteção de Dados",
+    "correct": "B",
+    "basis": "Lei 13.709/2018 (LGPD), arts. 5º, II, 7º, 11, 18 e 46.",
+    "summary": "Dados sobre medicamentos e histórico de uso de fármacos podem revelar dados pessoais sensíveis de saúde. O compartilhamento exige base legal específica e medidas de proteção.",
+    "correctReason": "O compartilhamento entre farmácia e operadora de plano de saúde envolve dados pessoais sensíveis referentes à saúde. O interesse legítimo, por si só, não é base legal para tratar dados sensíveis. Ausente hipótese do art. 11, o tratamento é irregular e pode gerar sanções e dever de eliminação, conforme o caso.",
+    "alternatives": {
+      "A": "INCORRETA. A execução de contrato não autoriza automaticamente o compartilhamento de dados sensíveis de saúde com terceiros.",
+      "B": "CORRETA. O compartilhamento sem base legal adequada viola a LGPD e pode ensejar sanções e eliminação dos dados.",
+      "C": "INCORRETA. O legítimo interesse não é base legal prevista para tratamento de dados pessoais sensíveis de saúde.",
+      "D": "INCORRETA. A farmácia também pode ser controladora ou agente de tratamento responsável; não transfere toda a responsabilidade à operadora."
+    },
+    "trap": "Dados de saúde são sensíveis. Legítimo interesse não é base legal do art. 11 da LGPD.",
+    "vade": "Vade: LGPD, arts. 5º, II, 7º, 11, 18 e 46.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-42": {
+    "title": "Usucapião de servidão não aparente",
+    "subject": "Direito Civil",
+    "correct": "D",
+    "basis": "Código Civil, arts. 1.378 e 1.379; Súmula 415 do STF.",
+    "summary": "A servidão não aparente não pode ser adquirida por usucapião, pois a usucapião de servidão exige sinais exteriores e aparentes de exercício.",
+    "correctReason": "Os canos estão subterrâneos e não são visíveis, de modo que a servidão é não aparente. O art. 1.379 do Código Civil exige servidão aparente para aquisição por usucapião, observados os prazos legais. O uso contínuo por 15 anos não supre a ausência de aparência.",
+    "alternatives": {
+      "A": "INCORRETA. O prazo de cinco anos não é aplicável à usucapião de servidão não aparente.",
+      "B": "INCORRETA. A continuidade e ausência de oposição não bastam; é necessária aparência da servidão.",
+      "C": "INCORRETA. Não há conversão automática de detenção em servidão após 20 anos.",
+      "D": "CORRETA. Servidão não aparente não se adquire por usucapião; exige título e registro."
+    },
+    "trap": "Servidão por usucapião exige aparência. Tubulação subterrânea invisível = servidão não aparente.",
+    "vade": "Vade: Código Civil, arts. 1.378 e 1.379; Súmula 415 do STF.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-43": {
+    "title": "Viagem nacional de adolescente maior de 16 anos",
+    "subject": "Direito da Criança e do Adolescente",
+    "correct": "D",
+    "basis": "Estatuto da Criança e do Adolescente, art. 83, caput, com redação da Lei 13.812/2019.",
+    "summary": "Adolescente com 16 anos completos pode viajar dentro do território nacional sem autorização dos pais ou judicial, observadas as regras de identificação.",
+    "correctReason": "Paulo tem 17 anos e a viagem ocorrerá dentro do território nacional. O art. 83 do ECA exige autorização para crianças e adolescentes menores de 16 anos que viajem desacompanhados dos pais ou responsáveis, ressalvadas as hipóteses legais. Paulo já ultrapassou essa idade, portanto não precisa de anuência do pai nem de alvará judicial.",
+    "alternatives": {
+      "A": "INCORRETA. Não é necessário alvará judicial para adolescente de 17 anos viajar dentro do Brasil.",
+      "B": "INCORRETA. A regra não depende do regime de guarda, mas da idade e das condições de viagem previstas no ECA.",
+      "C": "INCORRETA. A autorização de ambos os pais não é exigida para viagem nacional de adolescente maior de 16 anos.",
+      "D": "CORRETA. Aos 17 anos, Paulo pode viajar nacionalmente sem autorização dos pais ou judicial."
+    },
+    "trap": "Viagem nacional: autorização exigida para menores de 16 anos nas hipóteses do art. 83. Aos 17, não precisa.",
+    "vade": "Vade: ECA, art. 83; Lei 13.812/2019.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-44": {
+    "title": "Dispensa de procuração para advogado indicado em ato formal judicial no ECA",
+    "subject": "Direito da Criança e do Adolescente",
+    "correct": "C",
+    "basis": "Estatuto da Criança e do Adolescente, art. 207, § 3º; Lei 8.906/1994, art. 5º.",
+    "summary": "No procedimento de apuração de ato infracional, é dispensada a procuração quando o advogado constituído é indicado em ato formal na presença da autoridade judiciária.",
+    "correctReason": "Marcos e sua mãe indicaram o advogado na audiência de apresentação, perante a autoridade judiciária. O art. 207, § 3º, do ECA dispensa a outorga de mandato nessa situação. O juiz não poderia excluí-lo apenas pela falta de procuração juntada.",
+    "alternatives": {
+      "A": "INCORRETA. Não é necessário adiar a audiência para juntar procuração quando o advogado foi indicado formalmente perante a autoridade judiciária.",
+      "B": "INCORRETA. A ausência de procuração não torna o adolescente indefeso na hipótese de dispensa legal.",
+      "C": "CORRETA. O mandato é dispensado quando o advogado constituído é indicado por ocasião de ato formal com a presença da autoridade judiciária.",
+      "D": "INCORRETA. A lei dispensa a procuração nessa hipótese; não há infração disciplinar por comparecer sem instrumento escrito."
+    },
+    "trap": "ECA, art. 207, § 3º: advogado indicado formalmente perante o juiz não precisa juntar procuração.",
+    "vade": "Vade: ECA, art. 207, § 3º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-45": {
+    "title": "Interpretação favorável ao consumidor em contrato de adesão",
+    "subject": "Direito do Consumidor",
+    "correct": "B",
+    "basis": "Código de Defesa do Consumidor, arts. 6º, III, 46, 47 e 51.",
+    "summary": "Cláusulas ambíguas, contraditórias ou omissas em contrato de adesão devem ser interpretadas da maneira mais favorável ao consumidor.",
+    "correctReason": "O contrato não prevê o ajuste retroativo nem explica o cálculo. O art. 47 do CDC determina que as cláusulas contratuais sejam interpretadas de maneira mais favorável ao consumidor. A cobrança deve ser questionada e não pode ser imposta sem transparência e base contratual ou legal.",
+    "alternatives": {
+      "A": "INCORRETA. O contrato escrito não impede contestação de cláusula abusiva, omissa ou cobrança sem informação adequada.",
+      "B": "CORRETA. O contrato de adesão deve ser interpretado da forma mais favorável ao consumidor quando houver ambiguidade, contradição ou omissão.",
+      "C": "INCORRETA. O fornecimento pode ser suspenso por inadimplemento em hipóteses legais, após aviso prévio, e a cobrança retroativa não é automaticamente válida.",
+      "D": "INCORRETA. A interrupção do serviço por inadimplência exige prévia notificação e observância das regras legais; não pode ocorrer imediatamente sem aviso."
+    },
+    "trap": "Contrato de adesão: interpretação mais favorável ao consumidor. Serviço essencial não autoriza corte sem notificação prévia.",
+    "vade": "Vade: CDC, arts. 6º, III, 46, 47 e 51; Lei 8.987/1995, art. 6º, § 3º, II.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-46": {
+    "title": "Responsabilidade objetiva do fabricante por fato do produto",
+    "subject": "Direito do Consumidor",
+    "correct": "D",
+    "basis": "Código de Defesa do Consumidor, arts. 12 e 13.",
+    "summary": "O fabricante responde objetivamente pelos danos causados por defeito do produto, independentemente de culpa, desde que comprovados defeito, dano e nexo causal.",
+    "correctReason": "O aquecedor apresentou defeito de fabricação que provocou incêndio e danos à residência. Pelo art. 12 do CDC, o fabricante responde independentemente de culpa, salvo se provar inexistência do defeito, culpa exclusiva do consumidor ou de terceiro.",
+    "alternatives": {
+      "A": "INCORRETA. O risco inerente a produtos elétricos não afasta a responsabilidade por defeito de fabricação.",
+      "B": "INCORRETA. O ônus de provar excludente de responsabilidade é do fornecedor, nos termos do CDC.",
+      "C": "INCORRETA. A consumidora deve demonstrar dano e nexo causal, mas não precisa provar culpa do fabricante; as excludentes cabem ao fornecedor.",
+      "D": "CORRETA. A responsabilidade do fabricante é objetiva, comprovados defeito, dano e nexo causal."
+    },
+    "trap": "Fato do produto: responsabilidade objetiva. Fabricante prova excludente, não consumidor prova culpa.",
+    "vade": "Vade: CDC, arts. 12 e 13.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-47": {
+    "title": "Impedimento de voto na assembleia de credores da recuperação judicial",
+    "subject": "Direito Empresarial",
+    "correct": "B",
+    "basis": "Lei 11.101/2005, arts. 39, § 1º, 43 e 45, § 3º.",
+    "summary": "Sócio do devedor não vota na assembleia de credores. Também não vota o credor cujo crédito não seja alterado pelo plano de recuperação.",
+    "correctReason": "Afonso é sócio da recuperanda e está impedido de votar, conforme art. 43. Viana & Cia. tem crédito cujas condições não serão alteradas pelo plano, não tendo direito a voto, nos termos do art. 45, § 3º. Portanto, nenhum dos dois vota.",
+    "alternatives": {
+      "A": "INCORRETA. Afonso, por ser sócio da recuperanda, não tem direito de voto; Viana também não vota porque o plano não altera seu crédito.",
+      "B": "CORRETA. Ambos estão impedidos: um por ser sócio da devedora, o outro porque seu crédito não é alterado pelo plano.",
+      "C": "INCORRETA. A classificação como subordinado ou quirografário não afasta as hipóteses legais de impedimento de voto.",
+      "D": "INCORRETA. Viana não pode votar se o plano não alterar o valor ou as condições originais de pagamento."
+    },
+    "trap": "Assembleia de credores: sócio do devedor não vota; credor sem alteração do crédito também não vota.",
+    "vade": "Vade: Lei 11.101/2005, arts. 39, § 1º, 43 e 45, § 3º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-48": {
+    "title": "Participação de cônjuges em sociedade simples",
+    "subject": "Direito Empresarial",
+    "correct": "C",
+    "basis": "Código Civil, art. 977.",
+    "summary": "Cônjuges podem contratar sociedade entre si ou com terceiros, exceto quando casados no regime da comunhão universal ou no da separação obrigatória de bens.",
+    "correctReason": "Pedro e Vitória são casados sob comunhão parcial, regime que não está entre as exceções do art. 977 do Código Civil. Podem constituir sociedade simples entre si e com os filhos.",
+    "alternatives": {
+      "A": "INCORRETA. A vedação não se limita à sociedade empresária; o art. 977 utiliza a expressão sociedade entre cônjuges ou com terceiros.",
+      "B": "INCORRETA. A proibição não alcança todos os regimes de bens, apenas comunhão universal e separação obrigatória.",
+      "C": "CORRETA. A comunhão parcial permite que os cônjuges constituam sociedade entre si e com terceiros.",
+      "D": "INCORRETA. O regime de comunhão parcial não impede a constituição da sociedade."
+    },
+    "trap": "Cônjuges podem ser sócios, salvo comunhão universal ou separação obrigatória.",
+    "vade": "Vade: Código Civil, art. 977.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
