@@ -8160,5 +8160,141 @@
     "trap": "Ex-companheiro também pode praticar violência doméstica. Lesão corporal doméstica é ação pública incondicionada e não cabe ANPP.",
     "vade": "Vade: Lei 11.340/2006, arts. 5º, III, e 41; CPP, art. 28-A, § 2º, IV; Súmulas 536 e 542 do STJ.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-65": {
+    "title": "Reconhecimento da prescrição em qualquer fase do processo",
+    "subject": "Direito Processual Penal",
+    "correct": "B",
+    "basis": "Código de Processo Penal, arts. 61 e 397, IV; Código Penal, arts. 107, IV, e 109.",
+    "summary": "A extinção da punibilidade pela prescrição pode ser reconhecida em qualquer fase do processo, inclusive depois da resposta à acusação.",
+    "correctReason": "O art. 61 do CPP determina que, em qualquer fase do processo, o juiz, se reconhecer extinta a punibilidade, deverá declará-lo de ofício. A prescrição pode ser arguida pela defesa a qualquer tempo, não ficando preclusa por não ter sido suscitada na resposta à acusação.",
+    "alternatives": {
+      "A": "INCORRETA. A prescrição pode ser reconhecida pelo próprio juiz do processo, não sendo necessário habeas corpus como única via.",
+      "B": "CORRETA. A extinção da punibilidade pode ser alegada e reconhecida em qualquer fase do processo.",
+      "C": "INCORRETA. Não há preclusão temporal que restrinja a alegação de prescrição à resposta à acusação.",
+      "D": "INCORRETA. Não é necessário aguardar alegações finais nem demonstrar deficiência da defesa anterior para suscitar prescrição."
+    },
+    "trap": "Prescrição é matéria de ordem pública: pode ser reconhecida em qualquer fase, inclusive de ofício.",
+    "vade": "Vade: CPP, arts. 61 e 397, IV; CP, arts. 107, IV, e 109.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-66": {
+    "title": "Sigilo profissional da psiquiatra como testemunha",
+    "subject": "Direito Processual Penal",
+    "correct": "B",
+    "basis": "Código de Processo Penal, arts. 207 e 214; Código de Ética Médica, sigilo profissional.",
+    "summary": "Profissionais que, em razão de função, ministério, ofício ou profissão, devam guardar segredo são proibidos de depor sobre fatos protegidos, salvo desobrigação pelo interessado e vontade de testemunhar.",
+    "correctReason": "A psiquiatra conhece os fatos em razão de sua profissão e está sujeita ao sigilo profissional. A defesa deve contraditá-la após a qualificação, nos termos do art. 214 do CPP, apontando a proibição do art. 207.",
+    "alternatives": {
+      "A": "INCORRETA. A questão não trata de suspeição subjetiva, mas de proibição legal de depor sobre fato protegido por sigilo.",
+      "B": "CORRETA. Cabe contradita, pois a psiquiatra está proibida de depor sobre fatos conhecidos em razão da profissão, salvo exceção legal.",
+      "C": "INCORRETA. Litispendência é matéria processual relativa à duplicidade de ações, sem relação com a condição da testemunha.",
+      "D": "INCORRETA. A questão deve ser arguida no momento processual próprio, após a qualificação da testemunha, não apenas em recurso extraordinário."
+    },
+    "trap": "Testemunha com sigilo profissional: contradita após qualificação. Não confunda com suspeição.",
+    "vade": "Vade: CPP, arts. 207 e 214.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-67": {
+    "title": "Novo crime durante a execução e regressão de regime per saltum",
+    "subject": "Direito Processual Penal",
+    "correct": "D",
+    "basis": "Lei 7.210/1984 (LEP), arts. 52, 118, I, e 118, § 2º; Súmula 526 do STJ.",
+    "summary": "A prática de fato definido como crime doloso durante a execução constitui, em tese, falta grave e pode justificar regressão a regime mais rigoroso, inclusive per saltum, mediante decisão fundamentada e respeito ao contraditório.",
+    "correctReason": "A prática de novo crime doloso durante a execução pode configurar falta grave, conforme art. 52 da LEP. O art. 118, I, autoriza regressão para qualquer regime mais rigoroso, inclusive per saltum, desde que haja apuração e decisão fundamentada, com contraditório e ampla defesa.",
+    "alternatives": {
+      "A": "INCORRETA. O estelionato envolvendo benefício assistencial federal e documentos falsos não depende, no caso descrito, de representação para a persecução penal.",
+      "B": "INCORRETA. O reconhecimento da falta grave e a regressão não dispensam contraditório e ampla defesa.",
+      "C": "INCORRETA. A prática de novo crime não acarreta perda definitiva e automática do direito ao livramento condicional.",
+      "D": "CORRETA. O novo crime doloso pode caracterizar falta grave e autorizar regressão per saltum, desde que a decisão seja fundamentada e respeite o procedimento legal."
+    },
+    "trap": "Regressão per saltum é possível, mas não automática: exige fundamentação e contraditório.",
+    "vade": "Vade: LEP, arts. 52 e 118, I e § 2º; Súmula 526 do STJ.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-68": {
+    "title": "Apelação no Tribunal do Júri e efeito devolutivo restrito",
+    "subject": "Direito Processual Penal",
+    "correct": "A",
+    "basis": "Código de Processo Penal, art. 593, III e § 3º; Súmula 713 do STF.",
+    "summary": "A sentença do Tribunal do Júri é impugnável por apelação, e o efeito devolutivo fica limitado aos fundamentos da interposição.",
+    "correctReason": "A apelação contra decisão do Tribunal do Júri é cabível nas hipóteses do art. 593, III, do CPP. Conforme a Súmula 713 do STF, o efeito devolutivo da apelação contra decisões do Júri fica adstrito aos fundamentos de sua interposição.",
+    "alternatives": {
+      "A": "CORRETA. O recurso é apelação, com devolutividade restrita aos fundamentos indicados na interposição.",
+      "B": "INCORRETA. A alegação de decisão manifestamente contrária à prova dos autos não pode ser repetida indefinidamente; o art. 593, § 3º, prevê novo julgamento uma única vez por esse fundamento.",
+      "C": "INCORRETA. O recurso cabível é apelação, não recurso em sentido estrito; o juízo de retratação não é exercido pelos jurados.",
+      "D": "INCORRETA. O Tribunal não pode rever amplamente todos os aspectos do veredicto, em razão da soberania dos veredictos e da limitação devolutiva."
+    },
+    "trap": "Júri: apelação, mas devolutividade restrita aos fundamentos apresentados. Súmula 713 do STF.",
+    "vade": "Vade: CPP, art. 593, III e § 3º; Súmula 713 do STF.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-69": {
+    "title": "Auxílio-reclusão e trabalho remunerado do segurado preso",
+    "subject": "Direito Previdenciário",
+    "correct": "D",
+    "basis": "Lei 8.213/1991, art. 80, caput e § 7º; Constituição Federal, art. 201, IV.",
+    "summary": "O auxílio-reclusão é benefício devido aos dependentes do segurado de baixa renda recolhido à prisão em regime fechado, e o trabalho remunerado do preso não retira o direito dos dependentes.",
+    "correctReason": "O art. 80, § 7º, da Lei 8.213/1991 estabelece que o exercício de atividade remunerada pelo segurado recluso em cumprimento de pena em regime fechado não acarreta perda do direito ao auxílio-reclusão para seus dependentes.",
+    "alternatives": {
+      "A": "INCORRETA. O auxílio-reclusão é devido aos dependentes do segurado, não ao próprio preso.",
+      "B": "INCORRETA. A baixa renda do segurado é requisito legal para o benefício.",
+      "C": "INCORRETA. A regra de não acumulação não significa que o benefício próprio da cônjuge elimine automaticamente o direito dos demais dependentes; a alternativa generaliza indevidamente.",
+      "D": "CORRETA. O trabalho remunerado do segurado recluso em regime fechado não acarreta perda do auxílio-reclusão devido aos dependentes."
+    },
+    "trap": "Auxílio-reclusão é para dependentes, exige baixa renda e regime fechado. Trabalho do preso não extingue o benefício dos dependentes.",
+    "vade": "Vade: Lei 8.213/1991, art. 80, caput e § 7º; CF, art. 201, IV.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-70": {
+    "title": "Acidente de trajeto e benefício por incapacidade temporária da doméstica",
+    "subject": "Direito Previdenciário",
+    "correct": "B",
+    "basis": "Lei 8.213/1991, arts. 19, 21, IV, d, 26, II, e 60; EC 72/2013.",
+    "summary": "Empregada doméstica é segurada obrigatória do RGPS. Acidente no trajeto é equiparado a acidente do trabalho; afastamento superior a 15 dias pode gerar benefício por incapacidade temporária, observados os requisitos.",
+    "correctReason": "O acidente no deslocamento para o trabalho é equiparado a acidente do trabalho. A doméstica é segurada obrigatória e, se a incapacidade superar 15 dias, pode receber benefício por incapacidade temporária, observadas as regras previdenciárias.",
+    "alternatives": {
+      "A": "INCORRETA. Empregados domésticos são segurados obrigatórios do RGPS.",
+      "B": "CORRETA. O afastamento superior a 15 dias consecutivos pode gerar benefício por incapacidade temporária; acidente de trajeto é equiparado a acidente do trabalho.",
+      "C": "INCORRETA. O benefício não é necessariamente requerido de imediato em qualquer acidente; depende da incapacidade e do período de afastamento.",
+      "D": "INCORRETA. A incapacidade inferior a 30 dias pode gerar direito quando ultrapassado o período de responsabilidade do empregador, conforme as regras aplicáveis; o marco geral é 15 dias, não 30."
+    },
+    "trap": "Acidente de trajeto é equiparado a acidente do trabalho. Para benefício, atenção ao afastamento superior a 15 dias.",
+    "vade": "Vade: Lei 8.213/1991, arts. 19, 21, IV, d, 26, II, e 60.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-71": {
+    "title": "Questão anulada — culpa recíproca na rescisão do contrato",
+    "subject": "Direito do Trabalho",
+    "correct": "ANULADA",
+    "basis": "Questão anulada pela banca. Não utilizar alternativa como gabarito de treino.",
+    "summary": "Questão anulada: não pontuar como acerto ou erro.",
+    "correctReason": "Questão anulada. O aplicativo deve identificá-la como anulada e não exigir resposta.",
+    "alternatives": {
+      "A": "NÃO APLICÁVEL — questão anulada.",
+      "B": "NÃO APLICÁVEL — questão anulada.",
+      "C": "NÃO APLICÁVEL — questão anulada.",
+      "D": "NÃO APLICÁVEL — questão anulada."
+    },
+    "trap": "Questão anulada: não entra na pontuação.",
+    "vade": "Conferir o gabarito definitivo da 43ª prova.",
+    "status": "ANULADA — não pontuar."
+  },
+  "43-72": {
+    "title": "Negociado sobre legislado: jornada, intervalo e banco de horas",
+    "subject": "Direito do Trabalho",
+    "correct": "D",
+    "basis": "Constituição Federal, art. 7º, XIII e XXVI; CLT, arts. 59, § 2º, 611-A, I e II, e 611-B, XVII.",
+    "summary": "Acordo coletivo pode ajustar jornada e banco de horas, respeitados os limites constitucionais e o intervalo intrajornada mínimo de 30 minutos para jornadas superiores a seis horas, quando pactuado coletivamente.",
+    "correctReason": "O acordo coletivo prevê jornada diária de nove horas, abaixo do limite de dez horas admitido para compensação, banco de horas com compensação em até seis meses e intervalo de 30 minutos, permitido por negociação coletiva nos termos do art. 611-A, III, da CLT, respeitado o mínimo de 30 minutos.",
+    "alternatives": {
+      "A": "INCORRETA. O banco de horas pode ser pactuado por acordo coletivo com compensação em até um ano; a previsão de três meses é válida.",
+      "B": "INCORRETA. A Constituição admite compensação de horários e a CLT permite jornada de até dez horas em regime de compensação, respeitados os limites.",
+      "C": "INCORRETA. A negociação coletiva pode reduzir o intervalo intrajornada para no mínimo 30 minutos em jornadas superiores a seis horas, conforme art. 611-A, III, da CLT.",
+      "D": "CORRETA. As condições descritas respeitam os limites legais e constitucionais e se enquadram na prevalência do negociado sobre o legislado."
+    },
+    "trap": "Negociação coletiva pode reduzir intervalo a 30 minutos e estabelecer banco de horas; não ultrapasse limites legais.",
+    "vade": "Vade: CF, art. 7º, XIII e XXVI; CLT, arts. 59, § 2º, 611-A, III, e 611-B.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
