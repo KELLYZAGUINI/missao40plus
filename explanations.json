@@ -4681,5 +4681,175 @@
     "trap": "Atenção à diferença entre contas apresentadas com irregularidades e contas não apresentadas. Aqui há omissão total, e a consequência expressa é impedir a diplomação enquanto ela durar.",
     "vade": "Vade Mecum: Lei 9.504/1997, art. 29, § 2º; Resolução-TSE 23.607/2019, art. 83. Consulte a legislação eleitoral compilada do TSE.",
     "status": "Fundamentação conferida na legislação e na resolução oficial do TSE. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+  },
+  "40-21": {
+    "title": "Jurisdição brasileira em contrato internacional",
+    "subject": "Direito Internacional",
+    "correct": "D",
+    "summary": "A autoridade judiciária brasileira possui competência concorrente quando a obrigação contratual tiver de ser cumprida no Brasil. A entrega das sacas no Porto de Santos estabelece vínculo jurisdicional com o país.",
+    "basis": "Código de Processo Civil, art. 21, II: compete à autoridade judiciária brasileira processar e julgar ações em que no Brasil tiver de ser cumprida a obrigação. A competência é concorrente, não exclusiva, na ausência de hipótese do art. 23.",
+    "correctReason": "O contrato previa entrega da mercadoria no Porto de Santos. Assim, parte essencial da obrigação deveria ser cumprida no Brasil, atraindo a jurisdição brasileira, embora as partes sejam estrangeiras.",
+    "alternatives": {
+      "A": "INCORRETA. A Inglaterra não possui competência exclusiva apenas porque o contrato foi celebrado em seu território; não há cláusula de foro exclusivo e a obrigação de entrega seria cumprida no Brasil.",
+      "B": "INCORRETA. A nacionalidade colombiana de uma das sociedades não é, por si só, o critério de jurisdição internacional brasileira nem torna a autoridade colombiana a única competente.",
+      "C": "INCORRETA. A nacionalidade alemã da outra sociedade também não define competência exclusiva.",
+      "D": "CORRETA. O local de cumprimento da obrigação é o Brasil, nos termos do art. 21, II, do CPC, estabelecendo competência concorrente."
+    },
+    "trap": "Em Direito Internacional Privado, não confunda nacionalidade das partes com os critérios de jurisdição. Pergunte onde a obrigação deveria ser cumprida.",
+    "vade": "Vade Mecum: Código de Processo Civil, arts. 21 a 25, especialmente art. 21, II.",
+    "status": "Fundamentação conferida no CPC e no caderno oficial Tipo 1. Gabarito definitivo da OAB conferido."
+  },
+  "40-22": {
+    "title": "Autorização para organização estrangeira funcionar no Brasil",
+    "subject": "Direito Internacional",
+    "correct": "B",
+    "summary": "Organização estrangeira de interesse coletivo, como fundação, não pode estabelecer filial ou estabelecimento no Brasil antes da aprovação de seus atos constitutivos pelo governo brasileiro; a filial fica sujeita à lei brasileira.",
+    "basis": "Lei de Introdução às Normas do Direito Brasileiro (LINDB), art. 11 e § 1º: organizações destinadas a fins de interesse coletivo, como sociedades e fundações, obedecem à lei do Estado em que se constituírem; não podem, entretanto, ter no Brasil filiais, agências ou estabelecimentos antes da aprovação de seus atos constitutivos pelo Governo brasileiro, ficando sujeitas à lei brasileira.",
+    "correctReason": "A Fundação foi constituída em Moçambique, mas pretende abrir filial no Brasil. A autorização exigida é do governo brasileiro, e a filial estará sujeita à lei brasileira.",
+    "alternatives": {
+      "A": "INCORRETA. A exigência prevista na LINDB é aprovação pelo Governo brasileiro, não autorização prévia da Justiça brasileira.",
+      "B": "CORRETA. Reproduz a regra do art. 11, § 1º, da LINDB.",
+      "C": "INCORRETA. A norma não exige autorização legislativa do Congresso Nacional; exige aprovação dos atos constitutivos pelo Governo brasileiro.",
+      "D": "INCORRETA. A autorização não é do governo moçambicano para abertura da filial no Brasil; além disso, a filial fica sujeita à lei brasileira."
+    },
+    "trap": "Atenção à diferença entre lei do país de constituição da organização e lei aplicável à filial brasileira. A LINDB exige aprovação brasileira e sujeição à lei brasileira.",
+    "vade": "Vade Mecum: LINDB (Decreto-Lei 4.657/1942), art. 11 e § 1º.",
+    "status": "Fundamentação conferida na LINDB e no caderno oficial Tipo 1. Gabarito definitivo da OAB conferido."
+  },
+  "40-23": {
+    "title": "Iniciativa do projeto de Lei Orçamentária Anual",
+    "subject": "Direito Financeiro",
+    "correct": "A",
+    "summary": "A iniciativa dos projetos de leis orçamentárias é do Poder Executivo. A inércia do Presidente da República não autoriza o Presidente do Congresso Nacional a substituir essa iniciativa constitucional.",
+    "basis": "Constituição Federal, art. 165, caput: leis que instituem o plano plurianual, as diretrizes orçamentárias e os orçamentos anuais são de iniciativa do Poder Executivo. A iniciativa legislativa orçamentária é constitucionalmente reservada ao Executivo.",
+    "correctReason": "A elaboração e o envio do projeto da LOA da União competem ao Poder Executivo. A omissão presidencial não transfere essa atribuição ao Presidente do Congresso ou a outros Poderes.",
+    "alternatives": {
+      "A": "CORRETA. Reconhece a iniciativa constitucional do Poder Executivo e a impossibilidade de substituição por iniciativa do Presidente do Congresso.",
+      "B": "INCORRETA. Não há regra geral que permita a outro Poder substituir a iniciativa orçamentária do Executivo por simples inércia.",
+      "C": "INCORRETA. A Constituição não autoriza cada Poder ou instituição a apresentar autonomamente seu próprio projeto de LOA da União para substituir o projeto do Executivo.",
+      "D": "INCORRETA. A LOA é aprovada por lei ordinária; a excepcionalidade alegada não transforma o processo em lei complementar nem sana vício de iniciativa."
+    },
+    "trap": "O orçamento é matéria de iniciativa reservada do Executivo. Não confunda a competência do Congresso para discutir, emendar e votar o orçamento com a iniciativa de apresentar o projeto.",
+    "vade": "Vade Mecum: Constituição Federal, arts. 165 e 166; para prazos e regras transitórias, ADCT, art. 35, § 2º, III.",
+    "status": "Fundamentação conferida no texto constitucional. Gabarito definitivo da OAB conferido."
+  },
+  "40-24": {
+    "title": "Dever de prestar contas de recursos públicos recebidos",
+    "subject": "Direito Administrativo",
+    "correct": "C",
+    "summary": "Toda pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiro, bens e valores públicos deve prestar contas.",
+    "basis": "Constituição Federal, art. 70, parágrafo único: prestará contas qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos ou pelos quais a União responda, ou que, em nome desta, assuma obrigações de natureza pecuniária.",
+    "correctReason": "A Escolinha do Gol recebeu diretamente recursos da União. O dever de prestar contas decorre da origem pública dos recursos, mesmo que a entidade beneficiária seja privada e afirme ter aplicado todo o dinheiro na finalidade prevista.",
+    "alternatives": {
+      "A": "INCORRETA. A natureza privada da entidade não afasta a fiscalização quando ela recebe e utiliza recursos públicos federais.",
+      "B": "INCORRETA. Como os recursos foram repassados diretamente pela União, o controle compete ao TCU, sem prejuízo de outras competências constitucionais.",
+      "C": "CORRETA. É a regra expressa do art. 70, parágrafo único, da Constituição.",
+      "D": "INCORRETA. O dever de prestar contas existe mesmo quando os recursos são aplicados na finalidade original; a prestação de contas serve justamente para demonstrar a regular aplicação."
+    },
+    "trap": "Não importa se a entidade é pública ou privada, nem se afirma ter usado corretamente o dinheiro. Recebeu recursos públicos? Deve prestar contas.",
+    "vade": "Vade Mecum: Constituição Federal, arts. 70, parágrafo único, e 71, especialmente inciso II.",
+    "status": "Fundamentação conferida no texto constitucional e no caderno oficial Tipo 1. Gabarito definitivo da OAB conferido."
+  },
+  "40-25": {
+    "title": "Imunidade tributária de e-books e leitores digitais",
+    "subject": "Direito Tributário",
+    "correct": "A",
+    "summary": "A imunidade tributária dos livros alcança o livro eletrônico e os suportes exclusivamente utilizados para fixá-los, como leitores digitais, inclusive na importação e na comercialização interna.",
+    "basis": "Constituição Federal, art. 150, VI, d. Súmula Vinculante 57 do STF: a imunidade aplica-se à importação e comercialização no mercado interno do livro eletrônico e dos suportes exclusivamente utilizados para fixá-los, como e-readers, ainda que possuam funcionalidades acessórias.",
+    "correctReason": "O enunciado descreve e-books acompanhados de aparelhos exclusivamente leitores. A SV 57 reconhece a imunidade tanto para o conteúdo digital quanto para o suporte dedicado à leitura, inclusive em importação.",
+    "alternatives": {
+      "A": "CORRETA. A importação de e-books e dos leitores digitais que se enquadram na SV 57 está abrangida pela imunidade do art. 150, VI, d.",
+      "B": "INCORRETA. Os aparelhos leitores dedicados também podem ser abrangidos pela imunidade; a alternativa exclui indevidamente os suportes.",
+      "C": "INCORRETA. A imunidade não deixa de alcançar II e ICMS pelo simples fato de serem tributos indiretos; a SV 57 abrange importação e comercialização interna.",
+      "D": "INCORRETA. O STF reconhece expressamente a equiparação do livro eletrônico e dos leitores dedicados para fins da imunidade."
+    },
+    "trap": "A FGV testa se você conhece a Súmula Vinculante 57. Não fique preso à ideia de livro apenas em papel: e-book e e-reader dedicado também são protegidos.",
+    "vade": "Vade Mecum: Constituição Federal, art. 150, VI, d; Súmula Vinculante 57 do STF. Consulte também o RE 330.817 (Tema 593).",
+    "status": "Fundamentação conferida na Súmula Vinculante 57 e na jurisprudência oficial do STF. Gabarito definitivo da OAB conferido."
+  },
+  "40-26": {
+    "title": "Isenção heterônoma de tributos estaduais pela União",
+    "subject": "Direito Tributário",
+    "correct": "C",
+    "summary": "A União não pode conceder, por lei federal, isenção de tributos que pertencem à competência dos Estados, do Distrito Federal ou dos Municípios. É a vedação à chamada isenção heterônoma.",
+    "basis": "Constituição Federal, art. 151, III: é vedado à União instituir isenções de tributos da competência dos Estados, do Distrito Federal ou dos Municípios. A forma de lei complementar ou o caráter temporário não afastam a vedação.",
+    "correctReason": "A proposta pretende isentar também tributos estaduais incidentes sobre combustíveis. A União não pode dispor sobre a isenção desses tributos estaduais, ainda que por lei complementar nacional.",
+    "alternatives": {
+      "A": "INCORRETA. A lei complementar não pode superar a vedação constitucional à isenção de tributos de competência estadual.",
+      "B": "INCORRETA. O caráter temporário e o interesse nacional não criam exceção geral ao art. 151, III, da Constituição.",
+      "C": "CORRETA. A proposta invade competência tributária dos Estados ao conceder isenção de tributos estaduais.",
+      "D": "INCORRETA. A ANP não possui competência tributária para instituir impostos sobre combustíveis; competência tributária decorre da Constituição e é atribuída aos entes políticos."
+    },
+    "trap": "A palavra-chave é isenção heterônoma: União concedendo benefício sobre tributo de outro ente. Lembre-se do art. 151, III.",
+    "vade": "Vade Mecum: Constituição Federal, arts. 145, 150, § 6º, 151, III, e 155.",
+    "status": "Fundamentação conferida no texto constitucional. Gabarito definitivo da OAB conferido."
+  },
+  "40-27": {
+    "title": "Imunidade do ITBI na integralização de capital social",
+    "subject": "Direito Tributário",
+    "correct": "D",
+    "summary": "A transmissão de imóvel para pessoa jurídica em realização de capital social não sofre ITBI, salvo se a atividade preponderante da adquirente for compra e venda, locação ou arrendamento mercantil de imóveis. A empresa descrita atua em informática.",
+    "basis": "Constituição Federal, art. 156, § 2º, I: o ITBI não incide sobre a transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica em realização de capital, ressalvada a hipótese de atividade preponderantemente imobiliária.",
+    "correctReason": "José transferiu o imóvel para integralizar o capital de uma sociedade de informática. Como o objeto descrito não é atividade imobiliária preponderante, aplica-se a imunidade constitucional.",
+    "alternatives": {
+      "A": "INCORRETA. Não há base para afirmar responsabilidade solidária pessoal de José pelo ITBI, pois a operação está abrangida pela não incidência constitucional descrita.",
+      "B": "INCORRETA. A imunidade não decorre de lei complementar específica para empresas de informática; decorre diretamente da Constituição para integralização de capital, observada a exceção.",
+      "C": "INCORRETA. Embora haja transmissão de propriedade, a Constituição estabelece hipótese de não incidência do ITBI na integralização de capital, ressalvada a atividade imobiliária preponderante.",
+      "D": "CORRETA. A operação é integralização de capital e a empresa exerce atividade de informática, não atividade imobiliária preponderante."
+    },
+    "trap": "Não basta ver a transmissão do imóvel. Pergunte se ela ocorreu para integralizar capital social e se a atividade preponderante da empresa é imobiliária.",
+    "vade": "Vade Mecum: Constituição Federal, art. 156, II e § 2º, I; CTN, arts. 36 e 37.",
+    "status": "Fundamentação conferida no texto constitucional. Gabarito definitivo da OAB conferido."
+  },
+  "40-28": {
+    "title": "Imposto extraordinário de guerra",
+    "subject": "Direito Tributário",
+    "correct": "D",
+    "summary": "Na iminência ou no caso de guerra externa, a União pode instituir imposto extraordinário, compreendido ou não em sua competência tributária, e deve suprimi-lo gradativamente quando cessarem as causas de sua criação.",
+    "basis": "Constituição Federal, art. 154, II: a União poderá instituir, na iminência ou no caso de guerra externa, impostos extraordinários, compreendidos ou não em sua competência tributária, os quais serão suprimidos gradativamente, cessadas as causas de sua criação.",
+    "correctReason": "A guerra externa autoriza a União a instituir imposto extraordinário mesmo com hipótese de incidência semelhante à de imposto estadual. A Constituição exige supressão gradual quando cessarem as causas.",
+    "alternatives": {
+      "A": "INCORRETA. A competência extraordinária de guerra permite à União instituir imposto mesmo que a hipótese esteja compreendida na competência de outro ente.",
+      "B": "INCORRETA. O art. 154, II, não exige lei complementar para o imposto extraordinário de guerra; o enunciado menciona lei ordinária, que é compatível com a regra.",
+      "C": "INCORRETA. A Constituição autoriza expressamente a sobreposição de competência na hipótese excepcional de guerra externa.",
+      "D": "CORRETA. É a consequência expressamente prevista na parte final do art. 154, II: supressão gradativa após cessarem as causas."
+    },
+    "trap": "Memorize o art. 154, II: guerra externa, imposto extraordinário, pode invadir competência de outro ente e deve ser eliminado gradualmente quando cessar a causa.",
+    "vade": "Vade Mecum: Constituição Federal, art. 154, II; para comparação, art. 154, I.",
+    "status": "Fundamentação conferida no texto constitucional. Gabarito definitivo da OAB conferido."
+  },
+  "40-29": {
+    "title": "Fiscalização e arrecadação do ITR pelo Município",
+    "subject": "Direito Tributário",
+    "correct": "B",
+    "summary": "A União pode delegar ao Município, por convênio, a capacidade tributária ativa para fiscalizar e cobrar o ITR. Se o Município assumir essas atribuições na forma da lei, fica com a totalidade da arrecadação do imposto relativo aos imóveis de seu território.",
+    "basis": "Constituição Federal, art. 153, § 4º, III: o ITR será fiscalizado e cobrado pelos Municípios que assim optarem, na forma da lei, desde que não implique redução do imposto ou renúncia fiscal. Art. 158, II: pertence aos Municípios 50% do ITR, ou 100% quando fiscalizarem e cobrarem o tributo na forma constitucional. CTN, art. 7º: admite atribuição das funções de arrecadar ou fiscalizar tributos.",
+    "correctReason": "O Município pretende celebrar convênio para fiscalizar e arrecadar o ITR. A Constituição permite a opção e prevê repasse integral da receita ao Município que exercer essas funções, sem transferência da competência tributária.",
+    "alternatives": {
+      "A": "INCORRETA. Não há transferência da competência tributária, que permanece com a União; o que se delega é capacidade tributária ativa para fiscalizar e arrecadar.",
+      "B": "CORRETA. O Município que fiscaliza e cobra o ITR, nos termos do art. 153, § 4º, III, recebe 100% da arrecadação, conforme art. 158, II.",
+      "C": "INCORRETA. A delegação da capacidade tributária ativa é permitida pelo art. 7º do CTN; não se confunde com transferência de competência tributária.",
+      "D": "INCORRETA. A Constituição permite ao Município optar por fiscalizar e cobrar o ITR; não reserva essa atividade exclusivamente a agentes federais."
+    },
+    "trap": "Não confunda competência tributária com capacidade tributária ativa. A competência não se transfere; funções de arrecadação e fiscalização podem ser atribuídas.",
+    "vade": "Vade Mecum: Constituição Federal, arts. 153, § 4º, III, e 158, II; CTN, art. 7º.",
+    "status": "Fundamentação conferida no texto constitucional e no CTN. Gabarito definitivo da OAB conferido."
+  },
+  "40-30": {
+    "title": "Reversão de servidor aposentado por invalidez",
+    "subject": "Direito Administrativo",
+    "correct": "C",
+    "summary": "Quando a junta médica oficial declara insubsistentes os motivos da aposentadoria por invalidez, o retorno do servidor à atividade ocorre por reversão. Se o cargo estiver provido, ele exerce as atribuições como excedente até surgir vaga.",
+    "basis": "Lei 8.112/1990, art. 25, I: reversão é o retorno à atividade do servidor aposentado por invalidez quando junta médica oficial declarar insubsistentes os motivos da aposentadoria. § 1º: retorno no mesmo cargo ou no resultante de sua transformação. § 3º: se o cargo estiver provido, o servidor exercerá como excedente até a ocorrência de vaga.",
+    "correctReason": "A junta médica declarou insubsistentes os motivos da aposentadoria por invalidez. A figura jurídica é reversão, e a consequência de cargo provido é exercício como excedente.",
+    "alternatives": {
+      "A": "INCORRETA. Reintegração é retorno do servidor estável quando invalidada sua demissão, não retorno de aposentado por invalidez.",
+      "B": "INCORRETA. Recondução é retorno do servidor estável ao cargo anteriormente ocupado em hipóteses legais, como inabilitação em estágio probatório de outro cargo ou reintegração do anterior ocupante.",
+      "C": "CORRETA. A hipótese é reversão, e a Lei 8.112/1990, art. 25, § 3º, prevê exercício como excedente quando o cargo estiver provido.",
+      "D": "INCORRETA. Readaptação é investidura em cargo de atribuições compatíveis com limitação física ou mental do servidor, não retorno de aposentadoria por invalidez."
+    },
+    "trap": "Associe o verbo ao instituto: aposentado por invalidez que recupera capacidade = reversão; demissão anulada = reintegração; retorno ao cargo anterior em hipóteses legais = recondução.",
+    "vade": "Vade Mecum: Lei 8.112/1990, arts. 24 a 28, especialmente art. 25, I, §§ 1º e 3º.",
+    "status": "Fundamentação conferida na Lei 8.112/1990 e no caderno oficial Tipo 1. Gabarito definitivo da OAB conferido."
   }
 }
