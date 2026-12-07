@@ -9384,5 +9384,141 @@
     "trap": "Consignação: depósito válido + procedência = obrigação extinta, custas e honorários ao réu que resistiu ou não contestou.",
     "vade": "Vade: CPC, arts. 539, 542, 546 e 548.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-57": {
+    "title": "Importunação sexual sem consentimento",
+    "subject": "Direito Penal",
+    "correct": "D",
+    "basis": "Código Penal, art. 215-A.",
+    "summary": "Praticar ato libidinoso contra alguém e sem sua anuência, com o objetivo de satisfazer a própria lascívia ou a de terceiro, configura importunação sexual.",
+    "correctReason": "Matheus acariciou as nádegas de Laís e tentou beijá-la sem consentimento, com finalidade libidinosa. A conduta se enquadra no art. 215-A do Código Penal, pois não houve violência ou grave ameaça que caracterize estupro.",
+    "alternatives": {
+      "A": "INCORRETA. A ausência de consentimento torna a conduta típica, não fato atípico.",
+      "B": "INCORRETA. Estupro exige violência ou grave ameaça para constranger à conjunção carnal ou outro ato libidinoso.",
+      "C": "INCORRETA. Assédio sexual exige relação de hierarquia ou ascendência inerente a emprego, cargo ou função.",
+      "D": "CORRETA. Ato libidinoso sem anuência, para satisfação da lascívia, configura importunação sexual."
+    },
+    "trap": "Sem consentimento + ato libidinoso + sem violência/grave ameaça = importunação sexual.",
+    "vade": "Vade: Código Penal, art. 215-A.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-58": {
+    "title": "Injúria e extensão do perdão na ação penal privada",
+    "subject": "Direito Penal",
+    "correct": "D",
+    "basis": "Código Penal, arts. 140, 105 e 106; Código de Processo Penal, art. 51.",
+    "summary": "Ofender a dignidade ou o decoro de alguém configura injúria. O perdão concedido a um dos querelados aproveita a todos, salvo ao que o recusar.",
+    "correctReason": "Chamar Saulo de “burro” e “idiota” atinge sua dignidade e decoro, caracterizando injúria. Na ação penal privada, o perdão concedido a Sérgio e aceito por ele aproveita obrigatoriamente aos demais querelados, conforme art. 51 do CPP.",
+    "alternatives": {
+      "A": "INCORRETA. O perdão não é personalíssimo; na ação privada, aproveita aos demais querelados, salvo recusa.",
+      "B": "INCORRETA. A conduta é injúria, não calúnia, pois não houve imputação falsa de fato definido como crime.",
+      "C": "INCORRETA. A conduta não é difamação, pois não houve imputação de fato ofensivo à reputação.",
+      "D": "CORRETA. Trata-se de injúria, e o perdão aceito por um querelado aproveita aos demais, salvo recusa."
+    },
+    "trap": "Ofensa à dignidade/decoro = injúria. Perdão na ação privada é indivisível.",
+    "vade": "Vade: CP, arts. 140, 105 e 106; CPP, art. 51.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-59": {
+    "title": "Erro de tipo sobre a idade do adolescente e corrupção de menores",
+    "subject": "Direito Penal",
+    "correct": "B",
+    "basis": "Código Penal, art. 20; ECA, art. 244-B; Súmula 500 do STJ.",
+    "summary": "O erro essencial sobre a idade do adolescente pode afastar o dolo do crime de corrupção de menores. A inimputabilidade do adolescente não impede a qualificadora do furto pelo concurso de pessoas.",
+    "correctReason": "Thiago só descobriu que Vinicius tinha 17 anos após a abordagem. O erro sobre a idade recai sobre elemento do tipo do art. 244-B do ECA e pode excluir o dolo, nos termos do art. 20 do CP. Entretanto, a participação de adolescente pode configurar concurso de pessoas para qualificar o furto.",
+    "alternatives": {
+      "A": "INCORRETA. O erro descrito é erro de tipo essencial, não erro de tipo permissivo; e o furto pode ser qualificado pelo concurso.",
+      "B": "CORRETA. O erro essencial sobre a idade afasta o dolo da corrupção de menores, mas permanece o furto qualificado pelo concurso de agentes.",
+      "C": "INCORRETA. A inimputabilidade do adolescente não impede o reconhecimento do concurso de pessoas para o furto.",
+      "D": "INCORRETA. A corrupção de menores é crime formal, conforme Súmula 500 do STJ, e a apreensão anterior do adolescente não afasta a tipicidade; o ponto decisivo é o erro de tipo sobre a idade."
+    },
+    "trap": "Corrupção de menores é formal (Súmula 500 STJ), mas o erro essencial sobre a idade pode excluir o dolo. Menor pode integrar concurso de pessoas.",
+    "vade": "Vade: CP, art. 20; ECA, art. 244-B; Súmula 500 do STJ.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-60": {
+    "title": "Arrependimento posterior após restituição do valor desviado",
+    "subject": "Direito Penal",
+    "correct": "C",
+    "basis": "Código Penal, art. 16.",
+    "summary": "Nos crimes cometidos sem violência ou grave ameaça à pessoa, a reparação do dano ou restituição da coisa, por ato voluntário, até o recebimento da denúncia ou queixa, reduz a pena de um a dois terços.",
+    "correctReason": "Marisa praticou fraude patrimonial sem violência ou grave ameaça e restituiu integralmente o valor antes do recebimento da denúncia. O pagamento parcelado foi concluído antes do recebimento, preenchendo os requisitos temporais do arrependimento posterior.",
+    "alternatives": {
+      "A": "INCORRETA. Desistência voluntária ocorre quando o agente interrompe a execução antes da consumação; aqui o crime já estava consumado.",
+      "B": "INCORRETA. Arrependimento eficaz ocorre quando o agente impede o resultado antes da consumação; não é o caso.",
+      "C": "CORRETA. A reparação integral antes do recebimento da denúncia caracteriza arrependimento posterior, com redução da pena.",
+      "D": "INCORRETA. A conduta não configura exercício regular de direito; os saques foram indevidos."
+    },
+    "trap": "Arrependimento posterior: crime sem violência, reparação voluntária até o recebimento da denúncia/queixa.",
+    "vade": "Vade: Código Penal, art. 16.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-61": {
+    "title": "Aplicação da lei penal brasileira pelo princípio da territorialidade",
+    "subject": "Direito Penal",
+    "correct": "D",
+    "basis": "Código Penal, art. 5º, caput; art. 6º.",
+    "summary": "A lei penal brasileira aplica-se ao crime cometido no território nacional, independentemente da nacionalidade do autor ou da vítima e de o fato também ser crime no país de origem do agente.",
+    "correctReason": "Pierre praticou homicídio no Brasil. Pelo princípio da territorialidade, aplica-se a lei penal brasileira, ainda que o autor seja estrangeiro e tenha retornado ao seu país. Não é necessário cumprir os requisitos de extraterritorialidade.",
+    "alternatives": {
+      "A": "INCORRETA. A saída do território nacional após o crime não afasta a aplicação da lei brasileira.",
+      "B": "INCORRETA. A dupla tipicidade é requisito de certas hipóteses de extraterritorialidade, não para crime cometido no Brasil.",
+      "C": "INCORRETA. A nacionalidade brasileira da vítima não é necessária para aplicar a lei brasileira ao crime praticado em território nacional.",
+      "D": "CORRETA. A lei brasileira aplica-se pelo princípio da territorialidade, independentemente da nacionalidade do agente ou da dupla tipicidade."
+    },
+    "trap": "Crime cometido no Brasil = lei brasileira. Não confunda com extraterritorialidade.",
+    "vade": "Vade: Código Penal, arts. 5º e 6º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-62": {
+    "title": "Lesão corporal grave por perigo de vida",
+    "subject": "Direito Penal",
+    "correct": "C",
+    "basis": "Código Penal, art. 129, § 1º, II.",
+    "summary": "A lesão corporal é grave quando resulta perigo de vida. A sobrevivência da vítima não afasta a qualificadora se o perigo de vida efetivamente ocorreu.",
+    "correctReason": "Aquiles sofreu ferimento que gerou perigo de vida, hipótese expressa do art. 129, § 1º, II, do CP. O fato de ter sobrevivido graças ao atendimento médico não transforma a lesão em leve. O arrependimento de Hermes e o socorro prestado podem repercutir na dosimetria, mas não alteram a classificação do resultado.",
+    "alternatives": {
+      "A": "INCORRETA. Não houve morte, e o enunciado indica lesão com perigo de vida, sem demonstrar dolo de matar.",
+      "B": "INCORRETA. A lesão não é leve porque houve perigo de vida, qualificadora expressa.",
+      "C": "CORRETA. O perigo de vida caracteriza lesão corporal de natureza grave, ainda que a vítima sobreviva.",
+      "D": "INCORRETA. O exercício arbitrário das próprias razões não corresponde à agressão física praticada no caso."
+    },
+    "trap": "Perigo de vida = lesão grave. Não precisa ocorrer morte nem sequela permanente.",
+    "vade": "Vade: Código Penal, art. 129, § 1º, II.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-63": {
+    "title": "Recurso contra rejeição de queixa-crime no Juizado Especial Criminal",
+    "subject": "Direito Processual Penal",
+    "correct": "B",
+    "basis": "Lei 9.099/1995, art. 82, caput e § 1º; CPP, art. 581, I (procedimento comum).",
+    "summary": "No Juizado Especial Criminal, da decisão que rejeita a queixa ou denúncia cabe apelação à Turma Recursal, no prazo de dez dias.",
+    "correctReason": "O crime de injúria tem pena máxima inferior a dois anos e é infração de menor potencial ofensivo. No JECrim, a rejeição da queixa-crime é impugnável por apelação, nos termos do art. 82 da Lei 9.099/1995.",
+    "alternatives": {
+      "A": "INCORRETA. Agravo não é o recurso previsto no art. 82 da Lei 9.099/1995.",
+      "B": "CORRETA. Cabe apelação no prazo de dez dias, com razões e pedido na própria petição.",
+      "C": "INCORRETA. O recurso é denominado apelação, não recurso inominado.",
+      "D": "INCORRETA. Recurso em sentido estrito é a via prevista no CPP para o procedimento comum; no JECrim aplica-se o art. 82 da Lei 9.099/1995."
+    },
+    "trap": "JECrim: rejeição da denúncia/queixa = apelação em 10 dias.",
+    "vade": "Vade: Lei 9.099/1995, art. 82.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-64": {
+    "title": "Lei Maria da Penha e competência para lesão corporal leve entre indígenas",
+    "subject": "Direito Penal",
+    "correct": "D",
+    "basis": "Lei 11.340/2006, arts. 5º, III, 14 e 41; Código Penal, art. 129, § 9º; Súmula 542 do STJ.",
+    "summary": "A violência doméstica contra a mulher em relação íntima de afeto atrai a Lei Maria da Penha. A lesão corporal nesse contexto é de ação penal pública incondicionada e compete ao Juizado de Violência Doméstica, não à Justiça Federal apenas por envolver indígenas.",
+    "correctReason": "A relação íntima de afeto entre Cauã e Mayara enquadra-se no art. 5º, III, da Lei Maria da Penha. A lesão corporal doméstica é de ação penal pública incondicionada, conforme Súmula 542 do STJ. O fato de ambos serem indígenas não desloca, por si só, a competência para a Justiça Federal.",
+    "alternatives": {
+      "A": "INCORRETA. A competência federal não decorre automaticamente da condição indígena das partes; tampouco a ação penal depende de representação.",
+      "B": "INCORRETA. A Lei 9.099/1995 não se aplica aos crimes praticados com violência doméstica e familiar contra a mulher.",
+      "C": "INCORRETA. A ação penal é pública incondicionada, mas a competência não é federal apenas porque as partes são indígenas.",
+      "D": "CORRETA. A lesão corporal doméstica é de ação pública incondicionada e a competência é do Juizado de Violência Doméstica e Familiar contra a Mulher."
+    },
+    "trap": "Lei Maria da Penha: lesão corporal é ação pública incondicionada; indígena não gera competência federal automaticamente.",
+    "vade": "Vade: Lei 11.340/2006, arts. 5º, III, 14 e 41; Súmula 542 do STJ.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
