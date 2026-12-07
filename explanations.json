@@ -1706,5 +1706,95 @@
     "vade": "Não há artigo de lei para memorizar. Consulte Filosofia do Direito: Michel Foucault, Vigiar e Punir, Parte III, especialmente o capítulo sobre sanção normalizadora. A paginação varia conforme a edição.",
     "example": "Em uma instituição, um aluno que descumpre regras recebe exercícios e acompanhamento para ajustar sua conduta ao padrão esperado. O mecanismo disciplinar não busca indenizar alguém nem apenas retribuir a culpa; busca corrigir e normalizar o comportamento.",
     "status": "Fundamentação conferida na obra Vigiar e Punir, de Michel Foucault. Gabarito definitivo do caderno Tipo 2: A."
+  },
+  "38-11": {
+    "title": "Irretroatividade da lei e proteção ao direito adquirido",
+    "subject": "Direito Constitucional",
+    "correct": "C",
+    "summary": "A lei pode alterar ou extinguir vantagens funcionais para o futuro, observados os limites constitucionais, mas não pode retroagir de modo absoluto para desfazer situações jurídicas já constituídas e exigir devolução de valores legitimamente recebidos. A economia pública e a expansão de políticas de saúde e educação não autorizam violar o art. 5º, XXXVI, da Constituição.",
+    "basis": "Constituição Federal, art. 5º, XXXVI: a lei não prejudicará o direito adquirido, o ato jurídico perfeito e a coisa julgada. LINDB, art. 6º: a lei em vigor tem efeito imediato e geral, respeitados o ato jurídico perfeito, o direito adquirido e a coisa julgada. Constituição Federal, art. 37, caput: princípios da Administração Pública, que não afastam as garantias constitucionais de segurança jurídica.",
+    "correctReason": "A Lei municipal revogou o ATS e pretendeu produzir efeitos retroativos absolutos, inclusive exigindo a devolução de quantias já recebidas. A retroatividade que desfaz situações consumadas e atinge pagamentos legitimamente recebidos viola o art. 5º, XXXVI. A justificativa de economia pública não afasta a garantia constitucional. A supressão de parcelas futuras, se juridicamente possível, é questão distinta da devolução retroativa.",
+    "alternatives": {
+      "A": "INCORRETA. O interesse público e a economia de despesas não autorizam retroatividade absoluta contra direito adquirido, ato jurídico perfeito e situações já consumadas.",
+      "B": "INCORRETA. A garantia do art. 5º, XXXVI, vincula todos os entes federativos, inclusive Municípios. Lei municipal não pode afastá-la por razões econômicas.",
+      "C": "CORRETA. A retroatividade absoluta que desfaz situações jurídicas já constituídas e exige devolução de valores recebidos viola o art. 5º, XXXVI, da Constituição.",
+      "D": "INCORRETA. A Constituição não permite desconsiderar direito adquirido simplesmente porque seu reconhecimento dificulte políticas públicas. O administrador deve compatibilizar políticas públicas com as garantias constitucionais."
+    },
+    "trap": "A pegadinha é misturar a possibilidade de revogar vantagem para o futuro com a devolução de valores passados. A primeira pode ser discutida; a retroatividade absoluta que atinge situações consumadas viola a segurança jurídica.",
+    "vade": "Vade Mecum: Constituição Federal → art. 5º, XXXVI, e art. 37, caput; LINDB → art. 6º. A paginação varia conforme a edição.",
+    "example": "Se uma lei municipal extingue adicional por tempo de serviço para o futuro, a análise depende do regime jurídico e dos direitos já incorporados. Mas exigir que servidores devolvam valores recebidos de boa-fé em períodos passados, por retroatividade absoluta, viola a proteção constitucional.",
+    "status": "Fundamentação conferida na Constituição Federal e na LINDB. Gabarito definitivo do caderno Tipo 2: C."
+  },
+  "38-12": {
+    "title": "Reclamação ao STF contra decisão que desrespeita julgamento de ADC",
+    "subject": "Direito Constitucional",
+    "correct": "C",
+    "summary": "A decisão definitiva de mérito em Ação Declaratória de Constitucionalidade produz eficácia contra todos e efeito vinculante. Se o STF julga improcedente a ADC, declara a inconstitucionalidade da lei federal; decisão de TRF que aplica essa lei em sentido contrário ao julgamento pode ser impugnada por reclamação ao STF, para preservar a autoridade de sua decisão.",
+    "basis": "Constituição Federal, art. 102, I, l: compete ao STF julgar reclamação para preservação de sua competência e garantia da autoridade de suas decisões. Art. 102, § 2º: decisões definitivas de mérito em ADC e ADI produzem eficácia contra todos e efeito vinculante em relação aos demais órgãos do Poder Judiciário e à Administração Pública. CPC, art. 988, III: cabe reclamação para garantir a observância de decisão do STF em controle concentrado de constitucionalidade.",
+    "correctReason": "O STF julgou improcedente a ADC, o que equivale à declaração de inconstitucionalidade da lei federal objeto da ação. Essa decisão tem eficácia geral e efeito vinculante. Como o TRF aplicou a lei em sentido contrário ao pronunciamento do STF, a medida adequada e célere é a reclamação constitucional diretamente ao Supremo.",
+    "alternatives": {
+      "A": "INCORRETA. Não é necessário provocar o PGR para iniciar novo processo objetivo. Já existe decisão vinculante do STF sobre a constitucionalidade da lei; a questão é assegurar sua autoridade no caso concreto.",
+      "B": "INCORRETA. Recurso especial é dirigido ao STJ e versa sobre legislação federal infraconstitucional; não é o instrumento para preservar a autoridade de decisão do STF em controle concentrado.",
+      "C": "CORRETA. A reclamação ao STF é cabível para garantir a autoridade da decisão vinculante proferida em ADC, conforme art. 102, I, l, da Constituição e art. 988, III, do CPC.",
+      "D": "INCORRETA. O CNJ exerce controle administrativo e disciplinar do Judiciário, mas não substitui o instrumento jurisdicional próprio para fazer cumprir decisão vinculante do STF."
+    },
+    "trap": "Atenção: ADC improcedente significa declaração de inconstitucionalidade da lei. Se órgão judicial aplica a norma em afronta à decisão vinculante, a via para preservar a autoridade do STF é a reclamação, não novo processo objetivo nem recurso especial.",
+    "vade": "Vade Mecum: Constituição Federal → art. 102, I, l, e § 2º; Código de Processo Civil → art. 988, III. A paginação varia conforme a edição.",
+    "example": "O STF declara inconstitucional uma lei federal em julgamento definitivo de ADC. Um TRF continua aplicando essa lei em processo individual. A parte pode ajuizar reclamação no STF para garantir a autoridade do julgamento vinculante.",
+    "status": "Fundamentação conferida na Constituição Federal e no CPC. Gabarito definitivo do caderno Tipo 2: C."
+  },
+  "38-13": {
+    "title": "Imunidade formal de deputado estadual e sustação da ação penal",
+    "subject": "Direito Constitucional",
+    "correct": "A",
+    "summary": "Deputados estaduais possuem as imunidades formais previstas para deputados federais e senadores, por força do art. 27, § 1º, da Constituição. Recebida denúncia por crime cometido após a diplomação, a Assembleia Legislativa deve ser comunicada e pode sustar o andamento da ação penal, por iniciativa de partido político nela representado e pelo voto da maioria de seus membros. Não há necessidade de autorização prévia para o recebimento da denúncia.",
+    "basis": "Constituição Federal, art. 27, § 1º: estende aos deputados estaduais as regras constitucionais sobre imunidades dos parlamentares federais. Art. 53, § 3º: recebida denúncia contra deputado ou senador por crime ocorrido após a diplomação, o STF dará ciência à Casa respectiva, que poderá sustar a ação até a decisão final, por iniciativa de partido político nela representado e voto da maioria de seus membros. Art. 53, §§ 4º e 5º: prazo para apreciação do pedido e suspensão da prescrição enquanto durar o mandato.",
+    "correctReason": "José é deputado estadual e praticou o crime depois da posse/diplomação, fora do recinto legislativo e sem relação com o mandato. A imunidade material não cobre a agressão pessoal. Entretanto, a imunidade formal de processo é estendida aos deputados estaduais: recebida a denúncia, a Assembleia Legislativa pode sustar a tramitação da ação penal, nos termos do art. 53, § 3º, aplicado pelo art. 27, § 1º.",
+    "alternatives": {
+      "A": "CORRETA. A Assembleia Legislativa pode sustar o andamento da ação penal após receber comunicação da denúncia por crime cometido depois da diplomação, conforme arts. 27, § 1º, e 53, § 3º.",
+      "B": "INCORRETA. A imunidade material protege opiniões, palavras e votos relacionados ao exercício do mandato e não transforma o parlamentar em pessoa irresponsável por qualquer crime. A agressão física contra opositor não está protegida.",
+      "C": "INCORRETA. Não existe exigência de autorização prévia da Assembleia para o recebimento da denúncia. A Casa pode sustar o processo depois de comunicada, conforme art. 53, § 3º.",
+      "D": "INCORRETA. Deputados estaduais possuem imunidades formais por força do art. 27, § 1º. A Assembleia pode sustar o processo nos termos constitucionais."
+    },
+    "trap": "Não confunda autorização prévia com sustação posterior. Após a EC 35/2001, não se exige licença prévia para processar parlamentar; a Casa legislativa pode sustar o andamento depois do recebimento da denúncia, por crime posterior à diplomação.",
+    "vade": "Vade Mecum: Constituição Federal → arts. 27, § 1º, e 53, §§ 3º, 4º e 5º. A paginação varia conforme a edição.",
+    "example": "Se um deputado estadual comete agressão pessoal após a diplomação, pode responder criminalmente. Recebida a denúncia, a Assembleia é comunicada e pode sustar a ação penal nos termos constitucionais; não precisa autorizar previamente o processo.",
+    "status": "Fundamentação conferida na Constituição Federal. Gabarito definitivo do caderno Tipo 2: A."
+  },
+  "38-14": {
+    "title": "Estado de defesa: decreto presidencial e controle posterior do Congresso",
+    "subject": "Direito Constitucional",
+    "correct": "D",
+    "summary": "O estado de defesa é decretado pelo Presidente da República após ouvir o Conselho da República e o Conselho de Defesa Nacional. Não exige autorização prévia do Congresso Nacional. Depois de decretado, o Presidente deve submeter o ato e sua justificativa ao Congresso em até 24 horas, que apreciará o decreto e decidirá por maioria absoluta.",
+    "basis": "Constituição Federal, art. 136, caput: o Presidente pode decretar estado de defesa após ouvir o Conselho da República e o Conselho de Defesa Nacional, nas hipóteses constitucionais. Art. 136, § 4º: decretado o estado de defesa, o Presidente submeterá o ato e a justificativa ao Congresso Nacional em 24 horas, que decidirá por maioria absoluta. §§ 5º a 7º: convocação extraordinária se o Congresso estiver em recesso, apreciação em até dez dias e cessação imediata se o decreto for rejeitado.",
+    "correctReason": "O Presidente ouviu os dois Conselhos e decretou o estado de defesa diante de calamidade natural de grandes proporções. A Constituição não exige aprovação prévia do Congresso, mas controle posterior: o ato deve ser submetido ao Congresso em até 24 horas. A ciência pelo Congresso após 12 horas está dentro do prazo constitucional.",
+    "alternatives": {
+      "A": "INCORRETA. O estado de defesa não depende de aprovação prévia do Congresso. O controle é posterior, no prazo de 24 horas após a decretação.",
+      "B": "INCORRETA. O Congresso deve participar do controle posterior do estado de defesa. A Constituição exige que o decreto seja submetido em 24 horas.",
+      "C": "INCORRETA. Não é necessário decreto legislativo prévio para que o estado de defesa passe a vigorar. O decreto presidencial produz efeitos, sujeito ao controle posterior do Congresso.",
+      "D": "CORRETA. O procedimento está correto: o Presidente ouviu os Conselhos, decretou o estado de defesa e submeteu o ato ao Congresso dentro de 24 horas."
+    },
+    "trap": "Diferencie estado de defesa e estado de sítio. Defesa: o Presidente decreta após ouvir os Conselhos e submete ao Congresso em até 24 horas. Sítio: depende de autorização prévia do Congresso.",
+    "vade": "Vade Mecum: Constituição Federal → art. 136, caput e §§ 4º a 7º; compare com art. 137 para estado de sítio. A paginação varia conforme a edição.",
+    "example": "Diante de calamidade de grandes proporções, o Presidente pode decretar estado de defesa em áreas determinadas após ouvir os Conselhos. Em seguida, tem 24 horas para submeter o decreto ao Congresso, que exerce controle político posterior.",
+    "status": "Fundamentação conferida no texto constitucional. Gabarito definitivo do caderno Tipo 2: D."
+  },
+  "38-15": {
+    "title": "Intervenção federal não pode ser decretada diretamente em Município",
+    "subject": "Direito Constitucional",
+    "correct": "C",
+    "summary": "A União pode intervir nos Estados e no Distrito Federal nas hipóteses do art. 34 da Constituição, mas não diretamente em Municípios situados dentro de um Estado. A intervenção em Município é, em regra, atribuição do Estado-membro, nas hipóteses do art. 35. A tentativa de secessão viola a forma federativa e a indissolubilidade da Federação, mas não cria competência federal direta para intervir no Município.",
+    "basis": "Constituição Federal, art. 1º, caput: a República Federativa do Brasil é formada pela união indissolúvel dos Estados, Municípios e Distrito Federal. Art. 18: organização político-administrativa da Federação. Art. 34: a União não intervirá nos Estados nem no Distrito Federal, exceto nas hipóteses taxativas. Art. 35: o Estado não intervirá em seus Municípios, salvo nas hipóteses constitucionais. A intervenção federal não tem como destinatário direto o Município situado em Estado-membro.",
+    "correctReason": "O prefeito declarou a independência do Município, conduta incompatível com a união indissolúvel da Federação. Contudo, o decreto presidencial de intervenção federal foi dirigido diretamente ao Município Delta, que está dentro de um Estado-membro. A Constituição não prevê intervenção federal direta em Municípios; a intervenção municipal cabe ao Estado-membro, nos casos do art. 35. Portanto, o decreto é inválido por falta de competência constitucional.",
+    "alternatives": {
+      "A": "INCORRETA. A Constituição realmente veda secessão e afirma a união indissolúvel, mas isso não torna válido um decreto de intervenção federal diretamente no Município. O meio de intervenção deve respeitar a repartição constitucional de competências.",
+      "B": "INCORRETA. O comprometimento da ordem pública pode justificar intervenção federal no Estado ou DF, nos termos do art. 34, III, mas não autoriza a União a intervir diretamente em Município situado dentro de Estado-membro.",
+      "C": "CORRETA. Não há previsão de intervenção federal direta em Município situado em Estado-membro. A intervenção municipal é atribuição do Estado, nas hipóteses do art. 35.",
+      "D": "INCORRETA. Não se trata de hipótese de intervenção federal dependente de requisição do STF. O vício está na impossibilidade de intervenção federal direta no Município, e não na ausência de requisição judicial."
+    },
+    "trap": "A FGV mistura a proibição de secessão com a competência para intervir. A secessão é vedada, mas a União não pode intervir diretamente em Município de Estado-membro. Intervenção federal é nos Estados e no DF (art. 34); intervenção em Município é estadual (art. 35).",
+    "vade": "Vade Mecum: Constituição Federal → arts. 1º, caput; 18; 34; e 35. A paginação varia conforme a edição.",
+    "example": "Se um Município declara independência, a conduta é inconstitucional. Mas o Presidente não pode decretar intervenção federal diretamente na Prefeitura. O Estado-membro deverá adotar, se presentes os requisitos, o mecanismo de intervenção municipal previsto no art. 35.",
+    "status": "Fundamentação conferida na Constituição Federal. Gabarito definitivo do caderno Tipo 2: C."
   }
 }
