@@ -2876,5 +2876,41 @@
     "vade": "Vade Mecum: CLT → art. 844. Jurisprudência: TST, Súmulas 9 e 74, I. A paginação varia conforme a edição.",
     "example": "A empresa apresenta contestação na primeira audiência, e a instrução é adiada para ouvir testemunha. O reclamante falta à audiência de continuação. O processo não é arquivado; se ele estava intimado para depor com advertência, pode ser aplicada confissão ficta.",
     "status": "Fundamentação conferida na CLT e nas Súmulas 9 e 74 do TST. Gabarito definitivo do caderno Tipo 2: A."
+  },
+  "38-79": {
+    "title": "Homologação de acordo extrajudicial trabalhista",
+    "subject": "Processo do Trabalho",
+    "correct": "C",
+    "summary": "A homologação de acordo extrajudicial trabalhista começa por petição conjunta. Cada parte deve estar representada por advogado próprio e distinto; empregado e empregador não podem utilizar o mesmo advogado. O trabalhador pode ser assistido por advogado do sindicato.",
+    "basis": "CLT, art. 855-B, caput: o processo de homologação de acordo extrajudicial terá início por petição conjunta. § 1º: as partes não poderão ser representadas por advogado comum. § 2º: faculta-se ao trabalhador ser assistido pelo advogado do sindicato de sua categoria. Arts. 855-C a 855-E: regras complementares do procedimento e suspensão da prescrição quanto aos direitos especificados na petição.",
+    "correctReason": "Leonardo e a empresa querem obter homologação judicial de acordo extrajudicial sobre verbas controvertidas. A lei exige petição conjunta e representação por advogados distintos. O empregado pode ser assistido por advogado do sindicato, mas não pode compartilhar o advogado da empresa. Portanto, a alternativa C está correta.",
+    "alternatives": {
+      "A": "INCORRETA. Não é necessário ajuizar reclamação trabalhista com todos os pedidos e celebrar acordo em audiência. Existe procedimento específico de homologação extrajudicial nos arts. 855-B a 855-E da CLT.",
+      "B": "INCORRETA. O jus postulandi não afasta a exigência de representação por advogado no procedimento de homologação extrajudicial, prevista no art. 855-B.",
+      "C": "CORRETA. As partes devem apresentar petição conjunta e estar representadas por advogados distintos, conforme art. 855-B, caput e § 1º.",
+      "D": "INCORRETA. A lei proíbe expressamente advogado comum às duas partes. A representação deve ser independente."
+    },
+    "trap": "A regra é petição conjunta + advogados distintos. Não basta protocolar acordo assinado nem usar o mesmo advogado para ambos. O trabalhador pode ter advogado do sindicato.",
+    "vade": "Vade Mecum: CLT → arts. 855-B a 855-E, especialmente art. 855-B, §§ 1º e 2º. A paginação varia conforme a edição.",
+    "example": "Empregado e empresa fazem acordo fora do processo. Para homologar, apresentam petição conjunta, mas cada um precisa de advogado diferente. O empregado pode ser representado por advogado do sindicato.",
+    "status": "Fundamentação conferida na CLT, com redação da Lei 13.467/2017. Gabarito definitivo do caderno Tipo 2: C."
+  },
+  "38-80": {
+    "title": "Recurso ordinário contra sentença normativa em dissídio coletivo",
+    "subject": "Processo do Trabalho",
+    "correct": "A",
+    "summary": "A decisão definitiva ou terminativa proferida por Tribunal Regional do Trabalho em processo de sua competência originária, inclusive dissídio coletivo, pode ser impugnada por recurso ordinário ao Tribunal Superior do Trabalho, no prazo de oito dias.",
+    "basis": "CLT, art. 895, II: cabe recurso ordinário para a instância superior das decisões definitivas ou terminativas dos Tribunais Regionais, em processos de sua competência originária, tanto em dissídios individuais quanto coletivos, no prazo de oito dias. Constituição Federal, art. 114, § 2º: disciplina o dissídio coletivo de natureza econômica e a competência da Justiça do Trabalho.",
+    "correctReason": "O dissídio coletivo foi julgado originariamente pelo TRT, que proferiu sentença normativa. Como se trata de decisão definitiva do Tribunal Regional em processo de sua competência originária, cabe recurso ordinário para o TST, conforme art. 895, II, da CLT. Não cabe recurso de revista, que se dirige contra decisões proferidas em grau de recurso ordinário em dissídios individuais.",
+    "alternatives": {
+      "A": "CORRETA. Cabe recurso ordinário ao TST contra decisão definitiva do TRT em processo de competência originária, inclusive dissídio coletivo, conforme art. 895, II, da CLT.",
+      "B": "INCORRETA. A sentença normativa não é irrecorrível. A CLT prevê recurso ordinário ao TST contra decisões definitivas dos TRTs em dissídios coletivos.",
+      "C": "INCORRETA. O recurso de revista não é o instrumento cabível contra decisão originária do TRT em dissídio coletivo. A via adequada é o recurso ordinário.",
+      "D": "INCORRETA. O TRT já julgou o dissídio coletivo em competência originária. O recurso deve ser dirigido à instância superior, o TST, e não ao próprio TRT."
+    },
+    "trap": "Quando o TRT julga em competência originária, inclusive dissídio coletivo, o recurso é ordinário para o TST (art. 895, II). Recurso de revista é outra hipótese, ligada a decisões em grau de recurso ordinário em dissídios individuais.",
+    "vade": "Vade Mecum: CLT → art. 895, II; Constituição Federal → art. 114, § 2º. A paginação varia conforme a edição.",
+    "example": "Um TRT julga dissídio coletivo e profere sentença normativa. O sindicato patronal que discorda de cláusulas pode interpor recurso ordinário ao TST no prazo legal.",
+    "status": "Fundamentação conferida na CLT e na Constituição Federal. Gabarito definitivo do caderno Tipo 2: A."
   }
 }
