@@ -8296,5 +8296,73 @@
     "trap": "Negociação coletiva pode reduzir intervalo a 30 minutos e estabelecer banco de horas; não ultrapasse limites legais.",
     "vade": "Vade: CF, art. 7º, XIII e XXVI; CLT, arts. 59, § 2º, 611-A, III, e 611-B.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-73": {
+    "title": "Prazo para anotação da CTPS",
+    "subject": "Direito do Trabalho",
+    "correct": "B",
+    "basis": "CLT, art. 29, caput.",
+    "summary": "O empregador deve anotar a CTPS no prazo de cinco dias úteis. A obrigação legal não pode ser dispensada pela vontade do empregado.",
+    "correctReason": "A anotação do contrato é dever do empregador e deve ser feita em até cinco dias úteis. A vontade do empregado de ocultar o vínculo para continuar recebendo seguro-desemprego ou evitar desconto de alimentos não afasta a obrigação legal.",
+    "alternatives": {
+      "A": "INCORRETA. Norma coletiva não pode dispensar o empregador do dever legal de registrar o contrato.",
+      "B": "CORRETA. O art. 29 da CLT estabelece cinco dias úteis para anotação da CTPS.",
+      "C": "INCORRETA. O prazo não é de 15 dias corridos.",
+      "D": "INCORRETA. A vontade do empregado não afasta norma trabalhista cogente."
+    },
+    "trap": "CTPS: cinco dias úteis. O empregado não pode renunciar ao registro para ocultar vínculo.",
+    "vade": "Vade: CLT, art. 29.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-74": {
+    "title": "Responsabilidade do ex-sócio em caso de fraude na alteração societária",
+    "subject": "Direito do Trabalho",
+    "correct": "C",
+    "basis": "CLT, art. 10-A, parágrafo único.",
+    "summary": "O ex-sócio responde subsidiariamente em regra, mas, comprovada fraude na alteração societária, responde solidariamente.",
+    "correctReason": "Rogéria saiu formalmente, mas a alteração foi fraudulenta e ela continuou administrando contas e praticando atos da sociedade. O parágrafo único do art. 10-A prevê responsabilidade solidária do ex-sócio quando comprovada fraude.",
+    "alternatives": {
+      "A": "INCORRETA. O prazo de dois anos não protege o ex-sócio quando comprovada fraude.",
+      "B": "INCORRETA. A regra geral é subsidiária, mas a fraude atrai solidariedade.",
+      "C": "CORRETA. A fraude na alteração societária torna Rogéria solidariamente responsável com os demais sócios.",
+      "D": "INCORRETA. A fraude do ex-sócio pode gerar responsabilidade solidária, sem excluir automaticamente os sócios atuais."
+    },
+    "trap": "Ex-sócio: regra subsidiária; fraude na alteração contratual: solidariedade.",
+    "vade": "Vade: CLT, art. 10-A, parágrafo único.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-75": {
+    "title": "Quitação no plano de demissão voluntária previsto em norma coletiva",
+    "subject": "Direito do Trabalho",
+    "correct": "A",
+    "basis": "CLT, art. 477-B.",
+    "summary": "PDV previsto em acordo coletivo ou convenção coletiva gera quitação plena e irrevogável dos direitos decorrentes da relação empregatícia, salvo disposição contrária no instrumento.",
+    "correctReason": "O art. 477-B da CLT prevê quitação plena e irrevogável para PDV ou PDI previsto em acordo coletivo ou convenção coletiva. Assim, Margarida e Hortência ficam abrangidas pela quitação geral, enquanto o PDV de Rosa consta apenas de norma interna.",
+    "alternatives": {
+      "A": "CORRETA. A quitação geral alcança os PDVs previstos em acordo coletivo e convenção coletiva.",
+      "B": "INCORRETA. Não é necessária homologação sindical adicional quando o PDV já está previsto em instrumento coletivo.",
+      "C": "INCORRETA. A quitação não se limita à convenção coletiva; também alcança o acordo coletivo.",
+      "D": "INCORRETA. A quitação geral não decorre automaticamente de PDV previsto apenas em norma interna."
+    },
+    "trap": "PDV em acordo ou convenção coletiva = quitação geral, salvo disposição em contrário.",
+    "vade": "Vade: CLT, art. 477-B.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-76": {
+    "title": "Perempção trabalhista por duas ausências consecutivas",
+    "subject": "Direito do Trabalho",
+    "correct": "C",
+    "basis": "CLT, arts. 732 e 844, §§ 2º e 3º.",
+    "summary": "O reclamante que der causa ao arquivamento por duas vezes consecutivas fica impedido por seis meses de reclamar perante a Justiça do Trabalho.",
+    "correctReason": "José Luiz faltou injustificadamente a duas audiências em ações consecutivas, ambas arquivadas. Incide a perempção temporária prevista no art. 732 da CLT, que impede nova reclamação pelo prazo de seis meses.",
+    "alternatives": {
+      "A": "INCORRETA. A ausência do reclamante gera arquivamento, não confissão.",
+      "B": "INCORRETA. A gratuidade pode afastar custas nas hipóteses legais, mas não elimina a perempção por duas ausências consecutivas.",
+      "C": "CORRETA. A CLT prevê impedimento de seis meses para reclamar novamente quando o autor provoca dois arquivamentos consecutivos.",
+      "D": "INCORRETA. A consequência legal é o impedimento temporário de seis meses, não desconto desse período do prazo prescricional."
+    },
+    "trap": "Duas faltas consecutivas que geram arquivamento = perempção trabalhista por seis meses.",
+    "vade": "Vade: CLT, arts. 732 e 844, §§ 2º e 3º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
