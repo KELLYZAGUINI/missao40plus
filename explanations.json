@@ -7616,5 +7616,141 @@
     "trap": "Depois da Lei 14.230/2021, culpa não basta para improbidade. Não confunda responsabilidade civil por dano com improbidade administrativa.",
     "vade": "Vade: Lei 8.429/1992, art. 1º, §§ 1º a 3º, e art. 10; Lei 14.230/2021; STF, Tema 1.199.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-33": {
+    "title": "Ação regressiva do Estado contra agente público",
+    "subject": "Direito Administrativo",
+    "correct": "C",
+    "basis": "Constituição Federal, art. 37, § 6º; Código Civil, arts. 186 e 927.",
+    "summary": "A responsabilidade do Estado perante a vítima é objetiva, mas a ação regressiva contra o agente público exige comprovação de dolo ou culpa.",
+    "correctReason": "O art. 37, § 6º, prevê responsabilidade objetiva da pessoa jurídica perante o terceiro, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa. Rodrigo pode discutir o elemento subjetivo na ação regressiva.",
+    "alternatives": {
+      "A": "INCORRETA. O Estado responde, em regra, pelo risco administrativo, não pelo risco integral. A responsabilidade do agente não é objetiva.",
+      "B": "INCORRETA. A responsabilidade do agente público não é objetiva; exige dolo ou culpa.",
+      "C": "CORRETA. A ação regressiva exige demonstração de dolo ou culpa do agente, embora a responsabilidade estatal perante a vítima seja objetiva.",
+      "D": "INCORRETA. A responsabilidade do Estado perante a vítima é objetiva, e não subjetiva."
+    },
+    "trap": "Estado: responsabilidade objetiva. Agente: regresso subjetivo, com dolo ou culpa.",
+    "vade": "Vade: Constituição Federal, art. 37, § 6º; Código Civil, arts. 186 e 927.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-34": {
+    "title": "Processo disciplinar por acumulação ilegal de cargos",
+    "subject": "Direito Administrativo",
+    "correct": "D",
+    "basis": "Lei 8.112/1990, art. 133, especialmente § 5º.",
+    "summary": "No procedimento sumário por acumulação ilegal, a opção do servidor por um dos cargos até o último dia do prazo para defesa configura boa-fé e converte-se em pedido de exoneração do outro cargo.",
+    "correctReason": "O art. 133, § 5º, da Lei 8.112/1990 prevê que a opção feita até o último dia do prazo para defesa configura boa-fé e será convertida automaticamente em pedido de exoneração do outro cargo.",
+    "alternatives": {
+      "A": "INCORRETA. O procedimento sumário possui comissão composta por dois servidores estáveis, e não três, conforme art. 133, I.",
+      "B": "INCORRETA. A comissão não escolhe qual cargo será objeto de demissão; a opção é assegurada ao servidor no prazo legal.",
+      "C": "INCORRETA. A lei prevê notificação para opção, justamente como oportunidade para regularizar a situação.",
+      "D": "CORRETA. A opção até o último dia do prazo para defesa configura boa-fé e converte-se em pedido de exoneração do outro cargo."
+    },
+    "trap": "A opção tempestiva demonstra boa-fé e resolve a acumulação: exoneração do outro cargo.",
+    "vade": "Vade: Lei 8.112/1990, art. 133, especialmente §§ 1º e 5º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-35": {
+    "title": "Fundamento constitucional e internacional da litigância climática",
+    "subject": "Direito Ambiental",
+    "correct": "D",
+    "basis": "Constituição Federal, arts. 225 e 170, VI; Lei 12.187/2009 (Política Nacional sobre Mudança do Clima); Acordo de Paris, promulgado pelo Decreto 9.073/2017.",
+    "summary": "A litigância climática encontra fundamento na proteção constitucional do meio ambiente, em normas internacionais e na legislação nacional de enfrentamento das mudanças climáticas.",
+    "correctReason": "O art. 225 da Constituição assegura o direito ao meio ambiente ecologicamente equilibrado e impõe deveres de proteção ao Poder Público e à coletividade. A PNMC e os compromissos internacionais reforçam a base jurídica para ações que busquem prevenir e reduzir danos climáticos.",
+    "alternatives": {
+      "A": "INCORRETA. A livre iniciativa deve conviver com a defesa do meio ambiente, princípio também previsto no art. 170, VI, da Constituição.",
+      "B": "INCORRETA. A litigância climática não se apoia exclusivamente em legislação infraconstitucional; há fundamento constitucional e internacional.",
+      "C": "INCORRETA. O art. 225 da Constituição oferece fundamento constitucional direto para a proteção ambiental e climática.",
+      "D": "CORRETA. A atuação jurisdicional decorre da Constituição, de normas internacionais e de leis internas como a PNMC."
+    },
+    "trap": "O meio ambiente é direito constitucional. A livre iniciativa não afasta o dever de proteção ambiental.",
+    "vade": "Vade: Constituição Federal, arts. 170, VI, e 225; Lei 12.187/2009; Decreto 9.073/2017.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-36": {
+    "title": "Competência supletiva para licenciamento ambiental",
+    "subject": "Direito Ambiental",
+    "correct": "B",
+    "basis": "Lei Complementar 140/2011, art. 15, II; art. 5º.",
+    "summary": "Se o Município não possui órgão ambiental capacitado ou conselho de meio ambiente, a competência para licenciar passa supletivamente ao Estado.",
+    "correctReason": "O art. 15, II, da LC 140/2011 prevê que, inexistindo órgão ambiental capacitado ou conselho de meio ambiente no Município, o Estado deve desempenhar as ações administrativas municipais até sua criação.",
+    "alternatives": {
+      "A": "INCORRETA. A atuação supletiva, na hipótese, cabe ao Estado, não diretamente à União.",
+      "B": "CORRETA. O Estado Beta assume supletivamente o licenciamento diante da ausência de estrutura ambiental municipal.",
+      "C": "INCORRETA. A lei prevê solução supletiva estadual; não é necessário paralisar indefinidamente a atividade até o Município estruturar órgão próprio.",
+      "D": "INCORRETA. Não existe direito a licenciamento tácito pela simples ausência de órgão municipal."
+    },
+    "trap": "Ausência de órgão ambiental municipal capacitado: o Estado atua supletivamente. Não é licença tácita.",
+    "vade": "Vade: LC 140/2011, arts. 5º e 15, II.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-37": {
+    "title": "Cláusula penal moratória por atraso na entrega",
+    "subject": "Direito Civil",
+    "correct": "A",
+    "basis": "Código Civil, arts. 408, 409, 411 e 416.",
+    "summary": "A cláusula penal moratória pode ser exigida quando há atraso, sem que o credor precise provar prejuízo, e não impede a exigência da prestação principal.",
+    "correctReason": "O art. 411 do Código Civil permite ao credor exigir a pena convencional juntamente com o cumprimento da obrigação principal quando a cláusula é moratória. O art. 416 dispensa prova de prejuízo para exigir a pena.",
+    "alternatives": {
+      "A": "CORRETA. A cláusula penal dispensa prova do prejuízo, conforme art. 416 do Código Civil.",
+      "B": "INCORRETA. A multa moratória é válida; sua redução equitativa pode ocorrer se excessiva, nos termos do art. 413.",
+      "C": "INCORRETA. A cláusula penal moratória permite exigir a multa e o cumprimento da obrigação principal.",
+      "D": "INCORRETA. A multa contratual não se confunde com astreintes judiciais e pode ser reduzida equitativamente se manifestamente excessiva."
+    },
+    "trap": "Multa moratória: pode cobrar multa + obrigação principal, sem provar prejuízo.",
+    "vade": "Vade: Código Civil, arts. 408, 409, 411, 413 e 416.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-38": {
+    "title": "Usucapião especial urbana por casal",
+    "subject": "Direito Civil",
+    "correct": "B",
+    "basis": "Constituição Federal, art. 183; Código Civil, art. 1.240; Estatuto da Cidade, art. 9º.",
+    "summary": "A usucapião especial urbana exige posse por cinco anos, sem oposição, de área urbana de até 250 m², utilizada para moradia, desde que o possuidor não seja proprietário de outro imóvel urbano ou rural.",
+    "correctReason": "O imóvel tem 160 m² e o casal reside nele desde 2018. Presentes os demais requisitos do art. 183 da Constituição e do art. 1.240 do Código Civil, pode ser reconhecida a usucapião especial urbana. A hipoteca não impede a aquisição originária por usucapião.",
+    "alternatives": {
+      "A": "INCORRETA. Usucapião é forma originária de aquisição da propriedade, e não derivada; em regra, os ônus anteriores não subsistem.",
+      "B": "CORRETA. A área é inferior a 250 m² e a posse para moradia supera cinco anos, desde que comprovada ausência de outro imóvel e de oposição.",
+      "C": "INCORRETA. O sucessor pode somar à sua posse a dos antecessores, desde que contínuas e pacíficas, conforme art. 1.243 do Código Civil.",
+      "D": "INCORRETA. O regime de bens do casamento não impede aquisição conjunta por usucapião para fins de moradia."
+    },
+    "trap": "Usucapião especial urbana: até 250 m², cinco anos, moradia, sem outro imóvel e sem oposição.",
+    "vade": "Vade: CF, art. 183; Código Civil, arts. 1.240 e 1.243; Estatuto da Cidade, art. 9º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-39": {
+    "title": "Continuidade da prescrição contra sucessores",
+    "subject": "Direito Civil",
+    "correct": "B",
+    "basis": "Código Civil, arts. 196 e 206, § 3º, V.",
+    "summary": "A prescrição iniciada contra uma pessoa continua a correr contra seu sucessor. A pretensão de reparação civil prescreve em três anos.",
+    "correctReason": "A morte de Mário não interrompe nem reinicia o prazo prescricional da pretensão indenizatória. Pelo art. 196 do Código Civil, a prescrição iniciada contra uma pessoa continua a correr contra seu sucessor. A reparação civil tem prazo de três anos, conforme art. 206, § 3º, V.",
+    "alternatives": {
+      "A": "INCORRETA. O prazo é prescricional, não decadencial, e não é de quatro anos.",
+      "B": "CORRETA. O prazo prescricional iniciado contra Mário continua a correr contra seu espólio ou sucessores.",
+      "C": "INCORRETA. Há prazo específico de três anos para a pretensão de reparação civil.",
+      "D": "INCORRETA. A prescrição intercorrente observa, em regra, o mesmo prazo da pretensão, não prazo fixo de cinco anos."
+    },
+    "trap": "Morte do devedor não reinicia a prescrição: ela continua contra os sucessores.",
+    "vade": "Vade: Código Civil, arts. 196 e 206, § 3º, V.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-40": {
+    "title": "Responsabilidade por coisa que cai de prédio",
+    "subject": "Direito Civil",
+    "correct": "C",
+    "basis": "Código Civil, art. 938.",
+    "summary": "Quem habita prédio ou parte dele responde pelo dano causado por coisas que dele caírem ou forem lançadas em local indevido.",
+    "correctReason": "O art. 938 do Código Civil atribui responsabilidade ao habitante do prédio ou parte dele pelo dano proveniente de coisas que dele caírem ou forem lançadas em lugar indevido. A responsabilidade é objetiva, dispensando prova de dolo ou culpa.",
+    "alternatives": {
+      "A": "INCORRETA. Não é necessário provar dolo.",
+      "B": "INCORRETA. A regra do art. 938 não exige prova de culpa ou dolo.",
+      "C": "CORRETA. Carolina responde pelo dano causado pelo vaso que caiu de sua jardineira, independentemente de prova de culpa.",
+      "D": "INCORRETA. O fato de a jardineira integrar o projeto original do edifício não afasta a responsabilidade pelo vaso colocado e que caiu da unidade."
+    },
+    "trap": "Coisa que cai do prédio: art. 938, responsabilidade do habitante, independentemente de culpa.",
+    "vade": "Vade: Código Civil, art. 938.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
