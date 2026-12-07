@@ -10744,5 +10744,141 @@
     "trap": "Ação idêntica em curso = litispendência. Ação idêntica já julgada definitivamente = coisa julgada.",
     "vade": "Vade: CPC, arts. 337, §§ 1º a 4º, 485, V, e 502.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-57": {
+    "title": "Extraterritorialidade da lei brasileira em aeronave privada brasileira",
+    "subject": "Direito Penal",
+    "correct": "D",
+    "basis": "Código Penal, art. 7º, II, c, e § 2º; art. 5º, § 1º.",
+    "summary": "Crimes praticados em aeronave brasileira privada em território estrangeiro sujeitam-se à lei penal brasileira se não forem julgados no país estrangeiro, observadas as condições da extraterritorialidade condicionada.",
+    "correctReason": "A aeronave é privada, mas ostenta bandeira brasileira. O crime ocorreu sobre território estrangeiro. O art. 7º, II, c, do CP prevê aplicação da lei brasileira aos crimes praticados em aeronaves brasileiras privadas em território estrangeiro quando não julgados lá, observadas as condições do § 2º.",
+    "alternatives": {
+      "A": "INCORRETA. A nacionalidade do autor e da vítima, por si só, não torna a aplicação da lei brasileira incondicionada.",
+      "B": "INCORRETA. Não se aplica automaticamente a lei dos dois países pelo princípio da ubiquidade; a hipótese é de extraterritorialidade condicionada.",
+      "C": "INCORRETA. A bandeira brasileira é juridicamente relevante e permite a aplicação da lei brasileira nas condições do art. 7º.",
+      "D": "CORRETA. A lei brasileira incide se o fato não for julgado no país estrangeiro, conforme art. 7º, II, c."
+    },
+    "trap": "Aeronave privada brasileira em território estrangeiro: lei brasileira se não julgada lá, cumpridos os requisitos legais.",
+    "vade": "Vade: Código Penal, arts. 5º, § 1º, e 7º, II, c, e § 2º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-58": {
+    "title": "Lesão corporal culposa na direção de veículo automotor e especialidade",
+    "subject": "Direito Penal",
+    "correct": "C",
+    "basis": "Código de Trânsito Brasileiro, art. 303; Código Penal, arts. 129, § 1º, e 12.",
+    "summary": "Quando a lesão culposa é causada na direção de veículo automotor, aplica-se o tipo especial do art. 303 do CTB, em lugar da lesão corporal culposa genérica do Código Penal.",
+    "correctReason": "Júnior dirigia veículo automotor em via pública e, por imprudência, causou lesão corporal grave. O CTB contém tipo específico de lesão corporal culposa na direção de veículo automotor, que prevalece pelo princípio da especialidade.",
+    "alternatives": {
+      "A": "INCORRETA. Não existe tentativa de homicídio culposo; a tentativa pressupõe dolo.",
+      "B": "INCORRETA. O tipo específico de lesão culposa na direção de veículo automotor prevalece sobre a lesão culposa genérica.",
+      "C": "CORRETA. Aplica-se o art. 303 do CTB, por especialidade.",
+      "D": "INCORRETA. O princípio da alternatividade não resolve o conflito; a norma especial de trânsito absorve a previsão genérica."
+    },
+    "trap": "Lesão culposa dirigindo veículo automotor: art. 303 CTB, princípio da especialidade.",
+    "vade": "Vade: CTB, art. 303; CP, art. 129.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-59": {
+    "title": "Violação de domicílio consumada antes do início da execução do furto",
+    "subject": "Direito Penal",
+    "correct": "D",
+    "basis": "Código Penal, arts. 150 e 155; teoria do iter criminis; art. 15 (desistência voluntária).",
+    "summary": "O ingresso clandestino em quarto alheio contra a vontade de quem de direito consuma a violação de domicílio, ainda que o agente desista do furto antes de iniciar sua execução.",
+    "correctReason": "João pulou o muro e arrombou a fechadura, ingressando em quarto alheio à noite e contra a vontade do ocupante. A violação de domicílio já estava consumada. A desistência voluntária pode afastar a punição pelo furto tentado se o agente interrompe a execução antes de iniciar atos executórios de subtração, mas não elimina o crime autônomo já consumado.",
+    "alternatives": {
+      "A": "INCORRETA. A tentativa exige início da execução, mas o ingresso já consumou a violação de domicílio.",
+      "B": "INCORRETA. João não iniciou atos executórios de subtração da urna; a simples preparação não configura tentativa de furto.",
+      "C": "INCORRETA. Não houve tentativa imperfeita de furto, pois não foram praticados todos os atos executórios.",
+      "D": "CORRETA. O ingresso noturno e clandestino em quarto alheio consumou a violação de domicílio."
+    },
+    "trap": "A violação de domicílio já se consumou quando entrou no quarto. O furto ficou na preparação, sem tentativa.",
+    "vade": "Vade: Código Penal, arts. 150, 155 e 14, II.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-60": {
+    "title": "Crime permanente e aplicação de lei penal mais grave durante a permanência",
+    "subject": "Direito Penal",
+    "correct": "C",
+    "basis": "Código Penal, art. 111, III; Súmula 711 do STF; art. 2º, parágrafo único.",
+    "summary": "Nos crimes permanentes, a lei penal mais grave aplica-se se entrar em vigor antes de cessar a permanência, conforme a Súmula 711 do STF.",
+    "correctReason": "A extorsão mediante sequestro é crime permanente, cuja consumação se prolonga enquanto a vítima permanece em poder dos sequestradores. A lei mais grave entrou em vigor no terceiro dia, antes da libertação no quinto dia. Aplica-se a nova lei, conforme Súmula 711 do STF.",
+    "alternatives": {
+      "A": "INCORRETA. A regra de irretroatividade não impede a aplicação da lei nova a crime permanente cuja consumação continua após sua entrada em vigor.",
+      "B": "INCORRETA. Alternatividade é princípio de conflito aparente de normas, não regra temporal de aplicação da lei penal.",
+      "C": "CORRETA. A lei mais grave aplica-se ao crime permanente se entra em vigor antes de cessar a permanência.",
+      "D": "INCORRETA. Ubiquidade trata do lugar do crime, não da sucessão de leis penais no tempo."
+    },
+    "trap": "Crime permanente: lei mais grave que entra em vigor antes de cessar a permanência pode ser aplicada (Súmula 711 STF).",
+    "vade": "Vade: Código Penal, art. 111, III, e art. 2º; Súmula 711 do STF.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-61": {
+    "title": "Erro de tipo invencível sobre a existência de vida da vítima",
+    "subject": "Direito Penal",
+    "correct": "A",
+    "basis": "Código Penal, art. 20, caput; art. 18, II.",
+    "summary": "O erro de tipo essencial inevitável exclui o dolo e a culpa, impedindo a responsabilização penal pelo resultado que o agente não podia evitar.",
+    "correctReason": "Pedro recebeu documentos falsificados e acreditou, de forma inevitável, que Maria havia falecido. Sem saber que ela estava viva e sedada, realizou a cremação. O erro recai sobre elemento essencial do homicídio — a existência de pessoa viva — e, sendo invencível, exclui dolo e culpa.",
+    "alternatives": {
+      "A": "CORRETA. Pedro agiu em erro de tipo invencível, excluindo dolo e culpa.",
+      "B": "INCORRETA. O vilipêndio de cadáver exige dolo e recai sobre cadáver ou cinzas; Pedro acreditava estar realizando procedimento funerário legítimo.",
+      "C": "INCORRETA. Não houve violação do dever objetivo de cuidado, pois o erro era inevitável diante dos documentos sofisticadamente falsificados.",
+      "D": "INCORRETA. Não houve dolo de matar nem conhecimento de que a vítima estava viva."
+    },
+    "trap": "Erro invencível sobre a vítima estar viva: exclui dolo e culpa. Sem culpa, não há homicídio culposo.",
+    "vade": "Vade: Código Penal, art. 20, caput, e art. 18, II.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-62": {
+    "title": "Inexigibilidade de conduta diversa por coação moral irresistível",
+    "subject": "Direito Penal",
+    "correct": "B",
+    "basis": "Código Penal, art. 22.",
+    "summary": "A coação moral irresistível exclui a culpabilidade do coagido, pois não era razoável exigir comportamento diverso diante da ameaça grave e inevitável.",
+    "correctReason": "Bernardo teve o filho sequestrado e recebeu ameaça de morte caso não pagasse o resgate. A subtração do dinheiro ocorreu sob coação moral irresistível, situação que exclui a culpabilidade, nos termos do art. 22 do Código Penal.",
+    "alternatives": {
+      "A": "INCORRETA. O exercício regular de direito não autoriza subtrair dinheiro de terceiro.",
+      "B": "CORRETA. A ameaça grave contra o filho caracteriza coação moral irresistível e exclui a culpabilidade por inexigibilidade de conduta diversa.",
+      "C": "INCORRETA. Legítima defesa exige agressão injusta atual ou iminente e reação necessária; não é a hipótese da subtração.",
+      "D": "INCORRETA. A questão não discute consumação do furto, mas a exclusão da culpabilidade pela coação moral irresistível."
+    },
+    "trap": "Ameaça grave e irresistível contra filho: coação moral irresistível, art. 22 do CP.",
+    "vade": "Vade: Código Penal, art. 22.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-63": {
+    "title": "Competência federal para crimes de divulgação de pornografia infantil na internet",
+    "subject": "Direito Processual Penal",
+    "correct": "C",
+    "basis": "Constituição Federal, art. 109, V; ECA, arts. 241-A e 241-B; STF, RE 628.624, Tema 393.",
+    "summary": "A divulgação de pornografia infantil pela internet, com potencial transnacional, pode atrair a competência da Justiça Federal quando houver previsão em tratado e transnacionalidade da conduta.",
+    "correctReason": "Os arquivos eram armazenados e compartilhados em redes sociais acessíveis no Brasil e no exterior. A divulgação de pornografia infantil na internet tem caráter transnacional, atraindo a competência federal nos termos do art. 109, V, da Constituição. Após a descoberta, o juízo estadual não podia prosseguir com atos decisórios sobre os crimes federais; cabe habeas corpus para reconhecer a nulidade da sentença e atos posteriores.",
+    "alternatives": {
+      "A": "INCORRETA. O trânsito em julgado não impede o reconhecimento de incompetência absoluta por habeas corpus ou revisão criminal, conforme a hipótese.",
+      "B": "INCORRETA. A busca inicial foi determinada por juízo estadual competente para investigar estupro de vulnerável; a nulidade não alcança automaticamente a diligência original.",
+      "C": "CORRETA. A competência federal para os crimes transnacionais exige reconhecer a nulidade da sentença e dos atos decisórios posteriores praticados pelo juízo estadual incompetente.",
+      "D": "INCORRETA. A prova fortuitamente descoberta pode ser utilizada; a questão é a competência para processar e julgar os novos crimes."
+    },
+    "trap": "Internet com divulgação transnacional de pornografia infantil: competência federal. Busca original pode ser válida; atos decisórios posteriores do juízo incompetente são nulos.",
+    "vade": "Vade: Constituição Federal, art. 109, V; ECA, arts. 241-A e 241-B; STF, Tema 393.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-64": {
+    "title": "Agravo em execução contra indeferimento de indulto",
+    "subject": "Direito Processual Penal",
+    "correct": "A",
+    "basis": "Lei 7.210/1984 (LEP), art. 197; Súmula 700 do STF; CPP, art. 619 (fundamentação).",
+    "summary": "Da decisão do juiz da execução que indefere pedido de indulto cabe agravo em execução, no prazo de cinco dias. A impetração de habeas corpus não é necessariamente excluída pela interposição do recurso.",
+    "correctReason": "O juiz da execução indeferiu o indulto sem fundamentação. O recurso cabível é agravo em execução, previsto no art. 197 da LEP, com prazo de cinco dias conforme Súmula 700 do STF. Também pode ser impetrado habeas corpus quando houver constrangimento ilegal à liberdade.",
+    "alternatives": {
+      "A": "CORRETA. Cabe agravo em execução no prazo de cinco dias, sem prejuízo de habeas corpus em caso de ilegalidade.",
+      "B": "INCORRETA. Apelação não é o recurso previsto para decisões do juízo da execução penal.",
+      "C": "INCORRETA. A impetração de habeas corpus não fica condicionada à prévia interposição do agravo, quando houver constrangimento ilegal.",
+      "D": "INCORRETA. O recurso é agravo em execução, não recurso em sentido estrito."
+    },
+    "trap": "Execução penal: agravo em execução em 5 dias (Súmula 700 STF). HC pode coexistir se houver constrangimento ilegal.",
+    "vade": "Vade: LEP, art. 197; Súmula 700 do STF.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
