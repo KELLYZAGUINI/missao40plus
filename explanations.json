@@ -7752,5 +7752,141 @@
     "trap": "Coisa que cai do prédio: art. 938, responsabilidade do habitante, independentemente de culpa.",
     "vade": "Vade: Código Civil, art. 938.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-41": {
+    "title": "Exceção doméstica e particular da LGPD",
+    "subject": "Direito Digital / Proteção de Dados",
+    "correct": "B",
+    "basis": "Lei 13.709/2018 (LGPD), art. 4º, I.",
+    "summary": "A LGPD não se aplica ao tratamento de dados pessoais realizado por pessoa natural para fins exclusivamente particulares e não econômicos.",
+    "correctReason": "O art. 4º, I, exclui da aplicação da LGPD o tratamento de dados pessoais realizado por pessoa natural para fins exclusivamente particulares e não econômicos. É exatamente a situação descrita: anotações pessoais em cadernos, sem finalidade econômica.",
+    "alternatives": {
+      "A": "INCORRETA. A LGPD também se aplica a pessoas naturais que realizam tratamento de dados, salvo as exceções legais.",
+      "B": "CORRETA. A finalidade exclusivamente particular e não econômica enquadra o caso na exceção do art. 4º, I.",
+      "C": "INCORRETA. A LGPD pode alcançar tratamento em meio físico; o suporte não é o critério decisivo.",
+      "D": "INCORRETA. Embora o conceito de tratamento seja amplo, a lei exclui expressamente o tratamento particular e não econômico feito por pessoa natural."
+    },
+    "trap": "A exceção é pelo propósito: pessoa natural + finalidade exclusivamente particular + não econômica. Não depende de ser papel ou digital.",
+    "vade": "Vade: LGPD, art. 4º, I.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-42": {
+    "title": "Sucessão do companheiro em concorrência com ascendentes",
+    "subject": "Direito Civil",
+    "correct": "A",
+    "basis": "Código Civil, arts. 1.725, 1.829, II, 1.837 e 1.845; STF, Tema 809 (equiparação sucessória entre cônjuge e companheiro).",
+    "summary": "Na união estável sem contrato, aplica-se em regra a comunhão parcial. O companheiro sobrevivente concorre na herança com ascendentes, recebendo metade quando os ascendentes são de grau mais remoto que o primeiro.",
+    "correctReason": "Glória tem meação de R$ 800 mil sobre o patrimônio comum. A metade de Paulo, R$ 800 mil, forma a herança. Equiparado o companheiro ao cônjuge para fins sucessórios, Glória concorre com os avós. Como os ascendentes são de segundo grau, recebe metade da herança; a outra metade é dividida entre os ascendentes chamados à sucessão.",
+    "alternatives": {
+      "A": "CORRETA. Glória recebe a meação de R$ 800 mil e metade da herança, R$ 400 mil. O restante é partilhado entre os ascendentes de Paulo.",
+      "B": "INCORRETA. O companheiro concorre com ascendentes na sucessão, conforme a ordem do art. 1.829, II, aplicada após o Tema 809 do STF.",
+      "C": "INCORRETA. A existência de ascendentes afasta a sucessão integral do companheiro; irmãos são colaterais e não herdam enquanto houver ascendentes.",
+      "D": "INCORRETA. Os irmãos são herdeiros colaterais e não concorrem com ascendentes. A sucessão chama os ascendentes e o companheiro sobrevivente."
+    },
+    "trap": "Primeiro separe meação e herança. Depois aplique a ordem sucessória: ascendentes afastam irmãos, mas concorrem com o companheiro.",
+    "vade": "Vade: Código Civil, arts. 1.725, 1.829, II, e 1.837; STF, Tema 809.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-43": {
+    "title": "Medidas aplicáveis a quem humilha criança ou adolescente",
+    "subject": "Direito da Criança e do Adolescente",
+    "correct": "B",
+    "basis": "Estatuto da Criança e do Adolescente, arts. 18, 18-A e 18-B.",
+    "summary": "O ECA proíbe tratamento cruel, degradante, humilhante ou vexatório e prevê medidas aplicáveis também a familiares que submetam crianças e adolescentes a tais práticas.",
+    "correctReason": "O art. 18-B prevê medidas como encaminhamento a programa de proteção à família, tratamento psicológico ou psiquiátrico, cursos ou programas de orientação e advertência, aplicadas pelo Conselho Tutelar, sem prejuízo de outras sanções.",
+    "alternatives": {
+      "A": "INCORRETA. A aplicação das medidas do art. 18-B é atribuição do Conselho Tutelar, não exclusivamente da autoridade judiciária.",
+      "B": "CORRETA. A tia, como integrante da família que praticou tratamento humilhante, pode receber advertência aplicada pelo Conselho Tutelar.",
+      "C": "INCORRETA. O art. 18-B não exige representação do Ministério Público nem decisão judicial para aplicação das medidas pelo Conselho Tutelar.",
+      "D": "INCORRETA. O ECA prevê medidas também contra familiares e outras pessoas que submetam criança ou adolescente a tratamento cruel ou degradante."
+    },
+    "trap": "Humilhar como forma de correção não é permitido. Art. 18-B: Conselho Tutelar pode aplicar advertência e outras medidas.",
+    "vade": "Vade: ECA, arts. 18, 18-A e 18-B.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-44": {
+    "title": "Adoção conjunta por casal homoafetivo em união estável",
+    "subject": "Direito da Criança e do Adolescente",
+    "correct": "D",
+    "basis": "Estatuto da Criança e do Adolescente, art. 42, § 2º; Constituição Federal, art. 226, § 3º; STF, ADI 4.277 e ADPF 132.",
+    "summary": "A adoção conjunta é permitida a duas pessoas casadas civilmente ou que mantenham união estável, comprovada a estabilidade familiar, sem discriminação pela orientação sexual.",
+    "correctReason": "O art. 42, § 2º, do ECA exige que os adotantes sejam casados civilmente ou mantenham união estável, comprovada a estabilidade da família. A interpretação constitucional reconhece a união estável homoafetiva, sem discriminação na adoção.",
+    "alternatives": {
+      "A": "INCORRETA. A adoção conjunta por casal homoafetivo é admitida pelo ordenamento jurídico.",
+      "B": "INCORRETA. Não há preferência automática de casais heteroafetivos sobre casais homoafetivos na fila de adoção.",
+      "C": "INCORRETA. O ECA não exige pacto prévio de guarda ou visitas para hipótese de eventual término da união.",
+      "D": "CORRETA. A união estável comprovada e a estabilidade familiar permitem a adoção conjunta, independentemente de ser homoafetiva."
+    },
+    "trap": "O requisito é união estável ou casamento e estabilidade familiar; não há distinção entre casais homoafetivos e heteroafetivos.",
+    "vade": "Vade: ECA, art. 42, § 2º; CF, art. 226, § 3º; STF, ADI 4.277 e ADPF 132.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-45": {
+    "title": "Direito de arrependimento em compra de pacote de viagem pela internet",
+    "subject": "Direito do Consumidor",
+    "correct": "D",
+    "basis": "Código de Defesa do Consumidor, art. 49 e parágrafo único.",
+    "summary": "Na contratação de serviço fora do estabelecimento comercial, inclusive pela internet, o consumidor pode desistir em sete dias, com devolução dos valores pagos.",
+    "correctReason": "Ângela contratou pela loja virtual e comunicou a desistência no sexto dia. Está dentro do prazo de sete dias do art. 49 do CDC. A agência não pode impor taxa de cancelamento pelo exercício regular do direito de arrependimento.",
+    "alternatives": {
+      "A": "INCORRETA. A razão pessoal do cancelamento não é o fundamento decisivo; o direito decorre da contratação fora do estabelecimento.",
+      "B": "INCORRETA. A cobrança de custos operacionais não afasta o direito de arrependimento exercido no prazo legal.",
+      "C": "INCORRETA. O prazo legal é de sete dias, e a consumidora comunicou no sexto dia.",
+      "D": "CORRETA. A desistência foi comunicada dentro dos sete dias previstos no art. 49 do CDC, sem retenção de taxa."
+    },
+    "trap": "Compra online: sete dias para arrependimento. Se comunicou no sexto, está dentro do prazo.",
+    "vade": "Vade: CDC, art. 49 e parágrafo único.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-46": {
+    "title": "Dever de informação sobre redução de peso e ingredientes",
+    "subject": "Direito do Consumidor",
+    "correct": "A",
+    "basis": "Código de Defesa do Consumidor, arts. 6º, III, 31 e 37; Lei 10.674/2003, quando aplicável à informação sobre glúten; normas de rotulagem da Anvisa.",
+    "summary": "Informações sobre quantidade, composição, características e preço devem ser claras, corretas, ostensivas e em língua portuguesa, inclusive quando há redução quantitativa do produto.",
+    "correctReason": "A redução de peso precisa ser informada de maneira clara e ostensiva no rótulo, assim como os ingredientes e informações obrigatórias. A omissão ou deficiência viola o dever de informação independentemente de prova de dano material individual.",
+    "alternatives": {
+      "A": "CORRETA. A redução quantitativa e os ingredientes devem ser informados de modo visível, claro e preciso.",
+      "B": "INCORRETA. A violação ao dever de informação existe independentemente de prova de dano material concreto.",
+      "C": "INCORRETA. As informações obrigatórias devem ser apresentadas em língua portuguesa, não sendo suficiente usar língua estrangeira.",
+      "D": "INCORRETA. A referência a um site não substitui as informações obrigatórias que devem constar na embalagem."
+    },
+    "trap": "Informação obrigatória deve estar no próprio rótulo, de forma ostensiva e em português. Site não substitui a embalagem.",
+    "vade": "Vade: CDC, arts. 6º, III, 31 e 37; confira as normas de rotulagem aplicáveis.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-47": {
+    "title": "Dissolução de sociedade pelo vencimento do prazo determinado",
+    "subject": "Direito Empresarial",
+    "correct": "D",
+    "basis": "Código Civil, arts. 1.033, I, e 1.036.",
+    "summary": "A sociedade constituída por prazo determinado dissolve-se com o vencimento do prazo, salvo se, sem oposição de sócio, não entrar em liquidação, hipótese em que se prorroga por tempo indeterminado.",
+    "correctReason": "O art. 1.033, I, prevê a dissolução pelo vencimento do prazo de duração, salvo se, vencido o prazo, sem oposição de sócio, não entrar a sociedade em liquidação, caso em que se prorroga por tempo indeterminado.",
+    "alternatives": {
+      "A": "INCORRETA. A dissolução pelo vencimento do prazo não depende de pedido judicial nos 30 dias seguintes.",
+      "B": "INCORRETA. A lei não prevê prazo geral de 180 dias nem responsabilidade ilimitada automática dos administradores por essa razão.",
+      "C": "INCORRETA. O exaurimento do prazo determinado é causa própria de dissolução; a alternativa não descreve a regra legal específica.",
+      "D": "CORRETA. É a ressalva expressa do art. 1.033, I: ausência de oposição e não ingresso em liquidação prorrogam a sociedade por prazo indeterminado."
+    },
+    "trap": "Prazo determinado venceu: dissolve, salvo continuidade sem oposição e sem liquidação, quando prorroga por prazo indeterminado.",
+    "vade": "Vade: Código Civil, arts. 1.033, I, e 1.036.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-48": {
+    "title": "Venda extrajudicial do bem na alienação fiduciária",
+    "subject": "Direito Empresarial",
+    "correct": "A",
+    "basis": "Decreto-Lei 911/1969, art. 2º, caput; Código Civil, arts. 1.361 e seguintes.",
+    "summary": "Comprovada a mora, o credor fiduciário pode vender o bem a terceiros, independentemente de leilão, hasta pública, avaliação prévia ou medida judicial, salvo disposição contratual em contrário.",
+    "correctReason": "O art. 2º do Decreto-Lei 911/1969 permite ao credor fiduciário, uma vez comprovada a mora, vender o bem a terceiros independentemente de leilão, hasta pública, avaliação prévia ou qualquer outra medida judicial ou extrajudicial, salvo disposição expressa em contrário no contrato.",
+    "alternatives": {
+      "A": "CORRETA. Reproduz a faculdade prevista no art. 2º do DL 911/1969, após comprovação da mora.",
+      "B": "INCORRETA. A busca e apreensão exige comprovação da mora ou inadimplemento, conforme o regime legal.",
+      "C": "INCORRETA. A via adequada e os requisitos não são os descritos; a lei disciplina busca e apreensão e venda extrajudicial do bem.",
+      "D": "INCORRETA. A alternativa condiciona a consolidação extrajudicial a requisitos que não correspondem à regra geral do art. 2º e dispensa indevidamente a comprovação da mora."
+    },
+    "trap": "Mora comprovada: o credor pode vender o bem a terceiro sem leilão ou avaliação, salvo cláusula contratual em contrário.",
+    "vade": "Vade: Decreto-Lei 911/1969, art. 2º; Código Civil, arts. 1.361 e seguintes.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
