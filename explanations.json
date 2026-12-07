@@ -2156,5 +2156,95 @@
     "vade": "Vade Mecum: Constituição Federal → arts. 24, VI, e 30, I e II. Jurisprudência: STF, RE 586.224, Tema 145. A paginação varia conforme a edição.",
     "example": "Um Município pode editar regras sobre proteção de nascentes, arborização urbana e controle de ruído ambiental em razão do interesse local, desde que respeite os padrões federais e estaduais e não reduza a proteção ambiental.",
     "status": "Fundamentação conferida na Constituição Federal e no Tema 145 do STF. Gabarito definitivo do caderno Tipo 2: C."
+  },
+  "38-36": {
+    "title": "Outorga estadual para extração de água subterrânea",
+    "subject": "Direito Ambiental",
+    "correct": "D",
+    "summary": "A extração de água de aquífero subterrâneo para consumo final depende de outorga de direito de uso de recursos hídricos. Como as águas subterrâneas pertencem, em regra, aos Estados, o pedido deve ser dirigido ao órgão gestor estadual competente, e não ao Município ou ao Ibama.",
+    "basis": "Constituição Federal, art. 26, I: incluem-se entre os bens dos Estados as águas superficiais ou subterrâneas, fluentes, emergentes e em depósito, ressalvadas as decorrentes de obras da União. Lei 9.433/1997, art. 12, II: estão sujeitos à outorga os direitos de extração de água de aquífero subterrâneo para consumo final ou insumo de processo produtivo. Art. 14: a outorga efetiva-se por ato da autoridade competente do Poder Executivo Federal, dos Estados ou do Distrito Federal, conforme o domínio da água. Lei Complementar 140/2011, art. 8º, XVIII: atribui aos Estados a gestão dos recursos hídricos de seu domínio.",
+    "correctReason": "O condomínio pretende captar água subterrânea para consumo final. A extração está sujeita à outorga, nos termos do art. 12, II, da Lei 9.433/1997. O aquífero não é de domínio da União, portanto a água subterrânea pertence ao Estado Gama, conforme art. 26, I, da Constituição. O pedido deve ser dirigido ao órgão gestor estadual de recursos hídricos.",
+    "alternatives": {
+      "A": "INCORRETA. O Ibama não é o órgão competente para conceder outorga de uso de água subterrânea de domínio estadual. A outorga é concedida pelo órgão gestor de recursos hídricos do ente titular da água.",
+      "B": "INCORRETA. O Município não é titular das águas subterrâneas descritas. A titularidade é dos Estados, conforme art. 26, I, da Constituição.",
+      "C": "INCORRETA. A licença ambiental e a outorga de uso de recursos hídricos são instrumentos distintos. A outorga é necessária para captação de água subterrânea, mas deve ser concedida pelo Estado, não pelo Município.",
+      "D": "CORRETA. A extração de água subterrânea para consumo final exige outorga de direito de uso de recursos hídricos, concedida pelo órgão competente do Estado Gama."
+    },
+    "trap": "Não confunda licença ambiental com outorga hídrica. Para captar água subterrânea, é necessária outorga; e água subterrânea, em regra, é bem estadual, não municipal nem federal.",
+    "vade": "Vade Mecum: Constituição Federal → art. 26, I; Lei 9.433/1997 → arts. 12, II, e 14; Lei Complementar 140/2011 → art. 8º, XVIII. A paginação varia conforme a edição.",
+    "example": "Um condomínio que pretende perfurar poço para abastecimento próprio deve solicitar outorga ao órgão estadual de recursos hídricos, além de verificar eventuais licenças ambientais e exigências sanitárias aplicáveis.",
+    "status": "Fundamentação conferida na Constituição Federal, na Lei 9.433/1997 e na LC 140/2011. Gabarito definitivo do caderno Tipo 2: D."
+  },
+  "38-37": {
+    "title": "Fiança: abrangência dos acessórios e despesas judiciais",
+    "subject": "Direito Civil",
+    "correct": "A",
+    "summary": "Se a fiança não for limitada, ela abrange os acessórios da dívida principal, inclusive despesas judiciais, desde a citação do fiador. O benefício de ordem existe como regra, mas pode ser renunciado ou afastado por cláusula de solidariedade; no caso, a alternativa correta trata da extensão da garantia aos acessórios.",
+    "basis": "Código Civil, art. 819: a fiança deve ser escrita e não admite interpretação extensiva. Art. 820: pode ser estipulada mesmo sem consentimento do devedor ou contra sua vontade. Art. 822: se não for limitada, a fiança compreende todos os acessórios da dívida principal, inclusive despesas judiciais, desde a citação do fiador. Art. 827: o fiador demandado pode exigir, até a contestação, que primeiro sejam executados os bens do devedor (benefício de ordem). Art. 828: o benefício de ordem não aproveita ao fiador que o renunciou, se obrigou como principal pagador ou devedor solidário, ou se o devedor for insolvente ou falido.",
+    "correctReason": "A fiança foi prestada sem limitação expressa. Pelo art. 822 do Código Civil, a garantia abrange os acessórios da dívida principal, inclusive despesas judiciais, a partir da citação do fiador. A alternativa A reproduz essa regra. A fiança pode ser celebrada sem consentimento do devedor (art. 820), mas deve ser escrita (art. 819).",
+    "alternatives": {
+      "A": "CORRETA. O art. 822 prevê que, não sendo limitada, a fiança compreende todos os acessórios da dívida principal, inclusive despesas judiciais, desde a citação do fiador.",
+      "B": "INCORRETA. O benefício de ordem é regra geral, conforme art. 827. O fiador pode exigir que primeiro sejam executados os bens do devedor, salvo hipóteses do art. 828.",
+      "C": "INCORRETA. Os cofiadores são solidariamente responsáveis entre si, salvo benefício de divisão, conforme art. 829. A solidariedade não depende sempre de cláusula expressa.",
+      "D": "INCORRETA. A fiança deve ser escrita e não admite interpretação extensiva, conforme art. 819. Embora possa ser prestada sem consentimento do devedor (art. 820), não é contrato informal."
+    },
+    "trap": "Atenção às regras da fiança: escrita e interpretação restritiva (art. 819); pode ser prestada sem consentimento do devedor (art. 820); sem limitação, cobre acessórios e despesas judiciais desde a citação do fiador (art. 822); benefício de ordem é a regra (art. 827).",
+    "vade": "Vade Mecum: Código Civil → arts. 818 a 830, especialmente 819, 820, 822, 827 e 828. A paginação varia conforme a edição.",
+    "example": "Se um fiador garante integralmente um contrato de locação sem limitar a fiança, a garantia alcança aluguéis e acessórios, inclusive despesas judiciais a partir da citação do fiador. Ele pode, em regra, exigir que primeiro sejam executados os bens do locatário.",
+    "status": "Fundamentação conferida no Código Civil. Gabarito definitivo do caderno Tipo 2: A."
+  },
+  "38-38": {
+    "title": "Prisão do alimentante não extingue a obrigação alimentar",
+    "subject": "Direito Civil",
+    "correct": "D",
+    "summary": "O fato de o genitor estar preso não extingue nem suspende automaticamente a obrigação alimentar fixada em favor do filho. A obrigação subsiste, devendo eventual impossibilidade de pagamento ser discutida judicialmente, com prova da alteração da capacidade financeira. A maioridade também não extingue automaticamente os alimentos: exige decisão judicial com contraditório.",
+    "basis": "Código Civil, arts. 1.694 e 1.695: parentes podem pedir alimentos e a obrigação é fixada conforme necessidade de quem pede e possibilidade de quem paga. Art. 1.699: sobrevindo mudança na situação financeira, pode-se pedir exoneração, redução ou majoração judicial. Estatuto da Criança e do Adolescente, art. 22: aos pais incumbe o dever de sustento, guarda e educação dos filhos menores. STJ, Súmula 358: o cancelamento da pensão alimentícia de filho que atingiu a maioridade está sujeito à decisão judicial, mediante contraditório, ainda que nos próprios autos.",
+    "correctReason": "Robson está preso em regime fechado, mas a prisão não extingue nem suspende automaticamente o dever alimentar em relação à filha de 17 anos. A obrigação decorre do vínculo parental e da decisão judicial. Se a prisão alterou sua capacidade financeira, poderá pedir revisão ou exoneração ao juízo, demonstrando a mudança; não pode simplesmente deixar de pagar.",
+    "alternatives": {
+      "A": "INCORRETA. A existência de outro genitor vivo não afasta a obrigação alimentar de Robson. Ambos os pais têm dever de sustento, proporcionalmente às suas possibilidades.",
+      "B": "INCORRETA. A prisão não suspende automaticamente o dever de prestar alimentos. A obrigação permanece até eventual decisão judicial de revisão ou exoneração.",
+      "C": "INCORRETA. A maioridade não extingue automaticamente a pensão. É necessária decisão judicial com contraditório, conforme Súmula 358 do STJ.",
+      "D": "CORRETA. O encarceramento do alimentante não afasta automaticamente a obrigação alimentar; eventual alteração depende de decisão judicial, com prova da mudança na capacidade econômica."
+    },
+    "trap": "Não confunda prisão com exoneração. O dever alimentar não desaparece automaticamente. Também não confunda maioridade com cancelamento automático: a Súmula 358 do STJ exige decisão judicial e contraditório.",
+    "vade": "Vade Mecum: Código Civil → arts. 1.694, 1.695 e 1.699; ECA → art. 22. Jurisprudência: STJ, Súmula 358. A paginação varia conforme a edição.",
+    "example": "Um pai é preso e continua devendo pensão ao filho. Se perdeu renda e não consegue pagar o valor fixado, deve pedir revisão judicial e demonstrar a alteração financeira; não pode suspender os pagamentos por conta própria.",
+    "status": "Fundamentação conferida no Código Civil, no ECA e na Súmula 358 do STJ. Gabarito definitivo do caderno Tipo 2: D."
+  },
+  "38-39": {
+    "title": "Direito real de habitação do cônjuge sobrevivente em qualquer regime de bens",
+    "subject": "Direito Civil",
+    "correct": "A",
+    "summary": "O cônjuge sobrevivente tem direito real de habitação relativamente ao imóvel destinado à residência da família, qualquer que seja o regime de bens, desde que seja o único imóvel residencial a inventariar. A existência de outro imóvel comercial não afasta o direito, pois a lei exige que seja o único daquela natureza (residencial).",
+    "basis": "Código Civil, art. 1.831: ao cônjuge sobrevivente, qualquer que seja o regime de bens, é assegurado, sem prejuízo de sua participação na herança, o direito real de habitação relativamente ao imóvel destinado à residência da família, desde que seja o único daquela natureza a inventariar. Código Civil, art. 1.829, I: disciplina a concorrência sucessória do cônjuge com descendentes, observadas as exceções legais relativas ao regime de bens.",
+    "correctReason": "Maria Cristina era casada sob separação convencional de bens, mas o art. 1.831 assegura o direito real de habitação qualquer que seja o regime matrimonial. Roberto deixou um imóvel residencial — aquele em que viviam — e outro imóvel comercial. O requisito é que seja o único imóvel daquela natureza, isto é, residencial, e não o único bem imóvel da herança. O direito de habitação não exclui a participação de Maria na herança.",
+    "alternatives": {
+      "A": "CORRETA. O direito real de habitação é assegurado qualquer que seja o regime de bens, sem prejuízo da participação na herança, desde que o imóvel residencial seja o único daquela natureza a inventariar.",
+      "B": "INCORRETA. A lei exige que seja o único imóvel daquela natureza (residencial), não o único imóvel de qualquer natureza. O imóvel comercial não afasta o direito.",
+      "C": "INCORRETA. O direito real de habitação decorre diretamente da lei e não depende da autorização dos filhos herdeiros.",
+      "D": "INCORRETA. O art. 1.831 expressamente assegura o direito qualquer que seja o regime de bens, inclusive separação convencional."
+    },
+    "trap": "A expressão-chave é “único daquela natureza”. Não precisa ser o único imóvel do espólio; precisa ser o único imóvel residencial a inventariar. O regime de bens também não afasta o direito.",
+    "vade": "Vade Mecum: Código Civil → arts. 1.829, I, e 1.831. A paginação varia conforme a edição.",
+    "example": "O falecido deixa uma casa onde vivia com a esposa e uma sala comercial. A esposa sobrevivente pode permanecer na casa pelo direito real de habitação, porque a sala comercial não é outro imóvel residencial. O regime de separação convencional não elimina esse direito.",
+    "status": "Fundamentação conferida no Código Civil. Gabarito definitivo do caderno Tipo 2: A."
+  },
+  "38-40": {
+    "title": "Alteração extrajudicial do prenome após a maioridade",
+    "subject": "Direito Civil",
+    "correct": "C",
+    "summary": "Após atingir a maioridade civil, a pessoa registrada pode requerer pessoalmente e imotivadamente a alteração do prenome diretamente no Registro Civil, independentemente de decisão judicial. A alteração imotivada pela via extrajudicial pode ser feita uma única vez; o oficial deve observar as exigências legais de identificação e publicidade.",
+    "basis": "Lei 6.015/1973 (Lei de Registros Públicos), art. 56, caput, com redação da Lei 14.382/2022: a pessoa registrada, após atingir a maioridade civil, pode requerer pessoalmente e imotivadamente a alteração do prenome, independentemente de decisão judicial, com averbação e publicação eletrônica. Art. 56, § 1º: a alteração imotivada extrajudicial pode ser feita uma única vez; sua desconstituição depende de sentença judicial. §§ 2º a 4º: dados que devem constar da averbação, comunicação aos órgãos e possibilidade de recusa fundamentada diante de fraude, falsidade, má-fé, vício de vontade ou simulação.",
+    "correctReason": "Joana tem 19 anos, portanto já atingiu a maioridade civil. O art. 56 da Lei de Registros Públicos permite que ela solicite pessoalmente e sem motivação a alteração de seu prenome no cartório, sem necessidade de sentença judicial. O fato de ser conhecida socialmente como Giovanna reforça sua pretensão, mas não é requisito indispensável para a alteração imotivada prevista na lei.",
+    "alternatives": {
+      "A": "INCORRETA. A alteração do prenome após a maioridade pode ser feita diretamente no Registro Civil, sem sentença judicial, conforme art. 56 da Lei 6.015/1973.",
+      "B": "INCORRETA. O princípio da imutabilidade absoluta foi flexibilizado pela Lei 14.382/2022. A pessoa maior pode alterar o prenome imotivadamente uma vez pela via extrajudicial.",
+      "C": "CORRETA. O art. 56 permite requerimento pessoal e imotivado, após a maioridade civil, independentemente de decisão judicial.",
+      "D": "INCORRETA. A pessoa pode substituir o prenome registral, não apenas acrescentar apelido público e notório. A alteração extrajudicial é expressamente autorizada pelo art. 56."
+    },
+    "trap": "A Lei 14.382/2022 mudou a regra: maior de 18 anos pode alterar o prenome pessoalmente, sem justificar e sem decisão judicial, uma vez pela via extrajudicial. Não confunda com alteração de sobrenome, que segue o art. 57.",
+    "vade": "Vade Mecum: Lei 6.015/1973 (Lei de Registros Públicos) → art. 56, caput e §§ 1º a 4º. Confira a redação da Lei 14.382/2022. A paginação varia conforme a edição.",
+    "example": "Uma pessoa de 19 anos que sempre foi conhecida por outro prenome pode comparecer pessoalmente ao Registro Civil e pedir a alteração imotivada do prenome, sem ajuizar ação. A via extrajudicial pode ser usada uma vez, observadas as formalidades legais.",
+    "status": "Fundamentação conferida na Lei de Registros Públicos, com redação da Lei 14.382/2022. Gabarito definitivo do caderno Tipo 2: C."
   }
 }
