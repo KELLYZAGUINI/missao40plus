@@ -1886,5 +1886,95 @@
     "vade": "Vade Mecum: Lei 9.096/1995 → art. 11-A, caput, §§ 3º e 8º; Lei 9.504/1997 → art. 6º. A paginação varia conforme a edição.",
     "example": "Dois partidos podem formar federação para disputar eleições majoritárias e proporcionais. Depois do registro no TSE, devem permanecer unidos por pelo menos quatro anos, atuando como uma única agremiação nas eleições.",
     "status": "Fundamentação conferida na Lei 9.096/1995 e na Lei 9.504/1997. Gabarito definitivo do caderno Tipo 2: D."
+  },
+  "38-21": {
+    "title": "Imunidade de jurisdição consular na negativa de visto",
+    "subject": "Direito Internacional",
+    "correct": "A",
+    "summary": "A concessão ou negativa de visto por representação consular estrangeira é ato praticado no exercício de função soberana do Estado (ato de império). Em regra, não cabe ao Judiciário brasileiro revisar o mérito dessa decisão nem obrigar o Estado estrangeiro a conceder o visto.",
+    "basis": "Convenção de Viena sobre Relações Consulares de 1963, promulgada pelo Decreto 61.078/1967, art. 43, § 1º: funcionários e empregados consulares não estão sujeitos à jurisdição das autoridades judiciárias e administrativas do Estado receptor pelos atos realizados no exercício das funções consulares. A concessão ou recusa de visto é ato soberano de admissão de estrangeiros no território do Estado. Jurisprudência: STJ, RO 126/SP, 2ª Turma, j. 02/08/2012, que reconheceu a impossibilidade de mandado de segurança contra autoridade consular estrangeira por negativa de visto.",
+    "correctReason": "A negativa de visto foi praticada por representação consular de Estado estrangeiro no exercício de função consular e soberana. Não se trata de relação de emprego ou ato de gestão sujeito à jurisdição brasileira. A imunidade de jurisdição impede que o Judiciário brasileiro imponha ao Estado estrangeiro a concessão do visto ou revise o mérito do ato consular. Por isso, nenhuma medida judicial é cabível no Brasil contra essa decisão soberana.",
+    "alternatives": {
+      "A": "CORRETA. A negativa de visto é ato de império ligado à soberania do Estado estrangeiro e não pode ser submetida à revisão judicial brasileira, conforme a imunidade de jurisdição consular.",
+      "B": "INCORRETA. O mandado de segurança não é cabível para impugnar ato soberano de autoridade consular estrangeira, que não se submete à jurisdição brasileira nesse contexto.",
+      "C": "INCORRETA. Não existe relação de trabalho entre o brasileiro e o Estado estrangeiro. A negativa de visto é ato consular de soberania, não controvérsia trabalhista.",
+      "D": "INCORRETA. O Judiciário brasileiro não pode compelir Estado estrangeiro a conceder visto, pois isso representaria interferência em ato de império e na soberania do Estado."
+    },
+    "trap": "Não confunda ato de império e ato de gestão. Contrato de trabalho firmado por Estado estrangeiro pode ser julgado pela Justiça brasileira; concessão ou negativa de visto é ato soberano e protegido pela imunidade de jurisdição.",
+    "vade": "Vade Mecum: Decreto 61.078/1967 → Convenção de Viena sobre Relações Consulares, art. 43, § 1º. Jurisprudência: STJ, RO 126/SP. A paginação varia conforme a edição.",
+    "example": "Se um consulado estrangeiro nega visto de trabalho a um brasileiro, a Justiça brasileira não pode obrigar o Estado estrangeiro a conceder o visto. A decisão integra o exercício da soberania sobre a admissão de estrangeiros.",
+    "status": "Fundamentação conferida na Convenção de Viena sobre Relações Consulares e na jurisprudência do STJ. Gabarito definitivo do caderno Tipo 2: A."
+  },
+  "38-22": {
+    "title": "Lei aplicável à sucessão de bem situado no Brasil pertencente a estrangeiro",
+    "subject": "Direito Internacional",
+    "correct": "B",
+    "summary": "A sucessão por morte é regida, em regra, pela lei do país em que o falecido era domiciliado, independentemente da natureza ou da localização dos bens. A exceção brasileira favorece cônjuge ou filhos brasileiros, se a lei brasileira lhes for mais favorável. Como Pierre era domiciliado em Portugal e o enunciado não indica cônjuge ou filhos brasileiros, aplica-se a lei portuguesa.",
+    "basis": "Lei de Introdução às Normas do Direito Brasileiro (LINDB), art. 10, caput: a sucessão por morte ou ausência obedece à lei do país em que domiciliado o falecido, qualquer que seja a natureza e a situação dos bens. Art. 10, § 1º: a sucessão de bens de estrangeiros situados no Brasil será regulada pela lei brasileira em benefício do cônjuge ou dos filhos brasileiros, ou de quem os represente, sempre que não lhes seja mais favorável a lei pessoal do falecido.",
+    "correctReason": "Pierre era francês, mas residia e era domiciliado em Portugal quando faleceu. O apartamento está no Brasil, porém a localização do imóvel não altera a regra sucessória do art. 10, caput, da LINDB. A exceção do § 1º só beneficia cônjuge ou filhos brasileiros quando a lei brasileira for mais favorável; o enunciado informa que a esposa é espanhola e os filhos nasceram na Alemanha, sem indicar nacionalidade brasileira. Assim, aplica-se a lei portuguesa.",
+    "alternatives": {
+      "A": "INCORRETA. A nacionalidade francesa do falecido não define a lei sucessória. A regra geral considera o domicílio do falecido, que era Portugal.",
+      "B": "CORRETA. A lei portuguesa é aplicável porque Pierre era domiciliado em Portugal na data do falecimento, conforme art. 10, caput, da LINDB.",
+      "C": "INCORRETA. A localização do apartamento no Brasil não torna automaticamente aplicável a lei brasileira à sucessão. A regra especial do § 1º depende de cônjuge ou filhos brasileiros e de maior favorabilidade da lei brasileira.",
+      "D": "INCORRETA. O local de nascimento dos filhos não determina a lei aplicável à sucessão. O critério geral é o domicílio do falecido."
+    },
+    "trap": "A FGV tenta fazer você escolher pela localização do imóvel ou pela nacionalidade do falecido. Para sucessão, a regra do art. 10 da LINDB é o domicílio do falecido; a exceção protege cônjuge ou filhos brasileiros quando a lei brasileira for mais favorável.",
+    "vade": "Vade Mecum: LINDB (Decreto-Lei 4.657/1942) → art. 10, caput e § 1º. A paginação varia conforme a edição.",
+    "example": "Um cidadão estrangeiro domiciliado em Portugal morre e deixa imóvel no Brasil. Em regra, a sucessão segue a lei portuguesa. A lei brasileira pode ser aplicada em benefício de cônjuge ou filhos brasileiros se for mais favorável a eles.",
+    "status": "Fundamentação conferida na LINDB. Gabarito definitivo do caderno Tipo 2: B."
+  },
+  "38-23": {
+    "title": "Plano Plurianual (PPA) e lei ordinária",
+    "subject": "Direito Constitucional",
+    "correct": "D",
+    "summary": "O projeto descrito institui o Plano Plurianual (PPA), pois estabelece, de forma regionalizada, diretrizes, objetivos e metas da Administração Pública para despesas de capital, outras delas decorrentes e programas de duração continuada. O PPA é instituído por lei ordinária de iniciativa do Poder Executivo.",
+    "basis": "Constituição Federal, art. 165, caput: leis de iniciativa do Poder Executivo estabelecerão o plano plurianual, as diretrizes orçamentárias e os orçamentos anuais. Art. 165, § 1º: a lei que instituir o PPA estabelecerá, de forma regionalizada, diretrizes, objetivos e metas da Administração Pública para despesas de capital e outras delas decorrentes e para programas de duração continuada. A Constituição não exige lei complementar nem quórum de maioria absoluta para a aprovação do PPA.",
+    "correctReason": "O enunciado praticamente reproduz o conceito constitucional do PPA: diretrizes, objetivos e metas regionalizadas para despesas de capital, despesas decorrentes e programas de duração continuada. Trata-se de projeto de lei ordinária de iniciativa do Chefe do Poder Executivo, conforme art. 165, I e § 1º.",
+    "alternatives": {
+      "A": "INCORRETA. A descrição não é da LDO. A LDO estabelece metas e prioridades para o exercício seguinte e orienta a elaboração da LOA; o texto do enunciado corresponde ao PPA.",
+      "B": "INCORRETA. O projeto não trata da LDO e a Constituição não exige lei complementar para instituir o PPA. O instrumento é lei ordinária.",
+      "C": "INCORRETA. O projeto realmente trata do PPA, mas não existe exigência constitucional de quórum de maioria absoluta. A lei é ordinária e segue a regra geral de votação.",
+      "D": "CORRETA. O projeto institui o PPA e deve ser veiculado por lei ordinária de iniciativa do Poder Executivo."
+    },
+    "trap": "Identifique o instrumento pelas palavras: PPA = diretrizes, objetivos e metas regionalizadas para despesas de capital e programas continuados; LDO = metas e prioridades do exercício seguinte; LOA = previsão de receitas e fixação de despesas.",
+    "vade": "Vade Mecum: Constituição Federal → art. 165, caput, inciso I, e § 1º. A paginação varia conforme a edição.",
+    "example": "O Governador ou Presidente apresenta projeto de lei ordinária do PPA, definindo metas e objetivos de médio prazo para despesas de capital e programas continuados, organizados regionalmente.",
+    "status": "Fundamentação conferida no texto constitucional. Gabarito definitivo do caderno Tipo 2: D."
+  },
+  "38-24": {
+    "title": "Requisição de Pequeno Valor (RPV) na ausência de lei estadual específica",
+    "subject": "Direito Constitucional",
+    "correct": "B",
+    "summary": "Na ausência de lei estadual que defina o limite de pequeno valor, aplica-se o teto transitório de 40 salários mínimos para Estados e Distrito Federal. Como a condenação é de 30 salários mínimos, o pagamento deve ocorrer por Requisição de Pequeno Valor (RPV), e não por precatório.",
+    "basis": "Constituição Federal, art. 100, §§ 3º e 4º: dispensa de precatório para obrigações definidas em lei como de pequeno valor e competência dos entes federados para fixar seus limites, respeitado o mínimo constitucional. ADCT, art. 87, I: até a publicação de lei própria, consideram-se de pequeno valor os débitos da Fazenda estadual ou distrital iguais ou inferiores a 40 salários mínimos; para Municípios, o limite é 30 salários mínimos. A condenação de 30 salários mínimos contra Estado enquadra-se no limite transitório de 40 salários mínimos.",
+    "correctReason": "O Estado Gama não possui lei específica sobre limite de RPV. Aplica-se, então, o art. 87, I, do ADCT, que estabelece 40 salários mínimos para Estados e Distrito Federal. A condenação de João corresponde a 30 salários mínimos, portanto está abaixo do limite e deve ser paga por RPV. A natureza de dano moral não altera o limite de pequeno valor.",
+    "alternatives": {
+      "A": "INCORRETA. A condenação não é precatório alimentar. O crédito decorre de danos morais e, além disso, o valor está dentro do limite de RPV previsto no ADCT.",
+      "B": "CORRETA. O valor de 30 salários mínimos é inferior ao teto transitório de 40 salários mínimos aplicável aos Estados, conforme art. 87, I, do ADCT.",
+      "C": "INCORRETA. Não se trata de precatório comum, pois o valor é inferior ao limite de pequeno valor aplicável ao Estado. Também não há regra de pagamento no ano seguinte ao trânsito em julgado para essa hipótese.",
+      "D": "INCORRETA. A Constituição não prevê pagamento em 15 dias por transferência bancária após simples intimação. O procedimento é de RPV, com requisição judicial e prazo legal próprio."
+    },
+    "trap": "Atenção ao limite transitório: Estado e DF = até 40 salários mínimos; Município = até 30 salários mínimos. Sem lei local específica, 30 salários mínimos contra Estado é RPV.",
+    "vade": "Vade Mecum: Constituição Federal → art. 100, §§ 3º e 4º; ADCT → art. 87, I. A paginação varia conforme a edição.",
+    "example": "Uma pessoa ganha ação contra Estado e tem direito a 30 salários mínimos. Se o Estado não possui lei própria sobre RPV, aplica-se o teto transitório de 40 salários mínimos, permitindo pagamento por requisição de pequeno valor.",
+    "status": "Fundamentação conferida na Constituição Federal e no ADCT. Gabarito definitivo do caderno Tipo 2: B."
+  },
+  "38-25": {
+    "title": "Vedação à criação de tributo por analogia: IPVA sobre bicicleta elétrica",
+    "subject": "Direito Tributário",
+    "correct": "C",
+    "summary": "A Administração Tributária não pode ampliar por analogia a hipótese de incidência do IPVA para alcançar bicicletas elétricas que não se enquadram no conceito legal de veículo automotor tributável. A analogia não pode resultar na exigência de tributo não previsto em lei, sob pena de violação à legalidade tributária.",
+    "basis": "Constituição Federal, art. 150, I: é vedado exigir ou aumentar tributo sem lei que o estabeleça. Código Tributário Nacional, art. 108, § 1º: o emprego da analogia não pode resultar na exigência de tributo não previsto em lei. CTN, art. 97, III e IV: somente a lei pode estabelecer o fato gerador da obrigação tributária principal e a fixação da alíquota e base de cálculo. Constituição Federal, art. 155, III: compete aos Estados e ao Distrito Federal instituir IPVA sobre a propriedade de veículos automotores, nos limites do texto constitucional e da legislação aplicável.",
+    "correctReason": "O Governador pretendeu estender a incidência do IPVA por analogia a bicicletas elétricas que não são classificadas como veículos automotores pela legislação de trânsito pertinente. A Administração não pode criar hipótese de incidência tributária por analogia. O art. 108, § 1º, do CTN veda expressamente que a analogia resulte em exigência de tributo não previsto em lei; o art. 150, I, da Constituição reforça a legalidade tributária.",
+    "alternatives": {
+      "A": "INCORRETA. A analogia não pode ampliar o fato gerador para exigir tributo não previsto em lei. A semelhança funcional com veículos automotores não basta para criar incidência do IPVA.",
+      "B": "INCORRETA. A competência estadual para instituir IPVA não permite tributar qualquer bem de transporte. A hipótese de incidência deve respeitar o conceito constitucional e legal de veículo automotor.",
+      "C": "CORRETA. A cobrança por analogia é vedada pelo art. 108, § 1º, do CTN e pelo princípio da legalidade tributária do art. 150, I, da Constituição.",
+      "D": "INCORRETA. Decreto não pode criar fato gerador de tributo. A instituição ou ampliação da hipótese de incidência exige lei, conforme legalidade tributária."
+    },
+    "trap": "Não confunda competência tributária com liberdade para ampliar o fato gerador. Mesmo que o Estado possa instituir IPVA, não pode incluir novo bem por analogia ou decreto. Analogia não cria tributo.",
+    "vade": "Vade Mecum: Constituição Federal → arts. 150, I, e 155, III; Código Tributário Nacional → arts. 97, III e IV, e 108, § 1º. A paginação varia conforme a edição.",
+    "example": "O Estado não pode cobrar IPVA de um bem apenas porque ele se parece com um veículo tributável. Se a lei não prevê aquele bem como fato gerador, a Administração não pode criar a incidência por analogia.",
+    "status": "Fundamentação conferida na Constituição Federal e no CTN. Gabarito definitivo do caderno Tipo 2: C."
   }
 }
