@@ -1364,5 +1364,95 @@
     "vade": "Vade Mecum: CLT → art. 59, §§ 2º, 5º e 6º. A regra foi modificada pela Lei 13.467/2017. A paginação varia conforme a edição.",
     "example": "Uma empresa quer compensar horas extras ao longo de dois meses. Pode firmar acordo individual escrito com cada empregado, pois o prazo está dentro do limite de seis meses previsto no § 5º.",
     "status": "Fundamentação conferida na CLT, com redação da Lei 13.467/2017. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "37-76": {
+    "title": "Preferência de tramitação para reclamação sobre pagamento de salários",
+    "subject": "Processo do Trabalho",
+    "correct": "A",
+    "summary": "A CLT confere preferência de julgamento aos dissídios que tratam de pagamento de salários e aos que derivam da falência do empregador. Entre os três processos, somente o de Rogério tem por objeto salários retidos; horas extras e férias vencidas não geram essa preferência específica.",
+    "basis": "Consolidação das Leis do Trabalho, art. 652, parágrafo único: terão preferência para julgamento os dissídios sobre pagamento de salário e aqueles que derivarem da falência do empregador. Se a reclamação também tratar de outros assuntos, o Presidente da Vara pode, a pedido do interessado, constituir processo em separado para a parte salarial. Estatuto da Pessoa Idosa, art. 71, e CPC, art. 1.048, I: prioridade por idade a partir de 60 anos ou por doença grave, conforme requisitos legais.",
+    "correctReason": "Rogério tem 34 anos e pede salários retidos dos últimos dois meses. A pretensão se enquadra diretamente no art. 652, parágrafo único, da CLT. Pedro, com 55 anos, não alcança a idade de 60 anos para prioridade etária e pede horas extras; Luzia pede férias vencidas. Esses pedidos não estão entre as hipóteses de preferência específicas da CLT.",
+    "alternatives": {
+      "A": "CORRETA. A ação de Rogério versa sobre pagamento de salários, hipótese expressa de preferência no art. 652, parágrafo único, da CLT.",
+      "B": "INCORRETA. O pedido de férias vencidas não está previsto como hipótese de preferência no art. 652, parágrafo único.",
+      "C": "INCORRETA. Pedro tem 55 anos, abaixo do marco de 60 anos para prioridade por idade, e seu pedido de horas extras não é hipótese de preferência do art. 652, parágrafo único.",
+      "D": "INCORRETA. Nem o pedido de férias vencidas nem o de horas extras geram a preferência específica prevista no art. 652, parágrafo único. A preferência cabe à ação de Rogério, que cobra salários retidos."
+    },
+    "trap": "Não confunda natureza alimentar de várias verbas trabalhistas com a preferência processual específica da CLT. O art. 652, parágrafo único, menciona pagamento de salários e dissídios decorrentes da falência; férias e horas extras não entram automaticamente.",
+    "vade": "Vade Mecum: CLT → art. 652, parágrafo único. Para prioridade por idade ou doença grave, compare Estatuto da Pessoa Idosa, art. 71, e CPC, art. 1.048, I. A paginação varia conforme a edição.",
+    "example": "Se um empregado ajuíza ação apenas para cobrar salários que a empresa reteve, o processo tem preferência de julgamento. Uma ação que pede somente horas extras ou férias vencidas não recebe essa prioridade específica da CLT.",
+    "status": "Fundamentação conferida na CLT e nas regras de prioridade processual. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "37-77": {
+    "title": "Incidente de desconsideração da personalidade jurídica na fase de conhecimento",
+    "subject": "Processo do Trabalho",
+    "correct": "B",
+    "summary": "O incidente de desconsideração da personalidade jurídica pode ser instaurado no processo do trabalho tanto na fase de conhecimento quanto na fase de execução. A CLT incorporou expressamente o procedimento do CPC e não exige concordância dos sócios nem prova documental especial apenas para sua instauração na fase de conhecimento.",
+    "basis": "Consolidação das Leis do Trabalho, art. 855-A: aplica-se ao processo do trabalho o incidente de desconsideração da personalidade jurídica previsto nos arts. 133 a 137 do CPC. Art. 855-A, § 1º, I: na fase de conhecimento, a decisão interlocutória que acolhe ou rejeita o incidente não comporta recurso imediato, conforme art. 893, § 1º, da CLT. CPC, arts. 133 a 137: disciplina o incidente, que pode ser instaurado em todas as fases do processo de conhecimento, no cumprimento de sentença e na execução.",
+    "correctReason": "Arthur incluiu os sócios e instaurou o incidente já na fase de conhecimento para que, se acolhido, eles integrem o título judicial. O art. 855-A da CLT permite a aplicação do IDPJ no processo do trabalho, e os arts. 133 a 137 do CPC admitem sua instauração em todas as fases do processo. Portanto, a alternativa B está correta.",
+    "alternatives": {
+      "A": "INCORRETA. O IDPJ não está restrito à execução. O CPC permite sua instauração também na fase de conhecimento, e o art. 855-A incorpora esse procedimento ao processo do trabalho.",
+      "B": "CORRETA. O incidente pode ser instaurado na fase de conhecimento ou na execução, conforme art. 855-A da CLT e arts. 133 a 137 do CPC.",
+      "C": "INCORRETA. A instauração do incidente não depende da concordância dos sócios. Eles serão citados para se manifestar e requerer provas, observando-se o contraditório.",
+      "D": "INCORRETA. A CLT não exige prova documental específica como condição de instauração. Devem ser observados os pressupostos legais da desconsideração e o procedimento dos arts. 133 a 137 do CPC."
+    },
+    "trap": "A FGV cobra o momento de instauração. O IDPJ pode aparecer na fase de conhecimento ou na execução. O detalhe é que, na fase de conhecimento, a decisão interlocutória não tem recurso imediato, conforme art. 855-A, § 1º, I.",
+    "vade": "Vade Mecum: CLT → art. 855-A; Código de Processo Civil → arts. 133 a 137. A paginação varia conforme a edição.",
+    "example": "O empregado pode incluir os sócios no debate sobre a responsabilidade patrimonial ainda durante a fase de conhecimento, por meio do IDPJ. Se o incidente for acolhido, os sócios poderão integrar o título judicial, observados contraditório e ampla defesa.",
+    "status": "Fundamentação conferida na CLT e no CPC. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "37-78": {
+    "title": "Recurso de revista no rito sumaríssimo: impossibilidade por contrariedade a OJ",
+    "subject": "Processo do Trabalho",
+    "correct": "A",
+    "summary": "Nas causas submetidas ao procedimento sumaríssimo, o recurso de revista só é admitido por contrariedade a súmula de jurisprudência uniforme do TST, contrariedade a súmula vinculante do STF ou violação direta da Constituição Federal. A contrariedade a uma Orientação Jurisprudencial do TST, isoladamente, não autoriza o recurso.",
+    "basis": "Consolidação das Leis do Trabalho, art. 896, § 9º: nas causas sujeitas ao procedimento sumaríssimo, somente será admitido recurso de revista por contrariedade a súmula de jurisprudência uniforme do TST, a súmula vinculante do STF e por violação direta da Constituição Federal. TST, Súmula 442: nas causas sujeitas ao procedimento sumaríssimo, é inadmissível recurso de revista fundamentado em contrariedade a Orientação Jurisprudencial do TST, diante da ausência de previsão no art. 896, § 9º.",
+    "correctReason": "A ação tramita pelo rito sumaríssimo. A empresa fundamentou o recurso de revista apenas em violação a uma Orientação Jurisprudencial do TST. O art. 896, § 9º, não inclui OJ entre as hipóteses de cabimento; a Súmula 442 do TST confirma que esse fundamento não permite o processamento do recurso.",
+    "alternatives": {
+      "A": "CORRETA. A contrariedade a OJ não é hipótese de cabimento do recurso de revista no rito sumaríssimo. Seria necessário apontar contrariedade a súmula do TST, súmula vinculante do STF ou violação direta da Constituição.",
+      "B": "INCORRETA. O TST não recebe recurso de revista no rito sumaríssimo apenas para preservar qualquer orientação jurisprudencial. A lei restringe as hipóteses de cabimento.",
+      "C": "INCORRETA. O recurso de revista pode ser interposto em causas do rito sumaríssimo, mas apenas nas hipóteses restritas do art. 896, § 9º. Não é correto dizer que só cabe no rito ordinário.",
+      "D": "INCORRETA. O recurso de revista no rito sumaríssimo não é admitido por qualquer violação de lei federal ou contrariedade a OJ. O § 9º restringe expressamente as hipóteses."
+    },
+    "trap": "Memorize o filtro do rito sumaríssimo: súmula do TST, súmula vinculante do STF ou violação direta da Constituição. OJ e violação de lei federal, isoladamente, não bastam.",
+    "vade": "Vade Mecum: CLT → art. 896, § 9º. Jurisprudência: TST, Súmula 442. A paginação varia conforme a edição.",
+    "example": "Se o TRT mantém sentença em processo sumaríssimo e a empresa interpõe recurso de revista apenas alegando contrariedade a uma OJ do TST, o recurso não deve ser admitido por esse fundamento.",
+    "status": "Fundamentação conferida na CLT e na Súmula 442 do TST. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "37-79": {
+    "title": "Ação de cumprimento de sentença normativa",
+    "subject": "Processo do Trabalho",
+    "correct": "D",
+    "summary": "Quando uma empresa descumpre cláusula de sentença normativa transitada em julgado, o sindicato deve ajuizar ação de cumprimento para exigir a observância da norma coletiva judicialmente fixada. A ação permite cobrar o cumprimento das obrigações previstas na sentença normativa, sem rediscutir matérias já decididas.",
+    "basis": "Consolidação das Leis do Trabalho, art. 872, caput: celebrado o acordo ou transitada em julgado a decisão em dissídio coletivo, seguirá seu cumprimento. Art. 872, parágrafo único: se os empregadores deixam de satisfazer o pagamento de salários conforme a decisão, empregados ou sindicatos podem apresentar reclamação, juntando certidão da decisão, vedada a rediscussão da matéria já apreciada. A prática processual denomina essa demanda ação de cumprimento.",
+    "correctReason": "A sentença normativa transitou em julgado e fixou obrigação mensal de entrega de tickets. Como a empresa vinculada ao sindicato não cumpre a cláusula, o sindicato deve ajuizar ação de cumprimento para exigir a observância da sentença normativa. Não se trata de execução de título extrajudicial, porque a fonte da obrigação é decisão normativa judicial.",
+    "alternatives": {
+      "A": "INCORRETA. A ação monitória é adequada para prova escrita sem eficácia executiva, não para exigir cumprimento de sentença normativa transitada em julgado.",
+      "B": "INCORRETA. A sentença normativa é decisão judicial, não título extrajudicial. A via adequada é a ação de cumprimento, prevista no sistema da CLT.",
+      "C": "INCORRETA. A ação civil coletiva não é a via específica prevista na CLT para exigir cumprimento de sentença normativa. A ação própria é a ação de cumprimento.",
+      "D": "CORRETA. A ação de cumprimento é o instrumento adequado para exigir que o empregador observe cláusula de sentença normativa transitada em julgado."
+    },
+    "trap": "Diferencie a fonte da obrigação: se a obrigação decorre de sentença normativa em dissídio coletivo, o instrumento é ação de cumprimento. Não confunda com monitória ou execução de título extrajudicial.",
+    "vade": "Vade Mecum: CLT → arts. 872 e 873. A paginação varia conforme a edição.",
+    "example": "Uma sentença normativa determina entrega mensal de vale-alimentação. Se a empresa deixa de cumprir a cláusula, o sindicato pode ajuizar ação de cumprimento para exigir a prestação prevista na decisão.",
+    "status": "Fundamentação conferida na CLT. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "37-80": {
+    "title": "Depósito prévio na ação rescisória trabalhista",
+    "subject": "Processo do Trabalho",
+    "correct": "B",
+    "summary": "A ação rescisória trabalhista exige depósito prévio de 20% do valor da causa, salvo hipóteses legais de dispensa, como prova de miserabilidade jurídica e as pessoas ou entidades expressamente isentas. A empresa de grande porte não se enquadra, pelos dados do enunciado, em hipótese de dispensa.",
+    "basis": "Consolidação das Leis do Trabalho, art. 836: é vedado aos órgãos da Justiça do Trabalho conhecer de questões já decididas, exceto nas hipóteses legais de ação rescisória; a ação rescisória está sujeita ao depósito prévio de 20% do valor da causa, salvo prova de miserabilidade jurídica do autor. Art. 789, caput e § 1º: disciplina as custas processuais trabalhistas, em regra calculadas à razão de 2% sobre a base legal pertinente, respeitados os limites. CPC, art. 966: hipóteses de cabimento da ação rescisória, aplicadas subsidiariamente no processo do trabalho.",
+    "correctReason": "A empresa pretende ajuizar ação rescisória para desconstituir decisão transitada em julgado por nulidade de citação. A fase de execução não impede o cabimento da ação rescisória. O art. 836 da CLT exige depósito prévio de 20% do valor da causa, salvo hipóteses legais de dispensa. Como a autora é sociedade empresária de grande porte e não há informação de isenção, deve recolher o depósito.",
+    "alternatives": {
+      "A": "INCORRETA. A ação rescisória trabalhista está sujeita a depósito prévio, conforme art. 836 da CLT, além das custas processuais cabíveis.",
+      "B": "CORRETA. A sociedade empresária deve recolher depósito prévio de 20% do valor da causa, salvo se demonstrar hipótese legal de dispensa.",
+      "C": "INCORRETA. A ação rescisória pode ser ajuizada também na fase de execução, desde que presentes os pressupostos legais e observado o prazo decadencial. A fase processual não exclui o cabimento.",
+      "D": "INCORRETA. O percentual de 2% refere-se às custas processuais e sua base de cálculo não é necessariamente o valor da condenação. A questão pergunta pelo depósito prévio de 20% do valor da causa, previsto no art. 836."
+    },
+    "trap": "Não confunda custas de 2% com depósito prévio de 20%. A ação rescisória trabalhista exige depósito de 20% do valor da causa, salvo hipóteses legais de isenção. A execução não impede a ação rescisória.",
+    "vade": "Vade Mecum: CLT → arts. 789 e 836; CPC → art. 966. A paginação varia conforme a edição.",
+    "example": "Uma empresa de grande porte pretende rescindir sentença trabalhista por nulidade de citação. Além de recolher as custas aplicáveis, deve realizar o depósito prévio de 20% do valor da causa, salvo se comprovar hipótese legal de dispensa.",
+    "status": "Fundamentação conferida na CLT e no CPC. Gabarito definitivo do caderno Tipo 1: B."
   }
 }
