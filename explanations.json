@@ -11016,5 +11016,141 @@
     "trap": "Prazo de 10 dias inclui pagamento e entrega dos documentos. Atraso gera multa de um salário.",
     "vade": "Vade: CLT, art. 477, §§ 6º e 8º.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-73": {
+    "title": "Adicional de insalubridade durante afastamento da gestante para local salubre",
+    "subject": "Direito do Trabalho",
+    "correct": "D",
+    "basis": "CLT, art. 394-A, caput e § 2º; STF, ADI 5.938.",
+    "summary": "A gestante deve ser afastada de atividade insalubre e transferida para local salubre. Durante o afastamento, a empresa mantém o pagamento do adicional, compensando o valor na forma legal.",
+    "correctReason": "Após a ADI 5.938, a gestante deve ser afastada de atividades insalubres sem necessidade de atestado para grau médio ou mínimo. O art. 394-A, § 2º, prevê que a empresa pague o adicional durante a gestação, com compensação das contribuições previdenciárias na forma legal.",
+    "alternatives": {
+      "A": "INCORRETA. O adicional não cessa automaticamente durante a gestação; a lei prevê manutenção do pagamento com compensação.",
+      "B": "INCORRETA. A transferência para local salubre não elimina o dever de pagamento do adicional durante a gestação, conforme § 2º.",
+      "C": "INCORRETA. Não há pagamento de metade do adicional; a lei prevê pagamento integral com compensação.",
+      "D": "CORRETA. A empresa paga o adicional de insalubridade à gestante durante o período e compensa na forma legal."
+    },
+    "trap": "Gestante afastada da insalubridade: permanece o adicional, com compensação previdenciária prevista no art. 394-A, § 2º.",
+    "vade": "Vade: CLT, art. 394-A, caput e § 2º; STF, ADI 5.938.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-74": {
+    "title": "Intervalo intrajornada para jornada efetiva de seis horas",
+    "subject": "Direito do Trabalho",
+    "correct": "B",
+    "basis": "CLT, art. 71, § 1º.",
+    "summary": "Para trabalho contínuo superior a quatro e não excedente a seis horas, o intervalo obrigatório é de 15 minutos.",
+    "correctReason": "Luana permanece no estabelecimento das 7h às 13h15, mas usufrui 15 minutos de intervalo. O tempo efetivo de trabalho é de seis horas, pois o intervalo não integra a jornada. O art. 71, § 1º, prevê intervalo de 15 minutos para jornada superior a quatro e não excedente a seis horas.",
+    "alternatives": {
+      "A": "INCORRETA. Não há diferença de 45 minutos a indenizar, pois a jornada efetiva não supera seis horas.",
+      "B": "CORRETA. O intervalo de 15 minutos é suficiente para jornada efetiva de seis horas.",
+      "C": "INCORRETA. Uma hora de intervalo é exigida para jornada superior a seis horas, não para seis horas exatas.",
+      "D": "INCORRETA. Não há supressão parcial de intervalo; a empregada recebeu o período legal."
+    },
+    "trap": "Conte o tempo efetivo de trabalho: 6h + 15 min de intervalo = 6h15 no relógio, mas jornada de 6h. Intervalo legal: 15 min.",
+    "vade": "Vade: CLT, art. 71, § 1º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-75": {
+    "title": "Tornozeleira eletrônica cautelar e efeitos no contrato de trabalho",
+    "subject": "Direito do Trabalho",
+    "correct": "D",
+    "basis": "CLT, art. 482, d; Constituição Federal, art. 5º, LVII; Código de Processo Penal, arts. 282 e 319, IX.",
+    "summary": "A monitoração eletrônica cautelar não suspende nem extingue automaticamente o contrato de trabalho. A presunção de inocência impede justa causa baseada apenas em investigação ou medida cautelar.",
+    "correctReason": "Reginaldo usa tornozeleira eletrônica por medida cautelar, mas não foi condenado definitivamente nem está impedido de trabalhar. O contrato não sofre consequência automática; não há justa causa apenas pela medida cautelar.",
+    "alternatives": {
+      "A": "INCORRETA. A lei não prevê interrupção com pagamento de 50% do salário por uso de tornozeleira cautelar.",
+      "B": "INCORRETA. A suspensão do contrato não decorre automaticamente de medida cautelar penal.",
+      "C": "INCORRETA. A tornozeleira e a investigação não configuram, por si, mau procedimento apto a justificar justa causa.",
+      "D": "CORRETA. A medida cautelar não produz consequência automática no contrato de trabalho."
+    },
+    "trap": "Tornozeleira cautelar não é condenação definitiva. Presunção de inocência: contrato não sofre consequência automática.",
+    "vade": "Vade: CF, art. 5º, LVII; CLT, art. 482, d; CPP, art. 319, IX.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-76": {
+    "title": "Exceção de incompetência territorial na Justiça do Trabalho",
+    "subject": "Direito Processual do Trabalho",
+    "correct": "C",
+    "basis": "CLT, art. 800.",
+    "summary": "A exceção de incompetência territorial deve ser apresentada em peça autônoma no prazo de cinco dias contados da notificação, antes da audiência.",
+    "correctReason": "A prestação de serviços ocorreu em Duque de Caxias, mas a ação foi distribuída no Rio de Janeiro. A empresa deve apresentar exceção de incompetência territorial em peça própria, no prazo de cinco dias após receber a notificação, antes da audiência, conforme art. 800 da CLT.",
+    "alternatives": {
+      "A": "INCORRETA. A competência territorial trabalhista não se prorroga automaticamente pela escolha unilateral do empregado.",
+      "B": "INCORRETA. A exceção não é apresentada apenas como preliminar de contestação nem oralmente na audiência.",
+      "C": "CORRETA. A exceção deve ser apresentada em peça autônoma em cinco dias após a notificação e antes da audiência.",
+      "D": "INCORRETA. A exceção deve ser apresentada antes da audiência, no prazo legal, e não junto com a defesa no ato."
+    },
+    "trap": "CLT art. 800: exceção territorial em peça autônoma, cinco dias da notificação, antes da audiência.",
+    "vade": "Vade: CLT, art. 800.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-77": {
+    "title": "Concessão de gratuidade de justiça a empregado que recebe salário mínimo",
+    "subject": "Direito Processual do Trabalho",
+    "correct": "B",
+    "basis": "CLT, art. 790, §§ 3º e 4º; Súmula 463, I, do TST.",
+    "summary": "O juiz pode conceder de ofício a gratuidade de justiça a quem recebe salário igual ou inferior a 40% do teto do RGPS.",
+    "correctReason": "Lorena recebe um salário mínimo, valor inferior a 40% do teto do RGPS em 2024. O art. 790, § 3º, da CLT autoriza o juiz a conceder o benefício, inclusive de ofício, a quem se enquadra no limite legal.",
+    "alternatives": {
+      "A": "INCORRETA. A CLT prevê expressamente critérios objetivos para a concessão da gratuidade.",
+      "B": "CORRETA. A renda de Lorena está abaixo de 40% do teto do RGPS, permitindo concessão de ofício.",
+      "C": "INCORRETA. A concessão de ofício não configura julgamento extra petita, pois há previsão legal expressa.",
+      "D": "INCORRETA. A gratuidade não é automática para todo trabalhador; depende dos requisitos legais."
+    },
+    "trap": "Até 40% do teto do RGPS: juiz pode conceder gratuidade de ofício. Acima disso, exige comprovação de insuficiência.",
+    "vade": "Vade: CLT, art. 790, §§ 3º e 4º; Súmula 463 do TST.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-78": {
+    "title": "Profissionais habilitados para perícia de insalubridade",
+    "subject": "Direito do Trabalho",
+    "correct": "B",
+    "basis": "CLT, art. 195, caput e § 2º; OJ 165 da SDI-1 do TST.",
+    "summary": "A caracterização e classificação da insalubridade são feitas por perícia de médico do trabalho ou engenheiro do trabalho, devidamente habilitados.",
+    "correctReason": "O art. 195 da CLT permite que a perícia seja realizada por médico do trabalho ou engenheiro do trabalho, registrados no Ministério do Trabalho. Não é atividade privativa apenas do médico.",
+    "alternatives": {
+      "A": "INCORRETA. A perícia não é privativa de médico do trabalho.",
+      "B": "CORRETA. Médico do trabalho ou engenheiro do trabalho habilitado pode realizar a perícia.",
+      "C": "INCORRETA. Não basta ser profissional de confiança do juiz; a lei exige habilitação específica.",
+      "D": "INCORRETA. A perícia não é exclusiva de engenheiro; médico do trabalho também pode realizá-la."
+    },
+    "trap": "Perícia de insalubridade: médico do trabalho OU engenheiro do trabalho, habilitados.",
+    "vade": "Vade: CLT, art. 195; OJ 165 da SDI-1 do TST.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-79": {
+    "title": "Recurso contra extinção de dissídio coletivo pelo TRT",
+    "subject": "Direito Processual do Trabalho",
+    "correct": "A",
+    "basis": "CLT, art. 895, II.",
+    "summary": "Das decisões definitivas ou terminativas dos Tribunais Regionais do Trabalho em processos de sua competência originária cabe recurso ordinário ao TST, no prazo de oito dias.",
+    "correctReason": "O TRT julgou originariamente dissídio coletivo de natureza econômica e extinguiu o processo sem resolução do mérito. A decisão terminativa é impugnável por recurso ordinário ao TST, no prazo de oito dias, conforme art. 895, II, da CLT.",
+    "alternatives": {
+      "A": "CORRETA. Recurso ordinário ao TST em oito dias contra decisão terminativa do TRT em competência originária.",
+      "B": "INCORRETA. Recurso de revista não é cabível contra decisão originária do TRT em dissídio coletivo.",
+      "C": "INCORRETA. Agravo de petição é recurso da fase de execução.",
+      "D": "INCORRETA. Recurso extraordinário tem pressupostos constitucionais próprios e não é a via ordinária para essa decisão."
+    },
+    "trap": "TRT em competência originária: recurso ordinário ao TST, oito dias.",
+    "vade": "Vade: CLT, art. 895, II.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-80": {
+    "title": "Competência da Justiça do Trabalho para disputa entre sindicatos",
+    "subject": "Direito Processual do Trabalho",
+    "correct": "A",
+    "basis": "Constituição Federal, art. 114, III.",
+    "summary": "Compete à Justiça do Trabalho processar e julgar ações sobre representação sindical, entre sindicatos, entre sindicatos e trabalhadores e entre sindicatos e empregadores.",
+    "correctReason": "A controvérsia envolve dois sindicatos de empregados discutindo legitimidade para receber contribuições sindicais. O art. 114, III, da Constituição atribui à Justiça do Trabalho competência para ações sobre representação sindical entre sindicatos.",
+    "alternatives": {
+      "A": "CORRETA. A disputa entre sindicatos sobre representação e legitimidade para contribuições é da Justiça do Trabalho.",
+      "B": "INCORRETA. A presença de sindicato não desloca automaticamente a competência para a Justiça Federal.",
+      "C": "INCORRETA. A Constituição atribui expressamente essa matéria à Justiça do Trabalho.",
+      "D": "INCORRETA. A controvérsia pode ser resolvida judicialmente; não se limita a procedimento administrativo."
+    },
+    "trap": "Disputa entre sindicatos sobre representação sindical = Justiça do Trabalho, art. 114, III.",
+    "vade": "Vade: Constituição Federal, art. 114, III.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
