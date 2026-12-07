@@ -3236,5 +3236,77 @@
     "vade": "Vade Mecum: Constituição Federal → arts. 28, § 1º; 37, XIX; e 38, I, IV e V. A paginação varia conforme a edição.",
     "example": "Um Governador recebe convite para presidir empresa pública ou sociedade de economia mista. Se assumir o cargo durante o mandato, perde o mandato de Governador, salvo a exceção constitucional de posse em cargo obtido por concurso.",
     "status": "Fundamentação conferida na Constituição Federal e na natureza jurídica da sociedade de economia mista. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "39-16": {
+    "title": "Competência legislativa concorrente sobre proteção das pessoas com deficiência",
+    "subject": "Direito Constitucional",
+    "correct": "B",
+    "summary": "A proteção e integração social das pessoas com deficiência é matéria de competência legislativa concorrente da União, dos Estados e do Distrito Federal. Os Estados podem editar normas suplementares e específicas, respeitando as normas gerais federais.",
+    "basis": "Constituição Federal, art. 24, XIV: compete à União, aos Estados e ao Distrito Federal legislar concorrentemente sobre proteção e integração social das pessoas com deficiência. Art. 24, §§ 1º a 4º: a União estabelece normas gerais; os Estados exercem competência suplementar e, na ausência de lei federal sobre normas gerais, competência legislativa plena para atender a suas peculiaridades, com suspensão da eficácia da lei estadual no que contrariar norma federal superveniente.",
+    "correctReason": "O Governador apresentou projeto de lei estadual sobre políticas específicas de proteção às pessoas com deficiência. A matéria está expressamente prevista no art. 24, XIV, como competência legislativa concorrente. Portanto, o Estado pode legislar, respeitadas as normas gerais federais e a competência suplementar.",
+    "alternatives": {
+      "A": "INCORRETA. A proteção das pessoas com deficiência não é matéria exclusivamente de interesse local. Está expressamente incluída na competência legislativa concorrente da União, Estados e DF.",
+      "B": "CORRETA. Os Estados podem legislar concorrentemente com a União sobre proteção e integração social das pessoas com deficiência, conforme art. 24, XIV.",
+      "C": "INCORRETA. A competência não é privativa da União. O art. 24, XIV, prevê competência concorrente.",
+      "D": "INCORRETA. A competência estadual não é residual; é concorrente, expressamente prevista no art. 24, XIV. A competência residual dos Estados está no art. 25, § 1º."
+    },
+    "trap": "Não confunda competência concorrente com residual. Proteção e integração social das pessoas com deficiência = art. 24, XIV, concorrente. Residual estadual = art. 25, § 1º, matérias não vedadas nem atribuídas a outros entes.",
+    "vade": "Vade Mecum: Constituição Federal → arts. 24, XIV e §§ 1º a 4º; 25, § 1º. A paginação varia conforme a edição.",
+    "example": "A União edita normas gerais de inclusão de pessoas com deficiência. O Estado pode complementar essas normas e criar políticas estaduais específicas, desde que respeite a legislação federal.",
+    "status": "Fundamentação conferida no texto constitucional. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "39-17": {
+    "title": "Barreira atitudinal no Estatuto da Pessoa com Deficiência",
+    "subject": "Direito da Pessoa com Deficiência",
+    "correct": "B",
+    "summary": "Barreiras atitudinais são atitudes ou comportamentos que impedem ou prejudicam a participação social da pessoa com deficiência em igualdade de condições e oportunidades com as demais pessoas. Não se confundem com obstáculos físicos, barreiras de transporte ou barreiras de comunicação.",
+    "basis": "Lei 13.146/2015 (Lei Brasileira de Inclusão), art. 3º, IV, e: barreiras atitudinais são atitudes ou comportamentos que impeçam ou prejudiquem a participação social da pessoa com deficiência em igualdade de condições e oportunidades com as demais pessoas. Art. 3º, IV, a a f: classifica também barreiras urbanísticas, arquitetônicas, nos transportes, nas comunicações e na informação e tecnológicas.",
+    "correctReason": "A família relata situações em que atitudes de outras pessoas impedem o filho de participar da sociedade em igualdade de condições. Isso corresponde exatamente à definição de barreira atitudinal do art. 3º, IV, e, da Lei 13.146/2015.",
+    "alternatives": {
+      "A": "INCORRETA. Obstáculos em vias e espaços públicos ou privados de uso coletivo são barreiras urbanísticas, conforme art. 3º, IV, a.",
+      "B": "CORRETA. Comportamentos que impedem ou prejudicam a participação social em igualdade de condições caracterizam barreiras atitudinais, art. 3º, IV, e.",
+      "C": "INCORRETA. Obstáculos em edifícios são barreiras arquitetônicas; obstáculos em sistemas e meios de transporte são barreiras nos transportes, conforme art. 3º, IV, b e c.",
+      "D": "INCORRETA. Dificuldades de expressão ou recebimento de mensagens por sistemas de comunicação e tecnologia da informação são barreiras nas comunicações e na informação, art. 3º, IV, d."
+    },
+    "trap": "Decore as categorias: urbanística = ruas e espaços; arquitetônica = edifícios; transporte = veículos/sistemas; comunicação = mensagens e informação; atitudinal = atitudes e comportamentos; tecnológica = acesso à tecnologia.",
+    "vade": "Vade Mecum: Lei 13.146/2015 (Lei Brasileira de Inclusão) → art. 3º, IV, especialmente alíneas a a f. A paginação varia conforme a edição.",
+    "example": "Se pessoas evitam contratar uma pessoa com deficiência por preconceito ou deixam de incluí-la em atividades por presumirem incapacidade, criam barreiras atitudinais, mesmo que o prédio tenha rampas e elevadores.",
+    "status": "Fundamentação conferida na Lei 13.146/2015. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "39-19": {
+    "title": "Atuação isolada de partido integrante de coligação",
+    "subject": "Direito Eleitoral",
+    "correct": "A",
+    "summary": "O partido político integrante de coligação não pode atuar isoladamente no processo eleitoral, salvo para questionar a validade da própria coligação, no período entre a data da convenção e o termo final do prazo para impugnação do registro de candidatos. Fora dessa hipótese, a atuação processual é exercida pela coligação.",
+    "basis": "Lei 9.504/1997, art. 6º, § 4º: o partido político coligado somente possui legitimidade para atuar de forma isolada no processo eleitoral quando questionar a validade da própria coligação, durante o período compreendido entre a data da convenção e o termo final do prazo para a impugnação do registro de candidatos. Art. 6º, § 1º: a coligação funciona como um só partido no relacionamento com a Justiça Eleitoral e no trato dos interesses interpartidários.",
+    "correctReason": "Alfa, Beta e Gama formaram coligação para eleição majoritária. Durante o processo eleitoral, a atuação isolada dos partidos é excepcional: somente podem agir separadamente para questionar a validade da própria coligação e dentro do período legal. A alternativa A reproduz o art. 6º, § 4º, da Lei das Eleições.",
+    "alternatives": {
+      "A": "CORRETA. É a exceção expressa do art. 6º, § 4º: atuação isolada apenas para questionar a validade da coligação, entre a convenção e o fim do prazo de impugnação do registro.",
+      "B": "INCORRETA. A coligação atua como unidade perante a Justiça Eleitoral; os partidos não precisam referendar cada ato da coligação e não podem atuar isoladamente em qualquer fase.",
+      "C": "INCORRETA. Os partidos coligados não podem atuar isoladamente sempre que seus interesses colidirem. A exceção legal é restrita à impugnação da validade da própria coligação.",
+      "D": "INCORRETA. A coligação concentra a representação eleitoral nos termos do art. 6º. As prerrogativas e obrigações não se dividem livremente entre partidos e coligação."
+    },
+    "trap": "A exceção é estreita: partido coligado só atua isoladamente para questionar a validade da própria coligação e apenas entre a convenção e o fim do prazo de impugnação do registro. Não vale para qualquer conflito de interesses.",
+    "vade": "Vade Mecum: Lei 9.504/1997 (Lei das Eleições) → art. 6º, §§ 1º e 4º. A paginação varia conforme a edição.",
+    "example": "Três partidos formam coligação majoritária. Um deles percebe vício na própria formação da coligação e pode questioná-la isoladamente dentro do período legal. Para os demais atos do processo eleitoral, a atuação é da coligação.",
+    "status": "Fundamentação conferida na Lei 9.504/1997 e na orientação do TSE. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "39-20": {
+    "title": "Autonomia partidária para escolher candidatos",
+    "subject": "Direito Eleitoral",
+    "correct": "C",
+    "summary": "Os partidos políticos possuem autonomia para definir sua estrutura interna, organização, funcionamento e critérios de escolha de candidatos, observados os limites constitucionais e legais. Não existe candidatura nata que assegure automaticamente a reeleição de parlamentar sem aprovação na convenção partidária.",
+    "basis": "Constituição Federal, art. 17, § 1º: assegura aos partidos autonomia para definir sua estrutura interna e estabelecer regras sobre escolha, formação e duração de seus órgãos, organização e funcionamento, além dos critérios de escolha e regime de coligações nas eleições majoritárias. Lei 9.504/1997, art. 8º: a escolha dos candidatos pelos partidos e a deliberação sobre coligações devem ocorrer no período legal, conforme as normas estatutárias. STF, ADI 2.530: declarou inconstitucional a candidatura nata prevista no art. 8º, § 1º, da Lei 9.504/1997.",
+    "correctReason": "Joana não foi escolhida na convenção partidária. A Constituição assegura autonomia aos partidos para estabelecer critérios de escolha de candidatos, dentro dos limites legais e estatutários. A candidatura nata foi declarada inconstitucional pelo STF, de modo que a parlamentar não pode exigir registro automático apenas por buscar reeleição.",
+    "alternatives": {
+      "A": "INCORRETA. A candidatura nata prevista na legislação eleitoral foi declarada inconstitucional pelo STF na ADI 2.530. A reeleição não garante candidatura automática.",
+      "B": "INCORRETA. A licitude da escolha não depende apenas de maioria absoluta. Devem ser observadas as regras estatutárias e legais da convenção partidária.",
+      "C": "CORRETA. A Constituição assegura autonomia aos partidos para estabelecer critérios de escolha de candidatos, respeitados os balizamentos legais e estatutários.",
+      "D": "INCORRETA. O registro de candidatura exige escolha regular em convenção partidária, salvo hipóteses legais específicas. A candidata não pode requerer registro pessoalmente sem aprovação partidária."
+    },
+    "trap": "Não confunda direito à reeleição com direito à candidatura. O partido tem autonomia para escolher candidatos; a candidatura nata foi declarada inconstitucional pelo STF.",
+    "vade": "Vade Mecum: Constituição Federal → art. 17, § 1º; Lei 9.504/1997 → arts. 7º e 8º. Jurisprudência: STF, ADI 2.530. A paginação varia conforme a edição.",
+    "example": "Uma deputada busca reeleição, mas não é escolhida na convenção do partido. Ela não tem direito automático à candidatura: a escolha segue as regras partidárias, respeitados os limites legais.",
+    "status": "Fundamentação conferida na Constituição, na Lei das Eleições e na ADI 2.530 do STF. Gabarito definitivo do caderno Tipo 1: C."
   }
 }
