@@ -4185,7 +4185,7 @@
     "edition": 39,
     "type": 1,
     "color": "Branca",
-    "key_status": "Preliminar",
+    "key_status": "Definitivo",
     "source_proof_pdf_page_start": 51,
     "questions": [
       {
@@ -4652,7 +4652,7 @@
           }
         ],
         "raw_text": "Você atua, como advogado(a), em um caso em que seu cliente é \num estrangeiro indocumentado que vive no Brasil. Isso ocorreu \nporque ele teve de fugir às pressas do país de origem, porque \nestava sendo perseguido por motivos religiosos. Ele gostaria de \npermanecer no Brasil e trazer a esposa.  \nAssim, com base no que dispõe a Lei nº 9.474/97 que trata da \nimplementação do Estatuto dos Refugiados no Brasil, assinale a \nafirmativa correta. \nA) A perseguição por motivos religiosos não faz parte dos tipos de\nperseguição abrangidos no conceito de refugiado e, assim, ele \ndeve regularizar sua documentação de estrangeiro ou deixar o \npaís. \nB) A perseguição por motivos religiosos se enquadra no conceito\nde refugiado e ele pode pedir refúgio no Brasil, mas o refúgio \né ato personalíssimo e não se estende à sua esposa. \nC) A situação condiz com a possibilidade de reconhecimento da\ncondição de refugiado e os efeitos dessa condição são \nextensivos à esposa. \nD) A perseguição religiosa é motivo para que o governo brasileiro\no declare refugiado e a extensão dessa condição à esposa \ndepende de decisão judicial e não administrativa.",
-        "answer": "C",
+        "answer": "ANULADA",
         "source_pdf_page": 55,
         "validated_options": true
       },
@@ -5458,7 +5458,7 @@
           }
         ],
         "raw_text": "Quatro professores, que dão aulas particulares, decidiram \nconstituir uma sociedade simples e chamaram para integrar a \nsociedade Belfort Pereira, empresário individual, inscrito na Junta \nComercial do Estado do Rio de Janeiro, sob a condição dele investir \nna sociedade como sócio minoritário. \nSobre as condições para o enquadramento de uma sociedade \nsimples como microempresa, assinale a afirmativa correta. \nA) É lícito o enquadramento como microempresa apenas em\nrazão da participação do sócio Belfort Pereira no capital ser \nminoritária. \nB) O enquadramento como microempresa é exclusivo para as\nsociedades empresárias, de modo que a sociedade simples \nestá impedida. \nC) É facultado o enquadramento como microempresa porque\ntodos os sócios são pessoas naturais, independentemente da \ncondição de empresário de um deles. \nD) É vedada a participação de pessoa física inscrita como\nempresário no capital de uma sociedade  enquadrada como \nmicroempresa.",
-        "answer": "D",
+        "answer": "ANULADA",
         "source_pdf_page": 63,
         "validated_options": true
       },
@@ -5822,7 +5822,7 @@
           }
         ],
         "raw_text": "Adamastor, Juiz Federal em exercício na Seção Judiciária do Rio de \nJaneiro, vinculada ao Tribunal Regional Federal da Segunda Região, \najuizou queixa-crime contra o advogado Bráulio, que foi \ndistribuída à 20ª Vara Federal Criminal da Seção Judiciária do Rio \nde Janeiro.  \nNessa queixa-crime, Adamastor imputou a prática do crime de \ncalúnia a Bráulio, pois este teria dito em uma entrevista, dada na \ncidade de Porto Alegre/RS, que Adamastor recebeu vantagem \neconômica indevida para beneficiar determinada parte em \nsentença que prolatou. Após a citação pessoal de Bráulio, este \nofereceu resposta à acusação opondo exceção da verdade.  \nAssinale a opção que indica o órgão jurisdicional competente para \no qual deve ser direcionado essa exceção processual. \nA) 20ª Vara Federal Criminal da Seção Judiciária do Rio de Janeiro. \nB) Tribunal Regional Federal da 4ª Região, com sede em Porto\nAlegre/RS. \nC) Tribunal Regional Federal da 2ª Região, com sede no Rio de\nJaneiro/RJ. \nD) Tribunal de Justiça do Estado do Rio de Janeiro.",
-        "answer": "C",
+        "answer": "ANULADA",
         "source_pdf_page": 66,
         "validated_options": true
       },
