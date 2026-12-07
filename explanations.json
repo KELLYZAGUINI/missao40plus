@@ -9248,5 +9248,141 @@
     "trap": "Falência: vencimento antecipado, abatimento de juros e conversão cambial na data da decisão.",
     "vade": "Vade: Lei 11.101/2005, art. 77.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-49": {
+    "title": "Inscrição do empresário e registro das filiais em outras Juntas Comerciais",
+    "subject": "Direito Empresarial",
+    "correct": "B",
+    "basis": "Código Civil, arts. 967 e 969; Lei 8.934/1994, art. 32.",
+    "summary": "O empresário deve inscrever-se no Registro Público de Empresas Mercantis da sede de sua empresa. A abertura de filial em outra unidade federativa exige inscrição local e averbação na Junta da sede.",
+    "correctReason": "Francisco pretende exercer a empresa em Brasília, que será o local da sede do estabelecimento principal. Deve inscrever-se na Junta Comercial do Distrito Federal. As filiais em Minas Gerais e Tocantins devem ser inscritas nas respectivas Juntas, com averbação na Junta da sede, conforme art. 969 do Código Civil.",
+    "alternatives": {
+      "A": "INCORRETA. A inscrição é feita no local da sede da empresa, não no domicílio pessoal do empresário.",
+      "B": "CORRETA. Inscrição no DF, registro das filiais nas Juntas dos Estados onde se localizam e averbação na Junta da sede.",
+      "C": "INCORRETA. As filiais em outros Estados exigem registro nas respectivas Juntas, não apenas na Junta do domicílio pessoal.",
+      "D": "INCORRETA. As filiais em outras unidades federativas não são registradas apenas na Junta da sede."
+    },
+    "trap": "Empresário: registro na sede da empresa. Filial em outro Estado: Junta local + averbação na Junta da sede.",
+    "vade": "Vade: Código Civil, arts. 967 e 969.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-50": {
+    "title": "Uso da residência como sede de microempreendedor individual",
+    "subject": "Direito Empresarial",
+    "correct": "A",
+    "basis": "Lei Complementar 123/2006, art. 18-A, e art. 7º, parágrafo único; Lei 11.598/2007.",
+    "summary": "O MEI pode utilizar sua residência como sede do estabelecimento quando não for indispensável a existência de local próprio para o exercício da atividade.",
+    "correctReason": "A LC 123/2006 simplifica o registro e funcionamento do MEI e permite o uso da residência como sede quando a atividade não exigir estabelecimento próprio. A alternativa A reproduz essa possibilidade.",
+    "alternatives": {
+      "A": "CORRETA. O MEI pode utilizar a própria residência como sede se não for indispensável local próprio para a atividade.",
+      "B": "INCORRETA. O limite de receita bruta indicado está desatualizado; o limite legal geral do MEI é superior a R$ 60 mil.",
+      "C": "INCORRETA. A eficácia da alienação do estabelecimento exige averbação e publicação, mas a alternativa não corresponde à regra específica de tratamento do MEI cobrada.",
+      "D": "INCORRETA. O MEI possui regras simplificadas de comprovação de receita e não está obrigado à escrituração formal de Livro Caixa como descrito."
+    },
+    "trap": "MEI pode usar a residência como sede se a atividade não exigir local próprio.",
+    "vade": "Vade: LC 123/2006, art. 18-A; Lei 11.598/2007.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-51": {
+    "title": "Agravo interno contra decisão monocrática do relator",
+    "subject": "Direito Processual Civil",
+    "correct": "C",
+    "basis": "Código de Processo Civil, art. 1.021.",
+    "summary": "Da decisão monocrática do relator cabe agravo interno para o órgão colegiado competente do próprio tribunal.",
+    "correctReason": "O desembargador relator negou provimento à apelação por decisão monocrática. O recurso cabível é agravo interno, dirigido ao relator para que, se não houver retratação, submeta a questão ao órgão colegiado.",
+    "alternatives": {
+      "A": "INCORRETA. Recurso especial é cabível contra acórdão de tribunal, após esgotamento das instâncias ordinárias, e não diretamente contra decisão monocrática do relator.",
+      "B": "INCORRETA. O agravo interno não é julgado pelo próprio relator isoladamente, mas pelo órgão colegiado.",
+      "C": "CORRETA. Cabe agravo interno, a ser apreciado pelo órgão colegiado da Câmara Cível.",
+      "D": "INCORRETA. Recurso especial não é o instrumento adequado para impugnar diretamente decisão monocrática do relator."
+    },
+    "trap": "Decisão monocrática do relator: agravo interno para o colegiado. Não pule diretamente ao STJ.",
+    "vade": "Vade: CPC, art. 1.021.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-52": {
+    "title": "Procuração geral para o foro e poderes especiais",
+    "subject": "Direito Processual Civil",
+    "correct": "D",
+    "basis": "Código de Processo Civil, arts. 103, 104 e 105.",
+    "summary": "A procuração geral para o foro habilita o advogado a praticar os atos processuais em geral, mas determinados atos exigem poderes especiais expressos.",
+    "correctReason": "A procuração geral para o foro permite a prática dos atos do processo, mas o art. 105 do CPC exige cláusula específica para receber citação, confessar, reconhecer a procedência do pedido, transigir, desistir, renunciar ao direito, receber e dar quitação, firmar compromisso e assinar declaração de hipossuficiência.",
+    "alternatives": {
+      "A": "INCORRETA. Em situação urgente, o advogado pode atuar sem procuração para evitar preclusão, decadência ou prescrição, ou praticar ato urgente, devendo apresentá-la no prazo legal de 15 dias, prorrogável por igual período.",
+      "B": "INCORRETA. A parte pode postular em causa própria quando tiver habilitação legal, conforme art. 103, parágrafo único.",
+      "C": "INCORRETA. O CPC admite postulação sem procuração em hipóteses urgentes, com posterior regularização.",
+      "D": "CORRETA. A procuração geral não abrange poderes especiais como receber citação, confessar e reconhecer a procedência do pedido."
+    },
+    "trap": "Procuração geral não inclui poderes especiais. Memorize a lista do art. 105 do CPC.",
+    "vade": "Vade: CPC, arts. 103, 104 e 105.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-53": {
+    "title": "Penhora eletrônica de ativos financeiros sem prévia ciência do executado",
+    "subject": "Direito Processual Civil",
+    "correct": "A",
+    "basis": "Código de Processo Civil, art. 854, caput e §§ 2º, 3º e 6º.",
+    "summary": "O juiz pode determinar indisponibilidade de ativos financeiros sem dar ciência prévia ao executado, para preservar a efetividade da penhora.",
+    "correctReason": "O art. 854 do CPC autoriza a indisponibilidade de ativos financeiros sem prévia ciência do executado. Depois da efetivação, o devedor é intimado e pode comprovar impenhorabilidade ou excesso no prazo de cinco dias.",
+    "alternatives": {
+      "A": "CORRETA. A indisponibilidade pode ser determinada sem ciência prévia da executada.",
+      "B": "INCORRETA. O prazo para alegar impenhorabilidade ou excesso é de cinco dias, não dez.",
+      "C": "INCORRETA. A substituição por fiança bancária ou seguro garantia deve observar o valor atualizado do débito acrescido de 30%, não 20%.",
+      "D": "INCORRETA. O cancelamento da indisponibilidade excessiva ou indevida deve ser cumprido pela instituição financeira em 24 horas, não 48."
+    },
+    "trap": "Sisbajud: bloqueio sem aviso prévio; depois, executado tem 5 dias para alegar impenhorabilidade ou excesso.",
+    "vade": "Vade: CPC, art. 854, caput e §§ 2º, 3º e 6º; art. 835, § 2º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-54": {
+    "title": "Segredo de justiça em ação de divórcio e guarda",
+    "subject": "Direito Processual Civil",
+    "correct": "A",
+    "basis": "Código de Processo Civil, art. 189, II; art. 53, I.",
+    "summary": "Ações de divórcio, separação, reconhecimento ou dissolução de união estável e guarda de crianças tramitam em segredo de justiça.",
+    "correctReason": "O art. 189, II, do CPC determina segredo de justiça nos processos que versem sobre casamento, separação, divórcio, união estável, filiação, alimentos e guarda de crianças e adolescentes.",
+    "alternatives": {
+      "A": "CORRETA. A ação de divórcio e guarda deve tramitar em segredo de justiça.",
+      "B": "INCORRETA. Em ações de divórcio e guarda, a competência territorial segue regra especial do art. 53, I, do CPC, não necessariamente o domicílio do réu.",
+      "C": "INCORRETA. O réu revel pode intervir no processo em qualquer fase, recebendo-o no estado em que se encontrar, conforme art. 346, parágrafo único.",
+      "D": "INCORRETA. Pode haver condenação em honorários sucumbenciais conforme o princípio da causalidade e as regras gerais."
+    },
+    "trap": "Divórcio e guarda: segredo de justiça obrigatório pelo art. 189, II, do CPC.",
+    "vade": "Vade: CPC, arts. 189, II, 53, I, e 346, parágrafo único.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-55": {
+    "title": "Cumprimento de sentença contra a Fazenda Pública municipal",
+    "subject": "Direito Processual Civil",
+    "correct": "B",
+    "basis": "Código de Processo Civil, arts. 534 e 535.",
+    "summary": "O cumprimento de sentença contra a Fazenda Pública ocorre nos mesmos autos, com demonstrativo discriminado e atualizado do crédito; o ente público é intimado para impugnar, não citado para embargos em autos apartados.",
+    "correctReason": "Débora deve apresentar demonstrativo discriminado e atualizado do crédito, conforme art. 534 do CPC. O Município será intimado, na pessoa de seu representante judicial, para impugnar o cumprimento de sentença nos próprios autos, no prazo do art. 535.",
+    "alternatives": {
+      "A": "INCORRETA. Bens públicos municipais são impenhoráveis; o pagamento segue regime de RPV ou precatório.",
+      "B": "CORRETA. A exequente apresenta demonstrativo atualizado e o Município é intimado para impugnar nos mesmos autos.",
+      "C": "INCORRETA. O pagamento de condenação contra a Fazenda Pública observa RPV ou precatório, não depósito direto por ser servidora.",
+      "D": "INCORRETA. Não há citação para embargos em autos apartados; há intimação para impugnação nos próprios autos."
+    },
+    "trap": "Fazenda Pública: demonstrativo do art. 534 e impugnação nos mesmos autos, art. 535. Pagamento por RPV/precatório.",
+    "vade": "Vade: CPC, arts. 534 e 535; Constituição Federal, art. 100.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-56": {
+    "title": "Procedência da ação de consignação em pagamento diante da revelia",
+    "subject": "Direito Processual Civil",
+    "correct": "D",
+    "basis": "Código de Processo Civil, arts. 539, 542, 546 e 548.",
+    "summary": "Se o depósito foi realizado e o réu não contesta a consignação, o juiz pode julgar procedente o pedido, declarar extinta a obrigação e condenar o réu em custas e honorários.",
+    "correctReason": "Ana foi citada e não contestou a ação. O depósito tempestivo foi realizado. O art. 546 do CPC determina que, julgado procedente o pedido, o juiz declare extinta a obrigação e condene o réu ao pagamento de custas e honorários.",
+    "alternatives": {
+      "A": "INCORRETA. Não há necessidade de abrir instrução probatória quando a recusa e o depósito estão comprovados e não houve contestação.",
+      "B": "INCORRETA. A revelia não implica automaticamente multa por ato atentatório à dignidade da justiça.",
+      "C": "INCORRETA. O depósito não deve ser devolvido; a consignação visa extinguir a obrigação mediante depósito judicial.",
+      "D": "CORRETA. Deve ser julgado procedente o pedido, declarada extinta a obrigação e fixados custas e honorários contra a ré."
+    },
+    "trap": "Consignação: depósito válido + procedência = obrigação extinta, custas e honorários ao réu que resistiu ou não contestou.",
+    "vade": "Vade: CPC, arts. 539, 542, 546 e 548.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
