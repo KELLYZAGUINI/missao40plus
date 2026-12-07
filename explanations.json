@@ -5021,5 +5021,175 @@
     "trap": "A pegadinha é lembrar da antiga exceção para créditos de trabalhadores da própria residência. Ela foi revogada pela LC 150/2015; não aplique a redação antiga da Lei 8.009/1990.",
     "vade": "Vade Mecum: Lei 8.009/1990, arts. 1º, 2º e 3º; Lei Complementar 150/2015, art. 46 (revogação do art. 3º, I, da Lei 8.009/1990).",
     "status": "Fundamentação conferida na Lei 8.009/1990 e na LC 150/2015, além do caderno oficial Tipo 1. Gabarito definitivo da OAB conferido."
+  },
+  "40-41": {
+    "title": "Classificação das benfeitorias",
+    "subject": "Direito Civil",
+    "correct": "C",
+    "summary": "O reparo da infiltração é benfeitoria necessária, pois conserva o imóvel e evita sua deterioração. A reforma dos armários por mero embelezamento e a instalação do aquário são benfeitorias voluptuárias, voltadas ao deleite.",
+    "basis": "Código Civil, art. 96, §§ 1º a 3º: voluptuárias são as de mero deleite ou recreio; úteis aumentam ou facilitam o uso; necessárias conservam o bem ou evitam sua deterioração.",
+    "correctReason": "A infiltração ameaça a conservação do imóvel, logo o reparo é necessário. Os armários estavam em perfeito estado e foram sofisticados por gosto pessoal; o aquário embutido também é elemento de deleite, sem aumento do uso habitual do imóvel.",
+    "alternatives": {
+      "A": "INCORRETA. Benfeitorias podem ser realizadas por possuidor ou detentor; o fato de Antônio ser locatário não impede a classificação.",
+      "B": "INCORRETA. As obras de embelezamento e o aquário não facilitam o uso habitual do imóvel; são de mero deleite.",
+      "C": "CORRETA. Classifica corretamente o reparo como necessário e as intervenções de embelezamento como voluptuárias.",
+      "D": "INCORRETA. A valorização estética ou o aumento de sofisticação não tornam automaticamente a obra útil. O critério legal é aumentar ou facilitar o uso habitual."
+    },
+    "trap": "Classifique pela finalidade da obra, não pelo custo. Conservar = necessária; facilitar o uso = útil; mero luxo ou deleite = voluptuária.",
+    "vade": "Vade Mecum: Código Civil, art. 96, §§ 1º, 2º e 3º; para efeitos na locação, arts. 35 e 36 da Lei 8.245/1991.",
+    "status": "Fundamentação conferida no Código Civil e no caderno oficial Tipo 1. Gabarito definitivo da OAB conferido."
+  },
+  "40-42": {
+    "title": "Dever de educação dos filhos após o divórcio",
+    "subject": "Direito Civil",
+    "correct": "A",
+    "summary": "O divórcio e a residência da filha com apenas um dos genitores não retiram do outro o poder familiar nem o dever de participar de sua criação e educação. Essas responsabilidades pertencem a ambos os pais.",
+    "basis": "Código Civil, art. 1.634, caput e I: compete a ambos os pais, qualquer que seja sua situação conjugal, o pleno exercício do poder familiar, inclusive dirigir a criação e a educação dos filhos. ECA, art. 22: aos pais incumbe o dever de sustento, guarda e educação dos filhos menores.",
+    "correctReason": "Vitória e Rodrigo continuam titulares do poder familiar, ainda que divorciados e com residências distintas. A residência de Mariana com o pai não exclui o dever materno de participar de sua educação.",
+    "alternatives": {
+      "A": "CORRETA. O dever de educação é de ambos os pais e independe da situação conjugal.",
+      "B": "INCORRETA. A distância física e o divórcio não extinguem o poder familiar da mãe.",
+      "C": "INCORRETA. A residência com o pai não torna exclusiva a responsabilidade educacional dele.",
+      "D": "INCORRETA. Guarda e convivência não eliminam o dever de educação do outro genitor."
+    },
+    "trap": "Guarda compartilhada não significa apenas dividir dias de convivência; o poder familiar permanece com ambos, mesmo após o divórcio.",
+    "vade": "Vade Mecum: Código Civil, arts. 1.630, 1.634, I, e 1.583; ECA, art. 22.",
+    "status": "Fundamentação conferida no Código Civil, no ECA e no caderno oficial Tipo 1. Gabarito definitivo da OAB conferido."
+  },
+  "40-43": {
+    "title": "Efeitos da adoção após o divórcio dos adotantes",
+    "subject": "Estatuto da Criança e do Adolescente",
+    "correct": "D",
+    "summary": "A adoção é irrevogável e atribui ao adotado a condição plena de filho, com os mesmos direitos e deveres. O divórcio dos adotantes não desfaz a filiação nem faz prevalecer o vínculo biológico para decidir a guarda.",
+    "basis": "ECA, art. 39, § 1º: adoção é medida excepcional e irrevogável. Art. 41, caput: adoção atribui condição de filho, com os mesmos direitos e deveres, desligando-o dos vínculos anteriores, salvo impedimentos matrimoniais. Art. 42, § 4º, admite disciplina de guarda e visitas quando adotantes se divorciam em hipóteses legais.",
+    "correctReason": "Marta tornou-se mãe por adoção, com filiação plena. O divórcio não desfaz o vínculo adotivo e a origem biológica não confere preferência automática ao pai biológico; a guarda deve ser decidida pelo melhor interesse das crianças.",
+    "alternatives": {
+      "A": "INCORRETA. A guarda unilateral é juridicamente possível quando o caso concreto e o melhor interesse da criança justificarem; não existe vedação absoluta em adoções.",
+      "B": "INCORRETA. O divórcio não desfaz a adoção, que é irrevogável.",
+      "C": "INCORRETA. A filiação adotiva não é inferior à biológica; ambas produzem igualdade de direitos e deveres.",
+      "D": "CORRETA. A origem adotiva não reduz a condição de mãe de Marta nem pode, por si só, determinar o modelo de guarda."
+    },
+    "trap": "A adoção cria filiação plena e irrevogável. Divórcio dos adotantes não devolve automaticamente poder familiar ao genitor biológico destituído.",
+    "vade": "Vade Mecum: ECA, arts. 39, § 1º, 41 e 42, § 4º; Código Civil, arts. 1.583 e 1.584.",
+    "status": "Fundamentação conferida no ECA e no caderno oficial Tipo 1. Gabarito definitivo da OAB conferido."
+  },
+  "40-44": {
+    "title": "Atividades externas na medida de semiliberdade",
+    "subject": "Estatuto da Criança e do Adolescente",
+    "correct": "C",
+    "summary": "A medida socioeducativa de semiliberdade admite a realização de atividades externas, independentemente de autorização judicial. A escolarização e a profissionalização são obrigatórias, utilizando-se os recursos existentes na comunidade.",
+    "basis": "ECA, art. 120, caput e § 1º: o regime de semiliberdade pode ser determinado desde o início ou como forma de transição para o meio aberto, sendo permitida a realização de atividades externas independentemente de autorização judicial; são obrigatórias a escolarização e a profissionalização.",
+    "correctReason": "Rafael cumpre semiliberdade e pretende frequentar curso profissionalizante externo. A lei autoriza atividades externas sem necessidade de autorização judicial específica.",
+    "alternatives": {
+      "A": "INCORRETA. A alternativa exige autorização judicial, mas o art. 120, § 1º, dispensa essa autorização para atividades externas.",
+      "B": "INCORRETA. O ECA não exige um ano de cumprimento antes de permitir atividades externas.",
+      "C": "CORRETA. Reproduz o art. 120, § 1º, do ECA.",
+      "D": "INCORRETA. A semiliberdade admite expressamente atividades externas; elas não são exclusivas da liberdade assistida ou da prestação de serviços à comunidade."
+    },
+    "trap": "Na semiliberdade, atividade externa é permitida independentemente de autorização judicial. Não confunda com internação, cujo regime possui outras regras.",
+    "vade": "Vade Mecum: ECA, art. 120, caput e §§ 1º e 2º.",
+    "status": "Fundamentação conferida no ECA e no caderno oficial Tipo 1. Gabarito definitivo da OAB conferido."
+  },
+  "40-45": {
+    "title": "Cláusula abusiva em contrato de adesão de consumo",
+    "subject": "Direito do Consumidor",
+    "correct": "D",
+    "summary": "O rol do art. 51 do CDC é exemplificativo. Cláusula que exonera previamente o fornecedor da responsabilidade por prejuízos ao consumidor pode ser considerada abusiva, ainda que a hipótese específica não esteja descrita literalmente no rol.",
+    "basis": "Código de Defesa do Consumidor, art. 51, caput e I: são nulas de pleno direito, entre outras, cláusulas que impossibilitem, exonerem ou atenuem a responsabilidade do fornecedor por vícios de produtos e serviços ou impliquem renúncia ou disposição de direitos. A expressão “entre outras” revela caráter exemplificativo.",
+    "correctReason": "A cláusula pretende afastar previamente o direito de Carlos à indenização por prejuízos decorrentes de cancelamento. O fornecedor não pode inserir exoneração genérica de responsabilidade em contrato de adesão, e o rol legal não é taxativo.",
+    "alternatives": {
+      "A": "INCORRETA. O fato de o rol ser exemplificativo não torna válida uma cláusula abusiva não listada literalmente; permite reconhecer outras hipóteses de abusividade.",
+      "B": "INCORRETA. O rol não é taxativo; o caput utiliza a expressão “entre outras”.",
+      "C": "INCORRETA. O art. 51 do CDC aplica-se também aos contratos de adesão e às relações de consumo em geral.",
+      "D": "CORRETA. O rol é exemplificativo e a cláusula pode ser anulada por impor desvantagem abusiva e afastar previamente a responsabilidade do fornecedor."
+    },
+    "trap": "Atenção à expressão “entre outras” do art. 51. Ela indica rol exemplificativo, permitindo reconhecer cláusulas abusivas além das enumeradas.",
+    "vade": "Vade Mecum: Código de Defesa do Consumidor, arts. 6º, VI, 25 e 51, caput e I; contrato de adesão, art. 54.",
+    "status": "Fundamentação conferida no CDC e no caderno oficial Tipo 1. Gabarito definitivo da OAB conferido."
+  },
+  "40-46": {
+    "title": "Disponibilidade e publicidade no Serviço de Atendimento ao Consumidor",
+    "subject": "Direito do Consumidor",
+    "correct": "C",
+    "summary": "Na data da prova (março de 2024), o SAC deveria manter acesso ininterrupto 24 horas por dia, sete dias por semana, por ao menos um canal integrado. Durante a espera, mensagens informativas eram permitidas, mas mensagens publicitárias dependiam de consentimento prévio do consumidor.",
+    "basis": "Decreto 11.034/2022, vigente à época da prova: art. 4º, caput e § 1º, exigia acesso ao SAC ininterruptamente, 24 horas por dia, sete dias por semana, por ao menos um canal integrado; art. 4º, § 5º, vedava mensagens publicitárias durante a espera, salvo consentimento prévio. A questão é histórica e deve ser resolvida conforme a norma vigente em 2024.",
+    "correctReason": "A operadora deixou o consumidor sem qualquer canal de atendimento durante o fim de semana, contrariando a disponibilidade contínua exigida. Mensagens informativas sobre direitos e procedimentos eram permitidas; publicidade de patrocinadores, sem consentimento, não.",
+    "alternatives": {
+      "A": "INCORRETA. O acesso ao SAC não poderia ficar indisponível em todos os canais durante o período descrito. A alternativa reconhece a vedação publicitária, mas erra ao admitir a interrupção total.",
+      "B": "INCORRETA. Não era permitido interromper todo o acesso ao SAC em horários previamente definidos; além disso, a regra sobre publicidade não autorizava anúncios de patrocinadores sem consentimento.",
+      "C": "CORRETA. O acesso ao SAC deveria ser contínuo por ao menos um canal integrado; mensagens informativas eram admitidas, observada a vedação à publicidade sem consentimento.",
+      "D": "INCORRETA. O Decreto exigia pelo menos um canal integrado com disponibilidade contínua, além de prever regras específicas para atendimento telefônico."
+    },
+    "trap": "Diferencie mensagens informativas de publicidade. E lembre: 24/7 significava ao menos um canal integrado sempre disponível, não necessariamente atendimento humano por telefone durante todas as horas.",
+    "vade": "Vade Mecum: Decreto 11.034/2022, arts. 4º e 5º (redação vigente na data da prova). Atenção: consulte a legislação atual se estiver usando a regra para um caso presente, pois o decreto sofreu alteração normativa posterior.",
+    "status": "Fundamentação conferida na norma vigente na data da prova e no caderno oficial Tipo 1. Gabarito definitivo da OAB conferido."
+  },
+  "40-47": {
+    "title": "Guarda e depósito dos bens arrecadados na falência",
+    "subject": "Direito Empresarial",
+    "correct": "B",
+    "summary": "Os bens arrecadados na falência ficam sob a guarda do administrador judicial ou de pessoa por ele escolhida, sob sua responsabilidade. A lei permite, inclusive, que o falido ou qualquer de seus representantes seja nomeado depositário.",
+    "basis": "Lei 11.101/2005, art. 108, § 1º: os bens arrecadados ficarão sob a guarda do administrador judicial ou de pessoa por ele escolhida, sob responsabilidade daquele, podendo o falido ou qualquer de seus representantes ser nomeado depositário dos bens.",
+    "correctReason": "O administrador judicial pode indicar pessoa de confiança para guardar bens situados fora do estabelecimento e pode indicar representante da falida como depositária, pois a lei expressamente admite essa nomeação.",
+    "alternatives": {
+      "A": "INCORRETA. A guarda não é atribuição personalíssima e exclusiva do administrador judicial; o § 1º permite escolher outra pessoa.",
+      "B": "CORRETA. Reproduz a regra do art. 108, § 1º, da Lei de Falências.",
+      "C": "INCORRETA. A lei não proíbe a nomeação do falido ou de seus representantes; expressamente a admite.",
+      "D": "INCORRETA. O art. 108, § 1º, não condiciona a nomeação dos depositários à prestação de caução."
+    },
+    "trap": "Leia o § 1º com atenção: a guarda pode ser delegada a pessoa escolhida pelo administrador judicial, sob responsabilidade dele, e o falido ou representante pode ser depositário.",
+    "vade": "Vade Mecum: Lei 11.101/2005, art. 108, especialmente § 1º.",
+    "status": "Fundamentação conferida na Lei 11.101/2005 e no caderno oficial Tipo 1. Gabarito definitivo da OAB conferido."
+  },
+  "40-48": {
+    "title": "Prazo de vigência das patentes",
+    "subject": "Direito Empresarial",
+    "correct": "A",
+    "summary": "A patente de invenção e a patente de modelo de utilidade asseguram privilégio temporário de exploração. Os prazos legais são diferentes, mas nenhum deles é vitalício.",
+    "basis": "Lei 9.279/1996, art. 40: patente de invenção vigora por 20 anos e patente de modelo de utilidade por 15 anos, contados da data do depósito. A proteção é temporária.",
+    "correctReason": "Pio obteve patente de invenção e Cardoso patente de modelo de utilidade. Ambos recebem exclusividade temporária, com prazos próprios definidos no art. 40.",
+    "alternatives": {
+      "A": "CORRETA. O privilégio de exploração é temporário para as duas modalidades de patente.",
+      "B": "INCORRETA. A proteção patentária não é vitalícia.",
+      "C": "INCORRETA. A lei não estabelece proteção perpétua nem transmissão até a terceira geração.",
+      "D": "INCORRETA. O modelo de utilidade também tem prazo determinado; não é vitalício."
+    },
+    "trap": "Memorize os prazos: invenção = 20 anos; modelo de utilidade = 15 anos, ambos contados do depósito. A exclusividade não é vitalícia.",
+    "vade": "Vade Mecum: Lei 9.279/1996 (Lei da Propriedade Industrial), arts. 40 e 41.",
+    "status": "Fundamentação conferida na Lei 9.279/1996 e no caderno oficial Tipo 1. Gabarito definitivo da OAB conferido."
+  },
+  "40-49": {
+    "title": "Sociedade não registrada: sociedade em comum",
+    "subject": "Direito Empresarial",
+    "correct": "A",
+    "summary": "Enquanto os atos constitutivos não forem inscritos no registro próprio, a sociedade empresária é regida pelas normas da sociedade em comum. Aplicam-se subsidiariamente, no que forem compatíveis, as normas da sociedade simples.",
+    "basis": "Código Civil, art. 986: enquanto não inscritos os atos constitutivos, a sociedade rege-se pelas normas da sociedade em comum, exceto as sociedades por ações em organização, aplicando-se subsidiariamente e no que forem compatíveis as normas da sociedade simples.",
+    "correctReason": "As quatro pessoas constituíram sociedade, mas não registraram o instrumento. A ausência de inscrição faz incidir o regime da sociedade em comum.",
+    "alternatives": {
+      "A": "CORRETA. É a regra do art. 986 do Código Civil.",
+      "B": "INCORRETA. Sociedade em conta de participação é outro tipo societário, com estrutura própria, não consequência automática da falta de registro.",
+      "C": "INCORRETA. A sociedade simples não é o regime principal indicado pelo art. 986; aplica-se subsidiariamente após as regras da sociedade em comum.",
+      "D": "INCORRETA. Não há sociedade anônima nem sociedade limitada regularmente constituída; o registro não foi realizado."
+    },
+    "trap": "Sem registro, não significa que a sociedade simplesmente não exista para todos os efeitos. A lei prevê o regime da sociedade em comum.",
+    "vade": "Vade Mecum: Código Civil, arts. 986 a 990; compare com arts. 997 e seguintes (sociedade simples).",
+    "status": "Fundamentação conferida no Código Civil e no caderno oficial Tipo 1. Gabarito definitivo da OAB conferido."
+  },
+  "40-50": {
+    "title": "Local virtual de exercício da atividade empresarial",
+    "subject": "Direito Empresarial",
+    "correct": "C",
+    "summary": "O local de exercício da atividade empresarial pode ser virtual. Nesse caso, para fins de registro, o endereço informado poderá ser o do empresário individual ou o de um dos sócios da sociedade empresária, conforme o caso.",
+    "basis": "Código Civil, art. 1.142, §§ 1º e 2º, com redação introduzida pela Lei 14.195/2021: o estabelecimento não se confunde com o local de exercício da atividade empresarial, que pode ser físico ou virtual; se virtual, o endereço de registro pode ser o do empresário individual ou de um dos sócios.",
+    "correctReason": "A alternativa C reproduz a regra legal para o endereço de registro quando o local de exercício da atividade empresarial é virtual.",
+    "alternatives": {
+      "A": "INCORRETA. A lei não criou a categoria “estabelecimento virtual” com o mesmo significado jurídico do estabelecimento; distingue estabelecimento do local de exercício da atividade.",
+      "B": "INCORRETA. A regra de fixação municipal de horário mencionada no art. 1.142, § 3º, refere-se ao local físico, não ao virtual.",
+      "C": "CORRETA. Reproduz o art. 1.142, § 2º, do Código Civil.",
+      "D": "INCORRETA. O dispositivo não prevê prazo de 15 dias para comunicar alteração do local virtual à Junta Comercial."
+    },
+    "trap": "Não confunda estabelecimento empresarial com o local em que a atividade é exercida. O Código Civil permite local físico ou virtual e define o endereço para registro.",
+    "vade": "Vade Mecum: Código Civil, art. 1.142, §§ 1º a 3º; Lei 14.195/2021, alterações no Código Civil.",
+    "status": "Fundamentação conferida no Código Civil, com redação da Lei 14.195/2021, e no caderno oficial Tipo 1. Gabarito definitivo da OAB conferido."
   }
 }
