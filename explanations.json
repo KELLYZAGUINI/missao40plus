@@ -554,5 +554,95 @@
     "vade": "Vade Mecum: Lei 13.460/2017 → arts. 9º e 10, especialmente §§ 1º e 2º. A paginação varia conforme a edição.",
     "example": "Um usuário reclama que uma concessionária interrompe frequentemente o serviço. A ouvidoria pode solicitar identificação nos termos legais, mas não pode exigir que ele prove por que decidiu reclamar ou impor cadastro impossível de concluir.",
     "status": "Fundamentação conferida na Lei 13.460/2017. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "37-31": {
+    "title": "Responsabilidade civil do Estado por morte de preso e crime de foragido",
+    "subject": "Direito Administrativo",
+    "correct": "D",
+    "summary": "O Estado pode responder pela morte de Mateus, que estava sob sua custódia e cuja integridade física deveria proteger. Já o latrocínio praticado por Geraldo seis meses após a fuga não gera, por si só, responsabilidade estatal: é necessário nexo causal direto entre a fuga e o crime, que não se verifica no intervalo e nas circunstâncias descritas.",
+    "basis": "Constituição Federal, art. 37, § 6º: responsabilidade civil objetiva das pessoas jurídicas de direito público e das prestadoras de serviços públicos. Art. 5º, XLIX: assegura aos presos respeito à integridade física e moral. STF, Tema 592 (RE 841.526): o Estado responde pela morte de detento quando descumpre o dever específico de proteção. STF, Tema 362 (RE 608.880): não há responsabilidade objetiva por crime de pessoa foragida sem nexo causal direto entre o momento da fuga e a conduta criminosa.",
+    "correctReason": "Mateus estava sob custódia estatal, e o enunciado informa que o suicídio poderia ter sido evitado se o Estado tivesse adotado precauções mínimas, além da entrada irregular de arma por agente penitenciário. Há violação do dever específico de proteção, atraindo o Tema 592. Quanto a Tânia, o crime foi praticado seis meses depois da fuga, sem relação causal direta com o momento da evasão; aplica-se o Tema 362, afastando a responsabilidade estatal.",
+    "alternatives": {
+      "A": "INCORRETA. Inverte as conclusões: o Estado pode responder pela morte de Mateus sob custódia, mas não há nexo causal direto entre a fuga e o crime cometido por Geraldo seis meses depois.",
+      "B": "INCORRETA. A Constituição não adota teoria do risco integral para toda situação relacionada à segurança pública. A regra é a responsabilidade objetiva pelo risco administrativo, que admite excludentes e exige nexo causal.",
+      "C": "INCORRETA. A responsabilidade por morte de preso pode ser objetiva quando descumprido o dever específico de proteção. O STF reconheceu essa responsabilidade no Tema 592, inclusive em hipóteses de suicídio quando há nexo com a omissão estatal.",
+      "D": "CORRETA. O Estado tinha dever específico de proteger Mateus sob custódia; quanto ao crime praticado por Geraldo seis meses após a fuga, falta nexo causal direto entre a evasão e o novo delito."
+    },
+    "trap": "A questão contrapõe dois precedentes do STF: morte de detento sob custódia (Tema 592) e crime praticado por foragido (Tema 362). Não basta existir uma fuga antiga: para responsabilizar o Estado pelo crime posterior, é indispensável nexo causal direto.",
+    "vade": "Vade Mecum: Constituição Federal → arts. 5º, XLIX, e 37, § 6º. Na jurisprudência, consulte STF, RE 841.526 (Tema 592) e RE 608.880 (Tema 362). A paginação varia conforme a edição.",
+    "example": "Se um preso morre por suicídio após falha concreta de vigilância e proteção, o Estado pode responder porque tinha dever específico de cuidado. Se outro preso foge e, meses depois, comete crime sem ligação direta com a evasão, a responsabilidade estatal não é automática.",
+    "status": "Fundamentação conferida na Constituição Federal e nos Temas 592 e 362 do STF. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "37-32": {
+    "title": "Decisão coordenada: associação como ouvinte e direito a voz",
+    "subject": "Direito Administrativo",
+    "correct": "D",
+    "summary": "Na decisão coordenada federal, interessados podem habilitar-se para participar como ouvintes. A participação na reunião, inclusive com direito a voz, depende de decisão da autoridade responsável pela convocação e essa decisão é irrecorrível.",
+    "basis": "Lei 9.784/1999, art. 49-A: admite decisão coordenada no âmbito federal quando a decisão exigir participação de três ou mais setores, órgãos ou entidades, houver relevância da matéria e discordância que prejudique a celeridade. Art. 49-B: interessados do art. 9º podem habilitar-se como ouvintes; a participação, que pode incluir direito a voz, é deferida por decisão irrecorrível da autoridade responsável pela convocação. Art. 49-D: participantes devem ser intimados conforme art. 26. Art. 49-F: eventual dissenso deve ser manifestado durante as reuniões.",
+    "correctReason": "A Associação Dabliu atua em área de interesse coletivo e pode enquadrar-se entre os interessados legitimados pelo art. 9º da Lei 9.784/1999. O art. 49-B permite sua habilitação como ouvinte e prevê que a participação, com ou sem direito a voz, depende de decisão irrecorrível da autoridade responsável pela convocação. Por isso, a alternativa D está correta.",
+    "alternatives": {
+      "A": "INCORRETA. O art. 49-B admite expressamente a habilitação de interessados para participar como ouvintes da decisão coordenada.",
+      "B": "INCORRETA. Os participantes devem ser intimados na forma do art. 26, conforme determina o art. 49-D. A participação dos Ministérios não dispensa a intimação.",
+      "C": "INCORRETA. O art. 49-F determina que eventual dissenso seja manifestado durante as reuniões, de forma fundamentada, acompanhado das propostas de solução e alteração necessárias.",
+      "D": "CORRETA. A decisão que defere a participação, inclusive com direito a voz, é irrecorrível, nos termos do parágrafo único do art. 49-B."
+    },
+    "trap": "A palavra-chave é “irrecorrível”. A lei permite a participação como ouvinte e deixa à autoridade convocante decidir se haverá direito a voz; essa decisão não admite recurso.",
+    "vade": "Vade Mecum: Lei 9.784/1999 → arts. 9º, 26 e 49-A a 49-G, especialmente 49-B, parágrafo único, 49-D e 49-F. A paginação varia conforme a edição.",
+    "example": "Uma associação que representa moradores pode pedir para acompanhar como ouvinte uma decisão coordenada de três Ministérios. A autoridade convocante decide se permite também manifestação oral; essa decisão é irrecorrível.",
+    "status": "Fundamentação conferida na Lei 9.784/1999, com as alterações da Lei 14.210/2021. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "37-33": {
+    "title": "Estudo de Impacto de Vizinhança (EIV)",
+    "subject": "Direito Urbanístico",
+    "correct": "D",
+    "summary": "O Estatuto da Cidade prevê que lei municipal defina quais empreendimentos e atividades, públicos ou privados, em área urbana dependerão de Estudo Prévio de Impacto de Vizinhança (EIV) para obter licenças ou autorizações municipais. O EIV avalia impactos sobre a qualidade de vida da população do entorno.",
+    "basis": "Lei 10.257/2001 (Estatuto da Cidade), art. 36: lei municipal definirá empreendimentos e atividades privados ou públicos em área urbana sujeitos a EIV para obtenção de licenças ou autorizações de construção, ampliação ou funcionamento. Art. 37: estabelece os aspectos mínimos a serem avaliados, como adensamento populacional, equipamentos urbanos, uso do solo, valorização imobiliária e mobilidade. Art. 38: o EIV não substitui o Estudo Prévio de Impacto Ambiental (EIA). Art. 40, §§ 1º e 4º: integra o planejamento municipal e exige participação popular na elaboração e fiscalização do plano diretor.",
+    "correctReason": "A alternativa D reproduz o art. 36 do Estatuto da Cidade: lei municipal define quais empreendimentos e atividades públicos ou privados em área urbana exigem EIV para licenciamento ou autorização municipal. O EIV é instrumento próprio para avaliar efeitos sobre a vizinhança, incluindo adensamento, tráfego, transporte público, equipamentos urbanos e valorização imobiliária.",
+    "alternatives": {
+      "A": "INCORRETA. O instrumento previsto no art. 36 é o EIV, não o EIA. O EIA pode ser exigido pela legislação ambiental e não é substituído pelo EIV, conforme art. 38. A regra também abrange empreendimentos públicos e privados.",
+      "B": "INCORRETA. O plano diretor integra o planejamento municipal e o plano plurianual, as diretrizes orçamentárias e o orçamento anual devem incorporar suas diretrizes e prioridades, conforme art. 40, § 1º.",
+      "C": "INCORRETA. A elaboração do plano diretor deve garantir audiências públicas e debates com a participação da população e de associações representativas, nos termos do art. 40, § 4º.",
+      "D": "CORRETA. É a regra do art. 36: lei municipal define empreendimentos e atividades públicos ou privados em área urbana sujeitos ao EIV."
+    },
+    "trap": "Não confunda EIV com EIA. EIV examina o impacto do empreendimento sobre a vizinhança urbana; EIA é instrumento de avaliação de impacto ambiental. O art. 38 deixa claro que um não substitui o outro.",
+    "vade": "Vade Mecum: Lei 10.257/2001 (Estatuto da Cidade) → arts. 36, 37, 38 e 40, §§ 1º e 4º. A paginação varia conforme a edição.",
+    "example": "A construção de um grande centro comercial pode exigir EIV para analisar aumento de tráfego, demanda por transporte, adensamento, equipamentos públicos e valorização imobiliária. A lei municipal define quais empreendimentos ficam sujeitos ao estudo.",
+    "status": "Fundamentação conferida no Estatuto da Cidade. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "37-34": {
+    "title": "Logística reversa de pilhas e baterias",
+    "subject": "Direito Ambiental",
+    "correct": "A",
+    "summary": "Fabricantes, importadores, distribuidores e comerciantes de pilhas e baterias são obrigados a estruturar e implementar sistemas de logística reversa, com retorno dos produtos após o uso pelo consumidor, independentemente do serviço público de limpeza urbana e manejo de resíduos sólidos.",
+    "basis": "Lei 12.305/2010 (Política Nacional de Resíduos Sólidos), art. 33, caput e inciso II: fabricantes, importadores, distribuidores e comerciantes de pilhas e baterias devem estruturar e implementar sistemas de logística reversa. Art. 33, § 3º: atribui aos agentes da cadeia as medidas necessárias para assegurar a implementação e operacionalização do sistema sob seu encargo.",
+    "correctReason": "Pilhas e baterias estão expressamente incluídas no art. 33, II, da Política Nacional de Resíduos Sólidos. A responsabilidade não recai exclusivamente sobre o consumidor: os agentes empresariais da cadeia devem estruturar e implementar o sistema de logística reversa, de forma independente do serviço público de limpeza urbana.",
+    "alternatives": {
+      "A": "CORRETA. É a obrigação expressa do art. 33, caput e inciso II, da Lei 12.305/2010.",
+      "B": "INCORRETA. A coleta seletiva municipal é instrumento de gestão integrada de resíduos, mas não substitui o dever específico de logística reversa atribuído aos fabricantes e demais agentes da cadeia de pilhas e baterias.",
+      "C": "INCORRETA. A lei não impõe, como obrigação universal e exclusiva, contratar cooperativas de catadores para recolher pilhas e baterias. O dever legal é estruturar e implementar logística reversa, que pode envolver diferentes medidas.",
+      "D": "INCORRETA. A lei não exige recompra dos produtos usados e não proíbe postos de entrega. O sistema pode utilizar pontos de recebimento e outras medidas de retorno e destinação ambientalmente adequada."
+    },
+    "trap": "A expressão decisiva é “independentemente do serviço público”. A logística reversa é responsabilidade dos agentes empresariais indicados no art. 33 e não pode ser transferida integralmente ao consumidor ou ao Município.",
+    "vade": "Vade Mecum: Lei 12.305/2010 (Política Nacional de Resíduos Sólidos) → art. 33, caput, inciso II e § 3º. A paginação varia conforme a edição.",
+    "example": "Uma fabricante de pilhas deve organizar canais de devolução, pontos de recebimento e encaminhamento ambientalmente adequado das pilhas usadas. O consumidor participa do retorno, mas a estruturação do sistema é dever dos agentes empresariais indicados na lei.",
+    "status": "Fundamentação conferida na Política Nacional de Resíduos Sólidos. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "37-35": {
+    "title": "Forma da doação de imóvel e limite de 30 salários mínimos",
+    "subject": "Direito Civil",
+    "correct": "C",
+    "summary": "A doação de imóvel deve ser formalizada por escrito. Se o imóvel tiver valor superior a 30 vezes o maior salário mínimo vigente, a escritura pública é essencial à validade do negócio, conforme art. 108 do Código Civil. Se o valor não superar esse limite, admite-se instrumento particular, observadas as demais exigências legais.",
+    "basis": "Código Civil, art. 538: define a doação como contrato por liberalidade. Art. 541, caput: a doação será feita por escritura pública ou instrumento particular. Art. 108: a escritura pública é essencial para negócios que transfiram direitos reais sobre imóveis de valor superior a 30 vezes o maior salário mínimo vigente no País, salvo disposição legal em contrário. Art. 541, parágrafo único: a doação verbal só é válida para bem móvel de pequeno valor, seguida imediatamente da tradição.",
+    "correctReason": "Waldo pretende doar um imóvel. A doação deve ser formalizada por escritura pública ou instrumento particular, conforme o valor do imóvel e o art. 108 do Código Civil. A entrega das chaves e a declaração verbal não bastam para aperfeiçoar validamente a doação imobiliária. Por isso, a alternativa C está correta.",
+    "alternatives": {
+      "A": "INCORRETA. A doação verbal seguida de tradição só é admitida para bens móveis de pequeno valor, conforme art. 541, parágrafo único. Não se aplica à transferência de imóvel.",
+      "B": "INCORRETA. A escritura pública não é obrigatória para todo e qualquer imóvel. Pelo art. 108, ela é essencial quando o valor supera 30 vezes o maior salário mínimo vigente; abaixo desse limite, pode ser utilizado instrumento particular.",
+      "C": "CORRETA. A doação imobiliária exige forma escrita: escritura pública se ultrapassado o limite do art. 108 ou instrumento particular quando a escritura pública não for obrigatória.",
+      "D": "INCORRETA. A doação verbal não é válida para qualquer valor em dinheiro. O art. 541, parágrafo único, limita a exceção a bens móveis de pequeno valor, com tradição imediata."
+    },
+    "trap": "A FGV cobra a combinação dos arts. 108 e 541: imóvel acima de 30 salários mínimos exige escritura pública; abaixo do limite, pode ser instrumento particular. Doação verbal com entrega imediata é exceção restrita a bem móvel de pequeno valor.",
+    "vade": "Vade Mecum: Código Civil → arts. 107, 108, 538 e 541, especialmente o parágrafo único. A paginação varia conforme a edição.",
+    "example": "Se Waldo doa um apartamento avaliado acima de 30 salários mínimos, precisa formalizar a doação por escritura pública. Se o imóvel tiver valor igual ou inferior ao limite legal, admite-se instrumento particular. Entregar apenas as chaves e dizer que a casa agora pertence ao amigo não basta.",
+    "status": "Fundamentação conferida no Código Civil. Gabarito definitivo do caderno Tipo 1: C."
   }
 }
