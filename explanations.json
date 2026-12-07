@@ -4082,5 +4082,95 @@
     "vade": "Vade Mecum: Constituição Federal → art. 5º, LXIII; CPP → arts. 186, parágrafo único, e 229. A paginação varia conforme a edição.",
     "example": "Em investigação, o juiz marca acareação entre acusado e testemunha. O acusado pode comparecer assistido por defensor e exercer o direito de não participar ativamente da produção de prova que possa incriminá-lo, sem cometer desobediência.",
     "status": "Fundamentação conferida na Constituição Federal, no CPP e no princípio nemo tenetur se detegere. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "39-66": {
+    "title": "Recurso ordinário constitucional contra habeas corpus denegado pelo TJ",
+    "subject": "Processo Penal",
+    "correct": "A",
+    "summary": "Quando um Tribunal de Justiça denega habeas corpus em única ou última instância, cabe recurso ordinário constitucional ao Superior Tribunal de Justiça. A demora excessiva e injustificada na instrução, com réu preso preventivamente por mais de dois anos e adiamentos repetidos por ausência de testemunhas da acusação, pode caracterizar excesso de prazo e constrangimento ilegal.",
+    "basis": "Constituição Federal, art. 105, II, a: compete ao STJ julgar, em recurso ordinário, os habeas corpus decididos em única ou última instância pelos Tribunais de Justiça ou TRFs quando a decisão for denegatória. Código de Processo Penal, art. 648, II: considera-se ilegal a coação quando alguém estiver preso por mais tempo do que determina a lei. CPP, art. 5º, LXXVIII, da Constituição: duração razoável do processo.",
+    "correctReason": "O Tribunal de Justiça denegou a ordem de habeas corpus em decisão colegiada. A via adequada é o recurso ordinário constitucional ao STJ, conforme art. 105, II, a, da Constituição. A demora superior a dois anos, causada por sucessivas ausências de testemunhas da acusação, pode configurar excesso de prazo, especialmente porque Fabrício permanece preso preventivamente.",
+    "alternatives": {
+      "A": "CORRETA. Cabe recurso ordinário constitucional ao STJ contra decisão denegatória de habeas corpus proferida por Tribunal de Justiça, conforme art. 105, II, a.",
+      "B": "INCORRETA. Apelação não é o recurso cabível contra acórdão denegatório de habeas corpus. A Constituição prevê recurso ordinário constitucional.",
+      "C": "INCORRETA. O Tribunal de Justiça já julgou o habeas corpus em decisão colegiada. Não cabe agravo interno para o próprio tribunal como via adequada; cabe recurso ordinário ao STJ.",
+      "D": "INCORRETA. Recurso extraordinário ao STF não é a via ordinária constitucional específica prevista para acórdão denegatório de habeas corpus. O recurso é dirigido ao STJ."
+    },
+    "trap": "HC denegado por TJ ou TRF em única/última instância = ROC ao STJ (CF, art. 105, II, a). HC denegado por tribunal superior = ROC ao STF (art. 102, II, a).",
+    "vade": "Vade Mecum: Constituição Federal → arts. 5º, LXXVIII, e 105, II, a; CPP → art. 648, II. A paginação varia conforme a edição.",
+    "example": "Um Tribunal de Justiça nega habeas corpus a réu preso preventivamente. A defesa deve interpor recurso ordinário constitucional ao STJ, em vez de apelação ou recurso extraordinário.",
+    "status": "Fundamentação conferida na Constituição Federal e no CPP. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "39-67": {
+    "title": "Furto é crime instantâneo; autor não responde por receptação do próprio bem",
+    "subject": "Processo Penal",
+    "correct": "A",
+    "summary": "O furto é crime instantâneo, consumado com a inversão da posse da coisa. Dias depois, o autor do furto não pode ser preso em flagrante por receptação do mesmo bem, porque o uso ou a condução do objeto subtraído pelo próprio autor constitui mero exaurimento do furto, e não receptação autônoma. Sem situação flagrancial atual, a prisão deve ser relaxada.",
+    "basis": "Código Penal, art. 155, caput: subtrair coisa alheia móvel para si ou para outrem configura furto. Art. 180, caput: receptação exige que o agente adquira, receba, transporte, conduza ou oculte coisa que sabe ser produto de crime; o autor do crime antecedente não responde por receptação do mesmo bem, pois se trata de post factum impunível. Código de Processo Penal, arts. 302 e 310, I: definem hipóteses de flagrante e determinam relaxamento da prisão ilegal. Jurisprudência do STJ: não é possível cumular furto/roubo e receptação do mesmo objeto pelo mesmo agente, por configurar mero exaurimento.",
+    "correctReason": "André subtraiu o computador na sexta-feira. O furto é instantâneo, ainda que seus efeitos permaneçam. Na terça-feira, a polícia o encontrou com o bem, mas ele era o próprio autor da subtração. Não há receptação autônoma do produto do próprio furto; a condução do bem representa mero exaurimento do crime antecedente. Como o flagrante do furto já havia cessado e não havia outra hipótese do art. 302 do CPP, a prisão deve ser relaxada.",
+    "alternatives": {
+      "A": "CORRETA. O furto é crime instantâneo e não havia flagrante dias depois. O autor não responde por receptação do mesmo bem, pois é post factum impunível.",
+      "B": "INCORRETA. Não há concurso material entre furto e receptação do mesmo objeto pelo próprio autor. Além disso, a suspensão condicional do processo não se aplica a concurso de crimes quando a soma das penas mínimas ultrapassa o limite legal.",
+      "C": "INCORRETA. A condução do objeto pelo próprio autor do furto não transforma o fato em receptação permanente. O crime antecedente já estava consumado e não havia flagrante.",
+      "D": "INCORRETA. André não praticou apenas receptação; praticou o furto. A prisão preventiva pode ter requisitos próprios, mas a prisão em flagrante não pode ser mantida com base em receptação do próprio bem."
+    },
+    "trap": "Não confunda permanência dos efeitos com crime permanente. Furto consuma-se com a inversão da posse. O autor não comete receptação ao continuar com o bem que ele próprio furtou.",
+    "vade": "Vade Mecum: Código Penal → arts. 155 e 180; CPP → arts. 302 e 310, I. Jurisprudência: STJ sobre post factum impunível e impossibilidade de receptação pelo autor do crime antecedente.",
+    "example": "Uma pessoa furta um celular na sexta-feira e é encontrada usando o aparelho na terça. Não há flagrante de furto dias depois e ela não pode ser autuada por receptação do próprio objeto; deve responder pelo furto, mediante investigação regular.",
+    "status": "Fundamentação conferida no Código Penal, no CPP e na jurisprudência do STJ. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "39-68": {
+    "title": "Acordo de não persecução penal e benefícios anteriores",
+    "subject": "Processo Penal",
+    "correct": "C",
+    "summary": "Para o ANPP, não pode haver reincidência nem benefício anterior de acordo de não persecução penal, transação penal ou suspensão condicional do processo nos cinco anos anteriores. Condenação ainda sujeita a recurso não gera reincidência, e absolvição também não impede o acordo enquanto não houver condenação definitiva. Assim, Bruno e Camille podem celebrar ANPP; Arthur e Fernanda estão impedidos.",
+    "basis": "Código de Processo Penal, art. 28-A, caput: ANPP para infração sem violência ou grave ameaça, com pena mínima inferior a quatro anos, mediante confissão formal e circunstanciada e demais requisitos. § 2º, II: não cabe se o investigado for reincidente ou houver elementos de conduta criminal habitual, reiterada ou profissional, ressalvadas infrações pretéritas insignificantes. § 2º, III: não cabe se o agente tiver sido beneficiado nos cinco anos anteriores por ANPP, transação penal ou suspensão condicional do processo.",
+    "correctReason": "Arthur tem condenação definitiva, portanto é reincidente ou possui antecedente impeditivo, conforme o caso. Bruno foi condenado, mas recorreu e ainda não há trânsito em julgado; não pode ser tratado como reincidente. Fernanda já cumpriu suspensão condicional do processo, benefício que impede ANPP se concedido nos cinco anos anteriores. Camille foi absolvida, embora haja recurso do MP; sem condenação definitiva e sem benefício anterior, pode celebrar o acordo. Logo, Bruno e Camille são elegíveis.",
+    "alternatives": {
+      "A": "INCORRETA. Arthur tem condenação definitiva e não pode ser incluído. Bruno ainda não tem condenação transitada em julgado e pode preencher os requisitos.",
+      "B": "INCORRETA. Arthur possui condenação definitiva e Fernanda foi beneficiada por suspensão condicional do processo, o que impede ANPP dentro do prazo de cinco anos.",
+      "C": "CORRETA. Bruno não tem condenação definitiva e Camille foi absolvida; nenhum deles foi beneficiado anteriormente por ANPP, transação ou suspensão condicional do processo.",
+      "D": "INCORRETA. Fernanda está impedida porque recebeu suspensão condicional do processo nos cinco anos anteriores. Camille, por sua vez, pode preencher os requisitos."
+    },
+    "trap": "Atenção ao trânsito em julgado e ao prazo de cinco anos: condenação recorrível não gera reincidência; absolvição não impede; suspensão condicional do processo anterior impede ANPP se ocorreu nos últimos cinco anos.",
+    "vade": "Vade Mecum: Código de Processo Penal → art. 28-A, caput e § 2º, II e III; Código Penal → art. 63. A paginação varia conforme a edição.",
+    "example": "Um investigado tem condenação ainda recorrível e nunca recebeu benefício consensual; em tese pode negociar ANPP. Outro já cumpriu suspensão condicional do processo há dois anos; não pode receber ANPP por causa do impedimento do § 2º, III.",
+    "status": "Fundamentação conferida no CPP e no conceito de reincidência do Código Penal. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "39-69": {
+    "title": "Salário-família para empregado doméstico e trabalhador avulso",
+    "subject": "Direito Previdenciário",
+    "correct": "C",
+    "summary": "O salário-família é devido ao empregado, inclusive doméstico, e ao trabalhador avulso de baixa renda, por filho ou equiparado até 14 anos ou inválido de qualquer idade. O filho de 15 anos inválido continua sendo dependente para o benefício. Não há carência, e ambos os pais podem receber, desde que cada um preencha os requisitos de renda e filiação.",
+    "basis": "Lei 8.213/1991, art. 26, I: salário-família independe de carência. Art. 65: benefício devido mensalmente ao segurado empregado, inclusive doméstico, e ao trabalhador avulso, na proporção do número de filhos ou equiparados. Art. 66: cota por filho ou equiparado até 14 anos ou inválido de qualquer idade. Art. 67: pagamento condicionado à apresentação de certidão de nascimento e demais documentos exigidos. Regulamento da Previdência Social, Decreto 3.048/1999, arts. 81 a 92.",
+    "correctReason": "Marina é empregada doméstica e Pedro é trabalhador avulso; ambas as categorias têm direito ao salário-família. O filho de 7 anos se enquadra pelo critério etário e o de 15 anos, por ser inválido, também é dependente elegível. O benefício independe de carência, de modo que os quatro meses de contribuição de Pedro não impedem o recebimento. Como ambos são de baixa renda e preenchem os requisitos, cada um tem direito ao benefício na proporção dos dependentes.",
+    "alternatives": {
+      "A": "INCORRETA. O salário-família independe de carência, conforme art. 26, I, da Lei 8.213/1991. Pedro não precisa completar contribuições mínimas.",
+      "B": "INCORRETA. O limite de 14 anos não se aplica ao filho inválido. O benefício é devido por filho inválido de qualquer idade, conforme art. 66.",
+      "C": "CORRETA. Marina e Pedro pertencem a categorias seguradas com direito ao salário-família, e os dois filhos se enquadram: um por idade e outro por invalidez.",
+      "D": "INCORRETA. O trabalhador avulso tem direito ao salário-família, assim como o empregado doméstico, conforme art. 65 da Lei 8.213/1991."
+    },
+    "trap": "Salário-família: empregado (inclusive doméstico) e trabalhador avulso; filho até 14 anos ou inválido de qualquer idade; independe de carência. Ambos os pais podem receber se cada um preencher os requisitos.",
+    "vade": "Vade Mecum: Lei 8.213/1991 → arts. 26, I; 65; 66 e 67. Decreto 3.048/1999 → arts. 81 a 92. A paginação varia conforme a edição.",
+    "example": "Um casal de baixa renda tem filho de 7 anos e outro de 15 anos inválido. A mãe é doméstica e o pai trabalhador avulso. Ambos podem receber salário-família, pois as categorias são abrangidas e o filho inválido é considerado independentemente da idade.",
+    "status": "Fundamentação conferida na Lei 8.213/1991 e no Decreto 3.048/1999. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "39-70": {
+    "title": "Termo inicial da pensão por morte requerida em até 90 dias",
+    "subject": "Direito Previdenciário",
+    "correct": "B",
+    "summary": "Para o cônjuge ou outro dependente que não seja filho menor de 16 anos, a pensão por morte é devida desde a data do óbito se requerida em até 90 dias. Como Henrique requereu o benefício 60 dias após a morte de Amanda, recebe desde a data do óbito.",
+    "basis": "Lei 8.213/1991, art. 74, I: a pensão por morte é devida desde o óbito quando requerida em até 180 dias para filhos menores de 16 anos ou em até 90 dias para os demais dependentes. Art. 74, II: se requerida após esse prazo, é devida desde a data do requerimento. Art. 16, I: cônjuge integra a primeira classe de dependentes, com dependência econômica presumida.",
+    "correctReason": "Henrique era cônjuge de Amanda e requereu a pensão em 02/05/2022, exatamente 60 dias após o óbito em 02/03/2022. O prazo legal para os demais dependentes é de 90 dias. Como o requerimento foi tempestivo, o benefício é devido desde a data do óbito, e não desde o protocolo.",
+    "alternatives": {
+      "A": "INCORRETA. O requerimento foi apresentado dentro de 90 dias, portanto a pensão é devida desde o óbito, e não apenas desde o requerimento.",
+      "B": "CORRETA. O cônjuge requereu em até 90 dias, fazendo jus à pensão desde a data do óbito, conforme art. 74, I.",
+      "C": "INCORRETA. Não houve perda do prazo. O prazo para cônjuge e demais dependentes é de 90 dias; a decisão judicial só é termo inicial em caso de morte presumida.",
+      "D": "INCORRETA. A data do óbito não é sempre o termo inicial independentemente do requerimento. Para os demais dependentes, exige-se requerimento em até 90 dias."
+    },
+    "trap": "Pensão por morte: filhos menores de 16 anos = 180 dias; demais dependentes, inclusive cônjuge = 90 dias. Dentro do prazo, desde o óbito; fora, desde o requerimento.",
+    "vade": "Vade Mecum: Lei 8.213/1991 → arts. 16, I, e 74, I e II. A paginação varia conforme a edição.",
+    "example": "A esposa falece em 1º de março e o marido pede pensão em 30 de abril. Como o requerimento foi feito dentro de 90 dias, a pensão é devida desde 1º de março. Se pedisse após 90 dias, seria devida desde o requerimento.",
+    "status": "Fundamentação conferida na Lei 8.213/1991, com redação da Lei 13.846/2019. Gabarito definitivo do caderno Tipo 1: B."
   }
 }
