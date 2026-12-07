@@ -2336,5 +2336,77 @@
     "vade": "Vade Mecum: Código de Defesa do Consumidor → art. 51, IV e § 1º; Código Penal → art. 135-A. Jurisprudência: STJ, Súmula 302. A paginação varia conforme a edição.",
     "example": "Um plano de saúde não pode limitar a internação a um número fixo de dias se o tratamento ainda for necessário. Um hospital também não pode exigir depósito ou cheque-caução como condição para atendimento médico-hospitalar emergencial.",
     "status": "Fundamentação conferida no CDC, no Código Penal e na Súmula 302 do STJ. Gabarito definitivo do caderno Tipo 2: A."
+  },
+  "38-47": {
+    "title": "Cláusula proibitiva de novo endosso na nota promissória",
+    "subject": "Direito Empresarial",
+    "correct": "B",
+    "summary": "O endossante pode inserir cláusula proibindo novo endosso. A cláusula não impede necessariamente a circulação posterior do título, mas faz com que aquele endossante não responda perante as pessoas a quem o título venha a ser posteriormente endossado. Assim, Medeiros não garante o pagamento aos portadores posteriores a Wagner.",
+    "basis": "Lei Uniforme de Genebra, promulgada pelo Decreto 57.663/1966, art. 15: o endossante garante a aceitação e o pagamento, salvo cláusula em contrário; pode proibir novo endosso e, nesse caso, não garante o pagamento às pessoas a quem a letra venha a ser posteriormente endossada. A regra aplica-se à nota promissória por força do art. 77 da Lei Uniforme, no que for compatível.",
+    "correctReason": "Medeiros endossou a nota a Wagner com cláusula proibindo novo endosso. A cláusula não retira a possibilidade de circulação posterior do título, mas limita a responsabilidade de Medeiros: ele não responde pelo pagamento perante os portadores que receberam o título por endossos posteriores. Por isso, a alternativa B é correta.",
+    "alternatives": {
+      "A": "INCORRETA. A cláusula não impede a circulação posterior do título em absoluto. O efeito legal é afastar a garantia do endossante que inseriu a cláusula perante os endossatários posteriores.",
+      "B": "CORRETA. Medeiros não garante o pagamento aos portadores posteriores a Wagner, conforme art. 15 da Lei Uniforme de Genebra.",
+      "C": "INCORRETA. A cláusula não torna automaticamente o endosso nulo nem impede a transferência do título; ela limita a responsabilidade do endossante que a inseriu.",
+      "D": "INCORRETA. A cláusula não elimina a responsabilidade do emitente/subscritor da nota promissória. Ela afasta a garantia do endossante perante portadores posteriores."
+    },
+    "trap": "Atenção: proibir novo endosso não é o mesmo que impedir a circulação do título. O título pode circular, mas quem inseriu a cláusula não garante o pagamento aos portadores posteriores.",
+    "vade": "Vade Mecum: Decreto 57.663/1966 → Lei Uniforme de Genebra, arts. 15 e 77. A paginação varia conforme a edição.",
+    "example": "Medeiros endossa uma nota promissória a Wagner e escreve “sem novo endosso”. Wagner transfere o título a outra pessoa. O título continua circulando, mas Medeiros não garante o pagamento a esse portador posterior.",
+    "status": "Fundamentação conferida na Lei Uniforme de Genebra, aplicada à nota promissória. Gabarito definitivo do caderno Tipo 2: B."
+  },
+  "38-48": {
+    "title": "Condomínio de quota em sociedade limitada",
+    "subject": "Direito Empresarial",
+    "correct": "B",
+    "summary": "A quota de sociedade limitada é indivisível em relação à sociedade. Quando pertence em condomínio a duas pessoas, os direitos inerentes à quota só podem ser exercidos pelo condômino representante ou pelo inventariante do espólio. Os condôminos respondem solidariamente pelas prestações necessárias à integralização da quota, sem prejuízo da responsabilidade dos sócios prevista no art. 1.052.",
+    "basis": "Código Civil, art. 1.056, caput: a quota é indivisível em relação à sociedade, salvo para efeito de transferência. § 1º: no caso de condomínio de quota, os direitos a ela inerentes somente podem ser exercidos pelo condômino representante ou pelo inventariante do espólio. § 2º: os condôminos de quota indivisa respondem solidariamente pelas prestações necessárias à sua integralização. Art. 1.052: todos os sócios respondem solidariamente pela integralização do capital social.",
+    "correctReason": "A quota de Ana e Bruna pertence em condomínio. Perante a sociedade, ela é indivisível e os direitos societários devem ser exercidos por um representante comum. Porém, ambas respondem solidariamente pelas prestações necessárias à integralização da quota indivisa. A alternativa B reúne essas duas regras do art. 1.056.",
+    "alternatives": {
+      "A": "INCORRETA. A quota não se divide automaticamente perante a sociedade em duas participações autônomas. O art. 1.056, caput, estabelece sua indivisibilidade, ressalvada a transferência.",
+      "B": "CORRETA. Os direitos inerentes à quota são exercidos pelo condômino representante, e os condôminos respondem solidariamente pela integralização, conforme art. 1.056, §§ 1º e 2º.",
+      "C": "INCORRETA. O condomínio não extingue a quota nem transforma cada condômino em titular de uma fração societária independente perante a sociedade.",
+      "D": "INCORRETA. A responsabilidade pela integralização não recai exclusivamente sobre o representante. O § 2º estabelece responsabilidade solidária dos condôminos."
+    },
+    "trap": "A FGV cobra os dois parágrafos do art. 1.056: direitos da quota exercidos pelo representante; obrigação de integralizar respondida solidariamente pelos condôminos. Não confunda representação dos direitos com exclusividade da dívida.",
+    "vade": "Vade Mecum: Código Civil → arts. 1.052 e 1.056, caput e §§ 1º e 2º. A paginação varia conforme a edição.",
+    "example": "Duas irmãs herdam uma quota de sociedade limitada. A sociedade exige que indiquem uma representante para votar e exercer os direitos societários. Se ainda falta integralizar capital, ambas respondem solidariamente pela parcela devida.",
+    "status": "Fundamentação conferida no Código Civil. Gabarito definitivo do caderno Tipo 2: B."
+  },
+  "38-49": {
+    "title": "Proibição de arquivamento de nome empresarial idêntico",
+    "subject": "Direito Empresarial",
+    "correct": "A",
+    "summary": "A Junta Comercial não pode arquivar ato constitutivo de empresa mercantil que adote nome empresarial idêntico a outro já existente. O nome empresarial deve observar os princípios da veracidade e da novidade, e a proteção decorre do arquivamento dos atos constitutivos.",
+    "basis": "Lei 8.934/1994, art. 34: o nome empresarial obedecerá aos princípios da veracidade e da novidade. Art. 35, V: não podem ser arquivados atos de empresas mercantis com nome idêntico a outro já existente. Art. 33: a proteção ao nome empresarial decorre automaticamente do arquivamento dos atos constitutivos ou de suas alterações.",
+    "correctReason": "A sociedade que pretende se registrar escolheu nome idêntico ao de empresa já existente na mesma Junta Comercial. O princípio da novidade impede a coexistência de nomes empresariais idênticos no registro. A Junta deve recusar o arquivamento, conforme art. 35, V, da Lei 8.934/1994.",
+    "alternatives": {
+      "A": "CORRETA. O art. 35, V, proíbe o arquivamento de atos de empresas mercantis com nome idêntico a outro já existente.",
+      "B": "INCORRETA. A Junta Comercial não pode arquivar nome idêntico sob justificativa de que as atividades são diferentes. A lei proíbe a identidade do nome empresarial no registro.",
+      "C": "INCORRETA. A proteção do nome empresarial não depende de autorização judicial prévia; decorre do arquivamento dos atos constitutivos, conforme art. 33.",
+      "D": "INCORRETA. O princípio da novidade impede nome empresarial idêntico; não é necessário demonstrar confusão efetiva ou concorrência desleal para recusar o arquivamento."
+    },
+    "trap": "Atenção ao texto do art. 35, V: nome idêntico não pode ser arquivado. Não confunda com a análise de semelhança ou risco de confusão, que pode envolver outros procedimentos e critérios.",
+    "vade": "Vade Mecum: Lei 8.934/1994 → arts. 33, 34 e 35, V. A paginação varia conforme a edição.",
+    "example": "Se já existe uma sociedade registrada como “Alfa Comércio Ltda.”, outra empresa não pode arquivar exatamente o mesmo nome empresarial na Junta Comercial. Deve escolher nome que respeite a novidade e as regras de identificação.",
+    "status": "Fundamentação conferida na Lei 8.934/1994. Gabarito definitivo do caderno Tipo 2: A."
+  },
+  "38-50": {
+    "title": "Firma do empresário individual",
+    "subject": "Direito Empresarial",
+    "correct": "A",
+    "summary": "O empresário individual opera sob firma constituída por seu nome civil, completo ou abreviado. Pode acrescentar designação mais precisa de sua pessoa ou do gênero de atividade, mas não pode adotar livremente uma denominação fantasia desvinculada de seu nome como se fosse sociedade.",
+    "basis": "Código Civil, art. 1.156: o empresário opera sob firma constituída por seu nome, completo ou abreviado, aditando-lhe, se quiser, designação mais precisa de sua pessoa ou do gênero de atividade. Art. 1.155: nome empresarial é a firma ou denominação adotada para o exercício de empresa. Art. 1.158: a sociedade limitada pode adotar firma ou denominação, regra distinta da firma do empresário individual.",
+    "correctReason": "Alexandre pretende registrar-se como empresário individual. O art. 1.156 determina que sua firma seja formada por seu nome completo ou abreviado, podendo acrescentar designação mais precisa de sua pessoa ou da atividade. A alternativa A reproduz a regra legal.",
+    "alternatives": {
+      "A": "CORRETA. O empresário individual deve adotar firma baseada em seu nome completo ou abreviado, podendo acrescentar designação de sua pessoa ou atividade, conforme art. 1.156.",
+      "B": "INCORRETA. O empresário individual não pode escolher qualquer denominação fantasia sem vínculo com seu nome civil, como ocorre com sociedades que podem adotar denominação.",
+      "C": "INCORRETA. A firma não precisa conter obrigatoriamente o nome completo sem abreviações. O art. 1.156 permite nome completo ou abreviado.",
+      "D": "INCORRETA. A indicação da atividade não é obrigatória. O art. 1.156 afirma que o empresário pode aditar designação mais precisa, se quiser."
+    },
+    "trap": "Não confunda empresário individual e sociedade limitada. Empresário individual usa firma com seu nome completo ou abreviado; sociedade limitada pode escolher firma ou denominação, observadas as regras próprias.",
+    "vade": "Vade Mecum: Código Civil → arts. 1.155, 1.156 e 1.158. A paginação varia conforme a edição.",
+    "example": "Se Alexandre Fernandes abre uma loja de bicicletas como empresário individual, pode usar “Alexandre Fernandes” ou “A. Fernandes”, acrescentando, se quiser, “Bicicletas”. Não pode simplesmente escolher uma denominação fantasia sem relação com seu nome.",
+    "status": "Fundamentação conferida no Código Civil. Gabarito definitivo do caderno Tipo 2: A."
   }
 }
