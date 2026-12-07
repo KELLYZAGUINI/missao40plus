@@ -8704,5 +8704,141 @@
     "trap": "Requisição administrativa: perigo público iminente; indenização posterior somente se houver dano.",
     "vade": "Vade: Constituição Federal, art. 5º, XXV.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-17": {
+    "title": "Distinção legítima e discriminação no sistema interamericano",
+    "subject": "Direitos Humanos",
+    "correct": "D",
+    "basis": "Convenção Americana sobre Direitos Humanos, arts. 1.1 e 24; Corte Interamericana de Direitos Humanos, Opinião Consultiva OC-4/84.",
+    "summary": "O princípio da igualdade não proíbe toda distinção de tratamento. Distinções razoáveis e objetivas são compatíveis com a Convenção; discriminações arbitrárias são vedadas.",
+    "correctReason": "A Corte Interamericana distingue tratamento diferenciado legítimo, baseado em critérios razoáveis e objetivos, de discriminação arbitrária que não possui justificativa objetiva e razoável ou é desproporcional. A alternativa D descreve essa distinção.",
+    "alternatives": {
+      "A": "INCORRETA. A classificação apresentada sobre dimensões da igualdade não corresponde adequadamente aos standards internacionais, especialmente ao associar igualdade material apenas à justiça retributiva.",
+      "B": "INCORRETA. A CEDAW admite expressamente medidas especiais temporárias e ações afirmativas para acelerar a igualdade de fato entre homens e mulheres, conforme art. 4º.",
+      "C": "INCORRETA. A Convenção contra a Discriminação Racial permite medidas especiais destinadas a assegurar progresso adequado de grupos raciais ou étnicos, conforme art. 1º, § 4º.",
+      "D": "CORRETA. A Corte IDH admite distinções objetivas e razoáveis, mas proíbe discriminações arbitrárias."
+    },
+    "trap": "Igualdade não significa tratar todos sempre de modo idêntico: distinção objetiva e razoável pode ser legítima; discriminação arbitrária não.",
+    "vade": "Vade: Convenção Americana, arts. 1.1 e 24; CEDAW, art. 4º; Convenção contra a Discriminação Racial, art. 1º, § 4º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-18": {
+    "title": "Regras de Nelson Mandela e Regras de Bangkok como soft law",
+    "subject": "Direitos Humanos",
+    "correct": "A",
+    "basis": "Regras Mínimas das Nações Unidas para o Tratamento de Presos (Regras de Nelson Mandela, Resolução 70/175 da Assembleia Geral da ONU); Regras de Bangkok (Resolução 65/229).",
+    "summary": "As Regras de Nelson Mandela e as Regras de Bangkok são instrumentos de soft law: não são tratados vinculantes, mas orientam os Estados na proteção de pessoas privadas de liberdade.",
+    "correctReason": "Ambos os conjuntos de regras foram aprovados por resoluções da Assembleia Geral da ONU e funcionam como padrões internacionais orientadores. Não são tratados internacionais vinculantes, embora tenham grande relevância interpretativa e política.",
+    "alternatives": {
+      "A": "CORRETA. As Regras de Nelson Mandela e as Regras de Bangkok são soft law e servem de diretrizes aos Estados.",
+      "B": "INCORRETA. As Regras de Nelson Mandela são instrumentos do sistema global da ONU, não do sistema interamericano.",
+      "C": "INCORRETA. As Regras de Mandela proíbem o confinamento solitário prolongado e indefinido, não autorizando seu uso como sanção disciplinar.",
+      "D": "INCORRETA. As Regras de Mandela aplicam-se a todas as pessoas presas; as Regras de Bangkok complementam a proteção específica das mulheres, não substituem as primeiras."
+    },
+    "trap": "Nelson Mandela e Bangkok: diretrizes da ONU, soft law. A regra de Mandela também se aplica às mulheres presas.",
+    "vade": "Revisão: Resoluções ONU 70/175 (Nelson Mandela) e 65/229 (Bangkok).",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-19": {
+    "title": "Ação de impugnação de mandato eletivo por fraude",
+    "subject": "Direito Eleitoral",
+    "correct": "D",
+    "basis": "Constituição Federal, art. 14, §§ 10 e 11; Lei Complementar 64/1990, art. 22.",
+    "summary": "A AIME pode ser proposta no prazo de 15 dias contados da diplomação, com fundamento em abuso do poder econômico, corrupção ou fraude que comprometa a legitimidade do mandato.",
+    "correctReason": "A prova de fraude que compromete a normalidade e legitimidade do pleito foi obtida dez dias após a diplomação. A medida adequada é a ação de impugnação de mandato eletivo, proposta no prazo de 15 dias da diplomação, conforme art. 14, § 10, da Constituição.",
+    "alternatives": {
+      "A": "INCORRETA. A investigação judicial eleitoral tem prazo e finalidade próprios e deve ser ajuizada antes da diplomação para produzir determinados efeitos.",
+      "B": "INCORRETA. A captação ilícita de sufrágio exige oferta, promessa ou entrega de vantagem em troca de voto; o enunciado descreve fraude eleitoral.",
+      "C": "INCORRETA. O recurso contra expedição de diploma possui hipóteses específicas e não substitui a AIME fundada em fraude que compromete a legitimidade do pleito.",
+      "D": "CORRETA. A fraude eleitoral pode fundamentar AIME, ajuizada até 15 dias após a diplomação."
+    },
+    "trap": "Fraude que compromete a legitimidade do pleito após a diplomação: AIME, prazo de 15 dias.",
+    "vade": "Vade: Constituição Federal, art. 14, §§ 10 e 11.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-20": {
+    "title": "Propaganda eleitoral paga na imprensa escrita",
+    "subject": "Direito Eleitoral",
+    "correct": "C",
+    "basis": "Lei 9.504/1997, art. 43, caput e § 1º.",
+    "summary": "É permitida propaganda eleitoral paga na imprensa escrita até a antevéspera das eleições, observados limites de quantidade, espaço e identificação.",
+    "correctReason": "O art. 43 da Lei 9.504/1997 permite anúncios pagos na imprensa escrita até a antevéspera das eleições, em número limitado por veículo e candidato e respeitados os limites de espaço e identificação do anúncio.",
+    "alternatives": {
+      "A": "INCORRETA. A propaganda paga na imprensa escrita é permitida dentro dos limites legais.",
+      "B": "INCORRETA. A propaganda não pode ser veiculada até o dia da eleição; o limite é a antevéspera.",
+      "C": "CORRETA. A lei permite anúncios na imprensa escrita até a antevéspera, observados limites quantitativos e de espaço.",
+      "D": "INCORRETA. O candidato pode contratar a propaganda, observadas as regras legais; não é atividade exclusiva dos partidos."
+    },
+    "trap": "Imprensa escrita: propaganda paga permitida até a antevéspera, com limites do art. 43.",
+    "vade": "Vade: Lei 9.504/1997, art. 43.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-21": {
+    "title": "Lei aplicável a contrato celebrado presencialmente no Japão",
+    "subject": "Direito Internacional",
+    "correct": "D",
+    "basis": "LINDB, art. 9º, caput e §§ 1º e 2º; CPC, art. 25 (eleição de foro estrangeiro e limites).",
+    "summary": "A lei aplicável às obrigações contratuais é, em regra, a do país em que a obrigação se constituiu. A eleição de foro brasileiro define jurisdição, não necessariamente a lei material aplicável.",
+    "correctReason": "O contrato foi celebrado presencialmente no Japão. Pelo art. 9º, caput, da LINDB, as obrigações são regidas pela lei do país em que se constituírem. A cláusula de eleição de foro brasileiro trata da competência jurisdicional e não altera automaticamente a lei material aplicável.",
+    "alternatives": {
+      "A": "INCORRETA. A eleição de foro não determina, por si só, a lei material aplicável ao contrato.",
+      "B": "INCORRETA. O domicílio de João não é o critério geral do art. 9º da LINDB.",
+      "C": "INCORRETA. O domicílio de Adam não define a lei aplicável pelo caput do art. 9º.",
+      "D": "CORRETA. O contrato presencial foi celebrado no Japão, atraindo, em regra, a lei japonesa para reger as obrigações."
+    },
+    "trap": "Foro escolhido e lei aplicável são coisas diferentes. Para obrigações, a LINDB usa o local de constituição do contrato.",
+    "vade": "Vade: LINDB, art. 9º; CPC, art. 25.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-22": {
+    "title": "Contexto e meios de interpretação dos tratados na Convenção de Viena",
+    "subject": "Direito Internacional",
+    "correct": "A",
+    "basis": "Convenção de Viena sobre o Direito dos Tratados de 1969, arts. 31 e 32.",
+    "summary": "O contexto para interpretar tratado inclui o texto, o preâmbulo e os anexos, além de instrumentos e acordos relacionados à sua conclusão.",
+    "correctReason": "O art. 31, § 2º, da Convenção de Viena define o contexto como abrangendo o texto, incluindo preâmbulo e anexos, bem como acordos e instrumentos relacionados à conclusão do tratado.",
+    "alternatives": {
+      "A": "CORRETA. O contexto inclui texto, preâmbulo e anexos, conforme art. 31, § 2º.",
+      "B": "INCORRETA. A regra admite exceção: se o tratado assim dispuser ou as partes acordarem, uma versão em língua específica pode não ser autêntica.",
+      "C": "INCORRETA. Uma versão em língua diferente pode ser considerada autêntica se o tratado assim dispuser ou se as partes acordarem; a alternativa omite essa segunda hipótese.",
+      "D": "INCORRETA. O art. 32 admite meios suplementares, incluindo trabalhos preparatórios e circunstâncias de conclusão, para confirmar o sentido ou resolver ambiguidades."
+    },
+    "trap": "Art. 31: regra geral e contexto. Art. 32: meios suplementares, inclusive trabalhos preparatórios.",
+    "vade": "Vade: Convenção de Viena sobre o Direito dos Tratados, arts. 31 e 32.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-23": {
+    "title": "Matérias que podem constar na Lei Orçamentária Anual",
+    "subject": "Direito Financeiro",
+    "correct": "B",
+    "basis": "Constituição Federal, art. 165, § 8º; art. 167, V.",
+    "summary": "A LOA pode conter autorização para abertura de créditos suplementares e contratação de operações de crédito, inclusive por antecipação de receita, mas não autorização genérica para créditos especiais.",
+    "correctReason": "O princípio da exclusividade do art. 165, § 8º, permite duas exceções expressas: autorização para abertura de créditos suplementares e contratação de operações de crédito, inclusive por antecipação de receita. A autorização para créditos especiais não está incluída nessas exceções.",
+    "alternatives": {
+      "A": "INCORRETA. A autorização para créditos suplementares pode constar da LOA, por exceção expressa ao princípio da exclusividade.",
+      "B": "CORRETA. A autorização para créditos especiais não está entre as exceções permitidas pelo art. 165, § 8º.",
+      "C": "INCORRETA. A LOA pode conter autorização para contratação de operações de crédito.",
+      "D": "INCORRETA. A Constituição permite expressamente autorização para operações de crédito por antecipação de receita."
+    },
+    "trap": "Princípio da exclusividade: LOA só trata de receita e despesa, com exceções para créditos suplementares e operações de crédito.",
+    "vade": "Vade: Constituição Federal, art. 165, § 8º, e art. 167, V.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-24": {
+    "title": "Não arrecadação de impostos e vedação a transferências voluntárias",
+    "subject": "Direito Financeiro",
+    "correct": "C",
+    "basis": "Lei Complementar 101/2000 (LRF), arts. 11, caput e parágrafo único; 25.",
+    "summary": "É requisito essencial da responsabilidade na gestão fiscal instituir, prever e efetivamente arrecadar todos os tributos de competência constitucional do ente. O descumprimento impede receber transferências voluntárias.",
+    "correctReason": "O art. 11 da LRF estabelece como requisito essencial da responsabilidade na gestão fiscal a instituição, previsão e efetiva arrecadação de todos os tributos da competência constitucional do ente. O parágrafo único veda transferências voluntárias ao ente que não observe essa regra, no que se refere aos impostos.",
+    "alternatives": {
+      "A": "INCORRETA. A vedação específica prevista no art. 11, parágrafo único, é ao recebimento de transferências voluntárias, não a todas as operações de crédito.",
+      "B": "INCORRETA. A LRF não estabelece proibição geral de realização de concursos públicos por esse motivo.",
+      "C": "CORRETA. O Município fica impedido de receber transferências voluntárias enquanto descumprir o requisito.",
+      "D": "INCORRETA. A sanção legal não é uma proibição genérica de contratar com qualquer ente federativo."
+    },
+    "trap": "Não arrecadou todos os impostos de sua competência: a sanção expressa é não receber transferências voluntárias.",
+    "vade": "Vade: LRF, art. 11, caput e parágrafo único; art. 25.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
