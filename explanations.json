@@ -4352,5 +4352,59 @@
     "vade": "Vade Mecum: CPC → arts. 7º, 9º e 139, VI; CLT → art. 765. A paginação varia conforme a edição.",
     "example": "Em ação sobre justa causa, o juiz pode ouvir primeiro testemunhas da empresa, que devem provar a falta grave, e depois as do empregado. A ordem pode ser ajustada para a controvérsia, desde que ambas as partes possam participar e contraditar a prova.",
     "status": "Fundamentação conferida no CPC e na CLT. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "40-1": {
+    "title": "Contrato de associação: registro na OAB e repartição de riscos",
+    "subject": "Ética",
+    "correct": "B",
+    "summary": "O contrato de associação entre sociedade de advogados e advogado associado deve ser registrado no Conselho Seccional da OAB da base territorial em que está sediada a sociedade. O vínculo pode ser geral ou restrito a uma causa ou trabalho. A lei também impede que a totalidade dos riscos ou das receitas seja atribuída exclusivamente a apenas uma das partes.",
+    "basis": "Lei 8.906/1994 (Estatuto da Advocacia), arts. 17-A e 17-B, incluídos pela Lei 14.365/2022. O art. 17-A autoriza a associação a uma ou mais sociedades, sem que estejam presentes os requisitos legais de vínculo empregatício. O art. 17-B determina o registro do contrato no Conselho Seccional em cuja base territorial está a sede da sociedade e, no parágrafo único, III, veda atribuir a totalidade dos riscos ou das receitas exclusivamente a uma das partes.",
+    "correctReason": "A alternativa B reproduz a regra expressa do art. 17-B: o contrato de associação deve ser registrado no Conselho Seccional da OAB correspondente à sede da sociedade de advogados que participa do vínculo. A formalidade dá publicidade e controle institucional ao contrato de associação.",
+    "alternatives": {
+      "A": "INCORRETA. O art. 17-B permite expressamente que o contrato seja de caráter geral ou restrito a determinada causa ou trabalho. A associação, por si só, não cria vínculo empregatício; o art. 17-A afasta essa exigência quando respeitados os requisitos legais.",
+      "B": "CORRETA. É exatamente o local de registro indicado pelo art. 17-B: Conselho Seccional da OAB da base territorial da sede da sociedade participante.",
+      "C": "INCORRETA. O art. 17-B, parágrafo único, III, veda atribuir a totalidade dos riscos ou das receitas exclusivamente a uma das partes. A alternativa tenta fazer parecer que a vedação só protege o advogado individualmente, mas a regra é bilateral.",
+      "D": "INCORRETA. O art. 17-A autoriza o advogado a associar-se a uma ou mais sociedades de advogados ou sociedades unipessoais. Não existe a proibição territorial descrita na alternativa."
+    },
+    "trap": "A FGV mistura três regras do mesmo bloco legislativo: caráter geral ou específico do contrato; local de registro; e repartição dos riscos e receitas. Memorize: art. 17-A = pode associar-se a uma ou mais; art. 17-B = contrato registrado na Seccional da sede da sociedade.",
+    "vade": "Vade Mecum: Estatuto da Advocacia (Lei 8.906/1994) → arts. 17-A e 17-B, especialmente art. 17-B, caput e parágrafo único, III. Atenção: dispositivos incluídos pela Lei 14.365/2022. A paginação varia conforme a edição.",
+    "example": "Uma advogada pode celebrar contrato de associação com duas sociedades de advocacia. O contrato pode abranger uma atuação geral ou um trabalho específico, mas deve ser registrado na Seccional da sede da sociedade participante e repartir riscos e receitas sem concentrar a totalidade em apenas uma parte.",
+    "status": "Fundamentação conferida no texto atualizado do Estatuto da Advocacia. Gabarito definitivo Tipo 1: B."
+  },
+  "40-2": {
+    "title": "Mandato: prazo e extinção pelo decurso do tempo",
+    "subject": "Direito Civil",
+    "correct": "C",
+    "summary": "O mandato não se extingue automaticamente apenas porque muitos anos se passaram. Ele pode, contudo, terminar pelo prazo expressamente estabelecido no instrumento ou pela conclusão do negócio para o qual foi conferido. Como o enunciado não informa que houve estipulação de prazo e as atividades continuam necessárias, o mandato permanece em vigor.",
+    "basis": "Código Civil (Lei 10.406/2002), art. 682, IV: o mandato cessa pela conclusão do negócio ou pelo término do prazo. A regra não cria prazo máximo geral de duração do mandato; é necessário verificar o que foi ajustado e se o negócio foi concluído. Art. 653: o mandato ocorre quando alguém recebe poderes para, em nome de outra pessoa, praticar atos ou administrar interesses.",
+    "correctReason": "O fato de terem transcorrido mais de vinte anos não é, por si só, uma causa legal autônoma de extinção do mandato. O art. 682, IV, prevê o término do prazo, se houver prazo convencionado, ou a conclusão do negócio. O enunciado afirma que as atividades ainda são necessárias e não menciona prazo contratual. Portanto, o mandato não se extinguiu pelo simples decurso do tempo, ressalvada a hipótese de prazo consignado no instrumento.",
+    "alternatives": {
+      "A": "INCORRETA. Afirma que o mandato se extinguiu pelo decurso do tempo como regra. O Código Civil não estabelece essa extinção automática pelo simples passar dos anos.",
+      "B": "INCORRETA. Além de afirmar extinção automática, diz que seria vedado estipular prazo diverso. O art. 682, IV, reconhece justamente o término do prazo como causa de cessação quando ele tiver sido estabelecido.",
+      "C": "CORRETA. O mandato continua enquanto não ocorrer causa legal de extinção, mas termina se houver prazo consignado no instrumento ou se o negócio for concluído, conforme art. 682, IV, do Código Civil.",
+      "D": "INCORRETA. É possível estipular prazo para o mandato. A alternativa transforma a ausência de extinção automática em uma suposta proibição de fixar prazo, que não existe."
+    },
+    "trap": "Não confunda duração longa com prazo contratual. Vinte anos, isoladamente, não encerram o mandato. A FGV quer que você leia o art. 682, IV: término do prazo ou conclusão do negócio.",
+    "vade": "Vade Mecum: Código Civil → Livro I, Direito das Obrigações → Título VI (Das Várias Espécies de Contrato) → Capítulo X (Do Mandato) → arts. 653 e 682, IV. A paginação varia conforme a edição.",
+    "example": "Uma pessoa concede mandato para que um advogado acompanhe uma regularização extrajudicial que continua pendente. Se o instrumento não fixou prazo e o negócio ainda não terminou, o simples fato de terem passado vinte anos não extingue automaticamente os poderes. Se o contrato estipulou validade até determinada data, o término desse prazo encerra o mandato.",
+    "status": "Fundamentação conferida no Código Civil. Gabarito definitivo Tipo 1: C."
+  },
+  "40-3": {
+    "title": "Prisão em flagrante de advogada por fato ligado ao exercício profissional",
+    "subject": "Ética",
+    "correct": "A",
+    "summary": "Quando o advogado é preso em flagrante por motivo ligado ao exercício da advocacia, a presença de representante da OAB para a lavratura do auto é prerrogativa legal, sob pena de nulidade. A garantia não se estende indistintamente a toda prisão em flagrante por qualquer crime sem relação com a atividade profissional.",
+    "basis": "Lei 8.906/1994 (Estatuto da Advocacia), art. 7º, IV: é direito do advogado ter a presença de representante da OAB quando preso em flagrante por motivo ligado ao exercício da advocacia, para lavratura do auto respectivo, sob pena de nulidade. Nos demais casos, deve haver comunicação expressa à Seccional da OAB.",
+    "correctReason": "O enunciado informa expressamente que os supostos crimes foram praticados por motivo ligado ao exercício da advocacia. Isso atrai a garantia específica do art. 7º, IV, do Estatuto: representante da OAB deve estar presente na lavratura do auto de prisão em flagrante. A ausência dessa presença gera a consequência prevista no próprio dispositivo: nulidade.",
+    "alternatives": {
+      "A": "CORRETA. Reproduz o art. 7º, IV, do Estatuto da Advocacia: presença de representante da OAB no flagrante relacionado ao exercício profissional, sob pena de nulidade.",
+      "B": "INCORRETA. A igualdade não elimina prerrogativas legais instituídas para assegurar o exercício independente da advocacia. O Estatuto prevê expressamente a garantia na hipótese narrada.",
+      "C": "INCORRETA. A presença do representante da OAB não é exigida indistintamente em todo e qualquer flagrante de advogado. O inciso IV diferencia o flagrante por motivo ligado à advocacia dos demais casos, nos quais há comunicação expressa à Seccional.",
+      "D": "INCORRETA. O dispositivo exige representante da OAB. A possibilidade de a Defensoria Pública atuar como defesa técnica não a transforma em substituta do representante institucional previsto na prerrogativa."
+    },
+    "trap": "A expressão decisiva é 'por motivo ligado ao exercício da advocacia'. Não amplie a prerrogativa para qualquer crime: o inciso IV distingue a presença obrigatória no flagrante ligado à profissão da comunicação à Seccional nos demais casos.",
+    "vade": "Vade Mecum: Estatuto da Advocacia (Lei 8.906/1994) → art. 7º, IV. Leia o inciso inteiro e destaque a diferença entre flagrante ligado à advocacia e os demais casos. A paginação varia conforme a edição.",
+    "example": "Se uma advogada é presa em flagrante por suposta conduta criminosa relacionada à atuação profissional, deve haver representante da OAB acompanhando a lavratura do auto. Se a prisão decorrer de fato sem relação com a advocacia, aplica-se a regra de comunicação expressa à Seccional.",
+    "status": "Fundamentação conferida no texto atualizado do Estatuto da Advocacia. Gabarito definitivo Tipo 1: A."
   }
 }
