@@ -7344,5 +7344,141 @@
     "trap": "Ação popular exige cidadania, não nacionalidade originária. Naturalizado com direitos políticos também pode ajuizar.",
     "vade": "Vade: Constituição Federal, art. 5º, LXXIII; art. 12, § 2º; Lei 4.717/1965, art. 1º.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-17": {
+    "title": "Direito à educação e petição individual no sistema interamericano",
+    "subject": "Direitos Humanos",
+    "correct": "A",
+    "basis": "Convenção Americana sobre Direitos Humanos, arts. 46 e 47; Protocolo de San Salvador, arts. 13 e 19, especialmente § 6º; Constituição Federal, art. 208, § 1º.",
+    "summary": "O direito à educação é exigível e, em certas condições, pode ser levado ao sistema interamericano por petição individual, após esgotados os recursos internos.",
+    "correctReason": "O Protocolo de San Salvador admite petições individuais perante a Comissão Interamericana em caso de violação do direito à educação (art. 13), observados os requisitos do sistema, inclusive esgotamento dos recursos internos ou suas exceções. A alternativa A descreve essa possibilidade.",
+    "alternatives": {
+      "A": "CORRETA. Após esgotar os recursos internos, sem tutela efetiva, as vítimas podem apresentar petição à Comissão Interamericana, pois o art. 19, § 6º, do Protocolo admite petições por violação do direito à educação.",
+      "B": "INCORRETA. O STF reconhece a educação básica como direito público subjetivo, cuja efetivação pode ser exigida judicialmente.",
+      "C": "INCORRETA. O Protocolo de San Salvador admite expressamente petições individuais quanto ao direito à educação.",
+      "D": "INCORRETA. O Brasil ratificou o Protocolo de San Salvador, que foi promulgado pelo Decreto 3.321/1999."
+    },
+    "trap": "O Protocolo de San Salvador permite petição individual para direito à educação e liberdade sindical; não conclua que direitos sociais nunca chegam à Comissão.",
+    "vade": "Vade: Protocolo de San Salvador, arts. 13 e 19, § 6º; Convenção Americana, art. 46; CF, art. 208, § 1º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-18": {
+    "title": "Denúncia de ONG ao Conselho de Direitos Humanos da ONU",
+    "subject": "Direitos Humanos",
+    "correct": "C",
+    "basis": "Resolução 5/1 do Conselho de Direitos Humanos da ONU, Anexo, procedimento de reclamações; Convenção para a Prevenção e a Repressão do Crime de Genocídio, art. IX.",
+    "summary": "Organizações não governamentais podem submeter comunicações ao procedimento de reclamações do Conselho de Direitos Humanos da ONU, que trata de padrões consistentes de violações graves.",
+    "correctReason": "A ONG pretende levar ao sistema global uma alegação de violação de direitos humanos pelo Estado brasileiro. O Conselho de Direitos Humanos possui procedimento de reclamações que admite comunicações de indivíduos e organizações, sujeito aos requisitos de admissibilidade.",
+    "alternatives": {
+      "A": "INCORRETA. A Corte Internacional de Justiça julga controvérsias entre Estados; ONG não pode ajuizar diretamente ação perante a Corte.",
+      "B": "INCORRETA. O Tribunal Penal Internacional julga responsabilidade penal individual, não a responsabilidade internacional do Estado brasileiro.",
+      "C": "CORRETA. O Conselho de Direitos Humanos da ONU dispõe de procedimento de reclamações que pode receber comunicações de organizações não governamentais.",
+      "D": "INCORRETA. O Alto Comissariado exerce funções de promoção e proteção dos direitos humanos, mas não é o órgão adjudicatório indicado para esse procedimento de reclamações."
+    },
+    "trap": "Não confunda tribunais: CIJ julga Estados em controvérsias; TPI julga indivíduos; Conselho de Direitos Humanos recebe comunicações no procedimento próprio.",
+    "vade": "Revisão: Conselho de Direitos Humanos da ONU, Resolução 5/1, procedimento de reclamações; Convenção do Genocídio, art. IX.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-19": {
+    "title": "Representação por captação ilícita de sufrágio",
+    "subject": "Direito Eleitoral",
+    "correct": "D",
+    "basis": "Lei 9.504/1997, art. 41-A; art. 41-A, § 3º.",
+    "summary": "Oferecer vantagem ao eleitor com a finalidade de obter seu voto caracteriza captação ilícita de sufrágio. A representação pode ser ajuizada até a data da diplomação.",
+    "correctReason": "João ofereceu cimento a Pedro em troca do voto. A conduta caracteriza captação ilícita de sufrágio, prevista no art. 41-A da Lei 9.504/1997, sujeita à representação que pode ser proposta até a diplomação.",
+    "alternatives": {
+      "A": "INCORRETA. A ação de impugnação de registro de candidatura possui prazo e fundamentos próprios; não é a via específica do art. 41-A.",
+      "B": "INCORRETA. O recurso contra expedição de diploma tem hipóteses próprias e não é o instrumento indicado para a captação ilícita de sufrágio descrita.",
+      "C": "INCORRETA. A corrupção eleitoral pode gerar persecução penal, mas a pretensão de cassar registro ou diploma é veiculada pela representação do art. 41-A.",
+      "D": "CORRETA. A representação por captação ilícita de sufrágio pode ser ajuizada até a data da diplomação."
+    },
+    "trap": "Promessa ou entrega de vantagem em troca de voto = art. 41-A. Prazo final da representação: diplomação.",
+    "vade": "Vade: Lei 9.504/1997, art. 41-A e § 3º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-20": {
+    "title": "Competência para investigação judicial eleitoral contra candidato a governador",
+    "subject": "Direito Eleitoral",
+    "correct": "D",
+    "basis": "Lei Complementar 64/1990, art. 22, caput; Código Eleitoral, art. 24.",
+    "summary": "A investigação judicial eleitoral por abuso do poder econômico em eleição para governador é dirigida ao Corregedor Regional Eleitoral.",
+    "correctReason": "Como a eleição disputada é para o cargo de governador, a investigação judicial eleitoral é de competência do Corregedor Regional Eleitoral. O art. 22 da LC 64/1990 define a autoridade competente conforme o cargo em disputa.",
+    "alternatives": {
+      "A": "INCORRETA. Juiz eleitoral atua nas eleições municipais e em matérias de sua competência, não na investigação judicial relativa à eleição de governador.",
+      "B": "INCORRETA. A petição não é dirigida ao presidente do TRE para apreciação do mérito.",
+      "C": "INCORRETA. A lei indica autoridade específica para receber e processar a investigação, não simples distribuição livre ao Tribunal.",
+      "D": "CORRETA. Para eleição de governador, a petição é dirigida ao Corregedor Regional Eleitoral."
+    },
+    "trap": "Cargo em disputa define a corregedoria: governador = Corregedor Regional; eleição presidencial = Corregedor-Geral.",
+    "vade": "Vade: LC 64/1990, art. 22, caput.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-21": {
+    "title": "Jurisdição brasileira por dano ocorrido no Brasil",
+    "subject": "Direito Processual Civil",
+    "correct": "C",
+    "basis": "Código de Processo Civil, art. 21, III.",
+    "summary": "A autoridade judiciária brasileira tem competência concorrente para julgar ações decorrentes de fato ocorrido ou ato praticado no Brasil, ainda que o réu seja pessoa jurídica estrangeira.",
+    "correctReason": "O vídeo foi gravado e divulgado com repercussão danosa à imagem da autora no Brasil. O art. 21, III, do CPC estabelece jurisdição brasileira quando o fundamento seja fato ocorrido ou ato praticado no Brasil.",
+    "alternatives": {
+      "A": "INCORRETA. A nacionalidade ou sede estrangeira do réu não afasta a jurisdição brasileira quando presente hipótese do art. 21 do CPC.",
+      "B": "INCORRETA. A nacionalidade brasileira da autora, isoladamente, não é o fundamento da competência concorrente prevista no art. 21.",
+      "C": "CORRETA. O dano à imagem ocorreu no Brasil, o que atrai a jurisdição nacional pelo art. 21, III.",
+      "D": "INCORRETA. Carta rogatória é instrumento de cooperação para atos no exterior; não substitui a competência jurisdicional brasileira quando o CPC a reconhece."
+    },
+    "trap": "A nacionalidade da autora não é o ponto decisivo. Fato ou dano ocorrido no Brasil atrai a jurisdição nacional.",
+    "vade": "Vade: CPC, art. 21, III.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-22": {
+    "title": "Hipóteses de recusa de carta rogatória na Convenção da Haia sobre Provas",
+    "subject": "Direito Internacional",
+    "correct": "C",
+    "basis": "Convenção da Haia de 1970 sobre a Obtenção de Provas no Estrangeiro em Matéria Civil ou Comercial, arts. 1º, 9º, 12 e 13; Decreto 9.039/2017.",
+    "summary": "O Estado requerido pode recusar o cumprimento da carta rogatória nas hipóteses restritas previstas na Convenção, como falta de atribuição do Judiciário ou prejuízo à soberania ou segurança.",
+    "correctReason": "A alternativa C corresponde às hipóteses de recusa previstas na Convenção: quando a execução não estiver compreendida nas atribuições do Poder Judiciário do Estado requerido ou quando este considerar que a execução prejudicaria sua soberania ou segurança.",
+    "alternatives": {
+      "A": "INCORRETA. A cooperação pode ocorrer com base em tratado ou, na ausência dele, conforme as regras internas e a reciprocidade, quando admitidas.",
+      "B": "INCORRETA. O art. 9º permite que a autoridade requerida aplique formalidades especiais solicitadas, desde que não sejam incompatíveis com a lei interna; não impõe aplicação integral da lei do Estado requerente.",
+      "C": "CORRETA. A Convenção limita a recusa às hipóteses de falta de atribuição judicial ou prejuízo à soberania ou segurança do Estado requerido.",
+      "D": "INCORRETA. Cada Estado designa sua Autoridade Central, mas a Convenção não exige organização idêntica em todos os países; cada Estado estrutura a sua."
+    },
+    "trap": "Na Convenção da Haia, memorize as duas causas específicas de recusa: matéria fora das atribuições judiciais ou risco à soberania/segurança.",
+    "vade": "Vade: Decreto 9.039/2017; Convenção da Haia sobre Provas, arts. 9º, 12 e 13.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-23": {
+    "title": "Sanções da LRF pelo excesso de despesa com pessoal",
+    "subject": "Direito Financeiro",
+    "correct": "D",
+    "basis": "Lei Complementar 101/2000 (LRF), arts. 20, II, c; 23, caput e § 3º.",
+    "summary": "Se o Poder não elimina o excesso de despesa com pessoal no prazo legal, fica sujeito a restrições de transferências voluntárias, garantias e operações de crédito, com exceções legais.",
+    "correctReason": "O Executivo estadual ultrapassou o limite individual de 49% da RCL e não eliminou o excesso no prazo do art. 23. Aplicam-se as vedações do § 3º: não receber transferências voluntárias (salvo educação, saúde e assistência social), não obter garantia de outro ente e não contratar operações de crédito, ressalvadas as destinadas ao pagamento da dívida mobiliária e à redução das despesas com pessoal.",
+    "alternatives": {
+      "A": "INCORRETA. As restrições não se limitam às operações de crédito; abrangem também transferências voluntárias e garantias.",
+      "B": "INCORRETA. O ente também fica impedido de obter garantia de outro ente e de contratar operações de crédito, ressalvadas as exceções legais.",
+      "C": "INCORRETA. A vedação às transferências voluntárias não é afastada para quaisquer áreas; a exceção legal abrange educação, saúde e assistência social.",
+      "D": "CORRETA. Reúne as três restrições e as exceções previstas no art. 23, § 3º, da LRF."
+    },
+    "trap": "Excesso não corrigido no prazo: três travas — transferências voluntárias, garantias e crédito — com exceções específicas.",
+    "vade": "Vade: LRF, arts. 20, II, c, e 23, caput e § 3º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-24": {
+    "title": "A LOA deve reunir os três orçamentos constitucionais",
+    "subject": "Direito Financeiro",
+    "correct": "B",
+    "basis": "Constituição Federal, art. 165, § 5º, incisos I, II e III.",
+    "summary": "A Lei Orçamentária Anual compreende o orçamento fiscal, o orçamento de investimento das empresas controladas e o orçamento da seguridade social.",
+    "correctReason": "O art. 165, § 5º, determina que a LOA compreenda três orçamentos: fiscal, de investimento das empresas em que o ente detenha a maioria do capital votante e da seguridade social. Não podem ser encaminhados como projetos autônomos para substituir a unidade constitucional da LOA.",
+    "alternatives": {
+      "A": "INCORRETA. O orçamento da seguridade social integra a LOA, não a LDO.",
+      "B": "CORRETA. A LOA deve compreender também os orçamentos de investimento e da seguridade social.",
+      "C": "INCORRETA. A Constituição exige que os três orçamentos componham a própria LOA.",
+      "D": "INCORRETA. O orçamento da seguridade social também deve integrar a LOA; não pode ser separado como descrito."
+    },
+    "trap": "LOA = três blocos: fiscal, investimento e seguridade social. Todos integram a mesma lei orçamentária.",
+    "vade": "Vade: Constituição Federal, art. 165, § 5º, I, II e III.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
