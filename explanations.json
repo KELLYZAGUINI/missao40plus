@@ -5287,5 +5287,90 @@
     "trap": "Faça a conta sem cair na pegadinha: embargos = 5 dias; Fazenda Pública = prazo em dobro; resultado = 10 dias úteis. A intimação eletrônica também é intimação pessoal para esse fim.",
     "vade": "Vade Mecum: Código de Processo Civil, arts. 183, caput e § 1º; 218, § 4º; 219; 231, V; 1.003, § 5º; e 1.023.",
     "status": "Fundamentação conferida no CPC, arts. 183, 218, 219, 231 e 1.023, e resposta confrontada com o gabarito armazenado do caderno Tipo 1."
+  },
+  "40-56": {
+    "title": "Perda da eficácia da tutela cautelar antecedente",
+    "subject": "Processo Civil",
+    "correct": "C",
+    "summary": "Na tutela cautelar requerida em caráter antecedente, a medida perde eficácia se o pedido principal for julgado improcedente ou se o processo for extinto sem resolução do mérito.",
+    "basis": "CPC, art. 308: efetivada a tutela cautelar, o pedido principal deve ser formulado pelo autor no prazo de 30 dias, nos mesmos autos. CPC, art. 309, III: cessa a eficácia da tutela concedida em caráter antecedente se o juiz julgar improcedente o pedido principal ou extinguir o processo sem resolução de mérito.",
+    "correctReason": "A alternativa C reproduz a consequência expressamente prevista no art. 309, III, do CPC. A tutela cautelar antecedente serve para proteger a utilidade do processo principal; se o pedido principal é julgado improcedente, a medida cautelar perde sua eficácia.",
+    "alternatives": {
+      "A": "INCORRETA. O CPC não estabelece prazo de 60 dias para efetivar a tutela cautelar antecedente. O art. 309, II, trata da cessação da eficácia se a medida não for efetivada em 30 dias.",
+      "B": "INCORRETA. Efetivada a cautelar, o pedido principal deve ser formulado em 30 dias, e não em 15, conforme o art. 308 do CPC.",
+      "C": "CORRETA. O art. 309, III, prevê expressamente a perda da eficácia quando o pedido principal é julgado improcedente ou o processo é extinto sem resolução do mérito.",
+      "D": "INCORRETA. O art. 309, parágrafo único, permite novo pedido cautelar apenas sob novo fundamento. A renovação com base nos mesmos fundamentos não é autorizada."
+    },
+    "trap": "A FGV mistura os prazos e as hipóteses de cessação da tutela cautelar. Memorize: 30 dias para formular o pedido principal depois de efetivada a cautelar (art. 308); perda de eficácia nas hipóteses do art. 309; novo pedido somente com fundamento novo.",
+    "vade": "Vade Mecum: Código de Processo Civil → Livro V (Tutela Provisória) → Título II (Tutela de Urgência) → arts. 305 a 310, especialmente arts. 308 e 309.",
+    "status": "Fundamentação conferida no CPC. Gabarito cadastrado na base oficial da prova: C."
+  },
+  "40-57": {
+    "title": "Tentativa de furto e não consumação",
+    "subject": "Direito Penal",
+    "correct": "A",
+    "summary": "Arthur iniciou a execução do furto, mas não chegou à consumação porque foi interrompido por circunstância alheia à sua vontade. A hipótese é de tentativa.",
+    "basis": "Código Penal, art. 14, II: o crime é tentado quando, iniciada a execução, não se consuma por circunstâncias alheias à vontade do agente. Parágrafo único: salvo disposição em contrário, pune-se a tentativa com a pena do crime consumado, diminuída de um a dois terços. Art. 16: arrependimento posterior. Art. 17: crime impossível.",
+    "correctReason": "Arthur já havia iniciado atos executórios ao cortar os cabos para subtrair o cobre. O resultado pretendido não ocorreu porque o trem o atropelou, circunstância externa à sua vontade. Como não houve consumação do furto, incide a regra da tentativa do art. 14, II, do Código Penal.",
+    "alternatives": {
+      "A": "CORRETA. Houve início da execução e a consumação foi impedida por circunstância alheia à vontade de Arthur. Aplica-se o art. 14, II e parágrafo único, do Código Penal.",
+      "B": "INCORRETA. O arrependimento posterior do art. 16 exige que o agente, voluntariamente e antes do recebimento da denúncia ou queixa, repare o dano ou restitua a coisa. A amputação sofrida não equivale a reparação ou restituição voluntária.",
+      "C": "INCORRETA. O meio empregado — cortar cabos para retirar o cobre — não era absolutamente ineficaz. O fato de a execução ter sido interrompida pelo trem não transforma a conduta em crime impossível (art. 17).",
+      "D": "INCORRETA. O Código Penal não prevê perdão judicial genérico pelo sofrimento físico que o agente suporta em consequência do próprio delito. A consequência pessoal narrada não elimina a tipicidade nem substitui a regra da tentativa."
+    },
+    "trap": "Não confunda tentativa com crime impossível. Na tentativa, o meio é apto, mas a consumação não acontece por fator externo. No crime impossível, há absoluta ineficácia do meio ou absoluta impropriedade do objeto.",
+    "vade": "Vade Mecum: Código Penal → Título II (Do Crime) → arts. 14, II e parágrafo único, 16 e 17.",
+    "status": "Fundamentação conferida no Código Penal. Gabarito cadastrado na base oficial da prova: A."
+  },
+  "40-58": {
+    "title": "Concausa superveniente relativamente independente",
+    "subject": "Direito Penal",
+    "correct": "B",
+    "summary": "A descarga elétrica foi uma causa superveniente relativamente independente que, por si só, produziu a morte. Júlio responde pelos atos anteriores, e não pelo resultado morte.",
+    "basis": "Código Penal, art. 13, caput: o resultado somente é imputável a quem lhe deu causa. Art. 13, § 1º: a causa superveniente relativamente independente exclui a imputação quando, por si só, produz o resultado, mas os fatos anteriores continuam imputáveis a quem os praticou. Art. 129: lesão corporal.",
+    "correctReason": "O tapa iniciou a sequência causal, mas a morte decorreu da descarga elétrica no fio exposto, circunstância que Júlio não conhecia nem podia razoavelmente prever, e que, conforme o enunciado, foi suficiente por si só para produzir o resultado. Aplica-se o art. 13, § 1º, do Código Penal: Júlio não responde pela morte, mas pelos atos anteriores, enquadrados na alternativa como lesão corporal.",
+    "alternatives": {
+      "A": "INCORRETA. A relação causal física inicial não basta para atribuir juridicamente a morte ao agente. O art. 13, § 1º, afasta a imputação do resultado quando a causa superveniente relativamente independente, por si só, o produz.",
+      "B": "CORRETA. A descarga elétrica é a causa superveniente relativamente independente que, por si só, produziu a morte. Júlio responde pelo fato anterior, nos termos do art. 13, § 1º, do Código Penal.",
+      "C": "INCORRETA. Lesão corporal seguida de morte (art. 129, § 3º) pressupõe que a morte seja imputável ao agente a título de culpa. O enunciado apresenta causa superveniente que, por si só, produziu o resultado e exclui essa imputação.",
+      "D": "INCORRETA. Não se pode atribuir a Júlio violação de dever objetivo de cuidado quanto a uma circunstância que, segundo o enunciado, não foi vista nem podia ser imaginada por ele. Além disso, o art. 13, § 1º, afasta a imputação da morte."
+    },
+    "trap": "A pegadinha está em separar causalidade física de imputação jurídica. Mesmo que a agressão tenha colocado Jacinto na trajetória do fio, a causa superveniente que, sozinha, produziu a morte rompe a imputação desse resultado, conforme o art. 13, § 1º.",
+    "vade": "Vade Mecum: Código Penal → Título II (Do Crime) → art. 13, caput e § 1º; Parte Especial → art. 129.",
+    "status": "Fundamentação conferida no Código Penal. Gabarito cadastrado na base oficial da prova: B."
+  },
+  "40-59": {
+    "title": "Extorsão mediante restrição da liberdade da vítima",
+    "subject": "Direito Penal",
+    "correct": "D",
+    "summary": "Gilson restringiu a liberdade de Joaquim pelo tempo necessário para obter a vantagem econômica. A conduta se enquadra na extorsão qualificada pela restrição da liberdade da vítima, conhecida como sequestro-relâmpago.",
+    "basis": "Código Penal, art. 158, caput: constranger alguém, mediante violência ou grave ameaça, com o intuito de obter indevida vantagem econômica, a fazer, tolerar que se faça ou deixar de fazer alguma coisa. Art. 158, § 3º: se o crime é cometido mediante restrição da liberdade da vítima, e essa condição é necessária para a obtenção da vantagem econômica, aplica-se a forma qualificada.",
+    "correctReason": "A restrição da liberdade não foi um fato isolado: foi utilizada como meio necessário para obrigar Joaquim a realizar as transferências bancárias. Isso corresponde exatamente ao art. 158, § 3º, do Código Penal, chamado de extorsão mediante restrição da liberdade da vítima.",
+    "alternatives": {
+      "A": "INCORRETA. No roubo, a subtração da coisa é realizada pelo agente. Aqui, a vítima foi constrangida a praticar atos de disposição patrimonial — transferências via PIX e TED — para que Gilson obtivesse a vantagem. A dinâmica é de extorsão.",
+      "B": "INCORRETA. A extorsão mediante sequestro do art. 159 exige que a privação da liberdade seja utilizada com a finalidade de obter vantagem como condição ou preço do resgate. No enunciado, a restrição da liberdade foi o meio necessário para a própria vítima realizar as transferências.",
+      "C": "INCORRETA. Sequestro ou cárcere privado (art. 148) descreve a privação da liberdade, mas não abrange adequadamente a finalidade patrimonial específica e o constrangimento para obtenção da vantagem econômica, que caracterizam a forma qualificada de extorsão.",
+      "D": "CORRETA. A vítima teve sua liberdade restringida pelo tempo necessário à realização das transferências, condição necessária para a obtenção da vantagem. Incide o art. 158, § 3º, do Código Penal."
+    },
+    "trap": "A FGV explora a diferença entre roubo, extorsão e extorsão mediante sequestro. Se o agente toma o bem, pense em roubo; se obriga a vítima a agir para entregar ou transferir o valor, pense em extorsão. Se a restrição da liberdade é necessária para obter essa vantagem, observe o art. 158, § 3º.",
+    "vade": "Vade Mecum: Código Penal → Título II (Crimes contra o Patrimônio) → arts. 158, caput e § 3º, 159 e 148.",
+    "status": "Fundamentação conferida no Código Penal. Gabarito cadastrado na base oficial da prova: D."
+  },
+  "40-60": {
+    "title": "Descumprimento de medida protetiva de urgência",
+    "subject": "Direito Penal",
+    "correct": "A",
+    "summary": "Paulo, ciente da medida protetiva e regularmente intimado, aproximou-se da vítima em violação à ordem judicial. A conduta configura o crime do art. 24-A da Lei Maria da Penha, de ação penal pública incondicionada.",
+    "basis": "Lei 11.340/2006 (Lei Maria da Penha), art. 24-A: descumprir decisão judicial que defere medidas protetivas de urgência. A ação penal relativa ao crime é pública incondicionada, conforme orientação consolidada do STJ sobre o delito de descumprimento de medida protetiva.",
+    "correctReason": "O enunciado informa que Paulo foi regularmente intimado da medida protetiva que o proibia de se aproximar de Maria e, mesmo assim, foi ao encontro dela. O descumprimento consciente da decisão judicial configura o crime do art. 24-A da Lei 11.340/2006. A persecução penal independe de representação da vítima.",
+    "alternatives": {
+      "A": "CORRETA. O descumprimento de medida protetiva constitui crime previsto no art. 24-A da Lei 11.340/2006, cuja ação penal é pública incondicionada.",
+      "B": "INCORRETA. O fato de a lei prever hipótese em que somente a autoridade judicial pode conceder fiança na situação descrita no art. 24-A, § 2º, não transforma o delito, por si só, em crime inafiançável.",
+      "C": "INCORRETA. O descumprimento não é mera contravenção: é crime autônomo previsto no art. 24-A da Lei Maria da Penha. Além disso, a Lei 11.340/2006 afasta a aplicação dos institutos despenalizadores da Lei 9.099/1995, conforme art. 41.",
+      "D": "INCORRETA. A violação da ordem judicial não é apenas fundamento possível para prisão preventiva; constitui crime autônomo, previsto expressamente no art. 24-A."
+    },
+    "trap": "Não confunda a regra sobre fiança com a classificação do crime. O art. 24-A, § 2º, estabelece que, em caso de prisão em flagrante, apenas a autoridade judicial pode conceder fiança. Isso não significa que o crime seja inafiançável.",
+    "vade": "Vade Mecum: Lei 11.340/2006 (Lei Maria da Penha) → arts. 24-A e 41. Confira também o art. 24-A, § 2º, sobre a concessão de fiança em caso de prisão em flagrante.",
+    "status": "Fundamentação conferida na Lei 11.340/2006. Gabarito cadastrado na base oficial da prova: A."
   }
 }
