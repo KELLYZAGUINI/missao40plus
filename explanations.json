@@ -4262,5 +4262,95 @@
     "vade": "Vade Mecum: CLT → art. 62, I, II, III e parágrafo único.",
     "example": "Um teletrabalhador pago por tarefa, um vendedor externo sem possibilidade de controle de horário e um gerente real com gratificação superior a 40% podem estar excluídos do regime de jornada.",
     "status": "Fundamentação conferida na CLT, com redação da Lei 14.442/2022 para teletrabalho. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "39-76": {
+    "title": "Recurso adesivo trabalhista e desistência do recurso principal",
+    "subject": "Processo do Trabalho",
+    "correct": "C",
+    "summary": "O recurso adesivo é admitido no processo do trabalho, conforme Súmula 283 do TST, mas fica subordinado ao recurso principal. Se a parte que interpôs o recurso principal dele desistir, o recurso adesivo não será conhecido, ainda que tenha sido apresentado tempestivamente.",
+    "basis": "Código de Processo Civil, art. 997, § 2º, III: o recurso adesivo fica subordinado ao recurso independente e não será conhecido se houver desistência do recurso principal ou se ele for considerado inadmissível. TST, Súmula 283: o recurso adesivo é compatível com o processo do trabalho e cabe, no prazo de oito dias, nas hipóteses de recurso ordinário, agravo de petição, recurso de revista e embargos.",
+    "correctReason": "A sociedade empresária interpôs recurso ordinário adesivo dentro do prazo de oito dias, o que é admitido na Justiça do Trabalho. Porém, o reclamante desistiu do recurso principal. Como o recurso adesivo é subordinado ao principal, a desistência impede seu conhecimento, conforme art. 997, § 2º, III, do CPC. A sentença transita em julgado, observados os demais pressupostos processuais.",
+    "alternatives": {
+      "A": "INCORRETA. O recurso adesivo é admitido no processo do trabalho, conforme Súmula 283 do TST.",
+      "B": "INCORRETA. O recurso adesivo é cabível, mas não será apreciado se houver desistência do recurso principal, pois é subordinado a ele.",
+      "C": "CORRETA. A desistência do recurso principal impede o conhecimento do recurso adesivo, conforme art. 997, § 2º, III, do CPC.",
+      "D": "INCORRETA. A desistência do recurso principal não depende da concordância da parte contrária, conforme art. 998 do CPC. O efeito sobre o adesivo decorre da subordinação prevista no art. 997."
+    },
+    "trap": "Recurso adesivo é admitido na Justiça do Trabalho (Súmula 283/TST), mas depende do recurso principal. Se o principal for desistido ou inadmitido, o adesivo não será conhecido.",
+    "vade": "Vade Mecum: CPC → arts. 997, § 2º, III, e 998. Jurisprudência: TST, Súmula 283. A paginação varia conforme a edição.",
+    "example": "O empregado recorre da sentença e a empresa apresenta recurso adesivo. Depois, o empregado desiste do recurso principal. O recurso adesivo da empresa não será conhecido, porque depende do principal.",
+    "status": "Fundamentação conferida no CPC e na Súmula 283 do TST. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "39-77": {
+    "title": "Fazenda Pública não precisa garantir o juízo para embargar execução",
+    "subject": "Processo do Trabalho",
+    "correct": "B",
+    "summary": "O Município, quando executado como Fazenda Pública, não precisa garantir o juízo nem depositar parte do valor para apresentar defesa na execução. O pagamento de suas dívidas judiciais segue o regime constitucional de precatórios ou requisições de pequeno valor, e a impugnação é processada conforme as regras próprias da Fazenda Pública.",
+    "basis": "Constituição Federal, art. 100: pagamentos devidos pelas Fazendas Públicas em virtude de sentença judiciária são feitos por precatório ou RPV, conforme o valor. Código de Processo Civil, art. 535: a Fazenda Pública é intimada para impugnar o cumprimento de sentença, sem exigência de garantia do juízo. Art. 910: execução fundada em título extrajudicial contra a Fazenda Pública segue procedimento próprio, com citação para embargos. CLT, art. 884: disciplina embargos à execução, observadas as prerrogativas processuais da Fazenda Pública.",
+    "correctReason": "O Município foi condenado subsidiariamente e a execução foi direcionada contra ele após a tentativa frustrada contra a prestadora. Por ser Fazenda Pública, não se exige depósito ou penhora para apresentar impugnação/embargos; a execução deve observar o regime especial de precatório ou RPV. A alternativa B está correta.",
+    "alternatives": {
+      "A": "INCORRETA. A Fazenda Pública possui prerrogativas processuais e não precisa garantir o juízo para apresentar impugnação ao cumprimento de sentença.",
+      "B": "CORRETA. A natureza jurídica do executado afasta a exigência de garantia do juízo, observando-se o procedimento especial da Fazenda Pública.",
+      "C": "INCORRETA. Não há exigência de depósito de metade do valor exequendo. A Fazenda Pública apresenta impugnação pelo procedimento próprio, sem garantia.",
+      "D": "INCORRETA. Seguro-fiança judicial não é requisito obrigatório para que o Município apresente defesa na execução. O pagamento segue o regime constitucional de precatórios/RPV."
+    },
+    "trap": "Não aplique automaticamente a regra de garantia do juízo do executado privado à Fazenda Pública. Município paga por precatório/RPV e apresenta defesa pelo rito próprio, sem depósito prévio.",
+    "vade": "Vade Mecum: Constituição Federal → art. 100; CPC → arts. 535 e 910; CLT → art. 884. A paginação varia conforme a edição.",
+    "example": "Uma empresa terceirizada não tem bens e a execução trabalhista é direcionada ao Município subsidiariamente condenado. O Município pode impugnar a execução sem depositar o valor ou oferecer penhora; o pagamento, se devido, seguirá precatório ou RPV.",
+    "status": "Fundamentação conferida na Constituição Federal, no CPC e na CLT. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "39-78": {
+    "title": "Intérprete para testemunha que não fala português e gratuidade da justiça",
+    "subject": "Processo do Trabalho",
+    "correct": "A",
+    "summary": "A testemunha que não sabe falar a língua portuguesa deve ser ouvida por intérprete nomeado pelo juiz. As despesas do intérprete ficam a cargo da parte sucumbente no objeto da prova; se essa parte for beneficiária da justiça gratuita, o custeio é suportado pela União, conforme a disciplina legal e a gratuidade deferida.",
+    "basis": "CLT, art. 819, caput: depoimento de partes e testemunhas que não souberem falar a língua nacional será feito por intérprete nomeado pelo juiz ou presidente. § 2º: as despesas decorrentes do artigo correrão por conta da parte sucumbente, salvo se beneficiária da justiça gratuita. Lei 13.660/2018: alterou o art. 819 para disciplinar o custeio das despesas com intérprete.",
+    "correctReason": "A testemunha de John fala apenas inglês. O advogado deve requerer a nomeação de intérprete pelo juiz. Como John possui gratuidade de justiça, se for sucumbente no objeto da prova, as despesas não podem ser exigidas dele; serão suportadas pela União. Se a empresa for sucumbente no objeto da prova, arcará com o custo, conforme art. 819, § 2º, da CLT.",
+    "alternatives": {
+      "A": "CORRETA. O intérprete é nomeado pelo juiz e as despesas são suportadas pela parte sucumbente no objeto da prova; se esta for beneficiária da gratuidade, o custeio cabe à União.",
+      "B": "INCORRETA. A gratuidade de justiça interfere expressamente no custeio das despesas com intérprete, conforme art. 819, § 2º, da CLT.",
+      "C": "INCORRETA. O próprio reclamante não deve atuar como intérprete da testemunha, pois isso comprometeria a imparcialidade e a regularidade da prova. O intérprete é nomeado pelo juiz.",
+      "D": "INCORRETA. A gratuidade de justiça alcança as despesas com intérprete nos termos do art. 819, § 2º, da CLT."
+    },
+    "trap": "Testemunha que não fala português = intérprete nomeado pelo juiz. Despesa = parte sucumbente no objeto da prova; se beneficiária da gratuidade, o custo é suportado pela União.",
+    "vade": "Vade Mecum: CLT → art. 819, caput e § 2º. Lei 13.660/2018. A paginação varia conforme a edição.",
+    "example": "Uma testemunha só fala inglês e foi arrolada pelo trabalhador beneficiário da justiça gratuita. O juiz nomeia intérprete. Se a empresa perder no objeto da prova, paga a despesa; se o trabalhador perder, a gratuidade impede a cobrança dele e o custo é suportado pela União.",
+    "status": "Fundamentação conferida no art. 819 da CLT, com redação da Lei 13.660/2018. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "39-79": {
+    "title": "Mandado de segurança contra auto de infração de fiscal do trabalho",
+    "subject": "Processo do Trabalho",
+    "correct": "A",
+    "summary": "O mandado de segurança contra ato de autoridade de fiscalização do trabalho, quando a matéria se relaciona à fiscalização das relações de trabalho, é da competência da Justiça do Trabalho. A empresa pode buscar tutela urgente para suspender os efeitos dos autos de infração quando houver direito líquido e certo e ilegalidade demonstrável, como violação ao contraditório e à ampla defesa.",
+    "basis": "Constituição Federal, art. 114, IV: compete à Justiça do Trabalho processar e julgar mandados de segurança quando o ato questionado envolver matéria sujeita à sua jurisdição. Art. 114, VII: compete à Justiça do Trabalho julgar ações relativas às penalidades administrativas impostas aos empregadores pelos órgãos de fiscalização das relações de trabalho. Lei 12.016/2009, arts. 1º e 7º, III: mandado de segurança protege direito líquido e certo contra ilegalidade ou abuso de poder e permite suspensão liminar do ato quando houver fundamento relevante e risco de ineficácia da medida.",
+    "correctReason": "Os autos de infração foram lavrados por fiscais do trabalho e tratam de condições de trabalho e enquadramento de prestadores de serviços. A matéria está diretamente ligada à fiscalização das relações de trabalho. O art. 114, IV e VII, da Constituição atribui à Justiça do Trabalho competência para o mandado de segurança e para as ações relativas às penalidades administrativas impostas por órgãos de fiscalização trabalhista. A urgência decorre do risco de fechamento do estabelecimento e da ausência de contraditório.",
+    "alternatives": {
+      "A": "CORRETA. O mandado de segurança deve ser impetrado na Justiça do Trabalho, pois o ato de fiscalização e as multas envolvem matéria sujeita à sua jurisdição.",
+      "B": "INCORRETA. Agravo de petição é recurso contra decisões proferidas na execução trabalhista, não contra autos administrativos de infração.",
+      "C": "INCORRETA. A Justiça Federal não é competente quando a controvérsia envolve penalidade administrativa de fiscalização das relações de trabalho, matéria atribuída à Justiça do Trabalho pelo art. 114, VII.",
+      "D": "INCORRETA. Agravo de instrumento é recurso contra decisões judiciais que denegam seguimento a outro recurso; não é medida adequada para suspender autos administrativos de infração."
+    },
+    "trap": "Fiscalização do trabalho + multa administrativa = Justiça do Trabalho (CF, art. 114, VII). MS contra ato de autoridade em matéria trabalhista também vai à JT (art. 114, IV). Não confunda com Justiça Federal só porque o fiscal é federal.",
+    "vade": "Vade Mecum: Constituição Federal → art. 114, IV e VII; Lei 12.016/2009 → arts. 1º e 7º, III. A paginação varia conforme a edição.",
+    "example": "Fiscais do trabalho lavram auto de infração e ameaçam fechar a empresa sem permitir defesa. Se houver prova documental pré-constituída de ilegalidade e urgência, a empresa pode impetrar mandado de segurança na Justiça do Trabalho e pedir liminar para suspender os efeitos.",
+    "status": "Fundamentação conferida na Constituição Federal e na Lei 12.016/2009. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "39-80": {
+    "title": "Poder do juiz de alterar a ordem de produção das provas",
+    "subject": "Processo do Trabalho",
+    "correct": "C",
+    "summary": "O juiz pode alterar a ordem de produção dos meios de prova para adequá-la às necessidades do conflito e conferir maior efetividade à tutela do direito, desde que preserve o contraditório e a ampla defesa. A CLT também confere ampla liberdade ao magistrado na direção do processo.",
+    "basis": "Código de Processo Civil, art. 139, VI: compete ao juiz dilatar prazos processuais e alterar a ordem de produção dos meios de prova, adequando-os às necessidades do conflito para maior efetividade da tutela. CLT, art. 765: os juízos e tribunais do trabalho têm ampla liberdade na direção do processo e velam pelo andamento rápido das causas, podendo determinar diligências necessárias. CPC, arts. 7º e 9º: asseguram contraditório e não surpresa.",
+    "correctReason": "A empresa alegou justa causa, tornando relevante a prova sobre a falta grave. O juiz pode ouvir primeiro as testemunhas da reclamada e depois as do reclamante para adequar a instrução à controvérsia, conforme art. 139, VI, do CPC, aplicado subsidiariamente ao processo do trabalho, e art. 765 da CLT. A alteração da ordem não gera nulidade automática, desde que seja preservado o contraditório e não haja prejuízo.",
+    "alternatives": {
+      "A": "INCORRETA. Não existe ordem rígida que obrigue ouvir primeiro as testemunhas do reclamante. O juiz pode alterar a sequência de produção da prova.",
+      "B": "INCORRETA. A CLT não é omissa quanto aos poderes de direção do processo, e o CPC prevê expressamente a possibilidade de alterar a ordem da prova. O número de testemunhas também tem limites legais.",
+      "C": "CORRETA. O juiz pode alterar a ordem de produção dos meios de prova para adequá-la às necessidades do conflito, conforme art. 139, VI, do CPC e art. 765 da CLT.",
+      "D": "INCORRETA. A inversão da ordem não gera nulidade automática. É necessário demonstrar prejuízo processual, além de violação ao contraditório ou à ampla defesa."
+    },
+    "trap": "A ordem de prova não é imutável. O juiz pode adaptá-la (CPC, art. 139, VI), mas deve garantir contraditório e ausência de surpresa. Nulidade exige prejuízo.",
+    "vade": "Vade Mecum: CPC → arts. 7º, 9º e 139, VI; CLT → art. 765. A paginação varia conforme a edição.",
+    "example": "Em ação sobre justa causa, o juiz pode ouvir primeiro testemunhas da empresa, que devem provar a falta grave, e depois as do empregado. A ordem pode ser ajustada para a controvérsia, desde que ambas as partes possam participar e contraditar a prova.",
+    "status": "Fundamentação conferida no CPC e na CLT. Gabarito definitivo do caderno Tipo 1: C."
   }
 }
