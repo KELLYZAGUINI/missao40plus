@@ -2732,5 +2732,95 @@
     "vade": "Vade Mecum: Lei 8.213/1991 → art. 11, V, f; Lei 8.212/1991 → art. 12, V, f; Decreto 3.048/1999 → art. 9º, V. A paginação varia conforme a edição.",
     "example": "Uma sócia administra a empresa e recebe pró-labore mensal. Mesmo sem carteira assinada, ela é segurada obrigatória do RGPS como contribuinte individual e deve recolher contribuição previdenciária.",
     "status": "Fundamentação conferida na Lei 8.213/1991, Lei 8.212/1991 e Decreto 3.048/1999. Gabarito definitivo do caderno Tipo 2: B."
+  },
+  "38-71": {
+    "title": "Troca e higienização de uniforme comum fora da jornada",
+    "subject": "Direito do Trabalho",
+    "correct": "B",
+    "summary": "Quando o empregado pode chegar ao trabalho já uniformizado e não é obrigado a trocar de roupa nas dependências do empregador, o tempo gasto voluntariamente para trocar o uniforme na empresa não integra a jornada. A higienização feita em casa também não é tempo à disposição, especialmente quando se trata de roupas comuns e não de uniforme especial que exija cuidados profissionais.",
+    "basis": "CLT, art. 4º, caput: considera-se serviço efetivo o período em que o empregado está à disposição do empregador. Art. 4º, § 2º, VIII: não se considera tempo à disposição o período gasto para troca de roupa ou uniforme quando não houver obrigatoriedade de realizar a troca na empresa. CLT, art. 2º: o empregador assume os riscos da atividade econômica; contudo, a limpeza de roupa comum ou uniforme que pode ser higienizado em casa não se transforma automaticamente em jornada de trabalho.",
+    "correctReason": "O empregado podia levar o uniforme para casa, higienizá-lo e chegar já uniformizado. A empresa não exigia que a troca fosse realizada em suas dependências. Assim, o tempo de troca voluntária não é computado, conforme art. 4º, § 2º, VIII, da CLT. A higienização de roupas comuns também não constitui tempo à disposição do empregador.",
+    "alternatives": {
+      "A": "INCORRETA. O tempo de troca não é sempre computado. A CLT exclui expressamente o período quando não existe obrigatoriedade de troca nas dependências da empresa.",
+      "B": "CORRETA. Sem obrigação de trocar na empresa, o tempo de troca não integra a jornada; a higienização de uniforme comum em casa também não é tempo à disposição.",
+      "C": "INCORRETA. A relação com a atividade não basta para transformar troca voluntária e lavagem doméstica de roupa comum em jornada de trabalho.",
+      "D": "INCORRETA. A higienização doméstica de uniforme comum não integra a jornada pelo simples fato de ser necessário usar a roupa no trabalho. A empresa não exigia procedimento especial nem troca em suas dependências."
+    },
+    "trap": "A FGV cobra o requisito “obrigatoriedade de trocar na empresa”. Se o empregado pode chegar uniformizado, a troca voluntária no local não conta. Lavar roupa comum em casa também não vira jornada.",
+    "vade": "Vade Mecum: CLT → arts. 2º e 4º, caput e § 2º, VIII. A paginação varia conforme a edição.",
+    "example": "Uma rede de farmácias exige camisa e calça comuns, mas permite que o empregado venha uniformizado e lave as peças em casa. Se ele escolhe trocar no vestiário, os minutos não entram na jornada.",
+    "status": "Fundamentação conferida na CLT, com redação da Lei 13.467/2017. Gabarito definitivo do caderno Tipo 2: B."
+  },
+  "38-72": {
+    "title": "Caseiro em imóvel urbano explorado economicamente para locação por temporada",
+    "subject": "Direito do Trabalho",
+    "correct": "D",
+    "summary": "O empregado doméstico presta serviços sem finalidade lucrativa à pessoa ou à família, no âmbito residencial. Quando o imóvel urbano é explorado economicamente por meio de locações por temporada, e o trabalhador executa tarefas de limpeza, manutenção, recepção e atendimento aos hóspedes para viabilizar essa atividade lucrativa, ele é empregado comum, regido pela CLT, e não empregado doméstico.",
+    "basis": "Lei Complementar 150/2015, art. 1º: empregado doméstico é quem presta serviços contínuos, subordinados, onerosos e pessoais, de finalidade não lucrativa à pessoa ou à família, no âmbito residencial destas, por mais de dois dias por semana. CLT, arts. 2º e 3º: empregador e empregado na relação de emprego comum, com prestação pessoal, não eventual, subordinada e remunerada. A finalidade lucrativa da atividade afasta o enquadramento doméstico.",
+    "correctReason": "Francisco trabalha em chácara urbana que o proprietário aluga por temporada por meio de plataforma. Ele recebe hóspedes, atende suas necessidades e mantém o imóvel em condições para gerar novas locações. A atividade está ligada à exploração econômica do imóvel, com finalidade lucrativa, e não a necessidades pessoais ou familiares do proprietário. Por isso, Francisco é empregado comum, regido pela CLT.",
+    "alternatives": {
+      "A": "INCORRETA. Não há trabalho intermitente: Francisco presta serviços de segunda a sábado, de forma contínua e habitual, sem alternância de períodos de prestação e inatividade.",
+      "B": "INCORRETA. O emprego doméstico exige finalidade não lucrativa para pessoa ou família. O imóvel é explorado comercialmente por locações de temporada, e Francisco atua para viabilizar essa atividade econômica.",
+      "C": "INCORRETA. A chácara está localizada em área urbana e a atividade descrita não é agroeconômica. A função de caseiro não transforma automaticamente o trabalhador em empregado rural.",
+      "D": "CORRETA. Como a prestação está vinculada à exploração lucrativa de hospedagem/locação por temporada, a relação é de emprego comum, nos termos dos arts. 2º e 3º da CLT."
+    },
+    "trap": "Não basta o nome “caseiro” para classificar como doméstico. Pergunte: o trabalho atende à família sem lucro ou viabiliza atividade econômica? A locação por temporada com atendimento aos hóspedes revela finalidade lucrativa.",
+    "vade": "Vade Mecum: Lei Complementar 150/2015 → art. 1º; CLT → arts. 2º e 3º. A paginação varia conforme a edição.",
+    "example": "Uma pessoa cuida de uma chácara que a família usa apenas para lazer, sem exploração econômica: pode ser doméstica. Se o proprietário aluga o imóvel por temporada e o caseiro recebe hóspedes e mantém a operação, o trabalho integra atividade lucrativa e é emprego comum.",
+    "status": "Fundamentação conferida na LC 150/2015 e na CLT. Gabarito definitivo do caderno Tipo 2: D."
+  },
+  "38-73": {
+    "title": "Reversão ao cargo anterior após substituição interina",
+    "subject": "Direito do Trabalho",
+    "correct": "D",
+    "summary": "O empregado chamado a ocupar interinamente cargo diverso tem direito à contagem do tempo de serviço naquele cargo e ao retorno ao posto anterior quando cessar a interinidade, conforme art. 450 da CLT. Se a substituição não for meramente eventual, inclusive em férias, pode haver direito ao salário contratual do substituído durante o período, conforme Súmula 159 do TST.",
+    "basis": "CLT, art. 450: ao empregado chamado a ocupar, em comissão, interinamente ou em substituição eventual ou temporária, cargo diverso do que exerce na empresa, são garantidas a contagem do tempo naquele serviço e a volta ao cargo anterior. TST, Súmula 159, I: enquanto perdurar substituição não meramente eventual, inclusive nas férias, o substituto faz jus ao salário contratual do substituído. Súmula 159, II: vago o cargo em definitivo, o empregado que passa a ocupá-lo não tem direito ao salário igual ao do antecessor.",
+    "correctReason": "Sílvio foi convidado para exercer o cargo de supervisor administrativo de forma interina, até eventual vacância. Se a vacância não ocorrer e a interinidade terminar, ele tem direito de retornar ao cargo anterior e de computar o tempo de serviço no cargo temporário, conforme art. 450 da CLT. O exercício interino não autoriza dispensa por motivo econômico nem elimina direitos.",
+    "alternatives": {
+      "A": "INCORRETA. O fim da interinidade não autoriza dispensa automática por motivo econômico nem configura justo motivo. O empregado tem direito de retornar ao cargo anterior.",
+      "B": "INCORRETA. Se o cargo vagar definitivamente, o substituto que passa a ocupá-lo não tem direito automático ao salário do antecessor, conforme Súmula 159, II, do TST.",
+      "C": "INCORRETA. Na substituição não meramente eventual, inclusive durante férias, o substituto tem direito ao salário contratual do substituído enquanto durar a substituição, conforme Súmula 159, I.",
+      "D": "CORRETA. O art. 450 da CLT assegura a contagem do tempo de serviço no cargo temporário e o retorno ao cargo anterior quando cessar a interinidade."
+    },
+    "trap": "Separe art. 450 da Súmula 159: o art. 450 garante retorno ao cargo anterior e contagem do tempo; a Súmula 159 garante salário do substituído durante substituição não eventual, mas não quando o cargo fica vago definitivamente.",
+    "vade": "Vade Mecum: CLT → art. 450. Jurisprudência: TST, Súmula 159, I e II. A paginação varia conforme a edição.",
+    "example": "Uma assistente assume temporariamente a supervisão durante licença do titular. Quando ele retorna, ela volta ao cargo anterior e o tempo na supervisão é contado. Se a substituição foi não eventual, recebe o salário contratual do substituído enquanto durar a substituição.",
+    "status": "Fundamentação conferida na CLT e na Súmula 159 do TST. Gabarito definitivo do caderno Tipo 2: D."
+  },
+  "38-74": {
+    "title": "Diretor não empregado pode ser equiparado aos empregados para fins de FGTS",
+    "subject": "Direito do Trabalho",
+    "correct": "B",
+    "summary": "A empresa pode, por deliberação própria, equiparar o diretor não empregado aos demais trabalhadores sujeitos ao regime do FGTS. A equiparação é facultativa, não transforma o diretor em empregado para todos os efeitos e não exige renúncia ao cargo de administração.",
+    "basis": "Lei 8.036/1990, art. 16: para efeito da lei do FGTS, as empresas sujeitas ao regime da legislação trabalhista poderão equiparar seus diretores não empregados aos demais trabalhadores sujeitos ao regime do FGTS. Considera-se diretor aquele que exerce cargo de administração previsto em lei, estatuto ou contrato social, independentemente da denominação do cargo.",
+    "correctReason": "Anne é diretora não empregada, mas a Lei 8.036/1990 permite que a sociedade empresária, se desejar, a equipare aos demais trabalhadores para fins de FGTS. A equiparação é uma faculdade da empresa, não um direito automático da diretora nem algo que exija sua renúncia ao cargo.",
+    "alternatives": {
+      "A": "INCORRETA. A ausência de vínculo empregatício não impede a equiparação para fins de FGTS, pois o art. 16 da Lei 8.036/1990 prevê expressamente essa possibilidade.",
+      "B": "CORRETA. A empresa pode equiparar o diretor não empregado aos demais trabalhadores para fins de FGTS, conforme art. 16 da Lei 8.036/1990.",
+      "C": "INCORRETA. A lei não prevê recolhimento de metade do percentual. A equiparação é ao regime dos demais trabalhadores, nos termos do art. 16.",
+      "D": "INCORRETA. A diretora não precisa renunciar ao cargo nem transformar-se em empregada. A equiparação para fins de FGTS pode ocorrer sem vínculo empregatício."
+    },
+    "trap": "A palavra-chave é “poderão”: o art. 16 estabelece uma faculdade da empresa. Diretor não empregado não tem FGTS automaticamente, mas a empresa pode equipará-lo aos demais trabalhadores para esse fim.",
+    "vade": "Vade Mecum: Lei 8.036/1990 (Lei do FGTS) → art. 16. A paginação varia conforme a edição.",
+    "example": "Uma companhia tem diretora estatutária sem vínculo empregatício. Por deliberação, pode equipará-la aos empregados para fins de FGTS e realizar os depósitos na conta vinculada, sem alterar sua condição de diretora não empregada.",
+    "status": "Fundamentação conferida na Lei 8.036/1990. Gabarito definitivo do caderno Tipo 2: B."
+  },
+  "38-75": {
+    "title": "Pagamento das verbas trabalhistas após a morte do empregado",
+    "subject": "Direito do Trabalho",
+    "correct": "B",
+    "summary": "Os valores devidos pelo empregador ao empregado que faleceu sem recebê-los devem ser pagos em quotas iguais aos dependentes habilitados perante a Previdência Social. Na falta de dependentes habilitados, os valores são pagos aos sucessores previstos na lei civil, mediante alvará judicial, independentemente de inventário ou arrolamento.",
+    "basis": "Lei 6.858/1980, art. 1º: os valores devidos pelos empregadores aos empregados e os montantes das contas individuais do FGTS e do PIS-PASEP, não recebidos em vida, serão pagos em quotas iguais aos dependentes habilitados perante a Previdência Social ou na forma da legislação específica dos servidores; na falta deles, aos sucessores previstos na lei civil, indicados em alvará judicial, independentemente de inventário ou arrolamento. CLT, art. 477: disciplina o pagamento das verbas rescisórias, observado o regime especial da Lei 6.858/1980 em caso de morte.",
+    "correctReason": "Vladimir faleceu antes de receber as verbas decorrentes da extinção do contrato. A Lei 6.858/1980 determina que os valores devidos pelo empregador sejam pagos em quotas iguais aos dependentes habilitados perante a Previdência Social. Apenas na falta deles é que os sucessores civis recebem, mediante alvará judicial, sem necessidade de inventário ou arrolamento. A causa da morte não altera essa regra de destinação dos valores.",
+    "alternatives": {
+      "A": "INCORRETA. A morte extingue o contrato, mas não elimina as verbas rescisórias devidas. Os valores não recebidos em vida devem ser pagos aos dependentes ou sucessores conforme a Lei 6.858/1980.",
+      "B": "CORRETA. A Lei 6.858/1980, art. 1º, determina pagamento em quotas iguais aos dependentes habilitados perante a Previdência Social e, na falta, aos sucessores civis.",
+      "C": "INCORRETA. A questão não exige consignação em pagamento apenas porque houve morte. A lei estabelece destinatários específicos para os valores não recebidos em vida.",
+      "D": "INCORRETA. A morte não gera automaticamente pagamento de metade das verbas de dispensa sem justa causa. As verbas rescisórias são apuradas conforme a modalidade de extinção e pagas aos dependentes/sucessores pela Lei 6.858/1980."
+    },
+    "trap": "Não confunda destinatário do pagamento com responsabilidade civil pelo falecimento. A questão cobra a Lei 6.858/1980: primeiro dependentes habilitados na Previdência, em quotas iguais; na falta, sucessores civis por alvará.",
+    "vade": "Vade Mecum: Lei 6.858/1980 → art. 1º; CLT → art. 477. A paginação varia conforme a edição.",
+    "example": "Um empregado falece e deixa saldo de salário, férias e FGTS não recebidos. O empregador paga os valores em quotas iguais aos dependentes habilitados perante o INSS; se não houver dependentes, paga aos sucessores civis mediante alvará judicial.",
+    "status": "Fundamentação conferida na Lei 6.858/1980 e na CLT. Gabarito definitivo do caderno Tipo 2: B."
   }
 }
