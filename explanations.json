@@ -5848,5 +5848,141 @@
     "trap": "Não confunda a jornada normal do advogado empregado com o regime de dedicação exclusiva. E lembre-se: honorários de sucumbência não se confundem com salário e pertencem ao advogado empregado, nos termos do art. 21.",
     "vade": "Vade Mecum: Lei 8.906/1994 (Estatuto da Advocacia), arts. 18, 20 e 21. Confira também as disposições sobre dedicação exclusiva e jornada.",
     "status": "Fundamentação conferida no Estatuto da Advocacia. Gabarito cadastrado: A."
+  },
+  "41-9": {
+    "title": "O sentido metodológico da pureza em Kelsen",
+    "subject": "Filosofia do Direito",
+    "correct": "B",
+    "summary": "A Teoria Pura do Direito pretende construir uma ciência jurídica com método e objeto próprios. A pureza é metodológica: afasta da análise científica elementos externos, como juízos morais, políticos e sociológicos, sem afirmar que eles não influenciam a realidade do Direito.",
+    "basis": "Hans Kelsen, Teoria Pura do Direito: distinção entre Direito como objeto de conhecimento e Ciência do Direito; método jurídico-científico.",
+    "correctReason": "A alternativa B descreve a pureza como delimitação metodológica do objeto da Ciência do Direito. Kelsen busca conhecer o Direito positivo, distinguindo essa atividade científica de avaliações políticas ou morais sobre como o Direito deveria ser.",
+    "alternatives": {
+      "A": "INCORRETA. Kelsen não afirma que Sociologia, Ética e Política não tenham relação com o fenômeno jurídico. O propósito é não misturar essas abordagens com o método específico da Ciência do Direito.",
+      "B": "CORRETA. A pureza é metodológica: delimita o objeto e o método da Ciência do Direito, separando a descrição científica de avaliações externas.",
+      "C": "INCORRETA. A Ciência do Direito, em Kelsen, procura descrever o Direito como ele é, e não prescrever como ele deve ser criado. A alternativa confunde ciência jurídica com política jurídica.",
+      "D": "INCORRETA. A teoria não incorpora a política como elemento do método jurídico puro; procura justamente separar a análise jurídica de elementos que não pertencem ao seu objeto específico."
+    },
+    "trap": "A palavra “pureza” não significa negar que o Direito se relacione com a sociedade. Significa separar metodologicamente a Ciência do Direito de outras áreas e de juízos de valor.",
+    "vade": "Revisão de Filosofia do Direito: Kelsen, Teoria Pura do Direito, objeto e método da Ciência do Direito. Não há artigo de lei para localizar no Vade Mecum.",
+    "status": "Fundamentação conceitual individualizada. Gabarito cadastrado: B."
+  },
+  "41-10": {
+    "title": "Igualdade proporcional e justiça distributiva",
+    "subject": "Filosofia do Direito",
+    "correct": "B",
+    "summary": "A ideia de tratar igualmente os iguais e desigualmente os desiguais, na medida de suas diferenças, relaciona-se à justiça distributiva de Aristóteles.",
+    "basis": "Aristóteles, Ética a Nicômaco, Livro V: justiça distributiva e igualdade proporcional.",
+    "correctReason": "A alternativa B está correta porque a passagem de Rui Barbosa expressa a noção aristotélica de igualdade proporcional: a distribuição deve considerar as diferenças relevantes entre as pessoas, e não impor igualdade matemática em todas as situações.",
+    "alternatives": {
+      "A": "INCORRETA. A República, de Platão, discute justiça e organização da cidade, mas a formulação clássica da igualdade proporcional cobrada no enunciado é associada à justiça distributiva aristotélica.",
+      "B": "CORRETA. Na Ética a Nicômaco, Aristóteles desenvolve a justiça distributiva segundo uma proporção, considerando as diferenças pertinentes entre os sujeitos.",
+      "C": "INCORRETA. Kant trata da razão prática, da moral e do dever. Não é a referência filosófica específica da máxima de igualdade proporcional apresentada.",
+      "D": "INCORRETA. Kelsen desenvolve uma teoria positivista e metodológica do Direito. A frase não deriva da Teoria Pura do Direito."
+    },
+    "trap": "A banca apresenta uma frase conhecida de Rui Barbosa, mas cobra a origem filosófica da ideia. Associe igualdade proporcional e justiça distributiva a Aristóteles.",
+    "vade": "Revisão de Filosofia do Direito: Aristóteles, Ética a Nicômaco, Livro V, justiça distributiva. Sem dispositivo legal específico.",
+    "status": "Fundamentação conceitual individualizada. Gabarito cadastrado: B."
+  },
+  "41-11": {
+    "title": "Direito de petição sem pagamento de taxas",
+    "subject": "Direito Constitucional",
+    "correct": "B",
+    "summary": "O direito de petição pode ser exercido por qualquer pessoa, física ou jurídica, perante os Poderes Públicos, para defesa de direitos ou contra ilegalidade ou abuso de poder, independentemente do pagamento de taxas.",
+    "basis": "Constituição Federal, art. 5º, XXXIV, alínea a.",
+    "correctReason": "A alternativa B está correta. A Constituição assegura expressamente o direito de petição aos Poderes Públicos, em defesa de direitos ou contra ilegalidade ou abuso de poder, sem exigir pagamento de taxas. Uma lei que condicione a análise da petição a esse pagamento viola diretamente a garantia constitucional.",
+    "alternatives": {
+      "A": "INCORRETA. A garantia não é exclusiva de pessoas naturais. A pessoa jurídica também pode exercer o direito de petição.",
+      "B": "CORRETA. A cobrança de taxa como condição para apreciar a petição contraria o art. 5º, XXXIV, a, da Constituição.",
+      "C": "INCORRETA. O direito de petição não se limita ao Judiciário. O texto constitucional menciona os Poderes Públicos, abrangendo também a via administrativa.",
+      "D": "INCORRETA. A Constituição já prevê a gratuidade para o exercício do direito de petição, tanto para defesa de direitos quanto contra ilegalidade ou abuso de poder. Não existe essa restrição da cobrança sugerida."
+    },
+    "trap": "Não confunda direito de petição com ação judicial. O direito de petição também é exercido na Administração Pública e não depende de taxa.",
+    "vade": "Vade Mecum: Constituição Federal, art. 5º, XXXIV, a. Leia o inciso completo e destaque a expressão “independentemente do pagamento de taxas”.",
+    "status": "Fundamentação constitucional individualizada. Gabarito cadastrado: B."
+  },
+  "41-12": {
+    "title": "Mandado de segurança parlamentar contra PEC inconstitucional",
+    "subject": "Direito Constitucional",
+    "correct": "B",
+    "summary": "Parlamentar pode impetrar mandado de segurança perante o STF para proteger seu direito líquido e certo ao devido processo legislativo constitucional, inclusive diante de proposta de emenda que viole cláusula pétrea.",
+    "basis": "Constituição Federal, art. 60, § 4º (limites materiais ao poder de reforma); art. 102, I, d (competência originária do STF para mandado de segurança contra atos das Mesas da Câmara e do Senado). Jurisprudência do STF sobre controle preventivo excepcional de PEC por parlamentar.",
+    "correctReason": "A alternativa B está correta. O STF admite, excepcionalmente, controle judicial preventivo da tramitação de proposta de emenda constitucional quando parlamentar aponta violação às limitações constitucionais do processo legislativo, especialmente as cláusulas pétreas. O mandado de segurança é do parlamentar, titular do direito ao devido processo legislativo, e é julgado pelo STF quando dirigido contra ato de autoridade submetida à sua competência.",
+    "alternatives": {
+      "A": "INCORRETA. Embora o controle de constitucionalidade normalmente recaia sobre normas já formadas, há exceção no controle preventivo judicial de PEC, provocado por parlamentar para resguardar o processo legislativo constitucional.",
+      "B": "CORRETA. Deputado ou senador pode impetrar mandado de segurança para impedir a tramitação de PEC que viole limitações constitucionais ao poder de reforma.",
+      "C": "INCORRETA. A ação direta de inconstitucionalidade, em regra, pressupõe ato normativo já existente. Não é a via adequada para impedir preventivamente a votação de uma PEC ainda em tramitação.",
+      "D": "INCORRETA. A ADPF também não é instrumento de controle preventivo abstrato de proposta de emenda ainda não convertida em norma. A via admitida no caso é o mandado de segurança parlamentar."
+    },
+    "trap": "Atenção à exceção: não é controle abstrato preventivo por ADI ou ADPF. É mandado de segurança impetrado por parlamentar para proteger o devido processo legislativo.",
+    "vade": "Vade Mecum: Constituição Federal, art. 60, § 4º, e art. 102, I, d. Revise também a jurisprudência do STF sobre mandado de segurança parlamentar e controle preventivo de PEC.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: B."
+  },
+  "41-13": {
+    "title": "Recurso extraordinário e interpretação de Constituição Estadual",
+    "subject": "Direito Constitucional",
+    "correct": "A",
+    "summary": "O STF não funciona como instância revisora geral das decisões dos Tribunais de Justiça. O recurso extraordinário exige questão constitucional federal, inclusive quando a Constituição Estadual reproduz norma federal de reprodução obrigatória.",
+    "basis": "Constituição Federal, art. 102, III; art. 125, § 2º. Jurisprudência do STF sobre normas de reprodução obrigatória nas Constituições Estaduais.",
+    "correctReason": "A alternativa A está correta conforme o gabarito cadastrado. A controvérsia descrita envolve a interpretação de regra da Constituição Estadual sobre legitimidade ativa, sem indicação de que se trate de norma federal de reprodução obrigatória. Nessa situação, a decisão do TJ não abre, por si só, a via do recurso extraordinário ao STF.",
+    "alternatives": {
+      "A": "CORRETA. A interpretação de norma própria da Constituição Estadual, sem questão relativa a norma federal de reprodução obrigatória, não autoriza recurso extraordinário apenas para reexaminar a decisão do Tribunal de Justiça.",
+      "B": "INCORRETA. O STF não revisa toda interpretação de Constituição Estadual. A competência extraordinária depende de questão constitucional federal enquadrável no art. 102, III.",
+      "C": "INCORRETA. O recurso ordinário não é o recurso adequado para essa hipótese. A questão é de cabimento do recurso extraordinário e dos limites da competência do STF.",
+      "D": "INCORRETA. Nem toda decisão de Tribunal de Justiça pode ser revista pelo STF. O recurso extraordinário possui hipóteses constitucionais específicas."
+    },
+    "trap": "A banca tenta fazer parecer que o STF é superior hierárquico para revisar qualquer interpretação da Constituição Estadual. Lembre: RE exige questão constitucional federal; atenção especial às normas de reprodução obrigatória.",
+    "vade": "Vade Mecum: Constituição Federal, art. 102, III, e art. 125, § 2º. Revise a diferença entre norma estadual própria e norma de reprodução obrigatória.",
+    "status": "Fundamentação individualizada conforme o gabarito cadastrado: A. Conferir eventual referência jurisprudencial específica no material oficial da prova."
+  },
+  "41-14": {
+    "title": "Cancelamento de súmula vinculante",
+    "subject": "Direito Constitucional",
+    "correct": "B",
+    "summary": "A edição, revisão ou cancelamento de súmula vinculante exige decisão de dois terços dos membros do STF, em sessão plenária.",
+    "basis": "Constituição Federal, art. 103-A, caput; Lei 11.417/2006, art. 2º, § 3º.",
+    "correctReason": "A alternativa B está correta. O art. 103-A da Constituição e o art. 2º, § 3º, da Lei 11.417/2006 exigem quórum de dois terços dos membros do Supremo Tribunal Federal para aprovar, revisar ou cancelar súmula vinculante.",
+    "alternatives": {
+      "A": "INCORRETA. A súmula vinculante obriga os demais órgãos do Poder Judiciário e a Administração Pública direta e indireta, nas esferas federal, estadual e municipal. Tribunal de Justiça estadual também deve observá-la.",
+      "B": "CORRETA. O cancelamento exige manifestação de dois terços dos membros do STF, em sessão plenária.",
+      "C": "INCORRETA. O STF pode proceder à revisão ou ao cancelamento de ofício ou por provocação dos legitimados. Não depende exclusivamente de provocação externa.",
+      "D": "INCORRETA. O cancelamento de súmula vinculante possui procedimento próprio, previsto no art. 103-A da Constituição e na Lei 11.417/2006. Não se faz por ação direta de inconstitucionalidade."
+    },
+    "trap": "Memorize dois pontos: efeito vinculante amplo, inclusive para Tribunais de Justiça, e quórum de 2/3 do STF para edição, revisão ou cancelamento.",
+    "vade": "Vade Mecum: Constituição Federal, art. 103-A; Lei 11.417/2006, art. 2º, especialmente § 3º.",
+    "status": "Fundamentação constitucional e legal individualizada. Gabarito cadastrado: B."
+  },
+  "41-15": {
+    "title": "Inalienabilidade das terras tradicionalmente ocupadas pelos indígenas",
+    "subject": "Direito Constitucional",
+    "correct": "C",
+    "summary": "As terras tradicionalmente ocupadas pelos povos indígenas são bens da União, destinam-se à posse permanente indígena e são inalienáveis e indisponíveis, sendo imprescritíveis os direitos sobre elas.",
+    "basis": "Constituição Federal, art. 20, XI; art. 231, caput, §§ 1º, 2º e 4º.",
+    "correctReason": "A alternativa C está correta. Ubirajara não pode vender a terra demarcada como se fosse propriedade particular. A Constituição reconhece os direitos originários dos povos indígenas sobre as terras tradicionalmente ocupadas, que são bens da União, com posse permanente e usufruto constitucionalmente assegurados às comunidades. O § 4º declara essas terras inalienáveis e indisponíveis, e os direitos sobre elas, imprescritíveis.",
+    "alternatives": {
+      "A": "INCORRETA. A alienação não se torna possível por atender a imperativos econômicos. A Constituição estabelece a inalienabilidade e a indisponibilidade dessas terras.",
+      "B": "INCORRETA. O registro imobiliário em nome de pessoa indígena não transforma terra tradicionalmente ocupada em propriedade privada livremente alienável. A titularidade constitucional é da União, com direitos indígenas específicos.",
+      "C": "CORRETA. As terras tradicionalmente ocupadas pelos indígenas são inalienáveis e indisponíveis, nos termos do art. 231, § 4º, da Constituição.",
+      "D": "INCORRETA. A comunidade não pode simplesmente autorizar a venda. A proteção constitucional impede a alienação dessas terras, independentemente de autorização comunitária."
+    },
+    "trap": "Não confunda posse permanente e usufruto indígena com propriedade privada individual. A terra tradicionalmente ocupada é bem da União e não pode ser vendida pelo indivíduo ou pela comunidade.",
+    "vade": "Vade Mecum: Constituição Federal, art. 20, XI, e art. 231, especialmente §§ 1º, 2º e 4º.",
+    "status": "Fundamentação constitucional individualizada. Gabarito cadastrado: C."
+  },
+  "41-16": {
+    "title": "Comunicação imediata da prisão e do local de custódia",
+    "subject": "Direito Constitucional",
+    "correct": "B",
+    "summary": "A prisão e o local onde a pessoa presa se encontra devem ser comunicados imediatamente ao juiz competente e à família do preso ou à pessoa por ele indicada.",
+    "basis": "Constituição Federal, art. 5º, LXII; Código de Processo Penal, art. 306, caput.",
+    "correctReason": "A alternativa B está correta. A Constituição determina que a prisão de qualquer pessoa e o local onde se encontre sejam comunicados imediatamente ao juiz competente e à família do preso ou à pessoa por ele indicada. A periculosidade atribuída ao preso não suspende essa garantia.",
+    "alternatives": {
+      "A": "INCORRETA. Não existe prazo constitucional de 72 horas para comunicar a prisão à família. A comunicação deve ser imediata.",
+      "B": "CORRETA. É exatamente a garantia prevista no art. 5º, LXII, da Constituição e reproduzida no art. 306 do CPP.",
+      "C": "INCORRETA. A prática de crime ou a alegada alta periculosidade não retira da pessoa a titularidade dos direitos fundamentais.",
+      "D": "INCORRETA. Razões genéricas de segurança pública não autorizam ocultar a prisão e o local de custódia, contrariando a determinação constitucional de comunicação imediata."
+    },
+    "trap": "A palavra-chave é “imediatamente”. Não invente prazo de 72 horas e não admita exceção baseada apenas na gravidade do crime ou na periculosidade do preso.",
+    "vade": "Vade Mecum: Constituição Federal, art. 5º, LXII; Código de Processo Penal, art. 306, caput.",
+    "status": "Fundamentação constitucional e processual penal individualizada. Gabarito cadastrado: B."
   }
 }
