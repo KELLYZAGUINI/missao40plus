@@ -3146,5 +3146,95 @@
     "vade": "Não há artigo de lei para memorizar. Consulte Miguel Reale, Lições Preliminares do Direito, tópico sobre Escola da Exegese e interpretação da lei.",
     "example": "Um juiz adepto da Exegese procura no Código Civil a solução para o caso e entende que não pode substituir a lei por sua própria concepção de justiça. Acredita que o código contém resposta para todas as situações.",
     "status": "Fundamentação conferida na doutrina de Miguel Reale sobre a Escola da Exegese. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "39-11": {
+    "title": "Mandado de injunção para viabilizar direito constitucional sem regulamentação",
+    "subject": "Direito Constitucional",
+    "correct": "C",
+    "summary": "Quando a falta de norma regulamentadora impede o exercício de direito ou liberdade constitucional, cabe mandado de injunção. Reconhecida a mora legislativa, o STF pode estabelecer as condições para o exercício do direito pelo impetrante, até que seja editada a norma. A separação dos Poderes não impede essa tutela, especialmente após a Lei 13.300/2016.",
+    "basis": "Constituição Federal, art. 5º, LXXI: conceder-se-á mandado de injunção sempre que a falta de norma regulamentadora torne inviável o exercício de direitos e liberdades constitucionais e prerrogativas inerentes à nacionalidade, soberania e cidadania. Art. 102, I, q: compete ao STF julgar mandado de injunção quando a elaboração da norma regulamentadora for atribuição do Presidente da República, do Congresso Nacional, da Câmara, do Senado, das Mesas, do TCU, de Tribunal Superior ou do próprio STF. Lei 13.300/2016, arts. 8º e 9º: reconhecida a mora, o órgão julgador estabelece as condições para exercício do direito e a decisão produz efeitos entre as partes, podendo haver eficácia ultra partes ou erga omnes quando indispensável.",
+    "correctReason": "O direito social depende de regulamentação que o Congresso não editou, apesar de decisões anteriores reconhecendo a mora. Fernando pode impetrar mandado de injunção no STF, pois a omissão é atribuída ao Congresso Nacional. A Lei 13.300/2016 permite ao Tribunal estabelecer as condições necessárias para o exercício do direito pelo impetrante, sem substituir definitivamente o legislador.",
+    "alternatives": {
+      "A": "INCORRETA. A separação dos Poderes não impede o mandado de injunção. A Constituição criou expressamente esse remédio para superar omissão normativa que inviabiliza direito constitucional.",
+      "B": "INCORRETA. O STJ não é competente para julgar mandado de injunção contra omissão legislativa atribuída ao Congresso Nacional. A competência é do STF, conforme art. 102, I, q.",
+      "C": "CORRETA. O mandado de injunção no STF pode buscar a fixação das condições necessárias ao exercício do direito enquanto persistir a omissão, conforme Lei 13.300/2016.",
+      "D": "INCORRETA. A ação direta de inconstitucionalidade por omissão tem finalidade objetiva e não é o instrumento individual de Fernando para obter condições concretas de exercício do direito. O remédio adequado é o mandado de injunção."
+    },
+    "trap": "MI x ADO: mandado de injunção protege quem está impedido de exercer direito por falta de norma; ADO busca reconhecer omissão inconstitucional em controle abstrato. O MI pode fixar condições concretas de exercício.",
+    "vade": "Vade Mecum: Constituição Federal → arts. 5º, LXXI, e 102, I, q; Lei 13.300/2016 → arts. 8º e 9º. A paginação varia conforme a edição.",
+    "example": "A Constituição assegura um benefício, mas a lei necessária para regulamentá-lo não foi aprovada. A pessoa prejudicada pode impetrar mandado de injunção e pedir ao STF que estabeleça condições para exercer o direito até a regulamentação.",
+    "status": "Fundamentação conferida na Constituição Federal e na Lei 13.300/2016. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "39-12": {
+    "title": "Efeito vinculante da ADI e atuação legislativa do Presidente",
+    "subject": "Direito Constitucional",
+    "correct": "B",
+    "summary": "A decisão definitiva de mérito em ADI tem eficácia erga omnes e efeito vinculante para os demais órgãos do Poder Judiciário e para a Administração Pública direta e indireta. Não vincula o próprio STF nem o Poder Legislativo no exercício de sua função típica de legislar. Assim, o Presidente pode editar medida provisória sobre a matéria, se presentes os requisitos constitucionais, sem ficar vinculado ao julgamento como legislador.",
+    "basis": "Constituição Federal, art. 102, § 2º: decisões definitivas de mérito em ADI e ADC produzem eficácia contra todos e efeito vinculante em relação aos demais órgãos do Poder Judiciário e à Administração Pública direta e indireta, nas esferas federal, estadual e municipal. A vinculação não alcança o próprio STF, que pode rever sua jurisprudência, nem o Legislativo em sua função típica, sob pena de fossilização constitucional. Art. 62: o Presidente pode editar medidas provisórias nas hipóteses e limites constitucionais.",
+    "correctReason": "O STF declarou a lei inconstitucional em ADI, por maioria absoluta. A decisão vincula os demais órgãos do Judiciário e a Administração Pública direta e indireta, mas não impede o Legislativo de editar nova norma sobre a matéria. Quando edita medida provisória, o Presidente exerce função legislativa; por isso, não está vinculado ao efeito vinculante da ADI nesse exercício, desde que respeite os limites do art. 62.",
+    "alternatives": {
+      "A": "INCORRETA. O próprio STF não fica vinculado de modo absoluto às suas decisões em controle concentrado; pode rever entendimento em novo julgamento.",
+      "B": "CORRETA. O Presidente pode editar medida provisória sobre a matéria porque, ao exercer função legislativa, não está vinculado ao efeito vinculante da decisão em ADI.",
+      "C": "INCORRETA. A decisão não vincula plenamente os três Poderes em todas as suas funções. O efeito vinculante alcança os demais órgãos do Judiciário e a Administração Pública, mas não o Legislativo em sua função típica.",
+      "D": "INCORRETA. A vinculação alcança a Administração Pública direta e indireta, não apenas a direta, nas esferas federal, estadual e municipal."
+    },
+    "trap": "A decisão em ADI vincula Judiciário (exceto o próprio STF) e Administração direta e indireta. Não vincula o Legislativo quando exerce função típica de legislar; essa distinção evita a fossilização da Constituição.",
+    "vade": "Vade Mecum: Constituição Federal → arts. 62 e 102, § 2º. Jurisprudência: STF, Rcl 2.617 AgR e entendimento sobre não vinculação do legislador em sua função típica.",
+    "example": "O STF declara inconstitucional uma lei federal em ADI. O Presidente, se presentes os requisitos do art. 62, pode editar medida provisória sobre o tema, pois atua em função legislativa, que não fica vinculada ao julgamento anterior como a Administração Pública.",
+    "status": "Fundamentação conferida no texto constitucional e na jurisprudência do STF. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "39-13": {
+    "title": "Súmula vinculante não vincula o STF nem o Poder Legislativo em sua função típica",
+    "subject": "Direito Constitucional",
+    "correct": "A",
+    "summary": "A súmula vinculante obriga os demais órgãos do Poder Judiciário e a Administração Pública direta e indireta, em todas as esferas federativas. Não vincula o próprio STF, que pode revisar ou cancelar o enunciado, nem o Poder Legislativo quando exerce sua função típica de legislar.",
+    "basis": "Constituição Federal, art. 103-A, caput: o STF pode aprovar súmula vinculante, que terá efeito vinculante em relação aos demais órgãos do Poder Judiciário e à Administração Pública direta e indireta, nas esferas federal, estadual e municipal, podendo proceder à revisão ou cancelamento. A vinculação não alcança o próprio STF nem o Legislativo no exercício de sua função típica de produção normativa.",
+    "correctReason": "O primeiro advogado erra ao afirmar que a súmula vincula todas as estruturas estatais, exceto o STF, pois também não vincula o Legislativo quando legisla. O segundo erra ao afirmar que o STF fica vinculado ao próprio enunciado. O STF pode revisar ou cancelar a súmula, e o Legislativo pode editar lei em sentido contrário, respeitada a Constituição.",
+    "alternatives": {
+      "A": "CORRETA. A súmula vinculante não vincula o próprio STF nem o Poder Legislativo em sua função típica de legislar.",
+      "B": "INCORRETA. O STJ está vinculado à súmula vinculante porque integra o Poder Judiciário. A exceção é o próprio STF e o Legislativo na função típica.",
+      "C": "INCORRETA. A súmula vinculante não vincula todas as estruturas estatais de poder. O Poder Legislativo, ao exercer função típica, não fica vinculado.",
+      "D": "INCORRETA. A rigidez constitucional não transforma a súmula em norma que vincula o próprio STF. O Tribunal pode revisar ou cancelar o enunciado, conforme art. 103-A."
+    },
+    "trap": "Não confunda efeito vinculante com imutabilidade. O STF pode revisar a súmula; o Legislativo pode editar nova lei. Vinculam-se os demais órgãos do Judiciário e a Administração Pública direta e indireta.",
+    "vade": "Vade Mecum: Constituição Federal → art. 103-A, caput e §§ 1º a 3º. A paginação varia conforme a edição.",
+    "example": "O STF aprova súmula vinculante sobre determinada matéria. Tribunais e órgãos administrativos devem observá-la, mas o próprio STF pode revisá-la e o Congresso pode editar nova lei, desde que respeite a Constituição.",
+    "status": "Fundamentação conferida no art. 103-A da Constituição Federal. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "39-14": {
+    "title": "ADC não admite como objeto lei municipal",
+    "subject": "Direito Constitucional",
+    "correct": "C",
+    "summary": "A ação declaratória de constitucionalidade perante o STF tem como objeto lei ou ato normativo federal. Lei municipal não pode ser objeto de ADC, ainda que haja controvérsia judicial relevante e insegurança jurídica. A Mesa do Senado tem legitimidade para propor ADC, mas o objeto descrito é inadequado para essa ação.",
+    "basis": "Constituição Federal, art. 102, I, a: compete ao STF processar e julgar ADI de lei ou ato normativo federal ou estadual e ADC de lei ou ato normativo federal. Art. 103, II: a Mesa do Senado Federal é legitimada para propor ADI e ADC. Art. 102, § 2º: decisões definitivas de mérito em ADI e ADC produzem eficácia erga omnes e efeito vinculante.",
+    "correctReason": "A Mesa do Senado Federal possui legitimidade ativa para propor ADC, mas o objeto da ação é uma lei municipal. A Constituição limita a ADC no STF a lei ou ato normativo federal. A lei municipal não pode ser objeto dessa ação específica, embora possa ser questionada em controle difuso ou, presentes os requisitos, por ADPF.",
+    "alternatives": {
+      "A": "INCORRETA. Decisões definitivas de mérito em ADC produzem eficácia erga omnes e efeito vinculante, conforme art. 102, § 2º. O problema não é a ausência desses efeitos.",
+      "B": "INCORRETA. A Mesa do Senado Federal está expressamente no rol de legitimados do art. 103, II, da Constituição.",
+      "C": "CORRETA. A ADC no STF só pode ter por objeto lei ou ato normativo federal; lei municipal não se enquadra no art. 102, I, a.",
+      "D": "INCORRETA. A lei municipal não pode ser objeto de ADC, mas não está limitada exclusivamente ao controle difuso. Pode haver controle concentrado por ADPF, se presentes seus pressupostos."
+    },
+    "trap": "ADI e ADC não têm o mesmo objeto: ADI no STF pode impugnar lei federal ou estadual; ADC só lei federal. Lei municipal não cabe em ADC, mas pode ser objeto de controle difuso ou ADPF.",
+    "vade": "Vade Mecum: Constituição Federal → arts. 102, I, a e § 2º; 103, II. A paginação varia conforme a edição.",
+    "example": "Se vários tribunais divergem sobre lei municipal, a Mesa do Senado pode até ser legitimada para ADC, mas não pode usar essa ação contra a lei municipal. Deve avaliar outros instrumentos de controle, como ADPF, se preenchidos os requisitos.",
+    "status": "Fundamentação conferida na Constituição Federal. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "39-15": {
+    "title": "Perda do mandato de governador que assume cargo na Administração indireta",
+    "subject": "Direito Constitucional",
+    "correct": "A",
+    "summary": "O Governador perde o mandato se assumir outro cargo ou função na Administração Pública direta ou indireta, ressalvada a posse em cargo público por concurso e observadas as regras do art. 38 da Constituição. A presidência de sociedade de economia mista, como a Petrobras, integra a Administração indireta e é incompatível com a manutenção do mandato de governador.",
+    "basis": "Constituição Federal, art. 28, § 1º: perderá o mandato o Governador que assumir outro cargo ou função na Administração Pública direta ou indireta, ressalvada a posse em virtude de concurso público e observado o disposto no art. 38, I, IV e V. Constituição Federal, art. 37, XIX: sociedades de economia mista integram a Administração indireta e dependem de autorização legal para sua instituição.",
+    "correctReason": "A Petrobras é sociedade de economia mista federal e integra a Administração indireta. Se Bento, ainda no mandato de Governador, assumir a presidência da empresa, incide a vedação do art. 28, § 1º, da Constituição e ele perderá o mandato. A exceção constitucional refere-se à posse em cargo público por concurso, não à nomeação para presidência de sociedade de economia mista.",
+    "alternatives": {
+      "A": "CORRETA. Assumir a presidência da Petrobras, sociedade de economia mista integrante da Administração indireta, implica perda do mandato de Governador, conforme art. 28, § 1º.",
+      "B": "INCORRETA. A Constituição não prevê licença do mandato de Governador para assumir outro cargo na Administração indireta com possibilidade de retorno. A regra é perda do mandato.",
+      "C": "INCORRETA. Não é possível acumular os dois cargos mediante opção remuneratória. A vedação é de exercício simultâneo, e não apenas de recebimento de remunerações.",
+      "D": "INCORRETA. A diplomação não cria impedimento absoluto para assumir qualquer cargo após renunciar. A questão é a perda do mandato caso assuma outro cargo enquanto ainda for Governador."
+    },
+    "trap": "A regra alcança Administração direta e indireta. Petrobras é sociedade de economia mista, logo integra a Administração indireta. Não confunda com exceção de posse em cargo público obtido por concurso.",
+    "vade": "Vade Mecum: Constituição Federal → arts. 28, § 1º; 37, XIX; e 38, I, IV e V. A paginação varia conforme a edição.",
+    "example": "Um Governador recebe convite para presidir empresa pública ou sociedade de economia mista. Se assumir o cargo durante o mandato, perde o mandato de Governador, salvo a exceção constitucional de posse em cargo obtido por concurso.",
+    "status": "Fundamentação conferida na Constituição Federal e na natureza jurídica da sociedade de economia mista. Gabarito definitivo do caderno Tipo 1: A."
   }
 }
