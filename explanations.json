@@ -4354,78 +4354,89 @@
     "status": "Fundamentação conferida no CPC e na CLT. Gabarito definitivo do caderno Tipo 1: C."
   },
   "40-1": {
-    "title": "Contrato de associação do advogado",
-    "subject": "Ética",
+    "title": "Contrato de associação entre advogado e sociedade",
+    "subject": "Ética e Estatuto da Advocacia",
     "correct": "B",
-    "summary": "O advogado associado mantém autonomia profissional e pode contratar com mais de uma sociedade. O instrumento de associação deve ser averbado no registro da sociedade perante o Conselho Seccional competente.",
-    "basis": "Provimento CFOAB 169/2015, art. 5º: admite associação a uma ou mais sociedades e determina averbação do contrato no Registro de Sociedades de Advogados perante o respectivo Conselho Seccional. Art. 6º: contrato de natureza civil e partilha dos resultados.",
-    "correctReason": "A alternativa B reproduz a exigência formal do art. 5º do Provimento 169/2015: averbação no registro da sociedade perante o Conselho Seccional em cuja estrutura registral ela está inscrita.",
+    "summary": "O contrato de associação pode ser geral ou limitado a uma causa ou trabalho específico. Deve ser registrado no Conselho Seccional da OAB da base territorial em que está sediada a sociedade participante.",
+    "basis": "Lei 8.906/1994 (Estatuto da Advocacia), arts. 17-A e 17-B, caput e parágrafo único, especialmente inciso III. O art. 17-B determina o registro no Conselho Seccional da OAB da base territorial da sede da sociedade. A Lei 14.365/2022 incluiu essas regras.",
+    "correctReason": "A alternativa B reproduz a regra expressa do art. 17-B: o contrato próprio de associação deve ser registrado no Conselho Seccional da OAB em cuja base territorial tiver sede a sociedade de advogados que dele participar.",
     "alternatives": {
-      "A": "INCORRETA. A associação pode ser ajustada para colaboração profissional e não precisa ficar limitada a uma causa específica. A existência de vínculo empregatício depende dos elementos concretos de subordinação, pessoalidade, habitualidade e onerosidade, não de uma proibição absoluta de contrato geral.",
-      "B": "CORRETA. O art. 5º do Provimento 169/2015 exige averbação do contrato de associação no Registro de Sociedades de Advogados perante o Conselho Seccional respectivo.",
-      "C": "INCORRETA. O contrato deve estabelecer a forma de participação nos resultados e a divisão dos honorários; não autoriza simplesmente deslocar riscos de modo incompatível com a natureza civil da associação.",
-      "D": "INCORRETA. O art. 5º permite expressamente que o advogado associado participe de uma ou mais sociedades, observados os deveres de comunicação e os conflitos de interesses."
+      "A": "INCORRETA. O contrato pode ter caráter geral ou restringir-se a determinada causa ou trabalho. A alternativa elimina indevidamente a possibilidade de contrato geral. Fundamento: art. 17-B, caput, do Estatuto.",
+      "B": "CORRETA. O registro deve ocorrer no Conselho Seccional da OAB da base territorial em que está sediada a sociedade participante. Fundamento: art. 17-B, caput.",
+      "C": "INCORRETA. A lei veda que a totalidade dos riscos ou das receitas seja atribuída exclusivamente a apenas uma das partes. A repartição deve ser pactuada entre sociedade e advogado associado. Fundamento: art. 17-B, parágrafo único, III.",
+      "D": "INCORRETA. O art. 17-A permite que o advogado se associe a uma ou mais sociedades de advogados ou sociedades unipessoais. A alternativa cria proibição territorial que não consta do dispositivo."
     },
-    "trap": "A FGV mistura as regras dos sócios com as do advogado associado. Sócio e associado não são a mesma figura: o associado pode ter contratos com mais de uma sociedade.",
-    "vade": "Vade Mecum: Estatuto da OAB, art. 15; Regulamento Geral, art. 39; Provimento CFOAB 169/2015, arts. 5º a 7º. A paginação varia conforme a edição.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
+    "trap": "A FGV troca três detalhes do art. 17-B: contrato geral ou específico, local do registro e repartição dos riscos/receitas. Leia o texto legal com atenção e não confunda associação com vínculo de emprego.",
+    "vade": "Vade Mecum: Lei 8.906/1994 (Estatuto da Advocacia), arts. 17-A e 17-B. Atenção à redação incluída pela Lei 14.365/2022. A paginação varia conforme a edição.",
+    "status": "Fundamentação conferida no texto legal atualizado e compatível com o gabarito do caderno Tipo 1. Gabarito: B."
   },
   "40-2": {
-    "title": "Duração do mandato profissional",
-    "subject": "Ética",
+    "title": "Extinção do mandato pelo decurso do tempo",
+    "subject": "Ética e Estatuto da Advocacia",
     "correct": "C",
-    "summary": "O mandato judicial ou extrajudicial não termina apenas porque muitos anos se passaram. A regra ética admite que ele se encerre pelo decurso do tempo quando houver prazo expressamente consignado no instrumento.",
-    "basis": "Código de Ética e Disciplina da OAB, art. 16: o mandato judicial ou extrajudicial não se extingue pelo decurso de tempo, salvo se consignado no respectivo instrumento. Código Civil, art. 682, IV, prevê o término do prazo ou a conclusão do negócio como causas de cessação do mandato, devendo a questão ser lida à luz da regra profissional específica.",
-    "correctReason": "O enunciado destaca que as atividades contratadas continuam necessárias e não informa prazo final no instrumento. Assim, o simples transcurso de mais de vinte anos não extingue o mandato. A ressalva é a existência de prazo estipulado.",
+    "summary": "O simples decurso de mais de vinte anos não extingue automaticamente o mandato quando não foi estipulado prazo e o negócio para o qual os poderes foram conferidos ainda exige atuação. O mandato termina pelo prazo estipulado ou pela conclusão do negócio, entre outras causas legais.",
+    "basis": "Código Civil (Lei 10.406/2002), art. 682, especialmente inciso IV: o mandato cessa pelo término do prazo ou pela conclusão do negócio. A regra não estabelece prazo máximo geral de validade para todo mandato.",
+    "correctReason": "O enunciado informa que as atividades continuam necessárias e não aponta prazo contratual. Sem prazo convencionado e sem conclusão do negócio, o mandato não se extingue apenas porque passaram vinte anos. A alternativa C ressalva corretamente que o mandato termina se houver prazo consignado no instrumento.",
     "alternatives": {
-      "A": "INCORRETA. Não há extinção automática pelo simples decurso do tempo; a regra especial do art. 16 do Código de Ética protege a continuidade do mandato quando não foi fixado prazo.",
-      "B": "INCORRETA. O prazo pode ser previsto no instrumento. O art. 16 não proíbe estipulação de prazo; ao contrário, ressalva essa hipótese.",
-      "C": "CORRETA. O mandato permanece eficaz apesar do tempo decorrido, salvo se o instrumento tiver consignado prazo.",
-      "D": "INCORRETA. É possível estipular prazo para o mandato; a alternativa erra ao afirmar que essa estipulação seria vedada."
+      "A": "INCORRETA. Não existe regra geral segundo a qual todo mandato se extingue pelo simples decurso do tempo, salvo estipulação em contrário. O art. 682, IV, prevê o término do prazo que tenha sido estabelecido.",
+      "B": "INCORRETA. O prazo pode ser estipulado no instrumento; a lei não proíbe essa previsão. O art. 682, IV, reconhece expressamente o término do prazo como causa de extinção.",
+      "C": "CORRETA. Sem prazo estipulado e enquanto o negócio não estiver concluído, o mero transcurso do tempo não extingue o mandato. Se houver prazo no instrumento, seu término extingue o mandato, conforme art. 682, IV, do Código Civil.",
+      "D": "INCORRETA. É possível estipular prazo para o mandato. A alternativa erra ao afirmar que essa estipulação seria vedada."
     },
-    "trap": "Não confunda mandato sem prazo com mandato eterno: a regra é que o tempo, sozinho, não o extingue; mas o instrumento pode fixar prazo e o negócio pode ser concluído.",
-    "vade": "Vade Mecum: Código de Ética e Disciplina da OAB, art. 16; Código Civil, art. 682, IV. Procure também a parte de Ética Profissional.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
+    "trap": "A banca tenta induzir a criação de um prazo máximo que o Código Civil não prevê. Diferencie o simples passar do tempo do término de prazo expressamente convencionado ou da conclusão do negócio.",
+    "vade": "Vade Mecum: Código Civil, arts. 653 e seguintes (mandato), especialmente art. 682, IV. A paginação varia conforme a edição.",
+    "status": "Fundamentação conferida no Código Civil e compatível com o gabarito do caderno Tipo 1. Gabarito: C."
   },
   "40-3": {
-    "title": "Prisão em flagrante de advogada no exercício profissional",
-    "subject": "Ética",
+    "title": "Prerrogativa do advogado preso em flagrante",
+    "subject": "Ética e Estatuto da Advocacia",
     "correct": "A",
-    "summary": "Quando a prisão em flagrante decorre de motivo ligado ao exercício da advocacia, a presença de representante da OAB é prerrogativa legal para a lavratura do auto, sob pena de nulidade.",
-    "basis": "Lei 8.906/1994 (Estatuto da Advocacia), art. 7º, IV: assegura a presença de representante da OAB quando o advogado é preso em flagrante por motivo ligado ao exercício da advocacia, para a lavratura do auto, sob pena de nulidade e observadas as demais condições legais.",
-    "correctReason": "O enunciado informa expressamente que a investigação e o flagrante estão ligados ao exercício da advocacia. Por isso, incide a prerrogativa de acompanhamento por representante da OAB durante a lavratura do auto.",
+    "summary": "Quando o advogado é preso em flagrante por motivo ligado ao exercício da advocacia, deve haver representante da OAB para acompanhar a lavratura do auto, sob pena de nulidade. A prerrogativa não se estende indistintamente a qualquer crime sem relação com a profissão.",
+    "basis": "Lei 8.906/1994 (Estatuto da Advocacia), art. 7º, IV. O § 3º do mesmo artigo também estabelece condição específica para prisão em flagrante por motivo de exercício profissional: crime inafiançável, observado o inciso IV.",
+    "correctReason": "O enunciado descreve expressamente prisão em flagrante por crime supostamente praticado por motivo ligado ao exercício da advocacia. Incide, portanto, o art. 7º, IV, que assegura a presença de representante da OAB na lavratura do auto, sob pena de nulidade.",
     "alternatives": {
-      "A": "CORRETA. É a prerrogativa prevista no art. 7º, IV, do Estatuto da Advocacia para flagrante relacionado ao exercício profissional.",
-      "B": "INCORRETA. A igualdade não elimina prerrogativas profissionais previstas em lei. A situação descrita atrai expressamente a proteção do Estatuto.",
-      "C": "INCORRETA. A prerrogativa não se aplica indistintamente a todo e qualquer crime cometido por advogado; o texto legal exige motivo ligado ao exercício da advocacia.",
-      "D": "INCORRETA. A lei assegura a presença de representante da OAB. A alternativa não pode substituir essa garantia por representante da Defensoria Pública."
+      "A": "CORRETA. Reproduz a prerrogativa do art. 7º, IV, do Estatuto: presença de representante da OAB quando o flagrante tiver motivo ligado ao exercício da advocacia, sob pena de nulidade.",
+      "B": "INCORRETA. A igualdade não elimina prerrogativas profissionais previstas em lei. O Estatuto assegura expressamente a proteção descrita no enunciado.",
+      "C": "INCORRETA. A prerrogativa do inciso IV não vale para todo e qualquer crime cometido por advogado. A lei exige que a prisão em flagrante decorra de motivo ligado ao exercício da advocacia. Nos demais casos, há comunicação expressa à Seccional.",
+      "D": "INCORRETA. O dispositivo exige representante da OAB; não prevê substituição por representante da Defensoria Pública. As funções institucionais são distintas."
     },
-    "trap": "A expressão decisiva é “por motivo ligado ao exercício da advocacia”. Sem esse vínculo, não se pode generalizar a prerrogativa para qualquer flagrante.",
-    "vade": "Vade Mecum: Lei 8.906/1994 (Estatuto da Advocacia), art. 7º, IV. Confira também os parágrafos do art. 7º relativos às prerrogativas.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
+    "trap": "A expressão decisiva é 'por motivo ligado ao exercício da advocacia'. Não transforme a prerrogativa específica em imunidade ou privilégio automático para qualquer prisão de advogado.",
+    "vade": "Vade Mecum: Lei 8.906/1994, art. 7º, IV e § 3º. Confira também as demais prerrogativas do art. 7º. A paginação varia conforme a edição.",
+    "status": "Fundamentação conferida no Estatuto da Advocacia atualizado e compatível com o gabarito do caderno Tipo 1. Gabarito: A."
   },
   "40-4": {
-    "title": "Exercício simultâneo da advocacia e contabilidade",
-    "subject": "Ética",
+    "title": "Exercício simultâneo da advocacia e da contabilidade e publicidade",
+    "subject": "Ética e Estatuto da Advocacia",
     "correct": "C",
-    "summary": "A atividade de contador não está, por si só, entre as hipóteses legais de incompatibilidade com a advocacia. O problema está na publicidade conjunta dos serviços de advocacia com outra atividade profissional, que é vedada.",
-    "basis": "Lei 8.906/1994, art. 1º, § 3º: é vedada a divulgação da advocacia em conjunto com outra atividade. As incompatibilidades estão no art. 28 e não incluem genericamente a profissão de contador. O Código de Ética e Disciplina também disciplina a publicidade profissional nos arts. 39 a 47.",
-    "correctReason": "Pedro pode exercer as duas profissões se não houver outra causa concreta de incompatibilidade ou impedimento. Contudo, não pode anunciar conjuntamente serviços contábeis e advocatícios. A alternativa C separa corretamente a possibilidade de exercício simultâneo da vedação de publicidade conjunta.",
+    "summary": "A atividade de contador não aparece, por si só, entre as hipóteses legais de incompatibilidade com a advocacia. Entretanto, o advogado não pode divulgar conjuntamente os serviços advocatícios e outra atividade profissional, ainda que sejam complementares ou afins.",
+    "basis": "Lei 8.906/1994, arts. 27 e 28 (impedimento e incompatibilidade); Provimento CFOAB 205/2021, art. 8º, que veda vincular serviços advocatícios a outras atividades ou fazer divulgação conjunta, salvo magistério.",
+    "correctReason": "Pedro pode exercer a contabilidade concomitantemente com a advocacia, desde que não exista outra hipótese concreta de impedimento ou incompatibilidade. O obstáculo apresentado pela questão está na publicidade: o art. 8º do Provimento 205/2021 proíbe a divulgação conjunta das atividades. Por isso, a alternativa C é a correta.",
     "alternatives": {
-      "A": "INCORRETA. A contabilidade não aparece, por si só, no rol de atividades incompatíveis do art. 28 do Estatuto da OAB.",
-      "B": "INCORRETA. A divulgação conjunta é vedada pelo art. 1º, § 3º, do Estatuto, mesmo que o meio de publicidade utilizado não seja ostensivo.",
-      "C": "CORRETA. O exercício concomitante não é genericamente proibido, mas a divulgação conjunta das duas profissões não é permitida.",
-      "D": "INCORRETA. Mala direta, panfletagem e métodos de captação ativa de clientela não são autorizados como forma de publicidade da advocacia; além disso, a alternativa tenta separar artificialmente a divulgação dos serviços."
+      "A": "INCORRETA. A contabilidade não está incluída, por si só, no rol de atividades incompatíveis do art. 28 do Estatuto da Advocacia. A incompatibilidade depende das hipóteses legais, não de qualquer outra profissão exercida pelo advogado.",
+      "B": "INCORRETA. Embora não haja incompatibilidade automática entre as profissões, a divulgação conjunta é vedada pelo art. 8º do Provimento 205/2021. A alternativa tenta validar a publicidade conjunta por limitar os meios de divulgação, mas a proibição recai sobre a vinculação das atividades.",
+      "C": "CORRETA. Distingue corretamente o exercício simultâneo das atividades da forma de publicidade: o exercício pode ser possível, mas não se pode divulgar advocacia e contabilidade em conjunto. Fundamento: art. 8º do Provimento 205/2021.",
+      "D": "INCORRETA. A distribuição indiscriminada de panfletos ou material publicitário em locais públicos para captação de clientela não é autorizada. O art. 3º, V, do Provimento 205/2021 veda essa prática, ressalvadas as hipóteses normativas."
     },
-    "trap": "A banca testa a diferença entre incompatibilidade para exercer a advocacia e vedação ética de publicidade conjunta. Não transforme uma regra de publicidade em proibição de exercer duas profissões.",
-    "vade": "Vade Mecum: Lei 8.906/1994, arts. 1º, § 3º, e 27 a 30; Código de Ética e Disciplina da OAB, arts. 39 a 47.",
-    "status": "Gabarito definitivo oficial do 40º Exame, Tipo 1, conferido diretamente no PDF do Conselho Federal da OAB. Fundamentação jurídica cadastrada; revisão individual de cada alternativa ainda deve ser concluída antes de marcar como revisão integral."
+    "trap": "Não confunda incompatibilidade profissional com vedação de publicidade conjunta. A questão cobra duas análises diferentes: primeiro, se contador pode também advogar; depois, como pode divulgar a advocacia.",
+    "vade": "Vade Mecum: Lei 8.906/1994, arts. 27 e 28; Provimento CFOAB 205/2021, arts. 3º, V, e 8º. A paginação varia conforme a edição.",
+    "status": "Fundamentação conferida no Estatuto da Advocacia e no Provimento CFOAB 205/2021, compatível com o gabarito do caderno Tipo 1. Gabarito: C."
   },
   "40-5": {
-    "title": "Questão anulada pela OAB",
+    "title": "Questão anulada — competência para elaboração das listas",
+    "subject": "Ética e Estatuto da Advocacia",
     "correct": "ANULADA",
-    "summary": "A questão 5 do caderno Tipo 1 da 40ª edição foi anulada no gabarito definitivo oficial. Ela não deve ser contabilizada como acerto ou erro no aplicativo.",
-    "status": "Questão anulada no gabarito definitivo oficial do Conselho Federal da OAB (Tipo 1, 24/03/2024). A questão não deve ser contabilizada como erro."
+    "summary": "A questão foi anulada pela banca examinadora. Assim, não há alternativa única a ser tratada como resposta correta para fins de pontuação.",
+    "basis": "Gabarito definitivo do 40º Exame de Ordem, caderno Tipo 1. A anulação decorre do ato da banca no resultado definitivo; não se deve atribuir uma alternativa como correta no treinamento.",
+    "correctReason": "Como a FGV anulou a questão, ela deve ser identificada no aplicativo como anulada e não pode gerar erro ou acerto individual do candidato. O sistema deve respeitar a pontuação atribuída a todos.",
+    "alternatives": {
+      "A": "NÃO APLICÁVEL. A questão foi anulada pela banca.",
+      "B": "NÃO APLICÁVEL. A questão foi anulada pela banca.",
+      "C": "NÃO APLICÁVEL. A questão foi anulada pela banca.",
+      "D": "NÃO APLICÁVEL. A questão foi anulada pela banca."
+    },
+    "trap": "Em prova anulada, o candidato recebe a pontuação correspondente conforme as regras do exame. Não memorize uma das alternativas como gabarito.",
+    "vade": "Para fins de estudo, consulte as regras constitucionais e legais sobre composição dos tribunais e participação da OAB no quinto constitucional. Esta questão, porém, deve permanecer marcada como ANULADA no simulado.",
+    "status": "Anulação conferida no gabarito definitivo do 40º Exame, caderno Tipo 1. Não contabilizar como questão errada."
   },
   "40-6": {
     "title": "Incompatibilidade da atividade policial com a advocacia pro bono",
