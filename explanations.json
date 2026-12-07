@@ -3308,5 +3308,95 @@
     "vade": "Vade Mecum: Constituição Federal → art. 17, § 1º; Lei 9.504/1997 → arts. 7º e 8º. Jurisprudência: STF, ADI 2.530. A paginação varia conforme a edição.",
     "example": "Uma deputada busca reeleição, mas não é escolhida na convenção do partido. Ela não tem direito automático à candidatura: a escolha segue as regras partidárias, respeitados os limites legais.",
     "status": "Fundamentação conferida na Constituição, na Lei das Eleições e na ADI 2.530 do STF. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "39-21": {
+    "title": "Prova do texto e da vigência da lei estrangeira",
+    "subject": "Direito Internacional",
+    "correct": "B",
+    "summary": "Quando uma parte invoca lei estrangeira e o juiz não conhece seu conteúdo, o magistrado pode exigir de quem a invoca prova do texto e da vigência. A aplicação da lei estrangeira não viola, por si só, a ordem pública nem depende da concordância da parte contrária.",
+    "basis": "LINDB, art. 14: não conhecendo a lei estrangeira, poderá o juiz exigir de quem a invoca prova do texto e da vigência. LINDB, art. 17: leis, atos e sentenças de outro país, bem como declarações de vontade, não terão eficácia no Brasil quando ofenderem a soberania nacional, a ordem pública e os bons costumes.",
+    "correctReason": "A sociedade empresária invocou lei estrangeira para fundamentar sua pretensão. O art. 14 da LINDB permite ao juiz, se não conhecer a lei estrangeira, exigir da parte que a invoca prova do texto e de sua vigência. A regra não condiciona a alegação à concordância da parte contrária e não presume ofensa à ordem pública.",
+    "alternatives": {
+      "A": "INCORRETA. A invocação de lei estrangeira não viola automaticamente a ordem pública. A ordem pública é limite à eficácia da lei estrangeira quando houver incompatibilidade concreta, conforme art. 17 da LINDB.",
+      "B": "CORRETA. É a regra expressa do art. 14 da LINDB: o juiz que não conhece a lei estrangeira pode exigir prova do texto e da vigência de quem a invoca.",
+      "C": "INCORRETA. A aplicação da lei estrangeira não depende da concordância da parte contrária. A lei aplicável é determinada pelas regras de Direito Internacional Privado.",
+      "D": "INCORRETA. A LINDB permite expressamente que o juiz transfira à parte que invoca a lei estrangeira o ônus de comprovar seu texto e sua vigência."
+    },
+    "trap": "Não confunda prova da lei estrangeira com prova dos fatos. Se o juiz não conhece a lei estrangeira, pode exigir da parte que a invoca a prova do texto e da vigência (art. 14 da LINDB).",
+    "vade": "Vade Mecum: LINDB (Decreto-Lei 4.657/1942) → arts. 14 e 17. A paginação varia conforme a edição.",
+    "example": "Em ação no Brasil, uma empresa sustenta que contrato é regido por lei estrangeira. Se o juiz não conhece essa legislação, pode exigir que a empresa apresente o texto legal e demonstre que estava vigente.",
+    "status": "Fundamentação conferida na LINDB. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "39-22": {
+    "title": "Competência da Justiça brasileira por acidente ocorrido no Brasil",
+    "subject": "Direito Internacional",
+    "correct": "A",
+    "summary": "A Justiça brasileira tem jurisdição para processar e julgar ação de reparação quando o fundamento é fato ocorrido no Brasil, independentemente da nacionalidade da empresa ré ou da vítima. A competência internacional concorrente decorre diretamente do art. 21, III, do CPC.",
+    "basis": "Código de Processo Civil, art. 21, III: compete à autoridade judiciária brasileira processar e julgar as ações cujo fundamento seja fato ocorrido ou ato praticado no Brasil. Art. 21, I: também há jurisdição brasileira quando o réu, qualquer que seja sua nacionalidade, estiver domiciliado no Brasil. Art. 22: prevê hipóteses adicionais de jurisdição brasileira, como relações de consumo e alimentos.",
+    "correctReason": "O acidente aéreo ocorreu em território brasileiro. A ação busca reparação pelos danos materiais e morais decorrentes desse fato. O art. 21, III, do CPC atribui jurisdição à autoridade brasileira quando o fundamento da ação é fato ocorrido no Brasil. A nacionalidade inglesa da empresa não afasta essa competência.",
+    "alternatives": {
+      "A": "CORRETA. O fato ocorreu no Brasil, o que atrai a jurisdição brasileira conforme art. 21, III, do CPC.",
+      "B": "INCORRETA. A nacionalidade estrangeira da empresa não afasta a jurisdição brasileira quando o fato ocorreu em território nacional.",
+      "C": "INCORRETA. A nacionalidade brasileira da vítima não é o fundamento principal da competência no caso. O critério aplicável é o local do fato, previsto no art. 21, III.",
+      "D": "INCORRETA. Não é necessário remeter a demanda à Justiça inglesa por carta rogatória. A Justiça brasileira tem jurisdição concorrente sobre o caso."
+    },
+    "trap": "A FGV tenta fazer você escolher pela nacionalidade da vítima ou da empresa. O critério é territorial: fato ocorrido no Brasil = jurisdição brasileira (CPC, art. 21, III).",
+    "vade": "Vade Mecum: Código de Processo Civil → arts. 21 e 22. A paginação varia conforme a edição.",
+    "example": "Um avião de empresa estrangeira colide com aeronave brasileira em território nacional. As famílias das vítimas podem ajuizar ação reparatória no Brasil, pois o fato que fundamenta a demanda ocorreu aqui.",
+    "status": "Fundamentação conferida no Código de Processo Civil. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "39-23": {
+    "title": "Medida provisória para abertura de crédito extraordinário",
+    "subject": "Direito Constitucional",
+    "correct": "C",
+    "summary": "A Constituição veda medida provisória sobre PPA, LDO, orçamento e créditos adicionais e suplementares, mas ressalva a abertura de crédito extraordinário. Essa exceção só é admitida para despesas imprevisíveis e urgentes, como guerra, comoção interna ou calamidade pública.",
+    "basis": "Constituição Federal, art. 62, § 1º, I, d: veda medidas provisórias sobre PPA, LDO, orçamento e créditos adicionais e suplementares, ressalvado o art. 167, § 3º. Art. 167, § 3º: abertura de crédito extraordinário somente para despesas imprevisíveis e urgentes, como as decorrentes de guerra, comoção interna ou calamidade pública. Art. 62, caput: medida provisória exige relevância e urgência.",
+    "correctReason": "A medida provisória não pode instituir PPA, LDO ou LOA nem abrir créditos suplementares ou especiais. A exceção constitucional é a abertura de crédito extraordinário, mas apenas para despesas imprevisíveis e urgentes, como guerra, comoção interna ou calamidade pública. A alternativa C reproduz o art. 167, § 3º.",
+    "alternatives": {
+      "A": "INCORRETA. A exceção não é para créditos suplementares ou especiais destinados apenas à saúde e educação. A Constituição ressalva exclusivamente a abertura de crédito extraordinário nas condições do art. 167, § 3º.",
+      "B": "INCORRETA. A MP não pode instituir LDO ou LOA; ambas estão expressamente vedadas pelo art. 62, § 1º, I, d.",
+      "C": "CORRETA. O crédito extraordinário por medida provisória exige despesa imprevisível e urgente, nas hipóteses exemplificadas pelo art. 167, § 3º.",
+      "D": "INCORRETA. A aprovação pelo Congresso não afasta as vedações materiais do art. 62, § 1º. A MP não pode tratar de qualquer matéria orçamentária."
+    },
+    "trap": "Decore a exceção: MP não pode tratar de PPA, LDO, LOA, créditos suplementares ou especiais. Pode abrir crédito extraordinário, mas somente para despesa imprevisível e urgente (art. 167, § 3º).",
+    "vade": "Vade Mecum: Constituição Federal → arts. 62, § 1º, I, d, e 167, § 3º. A paginação varia conforme a edição.",
+    "example": "Diante de calamidade pública que exige despesas imprevisíveis e urgentes, o Chefe do Executivo pode abrir crédito extraordinário por medida provisória. Não pode usar MP para instituir a LOA ou abrir crédito suplementar comum.",
+    "status": "Fundamentação conferida na Constituição Federal. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "39-24": {
+    "title": "Transferência especial de emenda parlamentar individual",
+    "subject": "Direito Constitucional",
+    "correct": "A",
+    "summary": "A transferência especial permite que recursos de emendas individuais impositivas sejam repassados diretamente a Estados, Distrito Federal ou Municípios, independentemente de convênio ou instrumento congênere. Os recursos passam a pertencer ao ente beneficiado no momento da transferência financeira e devem ser aplicados em programações finalísticas de sua competência.",
+    "basis": "Constituição Federal, art. 166-A, caput, I: emendas individuais impositivas podem alocar recursos a Estados, DF e Municípios por transferência especial ou transferência com finalidade definida. Art. 166-A, § 2º, I: na transferência especial, os recursos são repassados diretamente ao ente beneficiado, independentemente de convênio ou instrumento congênere. § 2º, II: os recursos pertencem ao ente no ato da transferência financeira. § 2º, III: devem ser aplicados em programações finalísticas das áreas de competência do Poder Executivo beneficiado.",
+    "correctReason": "José deseja transferir recursos de sua emenda individual diretamente ao Município Alfa, sem convênio. Essa é exatamente a modalidade de transferência especial, prevista no art. 166-A, I e § 2º, I, da Constituição. A transferência com finalidade definida, por sua vez, exige destinação previamente estabelecida.",
+    "alternatives": {
+      "A": "CORRETA. A transferência especial repassa diretamente os recursos ao Município, independentemente de convênio ou instrumento congênere.",
+      "B": "INCORRETA. A transferência com finalidade definida exige vinculação da aplicação dos recursos à programação estabelecida na emenda, não sendo a modalidade descrita no enunciado.",
+      "C": "INCORRETA. “Transferência individual” não é a denominação constitucional da modalidade. A Constituição prevê transferência especial e transferência com finalidade definida.",
+      "D": "INCORRETA. “Transferência extraordinária” não é a modalidade prevista no art. 166-A para repasse de emenda individual impositiva."
+    },
+    "trap": "A diferença: transferência especial = repasse direto, sem convênio; transferência com finalidade definida = recurso vinculado à programação estabelecida. Memorize art. 166-A, § 2º, I.",
+    "vade": "Vade Mecum: Constituição Federal → art. 166-A, caput e § 2º, especialmente inciso I. A paginação varia conforme a edição.",
+    "example": "Um deputado destina emenda individual a um Município por transferência especial. O dinheiro é repassado diretamente ao ente, sem convênio, e passa a integrar sua titularidade no momento da transferência, observadas as destinações constitucionais.",
+    "status": "Fundamentação conferida no art. 166-A da Constituição Federal, incluído pela EC 105/2019. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "39-25": {
+    "title": "Responsabilidade tributária de tutor por IPTU de imóvel de menor",
+    "subject": "Direito Tributário",
+    "correct": "C",
+    "summary": "O proprietário do imóvel é contribuinte do IPTU, ainda que menor de idade. O tutor pode responder pelos tributos devidos pelo tutelado, nos termos do CTN, quando presentes os requisitos legais. A cláusula do contrato de locação que atribui ao inquilino o pagamento do IPTU não pode ser oposta ao Fisco para alterar o sujeito passivo da obrigação tributária.",
+    "basis": "Código Tributário Nacional, art. 34: contribuinte do IPTU é o proprietário do imóvel, o titular do domínio útil ou seu possuidor a qualquer título. Art. 123: convenções particulares relativas à responsabilidade pelo pagamento de tributos não podem ser opostas à Fazenda Pública para modificar a definição legal do sujeito passivo. Art. 134, II: nos casos de impossibilidade de exigência do cumprimento da obrigação principal pelo contribuinte, respondem solidariamente com este, nos atos em que intervierem ou pelas omissões de que forem responsáveis, os tutores e curadores, pelos tributos devidos por seus tutelados ou curatelados.",
+    "correctReason": "José é coproprietário do imóvel e, por isso, contribuinte do IPTU, mesmo sendo menor. João é seu tutor e pode responder nos termos do art. 134, II, do CTN, observados os pressupostos de impossibilidade de exigência do contribuinte e sua intervenção ou omissão. A cláusula do contrato que atribuiu o IPTU ao locatário não altera o sujeito passivo perante o Município, conforme art. 123. A cobrança não está prescrita, pois o crédito de 2018 foi executado em 2021, dentro do prazo de cinco anos.",
+    "alternatives": {
+      "A": "INCORRETA. O contrato de locação não pode alterar o sujeito passivo tributário perante o Município. O art. 123 do CTN impede que convenções privadas sejam opostas ao Fisco para modificar a definição legal do contribuinte.",
+      "B": "INCORRETA. José é proprietário e contribuinte do IPTU, ainda que menor. João pode responder como tutor nos limites do art. 134, II, do CTN; não é o único sujeito relacionado à obrigação.",
+      "C": "CORRETA. José responde como proprietário/contribuinte, e João pode responder como tutor, observados os requisitos do art. 134, II. A cláusula contratual não afasta a cobrança pelo Município.",
+      "D": "INCORRETA. A execução foi ajuizada em dezembro de 2021 para cobrar IPTU de 2018, portanto dentro do prazo prescricional de cinco anos previsto no art. 174 do CTN, contado da constituição definitiva do crédito."
+    },
+    "trap": "Separe contribuinte e responsável: proprietário = contribuinte (art. 34); tutor pode responder nos termos do art. 134, II; contrato privado não muda sujeito passivo perante o Fisco (art. 123). E 2018 a 2021 não ultrapassa cinco anos.",
+    "vade": "Vade Mecum: CTN → arts. 34, 123, 134, II, e 174. A paginação varia conforme a edição.",
+    "example": "Uma criança herda metade de um imóvel e seu tutor administra o bem. Mesmo que o contrato de locação diga que o inquilino pagará IPTU, o Município pode cobrar do proprietário e, preenchidos os requisitos do art. 134, do tutor responsável. O ajuste privado permite eventual regresso contra o locatário, mas não altera a obrigação perante o Fisco.",
+    "status": "Fundamentação conferida no CTN. Gabarito definitivo do caderno Tipo 1: C."
   }
 }
