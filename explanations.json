@@ -6256,5 +6256,141 @@
     "trap": "A questão cobra dois pontos ao mesmo tempo: desvio de finalidade torna o ato viciado, mas a contestação na ação expropriatória tem objeto limitado pelo art. 20 do DL 3.365/1941.",
     "vade": "Vade Mecum: Decreto-Lei 3.365/1941, art. 20. Revise também os princípios da finalidade e da legalidade administrativa.",
     "status": "Fundamentação individualizada. Gabarito cadastrado: C."
+  },
+  "41-33": {
+    "title": "Preterição de candidato aprovado em concurso anterior",
+    "subject": "Direito Administrativo",
+    "correct": "C",
+    "summary": "O candidato aprovado dentro do número de vagas tem direito subjetivo à nomeação. Além disso, durante a validade de concurso anterior, a abertura de novo certame e a nomeação de candidato do novo concurso podem caracterizar preterição da ordem de classificação anterior.",
+    "basis": "Constituição Federal, art. 37, II e IV; Súmula 15 do STF; STF, RE 837.311 (Tema 784), sobre direito à nomeação e preterição.",
+    "correctReason": "A alternativa C está correta. Eulália foi aprovada em 40º lugar para 50 vagas, portanto dentro do número previsto no edital. O concurso anterior ainda estava válido quando foi aberto novo certame e Carlos, aprovado no novo concurso, foi nomeado. A convocação de candidato do certame posterior, sem respeitar a prioridade dos aprovados no concurso anterior, caracteriza preterição.",
+    "alternatives": {
+      "A": "INCORRETA. A aprovação dentro do número de vagas previsto no edital gera, em regra, direito subjetivo à nomeação, e não mera expectativa.",
+      "B": "INCORRETA. O exame psicotécnico pode ser exigido quando houver previsão em lei e no edital, com critérios objetivos e possibilidade de revisão. O enunciado informa previsão legal e editalícia.",
+      "C": "CORRETA. O candidato aprovado no concurso anterior tem prioridade durante seu prazo de validade. A nomeação de candidato do novo certame pode configurar preterição.",
+      "D": "INCORRETA. A Constituição prevê validade de até dois anos, prorrogável uma vez por igual período; não exige prazo mínimo de dois anos. O edital pode fixar prazo de um ano, prorrogável por igual período."
+    },
+    "trap": "A Constituição fala em prazo máximo de dois anos, não mínimo. E aprovação dentro das vagas gera direito à nomeação; candidato de concurso novo não passa na frente do anterior válido.",
+    "vade": "Vade Mecum: Constituição Federal, art. 37, II e IV; Súmula 15 do STF. Revise STF, Tema 784.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: C."
+  },
+  "41-34": {
+    "title": "Compromisso administrativo para solução de situação contenciosa",
+    "subject": "Direito Administrativo",
+    "correct": "D",
+    "summary": "A LINDB autoriza a Administração Pública a celebrar compromisso para eliminar irregularidade, incerteza jurídica ou situação contenciosa, desde que a solução seja proporcional, equânime, eficiente e compatível com os interesses gerais.",
+    "basis": "Decreto-Lei 4.657/1942 (LINDB), art. 26, caput e § 1º; art. 20, parágrafo único.",
+    "correctReason": "A alternativa D está correta. O art. 26 da LINDB permite que a autoridade administrativa, após oitiva do órgão jurídico e, quando cabível, consulta pública, celebre compromisso para eliminar irregularidade, incerteza jurídica ou situação contenciosa. A solução deve buscar atender ao interesse geral e observar proporcionalidade, equanimidade e eficiência.",
+    "alternatives": {
+      "A": "INCORRETA. A indisponibilidade do interesse público não impede todo compromisso administrativo. A própria LINDB autoriza soluções consensuais, observados os requisitos legais.",
+      "B": "INCORRETA. O compromisso não pode conferir desoneração permanente de dever reconhecido por orientação geral. O art. 26 exige solução juridicamente adequada e não autoriza privilégio arbitrário.",
+      "C": "INCORRETA. O compromisso somente produzirá efeitos a partir de sua publicação oficial, conforme art. 26, § 1º, IV, da LINDB.",
+      "D": "CORRETA. A solução deve ser proporcional, equânime, eficiente e compatível com os interesses gerais, nos termos do art. 26 da LINDB."
+    },
+    "trap": "A LINDB permite consensualidade na Administração, mas impõe limites: interesse geral, proporcionalidade, equidade, eficiência e publicação oficial para produção de efeitos.",
+    "vade": "Vade Mecum: LINDB (Decreto-Lei 4.657/1942), art. 26, especialmente § 1º, e art. 20.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: D."
+  },
+  "41-35": {
+    "title": "Modificação de licença ambiental por norma superveniente",
+    "subject": "Direito Ambiental",
+    "correct": "D",
+    "summary": "A licença ambiental não é imutável. O órgão ambiental competente pode, mediante decisão motivada, modificar condicionantes, suspender ou cancelar licença quando ocorrer violação ou inadequação de condicionantes ou normas legais, ou superveniência de graves riscos ambientais e à saúde.",
+    "basis": "Resolução CONAMA 237/1997, art. 19, especialmente inciso I; Lei 6.938/1981, art. 9º, IV (licenciamento ambiental).",
+    "correctReason": "A alternativa D está correta. A existência de licença de operação válida não impede a Administração de adequar suas condicionantes a normas legais supervenientes. O art. 19 da Resolução CONAMA 237/1997 autoriza o órgão ambiental, mediante decisão motivada, a modificar condicionantes e medidas de controle, suspender ou cancelar licença quando presentes as hipóteses normativas.",
+    "alternatives": {
+      "A": "INCORRETA. A licença válida não torna o empreendimento imune a novas exigências legais e ambientais. As condicionantes podem ser revistas nas hipóteses previstas na regulamentação.",
+      "B": "INCORRETA. A nova exigência não anula automaticamente a licença. É necessária decisão motivada do órgão competente, observadas as hipóteses legais.",
+      "C": "INCORRETA. A licença ambiental não gera direito adquirido à manutenção indefinida de condições incompatíveis com normas ambientais supervenientes.",
+      "D": "CORRETA. O órgão ambiental pode modificar condicionantes, suspender ou cancelar licença expedida, mediante decisão motivada e nas hipóteses do art. 19 da Resolução CONAMA 237/1997."
+    },
+    "trap": "Licença ambiental válida não é licença imutável. A Administração pode rever condicionantes por decisão motivada; não há anulação automática.",
+    "vade": "Vade Mecum: Resolução CONAMA 237/1997, art. 19; Lei 6.938/1981, art. 9º, IV.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: D."
+  },
+  "41-36": {
+    "title": "Prioridade da água em situações de escassez",
+    "subject": "Direito Ambiental",
+    "correct": "C",
+    "summary": "A água é bem de domínio público, recurso natural limitado e dotado de valor econômico. Em situações de escassez, o uso prioritário dos recursos hídricos é o consumo humano e a dessedentação de animais.",
+    "basis": "Lei 9.433/1997 (Política Nacional de Recursos Hídricos), art. 1º, incisos I, II, III e VI.",
+    "correctReason": "A alternativa C está correta. O art. 1º, III, da Lei 9.433/1997 estabelece expressamente que, em situações de escassez, o uso prioritário dos recursos hídricos é o consumo humano e a dessedentação de animais, o que contempla a necessidade de água para os animais criados por Gentil.",
+    "alternatives": {
+      "A": "INCORRETA. A água é bem de domínio público, não propriedade privada do dono do imóvel onde se encontra. O uso depende das regras de gestão e, quando exigível, de outorga.",
+      "B": "INCORRETA. A água é recurso natural limitado e dotado de valor econômico, conforme art. 1º, II, da Lei 9.433/1997.",
+      "C": "CORRETA. Em situação de escassez, a prioridade legal é o consumo humano e a dessedentação de animais.",
+      "D": "INCORRETA. A gestão dos recursos hídricos deve ser descentralizada e contar com a participação do Poder Público, dos usuários e das comunidades, conforme art. 1º, VI."
+    },
+    "trap": "Decore os fundamentos da Lei das Águas: domínio público, recurso limitado, valor econômico, prioridade ao consumo humano e animais na escassez, gestão descentralizada e participativa.",
+    "vade": "Vade Mecum: Lei 9.433/1997, art. 1º, especialmente incisos I, II, III e VI.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: C."
+  },
+  "41-37": {
+    "title": "Continuidade da ação de investigação de paternidade após a morte",
+    "subject": "Direito Civil",
+    "correct": "A",
+    "summary": "A ação de contestação de paternidade é personalíssima, mas, se o marido já a tiver iniciado, os herdeiros podem prosseguir nela após sua morte. A presunção de paternidade decorrente do casamento é relativa e pode ser afastada por prova.",
+    "basis": "Código Civil, arts. 1.597, II; 1.600; e 1.601, caput e parágrafo único.",
+    "correctReason": "A alternativa A está correta. O art. 1.601 do Código Civil estabelece que cabe ao marido contestar a paternidade dos filhos nascidos de sua mulher, mas seu parágrafo único determina que, falecendo o autor, os herdeiros poderão prosseguir na ação. Otávio já havia ajuizado/contestado a ação antes de morrer, de modo que os herdeiros podem dar continuidade.",
+    "alternatives": {
+      "A": "CORRETA. O art. 1.601, parágrafo único, permite que os herdeiros prossigam na ação de contestação de paternidade já iniciada pelo marido falecido.",
+      "B": "INCORRETA. A presunção de paternidade prevista no art. 1.597 é relativa, admitindo prova em contrário; não é absoluta.",
+      "C": "INCORRETA. O adultério da mulher, por si só, não é suficiente para afastar a presunção de paternidade, conforme art. 1.600 do Código Civil.",
+      "D": "INCORRETA. A impotência para gerar, quando provada e pertinente ao período da concepção, pode ser relevante para afastar a paternidade. Não é alegação juridicamente irrelevante."
+    },
+    "trap": "Atenção ao parágrafo único do art. 1.601: a ação é personalíssima para iniciar, mas os herdeiros podem continuar se o marido já a havia proposto.",
+    "vade": "Vade Mecum: Código Civil, arts. 1.597, II, 1.600 e 1.601, especialmente parágrafo único.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: A."
+  },
+  "41-38": {
+    "title": "Renúncia ao benefício de ordem na fiança",
+    "subject": "Direito Civil",
+    "correct": "D",
+    "summary": "O fiador que renuncia expressamente ao benefício de ordem não pode exigir que primeiro sejam executados os bens do devedor principal. A fiança deve ser escrita e não pode ultrapassar o valor da obrigação principal.",
+    "basis": "Código Civil, arts. 818, 819, 823 e 827, parágrafo único.",
+    "correctReason": "A alternativa D está correta. O benefício de ordem permite ao fiador exigir que primeiro sejam executados os bens do devedor principal. Entretanto, o art. 828, I, do Código Civil afasta esse benefício quando o fiador o renuncia expressamente. Como Letícia renunciou, não pode exigir a execução prévia dos bens de Fábio.",
+    "alternatives": {
+      "A": "INCORRETA. A fiança pode ser prestada sem consentimento do devedor principal. É garantia assumida pelo fiador perante o credor.",
+      "B": "INCORRETA. A fiança não pode exceder o valor da obrigação principal. Se exceder, não será válida nessa parte, conforme art. 823 do Código Civil.",
+      "C": "INCORRETA. A fiança deve ser dada por escrito e não admite interpretação extensiva, conforme art. 819. Não segue automaticamente a forma verbal do contrato principal.",
+      "D": "CORRETA. A renúncia ao benefício de ordem impede a fiadora de exigir que os bens do devedor principal sejam executados antes dos seus."
+    },
+    "trap": "O dispositivo decisivo é o art. 828, I: a renúncia expressa elimina o benefício de ordem. Não confunda com a regra de que a fiança deve ser escrita.",
+    "vade": "Vade Mecum: Código Civil, arts. 818, 819, 823, 827 e 828, I.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: D."
+  },
+  "41-39": {
+    "title": "Direito de preferência no direito real de superfície",
+    "subject": "Direito Civil",
+    "correct": "D",
+    "summary": "Se o proprietário do terreno ou o superficiário decidir alienar seu direito, o outro tem direito de preferência, em igualdade de condições com terceiros.",
+    "basis": "Código Civil, art. 1.373.",
+    "correctReason": "A alternativa D está correta. O art. 1.373 do Código Civil assegura ao proprietário do terreno e ao superficiário direito de preferência, em igualdade de condições com terceiros, na aquisição do imóvel ou do direito de superfície, conforme quem pretenda alienar.",
+    "alternatives": {
+      "A": "INCORRETA. O direito real de superfície não impede a venda do terreno durante sua vigência. O proprietário pode alienar, mas deve respeitar o direito de preferência do superficiário.",
+      "B": "INCORRETA. O proprietário não pode ignorar a preferência legal de Paula se ela oferece as mesmas condições. O direito de preferência deve ser observado.",
+      "C": "INCORRETA. A preferência é assegurada em igualdade de condições, não apenas quando a oferta do superficiário for economicamente superior à proposta de terceiro.",
+      "D": "CORRETA. Paula, como superficiária, tem direito de preferência em igualdade de condições caso João decida vender o terreno."
+    },
+    "trap": "A superfície não bloqueia a venda do terreno. O que a lei assegura é preferência recíproca entre proprietário e superficiário, em igualdade de condições.",
+    "vade": "Vade Mecum: Código Civil, art. 1.373.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: D."
+  },
+  "41-40": {
+    "title": "Forma pública na compra e venda de imóvel de alto valor",
+    "subject": "Direito Civil",
+    "correct": "D",
+    "summary": "A escritura pública é essencial à validade dos negócios jurídicos que visem à constituição, transferência, modificação ou renúncia de direitos reais sobre imóveis de valor superior a trinta vezes o maior salário mínimo vigente no País, salvo exceções legais. O negócio nulo pode, se preencher os requisitos, ser convertido em outro negócio válido.",
+    "basis": "Código Civil, arts. 108, 166, IV, 170, 462 e 1.245.",
+    "correctReason": "A alternativa D está correta. O imóvel custa R$ 500.000,00, valor superior a trinta salários mínimos. Assim, o contrato definitivo de compra e venda celebrado por instrumento particular é nulo por inobservância da forma pública exigida pelo art. 108. Contudo, o art. 170 permite a conversão do negócio jurídico nulo em outro, se contiver os requisitos deste; o instrumento pode valer como contrato preliminar, que não exige a mesma forma do definitivo, nos termos do art. 462.",
+    "alternatives": {
+      "A": "INCORRETA. A falta da escritura pública, quando exigida pelo art. 108, gera nulidade, não mera anulabilidade.",
+      "B": "INCORRETA. O enunciado não apresenta erro como vício de consentimento. O problema é a forma legal exigida para o negócio.",
+      "C": "INCORRETA. Embora coisa, preço e consenso sejam elementos essenciais da compra e venda, isso não afasta a forma pública exigida para negócios imobiliários acima do limite legal.",
+      "D": "CORRETA. O contrato definitivo é nulo por falta de escritura pública, mas pode ser convertido em contrato preliminar se presentes os requisitos legais."
+    },
+    "trap": "Não basta lembrar os elementos da compra e venda. Primeiro confira o art. 108: imóvel acima de 30 salários mínimos exige escritura pública. Depois lembre da conversão do art. 170.",
+    "vade": "Vade Mecum: Código Civil, arts. 108, 166, IV, 170, 462 e 1.245.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: D."
   }
 }
