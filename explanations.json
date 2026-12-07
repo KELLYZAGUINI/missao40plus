@@ -10336,5 +10336,141 @@
     "trap": "Ação de improbidade: agravo de instrumento inclusive contra rejeição de preliminares da contestação.",
     "vade": "Vade: Lei 8.429/1992, art. 17, § 21; art. 16 sobre indisponibilidade; art. 17-B sobre ANPC.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-33": {
+    "title": "Poder de polícia e limitação de direitos individuais",
+    "subject": "Direito Administrativo",
+    "correct": "C",
+    "basis": "Código Tributário Nacional, art. 78; Constituição Federal, arts. 5º, II, e 37.",
+    "summary": "O poder de polícia permite à Administração condicionar ou restringir o exercício de direitos, bens e atividades em benefício do interesse público, nos limites da lei.",
+    "correctReason": "A fiscalização municipal de estabelecimentos e a imposição de condições de funcionamento constituem exercício do poder de polícia administrativa. O art. 78 do CTN define o poder de polícia como atividade que limita ou disciplina direito, interesse ou liberdade em razão de interesse público.",
+    "alternatives": {
+      "A": "INCORRETA. O poder de polícia não é ilimitado; deve respeitar a lei, proporcionalidade e direitos fundamentais.",
+      "B": "INCORRETA. O poder de polícia não é exclusivo da União; os entes exercem-no dentro de suas competências.",
+      "C": "CORRETA. A Administração pode restringir direitos e atividades para proteger interesses coletivos, conforme a lei.",
+      "D": "INCORRETA. O poder de polícia não exige sempre autorização judicial; pode ser exercido administrativamente nos limites legais."
+    },
+    "trap": "Poder de polícia = restringir ou condicionar direitos em benefício do interesse público, com base legal.",
+    "vade": "Vade: CTN, art. 78; CF, arts. 5º, II, e 37.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-34": {
+    "title": "Poderes administrativos e suas características",
+    "subject": "Direito Administrativo",
+    "correct": "D",
+    "basis": "Constituição Federal, art. 37; Lei 9.784/1999, arts. 11 a 15; CTN, art. 78.",
+    "summary": "A Administração dispõe de poderes hierárquico, disciplinar, regulamentar e de polícia, cada qual com finalidade e limites próprios.",
+    "correctReason": "A alternativa D corresponde à classificação e aos limites dos poderes administrativos. O poder hierárquico organiza a estrutura interna; o disciplinar apura infrações funcionais; o regulamentar edita atos normativos secundários; e o poder de polícia condiciona direitos e atividades.",
+    "alternatives": {
+      "A": "INCORRETA. Poder hierárquico não permite ao superior delegar competências exclusivas ou avocar competência legalmente exclusiva.",
+      "B": "INCORRETA. Poder disciplinar alcança servidores e particulares sujeitos a vínculo especial com a Administração, não qualquer particular sem vínculo.",
+      "C": "INCORRETA. Poder regulamentar não permite inovar livremente na ordem jurídica nem contrariar a lei.",
+      "D": "CORRETA. A alternativa apresenta corretamente os poderes e suas características, dentro dos limites legais."
+    },
+    "trap": "Hierarquia organiza; disciplina sanciona; regulamento complementa a lei; polícia limita direitos pelo interesse público.",
+    "vade": "Vade: Lei 9.784/1999, arts. 11 a 15; CTN, art. 78; CF, art. 37.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-35": {
+    "title": "Impedimento e suspeição do juiz por relação com advogado",
+    "subject": "Direito Processual Civil",
+    "correct": "B",
+    "basis": "Código de Processo Civil, arts. 144, 145 e 146.",
+    "summary": "O juiz deve afastar-se do processo quando presente hipótese de impedimento ou suspeição prevista no CPC, observando-se o procedimento de arguição e as consequências legais.",
+    "correctReason": "A relação pessoal ou profissional descrita deve ser enquadrada nas hipóteses taxativas de impedimento ou suspeição do CPC. A parte deve suscitar a questão por petição específica no prazo legal, indicando o fundamento e juntando documentos ou rol de testemunhas.",
+    "alternatives": {
+      "A": "INCORRETA. A alegação não pode ser feita de modo informal ou sem observância do procedimento legal.",
+      "B": "CORRETA. O CPC prevê incidente próprio para arguição de impedimento ou suspeição, com prazo e forma específicos.",
+      "C": "INCORRETA. A mera discordância com decisões do magistrado não caracteriza suspeição.",
+      "D": "INCORRETA. A suspeição não implica nulidade automática de todos os atos sem análise da hipótese e do momento em que foi arguida."
+    },
+    "trap": "Impedimento/suspeição: não basta desagradar da decisão; é preciso hipótese legal e arguição no procedimento próprio.",
+    "vade": "Vade: CPC, arts. 144 a 146.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-36": {
+    "title": "Domicílio necessário do servidor público",
+    "subject": "Direito Civil",
+    "correct": "C",
+    "basis": "Código Civil, art. 76, parágrafo único.",
+    "summary": "O domicílio necessário do servidor público é o lugar onde exerce permanentemente suas funções.",
+    "correctReason": "O servidor público tem domicílio necessário no lugar em que exerce permanentemente suas funções, conforme art. 76, parágrafo único, do Código Civil. A residência familiar em outro município não altera, por si só, esse domicílio legal.",
+    "alternatives": {
+      "A": "INCORRETA. O domicílio do servidor não é necessariamente o local onde mora a família.",
+      "B": "INCORRETA. O domicílio voluntário não prevalece sobre o domicílio necessário previsto em lei.",
+      "C": "CORRETA. O servidor público tem domicílio necessário no local de exercício permanente das funções.",
+      "D": "INCORRETA. O domicílio não é definido pelo local de nascimento ou pelo local de votação."
+    },
+    "trap": "Servidor público: domicílio necessário = onde exerce permanentemente as funções.",
+    "vade": "Vade: Código Civil, art. 76, parágrafo único.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-37": {
+    "title": "Guarda compartilhada quando ambos os genitores são aptos",
+    "subject": "Direito Civil",
+    "correct": "C",
+    "basis": "Código Civil, art. 1.584, § 2º; Lei 13.058/2014; ECA, arts. 4º e 19.",
+    "summary": "Quando ambos os genitores estão aptos ao poder familiar e não há acordo, a guarda compartilhada é a regra, salvo se um deles declarar que não deseja a guarda ou houver elementos que indiquem risco de violência doméstica ou familiar.",
+    "correctReason": "O simples fato de a mãe discordar da guarda compartilhada não basta para afastá-la, se ambos estão aptos e não há risco de violência. O art. 1.584, § 2º, do Código Civil determina a aplicação da guarda compartilhada quando ambos os genitores estão aptos, salvo exceções legais.",
+    "alternatives": {
+      "A": "INCORRETA. A guarda unilateral não é regra automática por discordância dos pais.",
+      "B": "INCORRETA. A guarda compartilhada não depende de acordo entre os genitores quando ambos estão aptos.",
+      "C": "CORRETA. Deve ser aplicada a guarda compartilhada, salvo declaração de desinteresse de um genitor ou elementos de risco de violência doméstica.",
+      "D": "INCORRETA. A residência da criança com um dos pais não impede guarda compartilhada."
+    },
+    "trap": "Guarda compartilhada é regra se ambos aptos. Discordância isolada não impede; violência ou desinteresse expresso pode afastar.",
+    "vade": "Vade: Código Civil, art. 1.584, § 2º; ECA, arts. 4º e 19.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-38": {
+    "title": "Transferência da propriedade imóvel pela inscrição no registro",
+    "subject": "Direito Civil",
+    "correct": "D",
+    "basis": "Código Civil, arts. 1.227 e 1.245.",
+    "summary": "A propriedade entre vivos transfere-se mediante o registro do título translativo no Registro de Imóveis. Enquanto não registrado, o alienante continua a ser havido como dono.",
+    "correctReason": "O contrato de compra e venda cria obrigações entre as partes, mas a transferência da propriedade imobiliária exige registro do título no Cartório de Registro de Imóveis. Enquanto não houver registro, o vendedor permanece proprietário para efeitos reais.",
+    "alternatives": {
+      "A": "INCORRETA. A assinatura do contrato particular, mesmo com reconhecimento de firma, não transfere a propriedade por si só.",
+      "B": "INCORRETA. A escritura pública pode ser exigida pela forma do negócio, mas a transferência da propriedade depende do registro.",
+      "C": "INCORRETA. A posse e o pagamento do preço não substituem o registro imobiliário.",
+      "D": "CORRETA. O domínio é transferido com o registro do título translativo, conforme art. 1.245."
+    },
+    "trap": "Imóvel: contrato gera obrigação; registro transfere propriedade. Sem registro, vendedor continua dono.",
+    "vade": "Vade: Código Civil, arts. 1.227 e 1.245.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-39": {
+    "title": "Direito de tapagem e construção de muro divisório",
+    "subject": "Direito Civil",
+    "correct": "D",
+    "basis": "Código Civil, arts. 1.297 e 1.298.",
+    "summary": "O proprietário pode cercar, murar, valar ou tapar seu prédio, podendo exigir do confinante a demarcação e a divisão proporcional das despesas quando a obra for comum.",
+    "correctReason": "O direito de tapagem decorre do art. 1.297 do Código Civil. Muros e cercas divisórias presumem-se comuns até prova em contrário, e os confinantes devem concorrer em partes iguais para despesas de construção e conservação, salvo convenção ou prova em contrário.",
+    "alternatives": {
+      "A": "INCORRETA. O proprietário pode exercer o direito de tapagem, observadas as regras de vizinhança.",
+      "B": "INCORRETA. Não existe obrigação de custear sozinho a divisória quando ela é comum e atende aos dois imóveis.",
+      "C": "INCORRETA. A lei presume comum a parede divisória, salvo prova em contrário.",
+      "D": "CORRETA. O proprietário pode exigir do confinante a demarcação e a divisão proporcional das despesas de tapagem comum."
+    },
+    "trap": "Muro divisório presume-se comum; despesas de construção e conservação são divididas, salvo prova em contrário.",
+    "vade": "Vade: Código Civil, arts. 1.297 e 1.298.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-40": {
+    "title": "Alienação de vaga de garagem a pessoa estranha ao condomínio",
+    "subject": "Direito Civil",
+    "correct": "D",
+    "basis": "Código Civil, art. 1.331, § 1º; Lei 4.591/1964, art. 2º, § 2º.",
+    "summary": "Vagas de garagem não podem ser alienadas ou alugadas a pessoas estranhas ao condomínio, salvo autorização expressa na convenção condominial.",
+    "correctReason": "O art. 1.331, § 1º, do Código Civil estabelece que os abrigos para veículos não podem ser alienados ou alugados a pessoas estranhas ao condomínio, salvo autorização expressa na convenção. A regra pode ser afastada quando a convenção permitir expressamente.",
+    "alternatives": {
+      "A": "INCORRETA. A vaga não é livremente alienável a qualquer pessoa estranha ao condomínio.",
+      "B": "INCORRETA. O condomínio pode autorizar expressamente a alienação ou locação a terceiros estranhos, conforme convenção.",
+      "C": "INCORRETA. O síndico não pode autorizar isoladamente se a convenção não permitir; a autorização deve estar expressa na convenção.",
+      "D": "CORRETA. A venda ou locação a estranho é proibida, salvo autorização expressa na convenção do condomínio."
+    },
+    "trap": "Vaga de garagem para estranho: regra proíbe; exceção exige autorização expressa na convenção.",
+    "vade": "Vade: Código Civil, art. 1.331, § 1º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
