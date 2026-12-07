@@ -7480,5 +7480,141 @@
     "trap": "LOA = três blocos: fiscal, investimento e seguridade social. Todos integram a mesma lei orçamentária.",
     "vade": "Vade: Constituição Federal, art. 165, § 5º, I, II e III.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-25": {
+    "title": "Execução fiscal como via de cobrança do crédito tributário",
+    "subject": "Direito Tributário",
+    "correct": "A",
+    "basis": "Lei 6.830/1980, arts. 1º e 2º; CTN, arts. 142, 145 e 174.",
+    "summary": "Crédito tributário definitivamente constituído e não pago deve ser cobrado judicialmente pela execução fiscal, após inscrição em dívida ativa.",
+    "correctReason": "A empresa foi notificada do lançamento e não impugnou nem pagou. Constituído o crédito, o Município deve inscrevê-lo em dívida ativa e ajuizar execução fiscal, nos termos da Lei 6.830/1980. A ação de cobrança pelo rito comum não é a via adequada.",
+    "alternatives": {
+      "A": "CORRETA. A cobrança judicial de crédito inscrito em dívida ativa deve ocorrer por execução fiscal.",
+      "B": "INCORRETA. O prazo citado é regra decadencial para constituição em determinadas hipóteses, não prazo prescricional para cobrança judicial.",
+      "C": "INCORRETA. A decadência não é contada sempre da data do fato gerador; em tributo sujeito a lançamento de ofício, aplicam-se as regras pertinentes do CTN.",
+      "D": "INCORRETA. O agente fiscal constituiu o crédito por lançamento de ofício, mediante auto de infração, e não por declaração."
+    },
+    "trap": "Depois da constituição definitiva e inscrição em dívida ativa, a via judicial é execução fiscal, não ação comum de cobrança.",
+    "vade": "Vade: Lei 6.830/1980, arts. 1º e 2º; CTN, arts. 142 e 174.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-26": {
+    "title": "Aplicação imediata de lei nova sobre fiscalização tributária",
+    "subject": "Direito Tributário",
+    "correct": "C",
+    "basis": "CTN, arts. 144, caput e § 1º; 195; Constituição Federal, art. 5º, X e XII; LC 105/2001.",
+    "summary": "A lei que institui novos critérios de fiscalização e amplia poderes de investigação aplica-se imediatamente aos fatos geradores anteriores ainda não definitivamente julgados, sem criar retroativamente tributo.",
+    "correctReason": "O art. 144, § 1º, do CTN permite aplicar ao lançamento legislação posterior que institua novos critérios de apuração ou processos de fiscalização, ampliando os poderes de investigação, desde que não altere a definição legal do fato gerador ou da obrigação tributária. Por isso, a notificação para esclarecer rendimentos de 2019 pode ser regular.",
+    "alternatives": {
+      "A": "INCORRETA. A lei nova não está criando tributo retroativamente; está alterando procedimento de fiscalização, hipótese de aplicação imediata prevista no CTN.",
+      "B": "INCORRETA. Regras procedimentais de fiscalização não se submetem, em regra, à anterioridade tributária, que se aplica à instituição ou majoração de tributos.",
+      "C": "CORRETA. A lei procedimental pode ser aplicada imediatamente aos procedimentos de lançamento relativos a fatos anteriores, conforme art. 144, § 1º, do CTN.",
+      "D": "INCORRETA. O CTN admite expressamente a aplicação de novos critérios de apuração e processos de fiscalização a fatos geradores anteriores, nos termos do art. 144, § 1º."
+    },
+    "trap": "Lei que cria ou aumenta tributo é diferente de lei que muda o procedimento fiscalizatório. A segunda pode ter aplicação imediata.",
+    "vade": "Vade: CTN, art. 144, especialmente § 1º; art. 195; LC 105/2001.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-27": {
+    "title": "Cláusula contratual de locação não altera o sujeito passivo do IPTU",
+    "subject": "Direito Tributário",
+    "correct": "B",
+    "basis": "CTN, arts. 34, 123 e 128; Código Civil, art. 22, VIII, da Lei 8.245/1991 (relação locatícia).",
+    "summary": "Convenção particular que atribui ao locatário o dever de pagar IPTU não pode ser oposta ao Fisco para alterar o sujeito passivo definido em lei.",
+    "correctReason": "O contrato pode obrigar o locatário a pagar o IPTU perante o locador, mas o art. 123 do CTN determina que convenções particulares sobre responsabilidade pelo pagamento de tributos não podem ser opostas à Fazenda Pública para modificar a definição legal do sujeito passivo. Assim, o Município não pode executar o locatário apenas com base na cláusula.",
+    "alternatives": {
+      "A": "INCORRETA. O contribuinte do IPTU é o proprietário, titular do domínio útil ou possuidor nos termos do art. 34 do CTN, não o locatário por simples cláusula contratual.",
+      "B": "CORRETA. A cláusula de locação não altera o sujeito passivo tributário perante o Município; o locatário não pode ser executado com fundamento apenas no contrato.",
+      "C": "INCORRETA. O contrato não cria responsabilidade tributária por substituição sem previsão legal.",
+      "D": "INCORRETA. Não há sucessão tributária; trata-se apenas de convenção privada sobre quem suportará economicamente o encargo."
+    },
+    "trap": "O contrato pode distribuir o custo entre locador e locatário, mas não muda o contribuinte perante o Fisco.",
+    "vade": "Vade: CTN, arts. 34, 123 e 128; Lei 8.245/1991, art. 22, VIII.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-28": {
+    "title": "COSIP e custeio de monitoramento da segurança pública",
+    "subject": "Direito Tributário",
+    "correct": "A",
+    "basis": "Constituição Federal, art. 149-A, caput, com redação da EC 132/2023.",
+    "summary": "A Constituição permite que Municípios e Distrito Federal instituam contribuição para custear iluminação pública e sistemas de monitoramento para segurança e preservação de logradouros públicos.",
+    "correctReason": "Após a EC 132/2023, o art. 149-A passou a autorizar expressamente a contribuição para custeio, expansão e melhoria do serviço de iluminação pública e de sistemas de monitoramento para segurança e preservação de logradouros públicos. A lei municipal está dentro da autorização constitucional descrita.",
+    "alternatives": {
+      "A": "CORRETA. O texto constitucional passou a prever expressamente todas as finalidades indicadas no enunciado.",
+      "B": "INCORRETA. A Constituição admite contribuição específica para o custeio da iluminação pública, não sendo necessário utilizar apenas impostos.",
+      "C": "INCORRETA. A contribuição do art. 149-A pode custear também sistemas de monitoramento para segurança e preservação de logradouros.",
+      "D": "INCORRETA. A Constituição permite expressamente financiar essas finalidades por meio da contribuição prevista no art. 149-A."
+    },
+    "trap": "Atualização importante da EC 132/2023: COSIP agora inclui sistemas de monitoramento para segurança e preservação de logradouros públicos.",
+    "vade": "Vade: Constituição Federal, art. 149-A, redação da EC 132/2023.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-29": {
+    "title": "Limite constitucional para parcelamento de contribuições previdenciárias",
+    "subject": "Direito Tributário",
+    "correct": "B",
+    "basis": "Constituição Federal, art. 195, § 11, com redação da EC 103/2019.",
+    "summary": "A Constituição veda moratória e parcelamento de contribuições sociais em prazo superior a 60 meses. Programa de 90 meses ultrapassa o limite constitucional.",
+    "correctReason": "A lei ordinária pode disciplinar parcelamento, mas não pode autorizar prazo superior a 60 meses para contribuições sociais, diante da vedação expressa do art. 195, § 11, da Constituição. O programa de 90 meses é inconstitucional nesse ponto.",
+    "alternatives": {
+      "A": "INCORRETA. A lei ordinária pode tratar do parcelamento; o vício não está na espécie legislativa, mas no prazo superior ao limite constitucional.",
+      "B": "CORRETA. O prazo de 90 meses ultrapassa o limite constitucional de 60 meses.",
+      "C": "INCORRETA. A Constituição não exige parcela inicial de 20% como regra geral para esse parcelamento.",
+      "D": "INCORRETA. A Constituição não proíbe todo parcelamento; veda moratória e parcelamento superior a 60 meses."
+    },
+    "trap": "O número-chave do art. 195, § 11, é 60 meses. Não é vedado qualquer parcelamento, apenas acima do limite.",
+    "vade": "Vade: Constituição Federal, art. 195, § 11; EC 103/2019.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-30": {
+    "title": "Intervenção do poder concedente em serviço público concedido",
+    "subject": "Direito Administrativo",
+    "correct": "C",
+    "basis": "Lei 8.987/1995, arts. 32, 33 e 34.",
+    "summary": "O poder concedente pode intervir na concessão por decreto, mas deve instaurar, em até 30 dias da declaração, procedimento administrativo para comprovar as causas e apurar responsabilidades, assegurada ampla defesa.",
+    "correctReason": "O art. 33 da Lei 8.987/1995 determina que, declarada a intervenção, o poder concedente instaure em até 30 dias procedimento administrativo para comprovar as causas determinantes e apurar responsabilidades, assegurado o direito de ampla defesa.",
+    "alternatives": {
+      "A": "INCORRETA. A intervenção pode ser decretada pelo poder concedente, observados os requisitos legais; não depende de lei autorizativa específica para cada caso.",
+      "B": "INCORRETA. Inexecução contratual pode ensejar caducidade, não encampação. Encampação depende de interesse público e lei autorizativa específica, além de indenização prévia.",
+      "C": "CORRETA. O prazo legal é de 30 dias para instauração do procedimento administrativo, com ampla defesa.",
+      "D": "INCORRETA. Cessada a intervenção, a administração do serviço é devolvida à concessionária após prestação de contas pelo interventor, que responde pelos atos praticados durante a gestão."
+    },
+    "trap": "Intervenção: decreto com prazo, objetivos e limites; procedimento em 30 dias; ampla defesa e prestação de contas.",
+    "vade": "Vade: Lei 8.987/1995, arts. 32, 33 e 34.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-31": {
+    "title": "Tombamento provisório após notificação do proprietário",
+    "subject": "Direito Administrativo",
+    "correct": "A",
+    "basis": "Decreto-Lei 25/1937, arts. 9º e 10.",
+    "summary": "A notificação do proprietário no processo de tombamento produz, para o bem, os efeitos do tombamento provisório, equiparado ao definitivo, salvo quanto à inscrição no Livro do Tombo.",
+    "correctReason": "O art. 10 do Decreto-Lei 25/1937 estabelece que o tombamento é provisório desde a notificação do proprietário, equiparando-se ao definitivo, exceto quanto à transcrição no Livro do Tombo. Portanto, Maria já deve observar os efeitos protetivos após a notificação.",
+    "alternatives": {
+      "A": "CORRETA. A notificação do proprietário dá início ao tombamento provisório, nos termos do art. 10.",
+      "B": "INCORRETA. A proteção do entorno de bem tombado pode alcançar imóveis vizinhos, nos termos do art. 18 do DL 25/1937.",
+      "C": "INCORRETA. A impugnação tempestiva integra o procedimento, mas não impede necessariamente o tombamento compulsório; a autoridade competente decide após a instrução.",
+      "D": "INCORRETA. Bem público municipal também pode ser tombado; a titularidade pública não impede a proteção cultural."
+    },
+    "trap": "Notificação = tombamento provisório. O entorno também pode ser protegido para preservar a visibilidade e ambiência do bem.",
+    "vade": "Vade: Decreto-Lei 25/1937, arts. 9º, 10 e 18.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "43-32": {
+    "title": "Improbidade administrativa após a Lei 14.230/2021: exigência de dolo",
+    "subject": "Direito Administrativo",
+    "correct": "A",
+    "basis": "Lei 8.429/1992, arts. 1º, §§ 1º a 3º, 9º, 10 e 11; Lei 14.230/2021; STF, Tema 1.199.",
+    "summary": "A Lei de Improbidade Administrativa, após a reforma de 2021, exige dolo para a configuração dos atos de improbidade; a modalidade culposa foi eliminada.",
+    "correctReason": "A Lei 14.230/2021 alterou o art. 1º da Lei 8.429/1992 e passou a exigir conduta dolosa tipificada nos arts. 9º, 10 ou 11. A mera culpa, ainda que haja dano ao erário, não configura improbidade administrativa sob a lei atual. O STF, no Tema 1.199, definiu parâmetros de aplicação temporal da reforma.",
+    "alternatives": {
+      "A": "CORRETA. A modalidade culposa foi eliminada; é necessário demonstrar dolo para caracterizar improbidade.",
+      "B": "INCORRETA. Após a reforma, o dano ao erário não basta para improbidade culposa; exige-se dolo.",
+      "C": "INCORRETA. A lei atual não admite atos de improbidade nas modalidades culposa e dolosa; exige dolo.",
+      "D": "INCORRETA. A responsabilidade por improbidade não é objetiva; exige dolo e tipicidade."
+    },
+    "trap": "Depois da Lei 14.230/2021, culpa não basta para improbidade. Não confunda responsabilidade civil por dano com improbidade administrativa.",
+    "vade": "Vade: Lei 8.429/1992, art. 1º, §§ 1º a 3º, e art. 10; Lei 14.230/2021; STF, Tema 1.199.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
