@@ -2570,5 +2570,77 @@
     "vade": "Vade Mecum: Código Penal → arts. 18, II, e 20, caput e § 1º; compare com art. 21. A paginação varia conforme a edição.",
     "example": "Um agente recolhe um animal achando que é silvestre, mas poderia ter identificado facilmente que era doméstico se tivesse observado sinais e seguido o procedimento técnico. O erro pode excluir o dolo, mas não necessariamente a culpa.",
     "status": "Fundamentação conferida no Código Penal. Gabarito definitivo do caderno Tipo 2: B."
+  },
+  "38-62": {
+    "title": "Ressarcimento no peculato culposo antes da sentença irrecorrível",
+    "subject": "Direito Penal",
+    "correct": "B",
+    "summary": "No peculato culposo, a reparação do dano antes da sentença irrecorrível extingue a punibilidade. Se o ressarcimento ocorrer depois da sentença irrecorrível, a pena imposta é reduzida pela metade. A regra especial está no art. 312, § 3º, do Código Penal.",
+    "basis": "Código Penal, art. 312, § 2º: se o funcionário concorre culposamente para o crime de outrem, responde por peculato culposo. Art. 312, § 3º: no peculato culposo, a reparação do dano, se precede à sentença irrecorrível, extingue a punibilidade; se lhe é posterior, reduz de metade a pena imposta. A regra especial prevalece sobre a disciplina geral do arrependimento posterior do art. 16.",
+    "correctReason": "Francisco concorreu culposamente para o furto do notebook público ao deixar de zelar adequadamente pelo bem. O crime imputado é peculato culposo. Como ele ressarciu integralmente o erário antes da sentença irrecorrível, aplica-se o art. 312, § 3º: extinção da punibilidade. Não se trata de redução pela metade, que ocorreria se a reparação fosse posterior à sentença irrecorrível.",
+    "alternatives": {
+      "A": "INCORRETA. A redução de metade da pena só ocorre se a reparação for posterior à sentença irrecorrível, conforme art. 312, § 3º. Francisco reparou antes.",
+      "B": "CORRETA. A reparação do dano antes da sentença irrecorrível extingue a punibilidade no peculato culposo, conforme art. 312, § 3º.",
+      "C": "INCORRETA. A regra especial do peculato culposo não exige reparação antes do recebimento da denúncia. O marco é a sentença irrecorrível.",
+      "D": "INCORRETA. O arrependimento posterior do art. 16 não é o instituto aplicável. O peculato culposo tem regra específica no art. 312, § 3º, que pode extinguir a punibilidade."
+    },
+    "trap": "A FGV cobra o marco temporal específico: peculato culposo + reparação antes da sentença irrecorrível = extinção da punibilidade; depois da sentença irrecorrível = redução da pena pela metade. Não confunda com art. 16 do CP.",
+    "vade": "Vade Mecum: Código Penal → art. 312, §§ 2º e 3º; compare com art. 16. A paginação varia conforme a edição.",
+    "example": "Um servidor responde por peculato culposo porque contribuiu por negligência para o furto de bem público. Se ressarcir integralmente o dano antes da sentença irrecorrível, a punibilidade é extinta; se reparar depois, a pena é reduzida pela metade.",
+    "status": "Fundamentação conferida no Código Penal. Gabarito definitivo do caderno Tipo 2: B."
+  },
+  "38-63": {
+    "title": "Recurso contra indeferimento de instauração de inquérito policial",
+    "subject": "Processo Penal",
+    "correct": "C",
+    "summary": "Se a autoridade policial indefere requerimento de abertura de inquérito formulado pelo ofendido ou por seu representante, cabe recurso ao chefe de Polícia. Não cabe remessa automática ao juiz ou ao Ministério Público como recurso contra esse despacho.",
+    "basis": "Código de Processo Penal, art. 5º, II: o inquérito de ação pública pode ser iniciado a requerimento do ofendido ou de quem tenha qualidade para representá-lo. Art. 5º, § 1º: estabelece os elementos que o requerimento deve conter, sempre que possível, como narração do fato, individualização do suspeito e indicação de testemunhas. Art. 5º, § 2º: do despacho que indeferir o requerimento de abertura de inquérito caberá recurso para o chefe de Polícia.",
+    "correctReason": "Flávia apresentou notícia detalhada, identificou o suspeito, indicou testemunhas e juntou documentos. O delegado indeferiu a instauração do inquérito. O art. 5º, § 2º, do CPP prevê expressamente recurso ao chefe de Polícia contra esse despacho. Portanto, o advogado deve apresentar recurso à Chefia de Polícia.",
+    "alternatives": {
+      "A": "INCORRETA. A remessa ao Ministério Público não é o recurso previsto no art. 5º, § 2º, do CPP contra o indeferimento do requerimento de abertura de inquérito.",
+      "B": "INCORRETA. O recurso não é dirigido ao juiz. O CPP indica expressamente o chefe de Polícia como autoridade revisora.",
+      "C": "CORRETA. O art. 5º, § 2º, prevê recurso ao chefe de Polícia contra o despacho que indeferir o requerimento de abertura do inquérito.",
+      "D": "INCORRETA. O Ministério Público pode requisitar a instauração de inquérito, mas não é a autoridade recursal indicada pelo art. 5º, § 2º, para revisar o indeferimento do requerimento do ofendido."
+    },
+    "trap": "Decore o caminho: indeferimento do requerimento de abertura de inquérito = recurso ao chefe de Polícia (CPP, art. 5º, § 2º). Não confunda com requisição do MP nem com controle judicial.",
+    "vade": "Vade Mecum: Código de Processo Penal → art. 5º, II e §§ 1º e 2º. A paginação varia conforme a edição.",
+    "example": "A vítima apresenta requerimento completo para abertura de inquérito, mas o delegado indefere. O advogado deve recorrer ao chefe de Polícia, conforme art. 5º, § 2º, do CPP.",
+    "status": "Fundamentação conferida no Código de Processo Penal. Gabarito definitivo do caderno Tipo 2: C."
+  },
+  "38-64": {
+    "title": "Citação por carta precatória em ação penal privada no Juizado",
+    "subject": "Processo Penal",
+    "correct": "C",
+    "summary": "Quando o querelado reside temporariamente em comarca diversa daquela em que tramita a ação penal privada, e seu endereço é conhecido, a citação deve ser solicitada ao juízo da outra comarca por carta precatória. A citação por hora certa exige suspeita concreta de ocultação, não bastando tentativas frustradas em endereço onde o acusado já não reside.",
+    "basis": "Código de Processo Penal, art. 353: quando o réu estiver fora do território da jurisdição do juiz processante, será citado mediante carta precatória. Arts. 362 e 363: disciplinam citação por hora certa e formação do processo. Lei 9.099/1995, arts. 65, § 2º, e 66: permitem a prática de atos em outras comarcas por meio hábil e disciplinam a citação pessoal no Juizado; se o acusado não for encontrado, as peças são encaminhadas ao juízo comum para adoção do procedimento previsto em lei.",
+    "correctReason": "Jorge está temporariamente residindo em Oeiras, comarca vizinha, e a querelante conhece o endereço da mãe onde ele se encontra. Como o réu está fora da jurisdição do juízo processante, a citação deve ser feita por carta precatória, conforme art. 353 do CPP. Não há prova de que Jorge esteja se ocultando; apenas não foi localizado em duas diligências na residência antiga.",
+    "alternatives": {
+      "A": "INCORRETA. A condição de guarda municipal não autoriza citação por intermédio do chefe de serviço. A citação deve observar o endereço e a jurisdição em que o acusado se encontra.",
+      "B": "INCORRETA. A citação por hora certa exige suspeita de ocultação do réu no endereço em que se tenta citá-lo. O enunciado informa que ele está temporariamente residindo em outro município, com endereço conhecido.",
+      "C": "CORRETA. Como Jorge está fora da jurisdição do juiz processante e o endereço é conhecido, cabe carta precatória para citação pessoal no outro município.",
+      "D": "INCORRETA. A citação por correspondência com AR não substitui a regra de citação pessoal por carta precatória no processo penal quando o acusado está fora da jurisdição do juízo processante."
+    },
+    "trap": "Não confunda ocultação com mudança temporária de endereço. Hora certa exige suspeita de que o réu se esconde no local; endereço conhecido em outra comarca = carta precatória (CPP, art. 353).",
+    "vade": "Vade Mecum: Código de Processo Penal → arts. 353, 362 e 363; Lei 9.099/1995 → arts. 65, § 2º, e 66. A paginação varia conforme a edição.",
+    "example": "O réu responde a queixa-crime em uma comarca, mas está morando temporariamente na cidade vizinha, em endereço conhecido. O juízo processante expede carta precatória para que o juízo local realize a citação pessoal.",
+    "status": "Fundamentação conferida no CPP e na Lei 9.099/1995. Gabarito definitivo do caderno Tipo 2: C."
+  },
+  "38-65": {
+    "title": "Competência federal para crime praticado a bordo de navio em alto-mar",
+    "subject": "Processo Penal",
+    "correct": "C",
+    "summary": "Os crimes cometidos a bordo de navios são de competência da Justiça Federal, ressalvada a Justiça Militar. Quando o crime ocorre em alto-mar a bordo de embarcação nacional, a competência territorial é da Justiça do primeiro porto brasileiro em que o navio tocar após o crime. Como o navio fez sua primeira parada em Recife, compete ao Juízo Federal de Recife processar o caso.",
+    "basis": "Constituição Federal, art. 109, IX: compete aos juízes federais processar e julgar crimes cometidos a bordo de navios ou aeronaves, ressalvada a competência da Justiça Militar. Código de Processo Penal, art. 89: crimes cometidos a bordo de embarcações nacionais em alto-mar serão processados e julgados pela Justiça do primeiro porto brasileiro em que a embarcação tocar após o crime, ou, se sair do País, pelo último porto brasileiro em que houver tocado. Código Penal, art. 7º, II, c: aplicação da lei brasileira aos crimes praticados em embarcações brasileiras mercantes em alto-mar.",
+    "correctReason": "Arthur agrediu Aline a bordo de navio de cruzeiro em alto-mar. O delito é comum, não militar, e a Constituição atribui a competência à Justiça Federal. A primeira parada brasileira após o crime foi Recife; pelo art. 89 do CPP, esse é o foro territorial competente. A gravidade da lesão não altera a competência federal definida pelo local e pelo meio em que o crime foi praticado.",
+    "alternatives": {
+      "A": "INCORRETA. O Juizado Especial Federal não é competente, pois a lesão corporal descrita tem pena máxima superior ao limite de infração de menor potencial ofensivo e, de todo modo, a competência constitucional é da Justiça Federal comum.",
+      "B": "INCORRETA. A Lei Maria da Penha pode incidir sobre violência doméstica e familiar, mas a competência federal decorre do crime praticado a bordo de navio em alto-mar, nos termos do art. 109, IX, da Constituição.",
+      "C": "CORRETA. A competência é da Justiça Federal, e o foro territorial é o primeiro porto brasileiro em que o navio tocou após o crime: Recife, conforme art. 89 do CPP.",
+      "D": "INCORRETA. Fortaleza foi o porto de partida, não o primeiro porto brasileiro após o crime. O art. 89 do CPP fixa a competência pelo primeiro porto posterior ao delito, que foi Recife."
+    },
+    "trap": "Duas etapas: primeiro, crime a bordo de navio = Justiça Federal (CF, art. 109, IX); segundo, em alto-mar, foro = primeiro porto brasileiro após o crime (CPP, art. 89). Não escolha o porto de partida nem o destino final.",
+    "vade": "Vade Mecum: Constituição Federal → art. 109, IX; Código de Processo Penal → art. 89; Código Penal → art. 7º, II, c. A paginação varia conforme a edição.",
+    "example": "Se um crime ocorre em alto-mar dentro de navio brasileiro e a primeira parada após o fato é Recife, a Justiça Federal de Recife é competente. A cidade de partida e o destino final não alteram o critério do art. 89 do CPP.",
+    "status": "Fundamentação conferida na Constituição Federal, no CPP e no Código Penal. Gabarito definitivo do caderno Tipo 2: C."
   }
 }
