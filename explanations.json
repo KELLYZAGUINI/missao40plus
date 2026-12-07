@@ -1004,5 +1004,95 @@
     "vade": "Vade Mecum: Código de Processo Civil → art. 702, caput e §§ 2º e 3º. A paginação varia conforme a edição.",
     "example": "Se o autor cobra R$ 10 mil, mas a ré entende dever apenas R$ 6 mil, ela pode embargar sem depositar nada. Contudo, precisa declarar os R$ 6 mil como valor correto e juntar planilha discriminada e atualizada.",
     "status": "Fundamentação conferida no Código de Processo Civil. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "37-56": {
+    "title": "Ação autônoma para fixação de honorários omitidos na sentença transitada em julgado",
+    "subject": "Processo Civil",
+    "correct": "B",
+    "summary": "Se a decisão transitada em julgado é omissa quanto ao direito aos honorários sucumbenciais ou ao seu valor, o CPC/2015 permite ao advogado ajuizar ação autônoma para sua definição e cobrança. Não é necessário tentar executar um percentual presumido, nem os embargos de declaração continuam sendo a única via depois do trânsito em julgado.",
+    "basis": "Código de Processo Civil, art. 85, caput: a sentença condenará o vencido a pagar honorários ao advogado do vencedor. Art. 85, § 14: os honorários constituem direito do advogado e têm natureza alimentar. Art. 85, § 18: caso a decisão transitada em julgado seja omissa quanto ao direito aos honorários ou ao seu valor, é cabível ação autônoma para sua definição e cobrança. Estatuto da Advocacia (Lei 8.906/1994), arts. 23 e 24: os honorários incluídos na condenação pertencem ao advogado e constituem título executivo.",
+    "correctReason": "A sentença transitou em julgado sem fixar honorários sucumbenciais. O art. 85, § 18, do CPC/2015 prevê expressamente ação autônoma para definir e cobrar a verba omitida. O advogado tem legitimidade própria, pois os honorários sucumbenciais lhe pertencem. O STJ reconheceu a superação parcial da antiga Súmula 453 em razão dessa previsão do CPC/2015.",
+    "alternatives": {
+      "A": "INCORRETA. O trânsito em julgado não elimina a possibilidade de buscar os honorários omitidos, pois o art. 85, § 18, prevê ação autônoma para essa finalidade.",
+      "B": "CORRETA. É possível ajuizar ação autônoma para definir e cobrar os honorários que a decisão transitada em julgado deixou de fixar.",
+      "C": "INCORRETA. Não existe percentual mínimo automático de 10% que possa ser executado sem fixação judicial. A verba deve ser definida por ação autônoma, nos termos do art. 85, § 18.",
+      "D": "INCORRETA. Os embargos de declaração eram o meio adequado antes do trânsito em julgado para sanar a omissão. Depois do trânsito, o CPC/2015 admite ação autônoma; a matéria não fica sem solução."
+    },
+    "trap": "Não use a Súmula 453/STJ de forma desatualizada. Ela foi parcialmente superada pelo art. 85, § 18, do CPC/2015, que passou a autorizar ação autônoma quando a decisão transitada em julgado é omissa sobre honorários.",
+    "vade": "Vade Mecum: Código de Processo Civil → art. 85, especialmente §§ 14 e 18; Estatuto da Advocacia (Lei 8.906/1994) → arts. 23 e 24. Consulte também STJ, REsp 2.098.934/RO, Informativo 819. A paginação varia conforme a edição.",
+    "example": "Se a sentença condena a parte vencida, mas esquece de fixar honorários do advogado vencedor e transita em julgado, o advogado pode ajuizar ação autônoma para que o valor seja definido e cobrado.",
+    "status": "Fundamentação conferida no CPC/2015, Estatuto da Advocacia e entendimento atual do STJ. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "37-57": {
+    "title": "Tutela de urgência judicial antes da arbitragem",
+    "subject": "Processo Civil",
+    "correct": "B",
+    "summary": "Quando existe convenção de arbitragem, mas a arbitragem ainda não foi instituída, a parte pode recorrer ao Poder Judiciário para obter tutela cautelar ou de urgência. Concedida a medida, deve requerer a instituição da arbitragem no prazo de 30 dias contados da efetivação da decisão, sob pena de cessar a eficácia da tutela.",
+    "basis": "Lei 9.307/1996 (Lei de Arbitragem), art. 22-A, caput: antes de instituída a arbitragem, as partes podem recorrer ao Poder Judiciário para concessão de medida cautelar ou de urgência. Art. 22-A, parágrafo único: a medida perde eficácia se a parte interessada não requerer a instituição da arbitragem em 30 dias, contados da efetivação da decisão. Art. 22-B: instituída a arbitragem, compete aos árbitros manter, modificar ou revogar a medida concedida pelo Judiciário.",
+    "correctReason": "A tutela cautelar foi concedida pelo juiz antes da instituição da arbitragem, porque o contrato contém cláusula arbitral. A parte beneficiada deve requerer a instituição da arbitragem dentro de 30 dias da efetivação da decisão. Não se formula pedido principal nos mesmos autos judiciais, pois o mérito será submetido ao tribunal arbitral.",
+    "alternatives": {
+      "A": "INCORRETA. O prazo de 30 dias existe, mas o pedido principal não é formulado nos mesmos autos judiciais como no procedimento cautelar antecedente do CPC. Com cláusula arbitral, deve ser requerida a instituição da arbitragem.",
+      "B": "CORRETA. É a providência exigida pelo art. 22-A, parágrafo único, da Lei 9.307/1996: requerer a instituição da arbitragem em 30 dias da efetivação da medida.",
+      "C": "INCORRETA. O prazo de 15 dias é associado ao procedimento de tutela cautelar antecedente do CPC, mas a situação está submetida à convenção de arbitragem e à regra específica do art. 22-A da Lei 9.307/1996.",
+      "D": "INCORRETA. A medida não precisa ser seguida de instauração da arbitragem em 15 dias. O prazo legal específico é de 30 dias."
+    },
+    "trap": "Quando existe cláusula arbitral, a tutela urgente judicial é provisória e serve para proteger a parte até a instituição da arbitragem. O prazo é de 30 dias, não 15, e o que se deve requerer é a instituição da arbitragem.",
+    "vade": "Vade Mecum: Lei 9.307/1996 (Lei de Arbitragem) → arts. 22-A e 22-B. Compare com CPC, arts. 305 a 310, para distinguir tutela cautelar antecedente judicial comum. A paginação varia conforme a edição.",
+    "example": "Uma empresa obtém liminar judicial para impedir cobrança de multa prevista em contrato com cláusula arbitral. Depois de efetivada a decisão, precisa requerer a instituição da arbitragem em até 30 dias, para que a medida não perca eficácia.",
+    "status": "Fundamentação conferida na Lei 9.307/1996, especialmente art. 22-A. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "37-58": {
+    "title": "Estupro de vulnerável: menor de 14 anos e irrelevância do consentimento",
+    "subject": "Direito Penal",
+    "correct": "A",
+    "summary": "A conjunção carnal ou a prática de ato libidinoso com pessoa menor de 14 anos configura estupro de vulnerável. O consentimento, a experiência sexual anterior e a existência de namoro ou relacionamento amoroso não afastam a tipicidade. No caso, o agente é adulto, conhece a idade da vítima e atua com culpabilidade.",
+    "basis": "Código Penal, art. 217-A, caput: ter conjunção carnal ou praticar outro ato libidinoso com menor de 14 anos configura estupro de vulnerável. Art. 26: disciplina a inimputabilidade por doença mental ou desenvolvimento mental incompleto ou retardado. STJ, Súmula 593: o crime se configura com menor de 14 anos, sendo irrelevantes consentimento, experiência sexual anterior ou relacionamento amoroso com o agente.",
+    "correctReason": "Miriam tinha 13 anos e Antônio sabia dessa idade. A prática de atos sexuais com menor de 14 anos se enquadra no art. 217-A do Código Penal. A experiência sexual anterior e o namoro não afastam o crime, conforme a Súmula 593 do STJ. O enunciado não aponta causa de exclusão da ilicitude ou da culpabilidade de Antônio, adulto e ciente da idade da vítima.",
+    "alternatives": {
+      "A": "CORRETA. A conduta é típica pelo art. 217-A, ilícita na ausência de causa de justificação e culpável, pois Antônio é adulto e tinha conhecimento da idade da vítima.",
+      "B": "INCORRETA. A conduta é típica, pois a idade inferior a 14 anos basta para configurar o tipo penal. Não há atipicidade pelo consentimento ou pela experiência anterior.",
+      "C": "INCORRETA. O consentimento da vítima menor de 14 anos não torna a conduta lícita. A lei protege a vulnerabilidade etária de forma objetiva.",
+      "D": "INCORRETA. O enunciado não apresenta causa de inimputabilidade ou inexigibilidade de conduta diversa. A idade do agente e sua ciência sobre a idade da vítima permitem reconhecer culpabilidade."
+    },
+    "trap": "Atenção à Súmula 593 do STJ: menor de 14 anos = vulnerável para o art. 217-A. Consentimento, namoro e experiência sexual anterior não afastam o crime. Não transforme esses dados em autorização jurídica.",
+    "vade": "Vade Mecum: Código Penal → arts. 26 e 217-A. Jurisprudência: STJ, Súmula 593. A paginação varia conforme a edição.",
+    "example": "Mesmo que uma adolescente de 13 anos diga que consentiu e mantenha namoro com um adulto, o consentimento não afasta a configuração do estupro de vulnerável. A proteção penal decorre da idade prevista no art. 217-A.",
+    "status": "Fundamentação conferida no Código Penal e na Súmula 593 do STJ. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "37-59": {
+    "title": "Majorante do tráfico interestadual sem transposição efetiva da fronteira",
+    "subject": "Direito Penal",
+    "correct": "C",
+    "summary": "Para incidir a majorante do tráfico interestadual, não é necessária a efetiva transposição da fronteira entre Estados. Basta a demonstração inequívoca de que o agente pretendia transportar ou destinar a droga a outro Estado da Federação.",
+    "basis": "Lei 11.343/2006, art. 40, V: prevê aumento de pena quando caracterizado o tráfico entre Estados da Federação ou entre estes e o Distrito Federal. STJ, Súmula 587: para incidência da majorante, é desnecessária a efetiva transposição de fronteiras, sendo suficiente a demonstração inequívoca da intenção de realizar tráfico interestadual.",
+    "correctReason": "Quinho foi preso no Rio de Janeiro quando tentava embarcar para São Paulo com cocaína destinada a comprador naquele Estado. A intenção interestadual está claramente demonstrada. A prisão antes de cruzar a divisa não impede a incidência da majorante, conforme Súmula 587 do STJ.",
+    "alternatives": {
+      "A": "INCORRETA. Exige indevidamente a efetiva transposição da fronteira. A Súmula 587 do STJ dispensa esse requisito quando há intenção inequívoca de tráfico interestadual.",
+      "B": "INCORRETA. A intenção de realizar o tráfico interestadual é necessária; o que é dispensável é a efetiva transposição da fronteira.",
+      "C": "CORRETA. Basta a intenção inequívoca de realizar o tráfico interestadual, mesmo que o agente seja preso antes de cruzar a fronteira.",
+      "D": "INCORRETA. A transposição física não é requisito, mas a intenção interestadual deve estar demonstrada. A simples passagem por uma fronteira, sem destinação interestadual da droga, não basta."
+    },
+    "trap": "A majorante exige intenção inequívoca de tráfico entre Estados, mas não exige que a droga atravesse fisicamente a fronteira. Súmula 587/STJ: intenção comprovada basta.",
+    "vade": "Vade Mecum: Lei 11.343/2006 → art. 40, V. Jurisprudência: STJ, Súmula 587. A paginação varia conforme a edição.",
+    "example": "Se o traficante é preso na rodoviária do Rio antes de embarcar para São Paulo, mas as provas mostram que pretendia levar a droga para venda naquele Estado, a majorante interestadual pode incidir mesmo sem a viagem ter começado.",
+    "status": "Fundamentação conferida na Lei 11.343/2006 e na Súmula 587 do STJ. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "37-60": {
+    "title": "Consumação do roubo com inversão da posse, ainda que haja recuperação imediata",
+    "subject": "Direito Penal",
+    "correct": "D",
+    "summary": "O roubo se consuma quando o agente obtém a inversão da posse do bem mediante violência ou grave ameaça, ainda que por breve período, com perseguição imediata e recuperação do objeto. Não é necessária posse tranquila, mansa ou desvigiada.",
+    "basis": "Código Penal, art. 157, caput: subtrair coisa móvel alheia mediante violência ou grave ameaça configura roubo. STJ, Súmula 582: o roubo se consuma com a inversão da posse mediante violência ou grave ameaça, ainda que por breve tempo e seguida de perseguição imediata e recuperação da coisa, sendo desnecessária posse mansa e pacífica.",
+    "correctReason": "Silvio arrancou o cordão de Ana mediante grave ameaça de esquartejamento, retirando-o da esfera de disponibilidade da vítima e obtendo a posse do objeto. A recuperação posterior pela polícia não transforma o delito em tentado. A consumação ocorreu com a inversão da posse, conforme a Súmula 582 do STJ.",
+    "alternatives": {
+      "A": "INCORRETA. Não é extorsão, pois Silvio subtraiu diretamente o cordão mediante grave ameaça, sem exigir que a vítima realizasse uma conduta para obter vantagem.",
+      "B": "INCORRETA. O roubo não permaneceu tentado: houve inversão da posse do cordão, ainda que por curto período.",
+      "C": "INCORRETA. Roubo impróprio ocorre quando a violência ou grave ameaça é empregada logo depois da subtração para assegurar a impunidade ou a detenção da coisa. Aqui, a ameaça foi usada antes/durante a subtração, caracterizando roubo próprio.",
+      "D": "CORRETA. O roubo consumou-se com a inversão da posse mediante grave ameaça, ainda que a polícia tenha recuperado o cordão logo depois."
+    },
+    "trap": "Duas pegadinhas: roubo próprio x impróprio (a ameaça antes ou durante a subtração caracteriza roubo próprio); consumado x tentado (a inversão da posse consuma, mesmo com perseguição e recuperação imediata).",
+    "vade": "Vade Mecum: Código Penal → art. 157, caput e § 1º. Jurisprudência: STJ, Súmula 582. A paginação varia conforme a edição.",
+    "example": "O agente ameaça a vítima, toma seu celular e é perseguido por policiais que recuperam o aparelho segundos depois. O roubo já está consumado, pois houve inversão da posse mediante grave ameaça.",
+    "status": "Fundamentação conferida no Código Penal e na Súmula 582 do STJ. Gabarito definitivo do caderno Tipo 1: D."
   }
 }
