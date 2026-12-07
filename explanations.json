@@ -644,5 +644,95 @@
     "vade": "Vade Mecum: Código Civil → arts. 107, 108, 538 e 541, especialmente o parágrafo único. A paginação varia conforme a edição.",
     "example": "Se Waldo doa um apartamento avaliado acima de 30 salários mínimos, precisa formalizar a doação por escritura pública. Se o imóvel tiver valor igual ou inferior ao limite legal, admite-se instrumento particular. Entregar apenas as chaves e dizer que a casa agora pertence ao amigo não basta.",
     "status": "Fundamentação conferida no Código Civil. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "37-36": {
+    "title": "Indenização por lesão que reduz a capacidade profissional",
+    "subject": "Direito Civil",
+    "correct": "B",
+    "summary": "A vítima tem direito às despesas de tratamento e aos lucros cessantes até o fim da convalescença. Como a lesão reduziu permanentemente sua capacidade para exercer a profissão, também cabe pensão correspondente à importância do trabalho para o qual ficou inabilitada ou à depreciação sofrida.",
+    "basis": "Código Civil, art. 949: despesas do tratamento, lucros cessantes até o fim da convalescença e outros prejuízos provados. Art. 950: se a ofensa impedir o exercício da profissão ou reduzir a capacidade de trabalho, inclui-se pensão correspondente à importância do trabalho para o qual a vítima se inabilitou ou à depreciação sofrida; o parágrafo único permite exigir que a indenização seja arbitrada e paga de uma só vez. Art. 951: aplica os arts. 948, 949 e 950 ao profissional que, no exercício da atividade, por negligência, imprudência ou imperícia, causa lesão ou inabilitação.",
+    "correctReason": "Nicola sofreu lesão permanente que o impede de realizar parte dos procedimentos odontológicos que exigem o uso das duas mãos. O art. 949 assegura despesas médicas e lucros cessantes até o fim da convalescença; o art. 950 acrescenta pensão pela redução da capacidade laboral. O fato de Nicola ainda conseguir trabalhar em outras atividades não elimina a perda parcial da capacidade profissional.",
+    "alternatives": {
+      "A": "INCORRETA. O fato de Nicola ainda poder auferir alguma renda não elimina os lucros cessantes nem a pensão pela redução da capacidade de trabalho. O art. 950 protege a perda total ou parcial da aptidão para o ofício.",
+      "B": "CORRETA. Reúne as parcelas previstas nos arts. 949 e 950: despesas do tratamento, lucros cessantes até o fim da convalescença e pensão pela inabilitação ou depreciação profissional.",
+      "C": "INCORRETA. Dano estético e dano moral podem ser cumulados quando possuem fundamentos e consequências distintas. A aparência física e a dor/sofrimento extrapatrimonial não se confundem.",
+      "D": "INCORRETA. O art. 950, parágrafo único, permite que o prejudicado exija que a indenização seja arbitrada e paga de uma só vez. Não existe obrigação absoluta de pensionamento periódico."
+    },
+    "trap": "A FGV testa a diferença entre incapacidade total e redução parcial da capacidade. Mesmo que a vítima continue trabalhando, se perdeu parte de sua aptidão profissional, pode receber pensão proporcional à depreciação.",
+    "vade": "Vade Mecum: Código Civil → arts. 949, 950 e 951. Para a opção de pagamento em parcela única, leia o parágrafo único do art. 950. A paginação varia conforme a edição.",
+    "example": "Um dentista que perde parte da mobilidade de uma mão e não consegue mais executar certos procedimentos pode continuar atendendo em outras áreas. Ainda assim, tem direito à pensão proporcional à redução da capacidade profissional, além das despesas e lucros cessantes legais.",
+    "status": "Fundamentação conferida no Código Civil. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "37-37": {
+    "title": "Comunhão parcial: herança, doação, compra onerosa e prêmio de loteria",
+    "subject": "Direito Civil",
+    "correct": "B",
+    "summary": "Na comunhão parcial, os bens recebidos individualmente por herança ou doação não se comunicam. Já o carro comprado onerosamente durante o casamento integra a comunhão, assim como o prêmio de loteria, considerado bem adquirido por fato eventual.",
+    "basis": "Código Civil, art. 1.658: comunicam-se os bens que sobrevierem ao casal durante o casamento, ressalvadas as exceções legais. Art. 1.659, I: exclui os bens recebidos por doação ou sucessão por um dos cônjuges. Art. 1.660, I: inclui bens adquiridos onerosamente durante o casamento, ainda que em nome de apenas um cônjuge. Art. 1.660, II: inclui bens adquiridos por fato eventual, com ou sem concurso de trabalho ou despesa anterior.",
+    "correctReason": "As ações recebidas por Pedro por herança e o apartamento recebido por Joana por doação são bens particulares e ficam fora da partilha. O carro foi comprado durante o casamento e é bem comum. O prêmio de loteria é aquisição por fato eventual e também integra a comunhão. Portanto, partilham-se o carro e o prêmio.",
+    "alternatives": {
+      "A": "INCORRETA. As ações herdadas e o apartamento doado são bens excluídos da comunhão pelo art. 1.659, I.",
+      "B": "CORRETA. O carro foi adquirido onerosamente durante o casamento (art. 1.660, I) e o prêmio de loteria decorre de fato eventual (art. 1.660, II); ambos se comunicam.",
+      "C": "INCORRETA. O carro é comum, mas o apartamento recebido por doação apenas por Joana é bem particular e não se partilha.",
+      "D": "INCORRETA. As ações herdadas por Pedro não se comunicam. O prêmio de loteria, ao contrário, é bem comum por fato eventual."
+    },
+    "trap": "Não basta perguntar quem recebeu o bem. Na comunhão parcial, herança e doação individual ficam fora; aquisição onerosa durante o casamento e prêmio de loteria entram na comunhão. A loteria é a pegadinha: é fato eventual.",
+    "vade": "Vade Mecum: Código Civil → arts. 1.658, 1.659, I, e 1.660, I e II. A paginação varia conforme a edição.",
+    "example": "Se um cônjuge herda ações, elas permanecem particulares. Se o casal compra um carro durante o casamento, ele é comum. Se um deles ganha na loteria durante o casamento, o prêmio também se comunica, mesmo que só um tenha comprado o bilhete.",
+    "status": "Fundamentação conferida no Código Civil e na interpretação jurisprudencial do art. 1.660, II, sobre prêmios e loterias. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "37-38": {
+    "title": "Arras: devolução do sinal e indenização suplementar",
+    "subject": "Direito Civil",
+    "correct": "C",
+    "summary": "Como Maria recebeu o sinal e foi ela quem inadimpliu o contrato, Joana pode desfazer o negócio e exigir a devolução do sinal mais o equivalente. Se provar prejuízo superior ao valor das arras, pode pedir indenização suplementar. A questão foi aplicada em 2023, portanto deve ser lida com a redação do art. 418 vigente na data da prova, anterior à Lei 14.905/2024.",
+    "basis": "Código Civil, redação vigente na data da prova (26/02/2023), art. 418: se a inexecução fosse de quem recebeu as arras, quem as deu poderia considerar desfeito o contrato e exigir a devolução mais o equivalente, com atualização monetária, juros e honorários de advogado. Art. 419: a parte inocente pode pedir indenização suplementar se provar prejuízo maior, valendo as arras como taxa mínima. A Lei 14.905/2024 reorganizou a redação do art. 418, sem alterar a lógica essencial cobrada.",
+    "correctReason": "Joana pagou 20% como sinal, e Maria, que recebeu as arras, não cumpriu a prestação. A regra do art. 418 permite exigir a devolução do sinal mais outro valor equivalente. Como Joana precisou contratar outro fotógrafo por preço maior, pode comprovar prejuízo excedente e requerer indenização suplementar, conforme art. 419.",
+    "alternatives": {
+      "A": "INCORRETA. O art. 419 admite indenização suplementar quando a parte inocente comprovar prejuízo superior ao valor das arras. Não há proibição absoluta.",
+      "B": "INCORRETA. A indenização suplementar depende de prova de prejuízo maior. Não é devida automaticamente, independentemente de comprovação.",
+      "C": "CORRETA. A parte que recebeu as arras e inadimpliu deve devolvê-las mais o equivalente; havendo prejuízo superior comprovado, cabe indenização suplementar.",
+      "D": "INCORRETA. A devolução em dobro/mais equivalente não é necessariamente o limite da reparação. O art. 419 permite indenização suplementar se o prejuízo maior for provado."
+    },
+    "trap": "Atenção à diferença entre arras e indenização suplementar: as arras funcionam como mínimo indenizatório. Para receber valor além delas, a parte inocente precisa provar prejuízo maior. Não confunda com arras penitenciais, em que existe direito de arrependimento.",
+    "vade": "Vade Mecum: Código Civil → arts. 417 a 420, especialmente 418 e 419. Para resolver a questão histórica, considere a redação do art. 418 vigente em 26/02/2023; a Lei 14.905/2024 alterou posteriormente sua redação. A paginação varia conforme a edição.",
+    "example": "Uma cliente paga sinal ao fotógrafo, que não comparece. Ela contrata outro profissional por valor maior. Pode exigir o sinal de volta mais o equivalente e, comprovando o custo adicional, pedir indenização suplementar.",
+    "status": "Fundamentação conferida na redação do Código Civil vigente na data da prova (26/02/2023), com nota sobre a alteração legislativa de 2024. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "37-39": {
+    "title": "Compra de bem litigioso por servidor/auxiliar da Justiça",
+    "subject": "Direito Civil",
+    "correct": "A",
+    "summary": "É nula a compra, ainda que realizada em hasta pública, de bem ou direito sobre o qual se litiga no juízo em que o servidor ou auxiliar da Justiça exerce suas funções ou ao qual se estende sua autoridade. A publicidade do leilão não afasta a proibição legal.",
+    "basis": "Código Civil, art. 497, caput e inciso III: sob pena de nulidade, juízes, secretários de tribunais, arbitradores, peritos e outros serventuários ou auxiliares da Justiça não podem comprar, ainda que em hasta pública, bens ou direitos sobre os quais se litiga no tribunal, juízo ou conselho em que servirem ou a que se estender sua autoridade. Art. 498 prevê exceções específicas, que não aparecem no enunciado.",
+    "correctReason": "Nicolas é servidor do Tribunal de Justiça, lotado justamente na vara em que tramita o processo e em que será realizada a hasta pública. O bem está litigioso naquele juízo. O art. 497, III, proíbe a compra por serventuários ou auxiliares da Justiça, ainda que em leilão público, sob pena de nulidade.",
+    "alternatives": {
+      "A": "CORRETA. A compra é nula por força do art. 497, III, do Código Civil, pois Nicolas trabalha no juízo em que o bem está sendo litigado.",
+      "B": "INCORRETA. A realização em hasta pública não convalida a aquisição. O próprio art. 497 afirma que a proibição vale “ainda que em hasta pública”.",
+      "C": "INCORRETA. A lei estabelece nulidade, não mera anulabilidade sujeita à manifestação posterior dos interessados.",
+      "D": "INCORRETA. Bens litigiosos podem ser alienados judicialmente em hasta pública. O problema não é a impossibilidade de leilão, mas a pessoa proibida de adquirir o bem."
+    },
+    "trap": "A expressão que derruba a alternativa B é “ainda que em hasta pública”. O leilão ser público não afasta a proibição pessoal de compra por quem atua no próprio juízo onde o bem é litigioso.",
+    "vade": "Vade Mecum: Código Civil → arts. 497, III, e 498. A paginação varia conforme a edição.",
+    "example": "Um servidor lotado em uma vara cível não pode comprar, nem mesmo em leilão judicial, imóvel cuja disputa tramita naquela vara. A proibição protege a imparcialidade e a confiança na atividade jurisdicional.",
+    "status": "Fundamentação conferida no Código Civil. Gabarito definitivo do caderno Tipo 1: A."
+  },
+  "37-40": {
+    "title": "Assembleia geral eletrônica de associação",
+    "subject": "Direito Civil",
+    "correct": "C",
+    "summary": "As pessoas jurídicas de direito privado, inclusive associações, podem realizar assembleias gerais por meio eletrônico, inclusive para deliberar sobre alteração estatutária, desde que sejam respeitados os direitos de participação e manifestação dos associados e as regras do estatuto.",
+    "basis": "Código Civil, art. 48-A, incluído pela Lei 14.195/2021 e com redação dada pela Lei 14.382/2022: pessoas jurídicas de direito privado podem realizar assembleias gerais por meio eletrônico, inclusive para os fins do art. 59, respeitados os direitos de participação e manifestação. Art. 59, II: compete privativamente à assembleia geral alterar o estatuto. Art. 60: a convocação dos órgãos deliberativos deve observar a forma prevista no estatuto, garantido a um quinto dos associados o direito de promovê-la.",
+    "correctReason": "A lei autoriza expressamente assembleias gerais eletrônicas e inclui, no art. 48-A, as deliberações do art. 59, que abrangem a alteração do estatuto. A validade depende da garantia de participação e manifestação dos associados e do respeito às regras estatutárias. Não existe exigência geral de que a alteração estatutária seja presencial.",
+    "alternatives": {
+      "A": "INCORRETA. O art. 48-A do Código Civil autoriza assembleias gerais por meio eletrônico. Não existe proibição geral de assembleia virtual.",
+      "B": "INCORRETA. A autorização eletrônica também alcança as finalidades do art. 59, inclusive alteração do estatuto. Não há obrigação de reunião presencial apenas para essa pauta.",
+      "C": "CORRETA. A assembleia eletrônica é válida se assegurar participação e manifestação dos associados e observar o estatuto e as demais regras legais.",
+      "D": "INCORRETA. Há previsão legal expressa no art. 48-A. Portanto, não existe falta de base legal que torne a assembleia anulável."
+    },
+    "trap": "A pegadinha é pensar que alteração de estatuto exige sempre reunião presencial. O art. 48-A autoriza assembleia eletrônica inclusive para os fins do art. 59; o ponto decisivo é garantir participação e manifestação.",
+    "vade": "Vade Mecum: Código Civil → arts. 48-A, 59, II, e 60. Confira a inclusão do art. 48-A pela Lei 14.195/2021 e a redação dada pela Lei 14.382/2022. A paginação varia conforme a edição.",
+    "example": "Uma associação pode convocar assembleia on-line para aprovar contas e alterar o estatuto. Deve permitir que os associados participem, debatam e manifestem seus votos, respeitando as regras de convocação previstas no próprio estatuto.",
+    "status": "Fundamentação conferida no Código Civil e nas alterações das Leis 14.195/2021 e 14.382/2022. Gabarito definitivo do caderno Tipo 1: C."
   }
 }
