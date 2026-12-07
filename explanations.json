@@ -3668,5 +3668,95 @@
     "vade": "Vade Mecum: Código Civil → arts. 876 a 878, 1.216 e 884; regras da mora nos arts. 394 a 397. A paginação varia conforme a edição.",
     "example": "Uma pessoa recebe por PIX R$ 10 mil enviados por engano. O remetente avisa imediatamente e pede a devolução. Se o recebedor investe o dinheiro e se recusa a devolver, deve restituir o principal e os rendimentos obtidos, pois age de má-fé.",
     "status": "Fundamentação conferida no Código Civil, especialmente nas regras de pagamento indevido e posse de má-fé. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "39-41": {
+    "title": "Curatela do ébrio habitual e extensão aos filhos menores",
+    "subject": "Direito Civil",
+    "correct": "C",
+    "summary": "O ébrio habitual pode ser submetido à curatela, nos termos do Código Civil. Como Rosa não está separada de fato de Gabriel, ela tem preferência legal para exercer a curatela, antes dos pais dele. Além disso, a autoridade do curador estende-se à pessoa e aos bens dos filhos do curatelado enquanto menores, observado o regime legal.",
+    "basis": "Código Civil, art. 1.767, II: estão sujeitos à curatela os ébrios habituais e os viciados em tóxico. Art. 1.775, caput: o cônjuge ou companheiro não separado judicialmente ou de fato é, de direito, curador do outro; na falta, a curatela cabe aos pais e depois ao descendente mais apto. Art. 1.778: a autoridade do curador estende-se à pessoa e aos bens dos filhos do curatelado, observado o art. 5º. Lei 13.146/2015, arts. 84 e 85: a curatela é medida extraordinária e, em regra, limita-se aos atos de natureza patrimonial e negocial.",
+    "correctReason": "Gabriel é ébrio habitual, hipótese prevista no art. 1.767, II, para curatela. Como Rosa é esposa e não está separada de fato, tem preferência sobre os pais de Gabriel, conforme art. 1.775. A alternativa C reproduz o art. 1.778: a autoridade do curador estende-se à pessoa e aos bens dos filhos do curatelado enquanto menores. A curatela, contudo, deve respeitar os limites dos arts. 84 e 85 da Lei Brasileira de Inclusão.",
+    "alternatives": {
+      "A": "INCORRETA. O alcoolismo habitual é hipótese legal de curatela, não sendo necessário demonstrar prodigalidade. O fundamento está no art. 1.767, II, do Código Civil.",
+      "B": "INCORRETA. O cônjuge não separado tem preferência legal sobre os pais. Os pais só assumem a curatela na falta do cônjuge ou companheiro, conforme art. 1.775.",
+      "C": "CORRETA. O art. 1.778 determina que a autoridade do curador se estenda à pessoa e aos bens dos filhos menores do curatelado, observado o art. 5º do Código Civil.",
+      "D": "INCORRETA. A limitação específica de atos como emprestar, transigir, dar quitação, alienar e hipotecar está no art. 1.782 e se refere ao pródigo. A curatela do ébrio habitual deve observar os limites patrimoniais e negociais da Lei 13.146/2015, mas não se restringe à lista do art. 1.782."
+    },
+    "trap": "Não confunda ébrio habitual com pródigo. Ébrio habitual está no art. 1.767, II; cônjuge não separado tem preferência para curatela (art. 1.775); a autoridade estende-se aos filhos menores (art. 1.778).",
+    "vade": "Vade Mecum: Código Civil → arts. 1.767, II; 1.775; 1.778; e 1.782. Lei 13.146/2015 → arts. 84 e 85. A paginação varia conforme a edição.",
+    "example": "Se uma pessoa é submetida à curatela por alcoolismo habitual e é casada com alguém de quem não está separada, o cônjuge tem preferência para ser curador. A autoridade do curador também alcança os filhos menores do curatelado, nos termos do art. 1.778.",
+    "status": "Fundamentação conferida no Código Civil e na Lei Brasileira de Inclusão. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "39-42": {
+    "title": "Hipoteca abrange acessões e melhoramentos do imóvel",
+    "subject": "Direito Civil",
+    "correct": "D",
+    "summary": "A hipoteca acompanha o imóvel e abrange suas acessões, melhoramentos e construções, inclusive os realizados depois da constituição da garantia. O proprietário pode alienar o imóvel hipotecado, pois é nula a cláusula que proíbe a alienação; contudo, as partes podem convencionar o vencimento antecipado da dívida se houver alienação.",
+    "basis": "Código Civil, art. 1.474: a hipoteca abrange todas as acessões, melhoramentos ou construções do imóvel, subsistindo os ônus reais anteriormente constituídos e registrados. Art. 1.475: é nula a cláusula que proíbe ao proprietário alienar imóvel hipotecado; parágrafo único: pode ser convencionado que vencerá o crédito hipotecário se o imóvel for alienado. Art. 1.476: o proprietário pode constituir outra hipoteca sobre o imóvel, observadas as regras legais.",
+    "correctReason": "Vítor ofereceu o imóvel em hipoteca, mas continua proprietário e pode aliená-lo, não sendo válida cláusula de proibição absoluta. Se o contrato prever vencimento antecipado em caso de alienação, essa consequência pode ser pactuada. O ponto correto da questão é que os melhoramentos realizados depois da hipoteca integram a garantia, conforme art. 1.474.",
+    "alternatives": {
+      "A": "INCORRETA. A cláusula que proíbe a alienação do imóvel hipotecado é nula, conforme art. 1.475. O proprietário pode vender o bem.",
+      "B": "INCORRETA. A alienação não gera vencimento automático em todos os casos. O art. 1.475, parágrafo único, permite que as partes convencionem essa consequência.",
+      "C": "INCORRETA. A alienação do imóvel hipotecado é permitida e não configura, por si só, violação à boa-fé objetiva. A lei declara nula a cláusula que a proíbe.",
+      "D": "CORRETA. A hipoteca abrange acessões, melhoramentos e construções do imóvel, conforme art. 1.474 do Código Civil."
+    },
+    "trap": "A hipoteca não impede a venda. É nula a cláusula que proíbe alienar (art. 1.475), mas as partes podem prever vencimento antecipado. Melhoramentos e acessões integram a garantia (art. 1.474).",
+    "vade": "Vade Mecum: Código Civil → arts. 1.474, 1.475 e 1.476. A paginação varia conforme a edição.",
+    "example": "Uma casa hipotecada recebe uma ampliação e uma garagem construídas depois da garantia. Essas melhorias passam a integrar a hipoteca. O proprietário pode vender a casa, mas o contrato pode prever vencimento antecipado da dívida se houver alienação.",
+    "status": "Fundamentação conferida no Código Civil. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "39-43": {
+    "title": "Competência territorial em ação de guarda e alimentos: domicílio do detentor da guarda",
+    "subject": "Processo Civil",
+    "correct": "B",
+    "summary": "Nas ações que envolvem interesses de criança, a competência deve privilegiar o foro do domicílio de quem exerce a guarda, ainda que seja guarda de fato. O objetivo é facilitar a defesa dos interesses do menor e concretizar o princípio do melhor interesse da criança. No caso, Paula reside com Joana, que exerce a guarda de fato; a ação deve tramitar no foro dessa residência.",
+    "basis": "Estatuto da Criança e do Adolescente, art. 147, I: a competência é determinada pelo domicílio dos pais ou responsável. Código de Processo Civil, art. 53, I, a: nas ações de divórcio, separação, anulação de casamento e reconhecimento ou dissolução de união estável, é competente o foro do domicílio do guardião de filho incapaz. STJ, Súmula 383: a competência para processar e julgar ações conexas de interesse de menor é, em princípio, do foro do domicílio do detentor de sua guarda.",
+    "correctReason": "Paula reside com Joana, que exerce a guarda de fato desde a separação. A ausência de decisão judicial anterior sobre a guarda não altera a realidade da residência da criança nem o critério protetivo de competência. O foro competente é o do domicílio de Joana e Paula, conforme art. 147, I, do ECA e Súmula 383 do STJ.",
+    "alternatives": {
+      "A": "INCORRETA. A competência não depende de prévia definição judicial da guarda. A guarda de fato e o domicílio da criança são relevantes para fixar o foro.",
+      "B": "CORRETA. O foro competente é o da residência de Paula, onde Joana exerce a guarda de fato, conforme art. 147, I, do ECA e Súmula 383 do STJ.",
+      "C": "INCORRETA. A competência não é definida por quem ajuíza primeiro a ação. Em causas de interesse de menor, prevalece o foro do domicílio do detentor da guarda.",
+      "D": "INCORRETA. A guarda não é irrelevante. O foro do domicílio do detentor da guarda é critério legal e jurisprudencial de proteção ao menor."
+    },
+    "trap": "Não espere guarda judicial formal. A guarda de fato já importa para a fixação do foro. Em ações de interesse de menor, a regra é o domicílio de quem exerce a guarda, em atenção ao melhor interesse da criança.",
+    "vade": "Vade Mecum: ECA → art. 147, I; CPC → art. 53, I, a. Jurisprudência: STJ, Súmula 383. A paginação varia conforme a edição.",
+    "example": "Após a separação, a criança permanece morando com a mãe, que exerce a guarda de fato. Se o pai ajuíza ação de guarda e alimentos em outra comarca, a mãe pode alegar incompetência e pedir remessa ao foro em que a criança reside.",
+    "status": "Fundamentação conferida no ECA, no CPC e na Súmula 383 do STJ. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "39-44": {
+    "title": "Mãe biológica pode se habilitar novamente à adoção após morte do adotante",
+    "subject": "Direito da Criança e do Adolescente",
+    "correct": "B",
+    "summary": "A adoção é irrevogável e rompe os vínculos jurídicos com a família biológica, mas a morte do adotante não restaura automaticamente o poder familiar da mãe biológica. Se ela deseja voltar a ser mãe jurídica da criança, pode se candidatar à adoção e submeter-se aos mesmos procedimentos e requisitos legais aplicáveis aos demais pretendentes, sempre prevalecendo o melhor interesse da criança.",
+    "basis": "Estatuto da Criança e do Adolescente, art. 39, § 1º: a adoção é medida excepcional e irrevogável. Art. 41, caput: a adoção atribui condição de filho ao adotado e o desliga dos vínculos com pais e parentes biológicos, salvo impedimentos matrimoniais. Art. 42: podem adotar os maiores de 18 anos, independentemente do estado civil, observadas as restrições legais. Art. 43: a adoção será deferida quando apresentar reais vantagens para o adotando e fundar-se em motivos legítimos. Art. 50: disciplina o cadastro de adoção e as hipóteses legais de habilitação.",
+    "correctReason": "Eduardo adotou Bernardo unilateralmente e faleceu. A morte do adotante não desfaz a adoção nem restaura automaticamente o poder familiar da mãe biológica, porque a adoção é irrevogável. Maria, contudo, pode requerer habilitação para adotar Bernardo, submetendo-se ao procedimento comum e à avaliação judicial, com prevalência do melhor interesse da criança. Não existe retorno automático ao vínculo anterior.",
+    "alternatives": {
+      "A": "INCORRETA. Embora não haja restauração automática do vínculo, a mãe biológica pode se candidatar à adoção, desde que cumpra os requisitos legais e a medida atenda ao melhor interesse da criança.",
+      "B": "CORRETA. Maria pode se habilitar para adotar Bernardo, submetendo-se ao procedimento e aos requisitos aplicáveis aos demais pretendentes, sem restauração automática do vínculo biológico.",
+      "C": "INCORRETA. A irrevogabilidade da adoção impede o restabelecimento automático da filiação anterior, mas não impede que a mãe biológica se candidate a uma nova adoção, se preencher os requisitos legais.",
+      "D": "INCORRETA. A morte do adotante não restaura excepcionalmente o vínculo familiar anterior. A adoção permanece irrevogável, conforme art. 39, § 1º, do ECA."
+    },
+    "trap": "Irrevogabilidade não significa impossibilidade de nova adoção pela mãe biológica. O que não ocorre é restauração automática do vínculo anterior; ela pode candidatar-se novamente, seguindo o procedimento legal.",
+    "vade": "Vade Mecum: ECA → arts. 39, § 1º; 41; 42; 43; e 50. A paginação varia conforme a edição.",
+    "example": "Uma criança foi adotada unilateralmente e o adotante faleceu. A mãe biológica não recupera automaticamente o poder familiar, mas pode requerer habilitação para adotá-la novamente, sujeita à avaliação e ao melhor interesse da criança.",
+    "status": "Fundamentação conferida no ECA. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "39-45": {
+    "title": "Credit scoring: dispensa de consentimento e direito à informação",
+    "subject": "Direito do Consumidor",
+    "correct": "C",
+    "summary": "O sistema credit scoring é lícito e pode ser utilizado sem consentimento prévio do consumidor. Contudo, o consumidor tem direito de solicitar esclarecimentos sobre as fontes dos dados considerados e sobre as informações pessoais valoradas no cálculo da pontuação. A confidencialidade do método não elimina o dever de transparência sobre dados pessoais utilizados.",
+    "basis": "Código de Defesa do Consumidor, art. 43: disciplina bancos de dados e cadastros de consumidores, assegurando acesso às informações existentes e às respectivas fontes. Lei 12.414/2011, art. 5º, IV: assegura ao cadastrado conhecimento dos principais elementos e critérios considerados para análise de risco, resguardado o segredo empresarial. Art. 7º, I: autoriza o gestor a disponibilizar a consulentes o histórico de crédito. STJ, Tema Repetitivo 710 (REsp 1.419.697/RS): credit scoring é prática lícita e dispensa consentimento prévio, mas devem ser fornecidos, se solicitados, esclarecimentos sobre fontes dos dados e informações pessoais valoradas.",
+    "correctReason": "O consentimento prévio não é necessário para utilização do credit scoring. Entretanto, a transparência exige que o consumidor possa solicitar informações pessoais valoradas e fontes dos dados considerados. O fornecedor não pode negar completamente a informação sob argumento de segredo empresarial. A alternativa C reproduz o entendimento do STJ no Tema 710.",
+    "alternatives": {
+      "A": "INCORRETA. O consentimento prévio do consumidor não é requisito para a utilização do credit scoring, conforme Tema 710 do STJ. Também não existe prazo de cinco dias úteis para consentimento.",
+      "B": "INCORRETA. As fontes dos dados devem ser esclarecidas ao consumidor quando solicitadas. Não há dispensa absoluta de informação.",
+      "C": "CORRETA. O consentimento prévio é desnecessário, mas o consumidor tem direito de conhecer as informações pessoais valoradas e as fontes dos dados considerados.",
+      "D": "INCORRETA. O segredo empresarial não autoriza ocultar do consumidor as informações pessoais utilizadas e as fontes dos dados, devendo ser respeitados os limites de transparência e privacidade."
+    },
+    "trap": "Credit scoring: pode ser usado sem consentimento prévio, mas não é caixa-preta absoluta. Se o consumidor pedir, deve receber esclarecimentos sobre fontes dos dados e informações pessoais valoradas (Tema 710/STJ).",
+    "vade": "Vade Mecum: CDC → art. 43; Lei 12.414/2011 → arts. 5º e 7º. Jurisprudência: STJ, Tema Repetitivo 710 (REsp 1.419.697/RS). A paginação varia conforme a edição.",
+    "example": "Um banco consulta o score de crédito de uma pessoa sem pedir autorização prévia. Isso é permitido. Mas, se o consumidor solicitar, o banco deve explicar quais fontes e informações pessoais foram consideradas na pontuação, respeitado o segredo empresarial.",
+    "status": "Fundamentação conferida no CDC, na Lei 12.414/2011 e no Tema 710 do STJ. Gabarito definitivo do caderno Tipo 1: C."
   }
 }
