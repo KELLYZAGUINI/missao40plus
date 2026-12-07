@@ -8976,5 +8976,141 @@
     "trap": "A Lei 14.133/2021 admite conciliação, mediação, dispute board e arbitragem; a cláusula pode ser incluída por aditamento.",
     "vade": "Vade: Lei 14.133/2021, arts. 151 a 154 e art. 124, II, d.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-33": {
+    "title": "Regime de transição diante de nova orientação administrativa",
+    "subject": "Direito Administrativo",
+    "correct": "D",
+    "basis": "LINDB, arts. 23 e 24, incluídos pela Lei 13.655/2018.",
+    "summary": "Quando nova interpretação ou orientação administrativa impuser novo dever ou condicionamento, deve ser previsto regime de transição quando indispensável para que os administrados se adaptem de modo proporcional, equânime e eficiente.",
+    "correctReason": "A licença foi concedida conforme orientação geral vigente à época. Se a Administração adotar nova interpretação que imponha condicionamento novo, o art. 23 da LINDB exige, quando indispensável, regime de transição para cumprimento proporcional, equânime e eficiente, sem prejuízo aos interesses gerais.",
+    "alternatives": {
+      "A": "INCORRETA. A mudança de orientação não invalida automaticamente situações consolidadas nem produz sempre efeitos retroativos.",
+      "B": "INCORRETA. A nova orientação não retroage automaticamente para desconstituir licença regularmente concedida conforme entendimento vigente.",
+      "C": "INCORRETA. Orientações gerais também podem decorrer de atos administrativos gerais, não apenas de jurisprudência judicial.",
+      "D": "CORRETA. O art. 23 exige regime de transição quando nova orientação impõe novo dever ou condicionamento e isso for indispensável à adaptação."
+    },
+    "trap": "Mudou a orientação e criou novo dever? LINDB art. 23: pode ser necessário regime de transição.",
+    "vade": "Vade: LINDB, arts. 23 e 24; Lei 13.655/2018.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-34": {
+    "title": "Improbidade administrativa e exigência de dolo",
+    "subject": "Direito Administrativo",
+    "correct": "C",
+    "basis": "Lei 8.429/1992, art. 1º, §§ 1º a 3º; Lei 14.230/2021; STF, Tema 1.199.",
+    "summary": "A Lei de Improbidade Administrativa exige conduta dolosa tipificada. A modalidade culposa foi eliminada, inclusive para atos que causem prejuízo ao erário.",
+    "correctReason": "Lucas permitiu culposamente o uso de veículos da empresa pública para fins particulares. A Lei 14.230/2021 passou a exigir dolo para a configuração dos atos de improbidade. A mera culpa não basta, independentemente de o agente ser celetista ou estatutário.",
+    "alternatives": {
+      "A": "INCORRETA. A perda patrimonial efetiva é relevante para o art. 10, mas, sem dolo, não há improbidade administrativa na lei atual.",
+      "B": "INCORRETA. A Lei de Improbidade alcança agentes públicos em sentido amplo, inclusive empregados de empresas públicas.",
+      "C": "CORRETA. A ausência de dolo impede a configuração de improbidade administrativa após a reforma da Lei 14.230/2021.",
+      "D": "INCORRETA. O enriquecimento ilícito exige dolo e vantagem patrimonial indevida; a culpa não é suficiente."
+    },
+    "trap": "Improbidade exige dolo. Empregado público também pode ser sujeito ativo, mas culpa não basta.",
+    "vade": "Vade: Lei 8.429/1992, art. 1º, §§ 1º a 3º; Lei 14.230/2021; STF, Tema 1.199.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-35": {
+    "title": "Estudo de Impacto de Vizinhança não substitui EIA",
+    "subject": "Direito Ambiental",
+    "correct": "B",
+    "basis": "Lei 10.257/2001 (Estatuto da Cidade), arts. 36 a 38; Constituição Federal, art. 225, § 1º, IV; Resolução CONAMA 1/1986.",
+    "summary": "O EIV é instrumento urbanístico e não substitui o Estudo de Impacto Ambiental quando este for exigido pela legislação ambiental.",
+    "correctReason": "O art. 38 do Estatuto da Cidade dispõe expressamente que a elaboração do EIV não substitui a elaboração e aprovação do EIA, requeridas nos termos da legislação ambiental. Os dois instrumentos podem ser exigidos cumulativamente.",
+    "alternatives": {
+      "A": "INCORRETA. O EIV é instrumento da política urbana, mas também se relaciona à proteção ambiental e não elimina a exigência do EIA.",
+      "B": "CORRETA. O EIV não substitui o EIA quando este for exigido pela legislação ambiental.",
+      "C": "INCORRETA. O EIV deve contemplar efeitos positivos e negativos do empreendimento sobre a qualidade de vida da população da área e suas proximidades.",
+      "D": "INCORRETA. A exigência do EIV depende de lei municipal que defina os empreendimentos e atividades sujeitos à elaboração."
+    },
+    "trap": "EIV e EIA têm funções distintas. Quando ambos forem exigidos, um não substitui o outro.",
+    "vade": "Vade: Estatuto da Cidade, arts. 36 a 38; CF, art. 225, § 1º, IV.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-36": {
+    "title": "Responsabilidade ambiental independente nas esferas civil, administrativa e penal",
+    "subject": "Direito Ambiental",
+    "correct": "A",
+    "basis": "Constituição Federal, art. 225, § 3º; Lei 9.605/1998, arts. 3º e 14; Lei 6.938/1981, art. 14, § 1º.",
+    "summary": "A pessoa jurídica pode responder civil, administrativa e penalmente por infração ambiental, independentemente da responsabilização nas demais esferas.",
+    "correctReason": "A Constituição prevê sanções penais e administrativas às pessoas físicas ou jurídicas por condutas lesivas ao meio ambiente, sem prejuízo da obrigação de reparar os danos. A Lei 9.605/1998, art. 3º, admite responsabilização penal da pessoa jurídica quando a infração decorre de decisão de seu representante legal ou órgão colegiado, no interesse ou benefício da entidade.",
+    "alternatives": {
+      "A": "CORRETA. A pessoa jurídica pode responder simultaneamente nas esferas civil, administrativa e penal.",
+      "B": "INCORRETA. As esferas de responsabilização são independentes; a condenação penal não afasta automaticamente as demais.",
+      "C": "INCORRETA. A responsabilização administrativa não depende de condenação penal prévia.",
+      "D": "INCORRETA. A pessoa jurídica pode ser responsabilizada penalmente por crime ambiental, conforme Lei 9.605/1998."
+    },
+    "trap": "Responsabilidade ambiental é tripla e independente: civil, administrativa e penal.",
+    "vade": "Vade: CF, art. 225, § 3º; Lei 9.605/1998, art. 3º; Lei 6.938/1981, art. 14, § 1º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-37": {
+    "title": "Nomeação testamentária de tutor pelos pais",
+    "subject": "Direito da Criança e do Adolescente",
+    "correct": "D",
+    "basis": "Código Civil, arts. 1.728, I, e 1.729; ECA, arts. 36 e 37.",
+    "summary": "Os pais, em conjunto, podem nomear tutor por testamento ou documento autêntico, desde que detenham o poder familiar ao tempo da morte.",
+    "correctReason": "Gabriel e Vitória nomearam Lucas como tutor em seus testamentos. O art. 1.729 do Código Civil permite que o pai e a mãe, em conjunto, nomeiem tutor por testamento ou documento autêntico. A nomeação testamentária prevalece sobre a ordem legal de preferência dos parentes, observada a avaliação judicial do melhor interesse das crianças.",
+    "alternatives": {
+      "A": "INCORRETA. A preferência entre parentes não prevalece automaticamente sobre a nomeação válida feita pelos pais em testamento.",
+      "B": "INCORRETA. O tio não tem preferência sobre tutor validamente nomeado pelos pais apenas por ser parente mais próximo.",
+      "C": "INCORRETA. O primo não está impedido de ser tutor pelo simples grau de parentesco, especialmente diante da nomeação testamentária.",
+      "D": "CORRETA. Lucas foi nomeado tutor pelos pais em testamento, nos termos do art. 1.729 do Código Civil."
+    },
+    "trap": "Tutor nomeado pelos pais em testamento: art. 1.729 do CC; não se aplica automaticamente a preferência dos tios.",
+    "vade": "Vade: Código Civil, arts. 1.728 e 1.729; ECA, arts. 36 e 37.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-38": {
+    "title": "Conservação de dados anonimizados após o término do tratamento",
+    "subject": "Direito Digital / Proteção de Dados",
+    "correct": "C",
+    "basis": "Lei 13.709/2018 (LGPD), arts. 5º, III e XI, 15 e 16, IV.",
+    "summary": "Após o término do tratamento, a LGPD admite conservação de dados para uso exclusivo do controlador, vedado acesso por terceiro e desde que anonimizados.",
+    "correctReason": "O art. 16, IV, permite a conservação de dados pessoais após o término do tratamento para uso exclusivo do controlador, vedado acesso por terceiro e desde que anonimizados. A finalidade estatística pode ser atendida com dados anonimizados.",
+    "alternatives": {
+      "A": "INCORRETA. A eliminação não é obrigatória em qualquer hipótese; o art. 16 prevê situações de conservação.",
+      "B": "INCORRETA. O fim do tratamento não autoriza conservar dados identificáveis sem base legal específica.",
+      "C": "CORRETA. A conservação para uso exclusivo, sem acesso de terceiros e com anonimização, é hipótese prevista no art. 16, IV.",
+      "D": "INCORRETA. A lei não exige eliminação absoluta quando há hipótese legal de conservação."
+    },
+    "trap": "Fim do tratamento não significa eliminação sempre: art. 16 prevê exceções, incluindo uso exclusivo com anonimização.",
+    "vade": "Vade: LGPD, arts. 15 e 16, IV.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-39": {
+    "title": "Simulação absoluta em contrato de compra e venda",
+    "subject": "Direito Civil",
+    "correct": "C",
+    "basis": "Código Civil, arts. 167 e 169.",
+    "summary": "Negócio jurídico simulado é nulo. A nulidade absoluta não pode ser confirmada nem convalesce pelo decurso do tempo.",
+    "correctReason": "Cláudia e Eduardo combinaram que a compra e venda não produziria efeitos, não houve pagamento nem transferência real. Trata-se de simulação absoluta, causa de nulidade do negócio jurídico conforme art. 167 do Código Civil. O negócio nulo não é suscetível de confirmação nem convalesce pelo tempo, art. 169.",
+    "alternatives": {
+      "A": "INCORRETA. A simulação gera nulidade absoluta, não mera anulabilidade.",
+      "B": "INCORRETA. Não se trata de negócio válido e apenas ineficaz perante credores; o negócio é nulo por simulação.",
+      "C": "CORRETA. A simulação absoluta torna o negócio nulo, sem possibilidade de convalidação.",
+      "D": "INCORRETA. A nulidade absoluta não pode ser convalidada simplesmente alterando a data declarada no contrato."
+    },
+    "trap": "Simulação = nulidade absoluta. Negócio nulo não se confirma nem convalesce pelo tempo.",
+    "vade": "Vade: Código Civil, arts. 167 e 169.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-40": {
+    "title": "Substituição testamentária individual e direito de acrescer",
+    "subject": "Direito Civil",
+    "correct": "A",
+    "basis": "Código Civil, arts. 1.941, 1.942, 1.947 e 1.948.",
+    "summary": "Quando o testador nomeia substituto individual para cada herdeiro testamentário, a renúncia de um deles faz a quota passar ao substituto indicado, não ao coerdeiro por direito de acrescer.",
+    "correctReason": "Natália indicou que Henrique e Carolina seriam individualmente substituídos por Carlos se não pudessem aceitar. Henrique renunciou à sucessão testamentária, hipótese que aciona a substituição vulgar individual em favor de Carlos quanto à quota de Henrique. Carolina conserva sua parte.",
+    "alternatives": {
+      "A": "CORRETA. Carlos substitui Henrique na quota que este renunciou, enquanto Carolina recebe a parte que lhe foi destinada.",
+      "B": "INCORRETA. O direito de acrescer não prevalece quando o testador estabeleceu substituição individual expressa.",
+      "C": "INCORRETA. A renúncia pode ocorrer quanto à sucessão testamentária, sem impor divisão da quota entre Henrique e Carolina.",
+      "D": "INCORRETA. A disposição não é substituição conjunta ou recíproca de todos por Carlos; a substituição foi individual."
+    },
+    "trap": "Substituição expressa afasta direito de acrescer: Carlos entra apenas na quota do herdeiro que não pode ou não quer aceitar.",
+    "vade": "Vade: Código Civil, arts. 1.941 a 1.948.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
