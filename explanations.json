@@ -4354,57 +4354,173 @@
     "status": "Fundamentação conferida no CPC e na CLT. Gabarito definitivo do caderno Tipo 1: C."
   },
   "40-1": {
-    "title": "Contrato de associação: registro na OAB e repartição de riscos",
+    "title": "Contrato de associação do advogado",
     "subject": "Ética",
     "correct": "B",
-    "summary": "O contrato de associação entre sociedade de advogados e advogado associado deve ser registrado no Conselho Seccional da OAB da base territorial em que está sediada a sociedade. O vínculo pode ser geral ou restrito a uma causa ou trabalho. A lei também impede que a totalidade dos riscos ou das receitas seja atribuída exclusivamente a apenas uma das partes.",
-    "basis": "Lei 8.906/1994 (Estatuto da Advocacia), arts. 17-A e 17-B, incluídos pela Lei 14.365/2022. O art. 17-A autoriza a associação a uma ou mais sociedades, sem que estejam presentes os requisitos legais de vínculo empregatício. O art. 17-B determina o registro do contrato no Conselho Seccional em cuja base territorial está a sede da sociedade e, no parágrafo único, III, veda atribuir a totalidade dos riscos ou das receitas exclusivamente a uma das partes.",
-    "correctReason": "A alternativa B reproduz a regra expressa do art. 17-B: o contrato de associação deve ser registrado no Conselho Seccional da OAB correspondente à sede da sociedade de advogados que participa do vínculo. A formalidade dá publicidade e controle institucional ao contrato de associação.",
+    "summary": "O advogado associado mantém autonomia profissional e pode contratar com mais de uma sociedade. O instrumento de associação deve ser averbado no registro da sociedade perante o Conselho Seccional competente.",
+    "basis": "Provimento CFOAB 169/2015, art. 5º: admite associação a uma ou mais sociedades e determina averbação do contrato no Registro de Sociedades de Advogados perante o respectivo Conselho Seccional. Art. 6º: contrato de natureza civil e partilha dos resultados.",
+    "correctReason": "A alternativa B reproduz a exigência formal do art. 5º do Provimento 169/2015: averbação no registro da sociedade perante o Conselho Seccional em cuja estrutura registral ela está inscrita.",
     "alternatives": {
-      "A": "INCORRETA. O art. 17-B permite expressamente que o contrato seja de caráter geral ou restrito a determinada causa ou trabalho. A associação, por si só, não cria vínculo empregatício; o art. 17-A afasta essa exigência quando respeitados os requisitos legais.",
-      "B": "CORRETA. É exatamente o local de registro indicado pelo art. 17-B: Conselho Seccional da OAB da base territorial da sede da sociedade participante.",
-      "C": "INCORRETA. O art. 17-B, parágrafo único, III, veda atribuir a totalidade dos riscos ou das receitas exclusivamente a uma das partes. A alternativa tenta fazer parecer que a vedação só protege o advogado individualmente, mas a regra é bilateral.",
-      "D": "INCORRETA. O art. 17-A autoriza o advogado a associar-se a uma ou mais sociedades de advogados ou sociedades unipessoais. Não existe a proibição territorial descrita na alternativa."
+      "A": "INCORRETA. A associação pode ser ajustada para colaboração profissional e não precisa ficar limitada a uma causa específica. A existência de vínculo empregatício depende dos elementos concretos de subordinação, pessoalidade, habitualidade e onerosidade, não de uma proibição absoluta de contrato geral.",
+      "B": "CORRETA. O art. 5º do Provimento 169/2015 exige averbação do contrato de associação no Registro de Sociedades de Advogados perante o Conselho Seccional respectivo.",
+      "C": "INCORRETA. O contrato deve estabelecer a forma de participação nos resultados e a divisão dos honorários; não autoriza simplesmente deslocar riscos de modo incompatível com a natureza civil da associação.",
+      "D": "INCORRETA. O art. 5º permite expressamente que o advogado associado participe de uma ou mais sociedades, observados os deveres de comunicação e os conflitos de interesses."
     },
-    "trap": "A FGV mistura três regras do mesmo bloco legislativo: caráter geral ou específico do contrato; local de registro; e repartição dos riscos e receitas. Memorize: art. 17-A = pode associar-se a uma ou mais; art. 17-B = contrato registrado na Seccional da sede da sociedade.",
-    "vade": "Vade Mecum: Estatuto da Advocacia (Lei 8.906/1994) → arts. 17-A e 17-B, especialmente art. 17-B, caput e parágrafo único, III. Atenção: dispositivos incluídos pela Lei 14.365/2022. A paginação varia conforme a edição.",
-    "example": "Uma advogada pode celebrar contrato de associação com duas sociedades de advocacia. O contrato pode abranger uma atuação geral ou um trabalho específico, mas deve ser registrado na Seccional da sede da sociedade participante e repartir riscos e receitas sem concentrar a totalidade em apenas uma parte.",
-    "status": "Fundamentação conferida no texto atualizado do Estatuto da Advocacia. Gabarito definitivo Tipo 1: B."
+    "trap": "A FGV mistura as regras dos sócios com as do advogado associado. Sócio e associado não são a mesma figura: o associado pode ter contratos com mais de uma sociedade.",
+    "vade": "Vade Mecum: Estatuto da OAB, art. 15; Regulamento Geral, art. 39; Provimento CFOAB 169/2015, arts. 5º a 7º. A paginação varia conforme a edição.",
+    "status": "Fundamentação conferida no Provimento oficial do Conselho Federal da OAB. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
   },
   "40-2": {
-    "title": "Mandato: prazo e extinção pelo decurso do tempo",
-    "subject": "Direito Civil",
+    "title": "Duração do mandato profissional",
+    "subject": "Ética",
     "correct": "C",
-    "summary": "O mandato não se extingue automaticamente apenas porque muitos anos se passaram. Ele pode, contudo, terminar pelo prazo expressamente estabelecido no instrumento ou pela conclusão do negócio para o qual foi conferido. Como o enunciado não informa que houve estipulação de prazo e as atividades continuam necessárias, o mandato permanece em vigor.",
-    "basis": "Código Civil (Lei 10.406/2002), art. 682, IV: o mandato cessa pela conclusão do negócio ou pelo término do prazo. A regra não cria prazo máximo geral de duração do mandato; é necessário verificar o que foi ajustado e se o negócio foi concluído. Art. 653: o mandato ocorre quando alguém recebe poderes para, em nome de outra pessoa, praticar atos ou administrar interesses.",
-    "correctReason": "O fato de terem transcorrido mais de vinte anos não é, por si só, uma causa legal autônoma de extinção do mandato. O art. 682, IV, prevê o término do prazo, se houver prazo convencionado, ou a conclusão do negócio. O enunciado afirma que as atividades ainda são necessárias e não menciona prazo contratual. Portanto, o mandato não se extinguiu pelo simples decurso do tempo, ressalvada a hipótese de prazo consignado no instrumento.",
+    "summary": "O mandato judicial ou extrajudicial não termina apenas porque muitos anos se passaram. A regra ética admite que ele se encerre pelo decurso do tempo quando houver prazo expressamente consignado no instrumento.",
+    "basis": "Código de Ética e Disciplina da OAB, art. 16: o mandato judicial ou extrajudicial não se extingue pelo decurso de tempo, salvo se consignado no respectivo instrumento. Código Civil, art. 682, IV, prevê o término do prazo ou a conclusão do negócio como causas de cessação do mandato, devendo a questão ser lida à luz da regra profissional específica.",
+    "correctReason": "O enunciado destaca que as atividades contratadas continuam necessárias e não informa prazo final no instrumento. Assim, o simples transcurso de mais de vinte anos não extingue o mandato. A ressalva é a existência de prazo estipulado.",
     "alternatives": {
-      "A": "INCORRETA. Afirma que o mandato se extinguiu pelo decurso do tempo como regra. O Código Civil não estabelece essa extinção automática pelo simples passar dos anos.",
-      "B": "INCORRETA. Além de afirmar extinção automática, diz que seria vedado estipular prazo diverso. O art. 682, IV, reconhece justamente o término do prazo como causa de cessação quando ele tiver sido estabelecido.",
-      "C": "CORRETA. O mandato continua enquanto não ocorrer causa legal de extinção, mas termina se houver prazo consignado no instrumento ou se o negócio for concluído, conforme art. 682, IV, do Código Civil.",
-      "D": "INCORRETA. É possível estipular prazo para o mandato. A alternativa transforma a ausência de extinção automática em uma suposta proibição de fixar prazo, que não existe."
+      "A": "INCORRETA. Não há extinção automática pelo simples decurso do tempo; a regra especial do art. 16 do Código de Ética protege a continuidade do mandato quando não foi fixado prazo.",
+      "B": "INCORRETA. O prazo pode ser previsto no instrumento. O art. 16 não proíbe estipulação de prazo; ao contrário, ressalva essa hipótese.",
+      "C": "CORRETA. O mandato permanece eficaz apesar do tempo decorrido, salvo se o instrumento tiver consignado prazo.",
+      "D": "INCORRETA. É possível estipular prazo para o mandato; a alternativa erra ao afirmar que essa estipulação seria vedada."
     },
-    "trap": "Não confunda duração longa com prazo contratual. Vinte anos, isoladamente, não encerram o mandato. A FGV quer que você leia o art. 682, IV: término do prazo ou conclusão do negócio.",
-    "vade": "Vade Mecum: Código Civil → Livro I, Direito das Obrigações → Título VI (Das Várias Espécies de Contrato) → Capítulo X (Do Mandato) → arts. 653 e 682, IV. A paginação varia conforme a edição.",
-    "example": "Uma pessoa concede mandato para que um advogado acompanhe uma regularização extrajudicial que continua pendente. Se o instrumento não fixou prazo e o negócio ainda não terminou, o simples fato de terem passado vinte anos não extingue automaticamente os poderes. Se o contrato estipulou validade até determinada data, o término desse prazo encerra o mandato.",
-    "status": "Fundamentação conferida no Código Civil. Gabarito definitivo Tipo 1: C."
+    "trap": "Não confunda mandato sem prazo com mandato eterno: a regra é que o tempo, sozinho, não o extingue; mas o instrumento pode fixar prazo e o negócio pode ser concluído.",
+    "vade": "Vade Mecum: Código de Ética e Disciplina da OAB, art. 16; Código Civil, art. 682, IV. Procure também a parte de Ética Profissional.",
+    "status": "Fundamentação conferida no Código de Ética e no Código Civil oficiais. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
   },
   "40-3": {
-    "title": "Prisão em flagrante de advogada por fato ligado ao exercício profissional",
+    "title": "Prisão em flagrante de advogada no exercício profissional",
     "subject": "Ética",
     "correct": "A",
-    "summary": "Quando o advogado é preso em flagrante por motivo ligado ao exercício da advocacia, a presença de representante da OAB para a lavratura do auto é prerrogativa legal, sob pena de nulidade. A garantia não se estende indistintamente a toda prisão em flagrante por qualquer crime sem relação com a atividade profissional.",
-    "basis": "Lei 8.906/1994 (Estatuto da Advocacia), art. 7º, IV: é direito do advogado ter a presença de representante da OAB quando preso em flagrante por motivo ligado ao exercício da advocacia, para lavratura do auto respectivo, sob pena de nulidade. Nos demais casos, deve haver comunicação expressa à Seccional da OAB.",
-    "correctReason": "O enunciado informa expressamente que os supostos crimes foram praticados por motivo ligado ao exercício da advocacia. Isso atrai a garantia específica do art. 7º, IV, do Estatuto: representante da OAB deve estar presente na lavratura do auto de prisão em flagrante. A ausência dessa presença gera a consequência prevista no próprio dispositivo: nulidade.",
+    "summary": "Quando a prisão em flagrante decorre de motivo ligado ao exercício da advocacia, a presença de representante da OAB é prerrogativa legal para a lavratura do auto, sob pena de nulidade.",
+    "basis": "Lei 8.906/1994 (Estatuto da Advocacia), art. 7º, IV: assegura a presença de representante da OAB quando o advogado é preso em flagrante por motivo ligado ao exercício da advocacia, para a lavratura do auto, sob pena de nulidade e observadas as demais condições legais.",
+    "correctReason": "O enunciado informa expressamente que a investigação e o flagrante estão ligados ao exercício da advocacia. Por isso, incide a prerrogativa de acompanhamento por representante da OAB durante a lavratura do auto.",
     "alternatives": {
-      "A": "CORRETA. Reproduz o art. 7º, IV, do Estatuto da Advocacia: presença de representante da OAB no flagrante relacionado ao exercício profissional, sob pena de nulidade.",
-      "B": "INCORRETA. A igualdade não elimina prerrogativas legais instituídas para assegurar o exercício independente da advocacia. O Estatuto prevê expressamente a garantia na hipótese narrada.",
-      "C": "INCORRETA. A presença do representante da OAB não é exigida indistintamente em todo e qualquer flagrante de advogado. O inciso IV diferencia o flagrante por motivo ligado à advocacia dos demais casos, nos quais há comunicação expressa à Seccional.",
-      "D": "INCORRETA. O dispositivo exige representante da OAB. A possibilidade de a Defensoria Pública atuar como defesa técnica não a transforma em substituta do representante institucional previsto na prerrogativa."
+      "A": "CORRETA. É a prerrogativa prevista no art. 7º, IV, do Estatuto da Advocacia para flagrante relacionado ao exercício profissional.",
+      "B": "INCORRETA. A igualdade não elimina prerrogativas profissionais previstas em lei. A situação descrita atrai expressamente a proteção do Estatuto.",
+      "C": "INCORRETA. A prerrogativa não se aplica indistintamente a todo e qualquer crime cometido por advogado; o texto legal exige motivo ligado ao exercício da advocacia.",
+      "D": "INCORRETA. A lei assegura a presença de representante da OAB. A alternativa não pode substituir essa garantia por representante da Defensoria Pública."
     },
-    "trap": "A expressão decisiva é 'por motivo ligado ao exercício da advocacia'. Não amplie a prerrogativa para qualquer crime: o inciso IV distingue a presença obrigatória no flagrante ligado à profissão da comunicação à Seccional nos demais casos.",
-    "vade": "Vade Mecum: Estatuto da Advocacia (Lei 8.906/1994) → art. 7º, IV. Leia o inciso inteiro e destaque a diferença entre flagrante ligado à advocacia e os demais casos. A paginação varia conforme a edição.",
-    "example": "Se uma advogada é presa em flagrante por suposta conduta criminosa relacionada à atuação profissional, deve haver representante da OAB acompanhando a lavratura do auto. Se a prisão decorrer de fato sem relação com a advocacia, aplica-se a regra de comunicação expressa à Seccional.",
-    "status": "Fundamentação conferida no texto atualizado do Estatuto da Advocacia. Gabarito definitivo Tipo 1: A."
+    "trap": "A expressão decisiva é “por motivo ligado ao exercício da advocacia”. Sem esse vínculo, não se pode generalizar a prerrogativa para qualquer flagrante.",
+    "vade": "Vade Mecum: Lei 8.906/1994 (Estatuto da Advocacia), art. 7º, IV. Confira também os parágrafos do art. 7º relativos às prerrogativas.",
+    "status": "Fundamentação conferida no texto atualizado do Estatuto da Advocacia. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+  },
+  "40-4": {
+    "title": "Exercício simultâneo da advocacia e contabilidade",
+    "subject": "Ética",
+    "correct": "C",
+    "summary": "A atividade de contador não está, por si só, entre as hipóteses legais de incompatibilidade com a advocacia. O problema está na publicidade conjunta dos serviços de advocacia com outra atividade profissional, que é vedada.",
+    "basis": "Lei 8.906/1994, art. 1º, § 3º: é vedada a divulgação da advocacia em conjunto com outra atividade. As incompatibilidades estão no art. 28 e não incluem genericamente a profissão de contador. O Código de Ética e Disciplina também disciplina a publicidade profissional nos arts. 39 a 47.",
+    "correctReason": "Pedro pode exercer as duas profissões se não houver outra causa concreta de incompatibilidade ou impedimento. Contudo, não pode anunciar conjuntamente serviços contábeis e advocatícios. A alternativa C separa corretamente a possibilidade de exercício simultâneo da vedação de publicidade conjunta.",
+    "alternatives": {
+      "A": "INCORRETA. A contabilidade não aparece, por si só, no rol de atividades incompatíveis do art. 28 do Estatuto da OAB.",
+      "B": "INCORRETA. A divulgação conjunta é vedada pelo art. 1º, § 3º, do Estatuto, mesmo que o meio de publicidade utilizado não seja ostensivo.",
+      "C": "CORRETA. O exercício concomitante não é genericamente proibido, mas a divulgação conjunta das duas profissões não é permitida.",
+      "D": "INCORRETA. Mala direta, panfletagem e métodos de captação ativa de clientela não são autorizados como forma de publicidade da advocacia; além disso, a alternativa tenta separar artificialmente a divulgação dos serviços."
+    },
+    "trap": "A banca testa a diferença entre incompatibilidade para exercer a advocacia e vedação ética de publicidade conjunta. Não transforme uma regra de publicidade em proibição de exercer duas profissões.",
+    "vade": "Vade Mecum: Lei 8.906/1994, arts. 1º, § 3º, e 27 a 30; Código de Ética e Disciplina da OAB, arts. 39 a 47.",
+    "status": "Fundamentação conferida no Estatuto da Advocacia e nas regras de publicidade profissional. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+  },
+  "40-5": {
+    "title": "Competência da OAB para lista do quinto constitucional",
+    "subject": "Ética",
+    "correct": "A",
+    "summary": "A lista para vaga no TRE estadual é elaborada pelo Conselho Seccional competente. Para Tribunal Regional Federal cuja jurisdição abrange mais de um Estado, a competência é do Conselho Federal da OAB.",
+    "basis": "Lei 8.906/1994, art. 54, XIII: Conselho Federal elabora listas para tribunais de âmbito nacional ou interestadual. Art. 58, XIV: Conselho Seccional elege listas no âmbito de sua competência. Provimento CFOAB 102/2004, art. 1º, §§ 1º e 2º: detalha a divisão de competências, atribuindo ao Conselho Federal os TRFs com jurisdição em mais de um Estado.",
+    "correctReason": "O TRE tem âmbito estadual, então a lista cabe ao Conselho Seccional do Estado Alfa. O TRF descrito abrange Alfa, Beta e Gama, portanto é interestadual e a lista cabe ao Conselho Federal.",
+    "alternatives": {
+      "A": "CORRETA. Aplica a divisão entre competência estadual do Conselho Seccional e competência interestadual do Conselho Federal.",
+      "B": "INCORRETA. A elaboração da lista para TRF com jurisdição em mais de um Estado não é conjunta entre os Conselhos Seccionais; o Provimento 102/2004 atribui essa tarefa ao Conselho Federal.",
+      "C": "INCORRETA. O fato de os dois órgãos integrarem o Poder Judiciário da União não torna automaticamente federal a competência da OAB para ambas as listas. O critério é o âmbito territorial do tribunal.",
+      "D": "INCORRETA. A localização da sede do TRF não define a competência. Importa a extensão territorial da jurisdição, que no enunciado alcança três Estados."
+    },
+    "trap": "Não olhe apenas para a sede física do tribunal. Para o quinto constitucional, observe se a competência territorial do tribunal é estadual ou interestadual.",
+    "vade": "Vade Mecum: Lei 8.906/1994, arts. 54, XIII, e 58, XIV; Provimento CFOAB 102/2004, art. 1º, §§ 1º e 2º; Constituição Federal, art. 94.",
+    "status": "Fundamentação conferida no Estatuto da OAB e no Provimento oficial 102/2004. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+  },
+  "40-6": {
+    "title": "Incompatibilidade da atividade policial com a advocacia pro bono",
+    "subject": "Ética",
+    "correct": "C",
+    "summary": "Ocupantes de cargos ou funções vinculados direta ou indiretamente à atividade policial estão em situação de incompatibilidade, que impede totalmente o exercício da advocacia, inclusive pro bono.",
+    "basis": "Lei 8.906/1994, arts. 27 e 28, V: a incompatibilidade determina proibição total do exercício da advocacia e alcança ocupantes de cargos ou funções vinculados direta ou indiretamente à atividade policial de qualquer natureza. O art. 28, § 3º, prevê exceção restrita para defesa de direitos pessoais em causa própria, que não corresponde ao caso.",
+    "correctReason": "Valmir é agente de Polícia Civil. O cargo se enquadra no art. 28, V, do Estatuto, gerando incompatibilidade total. O caráter gratuito, eventual ou beneficente do serviço não afasta a proibição.",
+    "alternatives": {
+      "A": "INCORRETA. O cargo policial gera incompatibilidade, de modo que Valmir não pode exercer advocacia regularmente.",
+      "B": "INCORRETA. Não se trata de mero impedimento limitado à advocacia remunerada; a incompatibilidade proíbe também a atuação pro bono.",
+      "C": "CORRETA. A incompatibilidade decorrente da atividade policial impede o exercício da advocacia, mesmo gratuito.",
+      "D": "INCORRETA. O impedimento do art. 30, I, aplica-se genericamente a servidores contra a Fazenda que os remunera, mas a situação específica do agente policial é mais gravosa: incompatibilidade total do art. 28, V."
+    },
+    "trap": "A FGV tenta fazer você acreditar que a gratuidade elimina a incompatibilidade. Não elimina: incompatibilidade é proibição total, enquanto impedimento é parcial.",
+    "vade": "Vade Mecum: Lei 8.906/1994, arts. 27, 28, V e § 3º, e 30, I. Compare incompatibilidade e impedimento.",
+    "status": "Fundamentação conferida no texto atualizado do Estatuto da Advocacia. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+  },
+  "40-7": {
+    "title": "Preferência da advogada lactante em audiências",
+    "subject": "Ética",
+    "correct": "D",
+    "summary": "A advogada lactante tem direito de preferência na ordem das audiências realizadas a cada dia, mediante comprovação da condição. A existência de outra advogada constituída no processo não elimina essa prerrogativa.",
+    "basis": "Lei 8.906/1994, art. 7º-A, III: assegura à advogada gestante, lactante, adotante ou que der à luz preferência na ordem das sustentações orais e das audiências realizadas a cada dia, mediante comprovação da condição.",
+    "correctReason": "Mariângela comprovou ser lactante e requereu preferência na ordem das audiências. A lei não condiciona esse direito a ser a única patrona da causa; a exigência de única patrona refere-se à suspensão de prazos do inciso IV, não à preferência do inciso III.",
+    "alternatives": {
+      "A": "INCORRETA. A presença de outra advogada nos autos não afasta a preferência legal da profissional lactante.",
+      "B": "INCORRETA. Há previsão legal expressa, portanto o pedido não depende apenas de razoabilidade ou prática judiciária.",
+      "C": "INCORRETA. A exigência de ser única patrona está relacionada à suspensão de prazos processuais prevista no art. 7º-A, IV, e não à preferência em audiências.",
+      "D": "CORRETA. O art. 7º-A, III, garante a preferência mediante comprovação da condição, sem exigir exclusividade de patrocínio."
+    },
+    "trap": "A pegadinha é transportar para a preferência em audiência a condição de “única patrona”, que aparece em outro direito da advogada: a suspensão de prazos.",
+    "vade": "Vade Mecum: Lei 8.906/1994, art. 7º-A, especialmente incisos III e IV e parágrafos.",
+    "status": "Fundamentação conferida no texto atualizado do Estatuto da Advocacia. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+  },
+  "40-8": {
+    "title": "Instrução e tramitação do processo disciplinar na OAB",
+    "subject": "Ética",
+    "correct": "A",
+    "summary": "O processo disciplinar é julgado pelo Tribunal de Ética e Disciplina e pode ser instruído pelas Subseções ou por relatores do próprio Conselho Seccional.",
+    "basis": "Lei 8.906/1994, art. 70, § 1º: cabe ao Tribunal de Ética e Disciplina julgar os processos disciplinares, instruídos pelas Subseções ou por relatores do próprio Conselho Seccional. Art. 72: o processo pode ser instaurado de ofício ou por representação.",
+    "correctReason": "A alternativa A reproduz a regra expressa do art. 70, § 1º, do Estatuto da Advocacia: a instrução pode ocorrer por Subseção ou por relator do Conselho Seccional.",
+    "alternatives": {
+      "A": "CORRETA. Corresponde literalmente à competência de instrução prevista no art. 70, § 1º.",
+      "B": "INCORRETA. O art. 70, § 3º, admite suspensão preventiva após oitiva em sessão especial, mas prevê exceção quando o acusado não atende à notificação para comparecer.",
+      "C": "INCORRETA. O art. 72 permite expressamente instauração de ofício ou mediante representação.",
+      "D": "INCORRETA. A defesa prévia é seguida pela instrução e pelo parecer preliminar do relator, submetido ao Tribunal de Ética e Disciplina; não existe a regra geral de arquivamento liminar pelo simples oferecimento da defesa nos termos afirmados."
+    },
+    "trap": "Memorize a divisão: o Conselho Seccional exerce o poder disciplinar; o TED julga; a instrução pode ser feita pela Subseção ou por relator do Conselho.",
+    "vade": "Vade Mecum: Lei 8.906/1994, arts. 70, §§ 1º e 3º, 72 e 73.",
+    "status": "Fundamentação conferida no texto atualizado do Estatuto da Advocacia. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+  },
+  "40-9": {
+    "title": "Dignidade na filosofia moral de Kant",
+    "subject": "Filosofia do Direito",
+    "correct": "B",
+    "summary": "Para Kant, aquilo que tem preço pode ser substituído por equivalente; aquilo que está acima de todo preço e não admite equivalente possui dignidade.",
+    "basis": "Immanuel Kant, Fundamentação da Metafísica dos Costumes, seção II: distinção entre preço e dignidade. Não há artigo de lei a indicar; trata-se de fundamento filosófico.",
+    "correctReason": "A alternativa B expressa a fórmula kantiana: o que não admite equivalente e está acima de todo preço tem dignidade. A dignidade não decorre de status político, autoestima ou patriotismo.",
+    "alternatives": {
+      "A": "INCORRETA. A participação política não é o critério kantiano apresentado na passagem citada.",
+      "B": "CORRETA. É a formulação clássica da distinção kantiana entre aquilo que tem preço e aquilo que possui dignidade.",
+      "C": "INCORRETA. Amor à lei e à pátria não é o fundamento conceitual da dignidade na passagem indicada.",
+      "D": "INCORRETA. Dignidade não é sinônimo de autoestima ou amor-próprio elevado."
+    },
+    "trap": "A questão cita diretamente a obra de Kant. Não misture dignidade moral universal com honra social, participação política ou autoestima.",
+    "vade": "Não há dispositivo específico para localizar no Vade Mecum. Referência de estudo: Kant, Fundamentação da Metafísica dos Costumes, seção II, distinção entre preço e dignidade. A Constituição Federal, art. 1º, III, trata da dignidade da pessoa humana como fundamento da República, mas não substitui a referência filosófica.",
+    "status": "Fundamentação conceitual conferida pela passagem clássica de Kant. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
+  },
+  "40-10": {
+    "title": "Norma fundamental pressuposta em Hans Kelsen",
+    "subject": "Filosofia do Direito",
+    "correct": "C",
+    "summary": "No normativismo de Kelsen, a validade do ordenamento jurídico é explicada por uma estrutura escalonada que remete, em última análise, à norma fundamental pressuposta (Grundnorm).",
+    "basis": "Hans Kelsen, Teoria Pura do Direito: a norma fundamental é pressuposta como fundamento último de validade do sistema jurídico positivo. Não é uma lei promulgada nem a vontade pessoal de um legislador.",
+    "correctReason": "A alternativa C identifica a norma fundamental pressuposta, que permite compreender a unidade e a validade do ordenamento sem buscar o fundamento em outra norma positiva superior indefinidamente.",
+    "alternatives": {
+      "A": "INCORRETA. O legislador democrático pode produzir normas, mas sua competência também precisa estar fundada em normas superiores; não é o fundamento último de validade.",
+      "B": "INCORRETA. A soberania popular é um princípio político-constitucional, mas não é a categoria teórica apontada por Kelsen como fundamento último da validade normativa.",
+      "C": "CORRETA. A Grundnorm é a norma fundamental pressuposta que funciona como ponto de partida lógico da validade do direito positivo.",
+      "D": "INCORRETA. O direito das gentes não é a categoria geral que Kelsen aponta como fundamento lógico do ordenamento jurídico positivo."
+    },
+    "trap": "A palavra-chave é “pressuposta”. A norma fundamental não é escrita nem aprovada pelo Parlamento; é uma pressuposição lógico-jurídica da teoria kelseniana.",
+    "vade": "Não há artigo de lei a localizar no Vade Mecum. Referência de estudo: Hans Kelsen, Teoria Pura do Direito, teoria da norma fundamental e estrutura escalonada do ordenamento.",
+    "status": "Fundamentação teórica conferida na doutrina de Kelsen. A letra do gabarito foi mantida conforme o banco; conferência do gabarito definitivo da edição ainda pendente."
   }
 }
