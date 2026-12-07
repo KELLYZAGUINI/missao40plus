@@ -8840,5 +8840,141 @@
     "trap": "Não arrecadou todos os impostos de sua competência: a sanção expressa é não receber transferências voluntárias.",
     "vade": "Vade: LRF, art. 11, caput e parágrafo único; art. 25.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-25": {
+    "title": "Competência estadual para ITCMD sobre bem móvel na sucessão",
+    "subject": "Direito Tributário",
+    "correct": "C",
+    "basis": "Constituição Federal, art. 155, § 1º, II.",
+    "summary": "Na transmissão causa mortis de bens móveis, títulos e créditos, o ITCMD compete ao Estado onde era domiciliado o de cujus, independentemente do local do inventário ou da localização física do bem.",
+    "correctReason": "A embarcação é bem móvel. Na transmissão causa mortis de bem móvel, o art. 155, § 1º, II, atribui o imposto ao Estado do domicílio do falecido. Paulo era domiciliado em Ubatuba, São Paulo; por isso, o ITCMD é devido a São Paulo.",
+    "alternatives": {
+      "A": "INCORRETA. O local do inventário extrajudicial não define a competência do ITCMD sobre bem móvel.",
+      "B": "INCORRETA. O domicílio do herdeiro não é o critério constitucional para bem móvel causa mortis.",
+      "C": "CORRETA. O imposto é devido ao Estado do domicílio do falecido, São Paulo.",
+      "D": "INCORRETA. A localização da embarcação não define a competência no caso de transmissão causa mortis de bem móvel."
+    },
+    "trap": "Bem móvel causa mortis: Estado do domicílio do falecido. Bem imóvel: Estado onde está situado.",
+    "vade": "Vade: Constituição Federal, art. 155, § 1º, II.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-26": {
+    "title": "Imunidade de IPTU para imóveis destinados à finalidade essencial de entidade religiosa",
+    "subject": "Direito Tributário",
+    "correct": "C",
+    "basis": "Constituição Federal, art. 150, VI, b, e § 4º; STF, RE 325.822.",
+    "summary": "A imunidade dos templos alcança imóveis da entidade religiosa afetados às suas finalidades essenciais, inclusive moradia de ministros religiosos, ainda que tenham matrículas distintas.",
+    "correctReason": "O art. 150, VI, b, combinado com § 4º, protege patrimônio, renda e serviços relacionados às finalidades essenciais das entidades religiosas. O imóvel utilizado como moradia de ministros religiosos e suas famílias está afetado à finalidade essencial, não sendo exigida matrícula unificada.",
+    "alternatives": {
+      "A": "INCORRETA. A existência de matrículas distintas não obriga a entidade a escolher apenas um imóvel para a imunidade.",
+      "B": "INCORRETA. A imunidade não se limita ao prédio onde ocorrem os cultos; alcança bens afetados à finalidade essencial.",
+      "C": "CORRETA. A imunidade pode abranger imóveis distintos, desde que destinados à finalidade essencial da entidade religiosa.",
+      "D": "INCORRETA. A Constituição não exige unificação de matrículas para reconhecer a imunidade."
+    },
+    "trap": "Imunidade religiosa não fica restrita ao salão de culto: pode abranger residência de ministros e outros bens essenciais.",
+    "vade": "Vade: Constituição Federal, art. 150, VI, b, e § 4º; STF, RE 325.822.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-27": {
+    "title": "Exceção constitucional de IPVA para plataforma de exploração econômica marítima",
+    "subject": "Direito Tributário",
+    "correct": "D",
+    "basis": "Constituição Federal, art. 155, III e § 6º, III, c, com redação da EC 132/2023.",
+    "summary": "Embora o IPVA possa alcançar veículos aquáticos e aéreos, a Constituição exclui plataformas suscetíveis de locomoção própria na água cuja finalidade principal seja exploração de atividade econômica em águas territoriais ou zona econômica exclusiva.",
+    "correctReason": "A EC 132/2023 ampliou o IPVA para veículos automotores terrestres, aquáticos e aéreos, mas o art. 155, § 6º, III, c, excepciona plataformas suscetíveis de locomoção própria na água cuja finalidade principal seja a exploração de atividade econômica em águas territoriais ou na zona econômica exclusiva. A unidade flutuante de produção de petróleo enquadra-se nessa exceção.",
+    "alternatives": {
+      "A": "INCORRETA. A Constituição não exclui todos os veículos aquáticos da incidência do IPVA.",
+      "B": "INCORRETA. Após a EC 132/2023, o IPVA pode alcançar veículos aquáticos, observadas as exceções constitucionais.",
+      "C": "INCORRETA. A exceção está prevista diretamente na Constituição, sem necessidade de lei complementar para criar a exclusão.",
+      "D": "CORRETA. A plataforma de exploração econômica marítima enquadra-se na exceção expressa do art. 155, § 6º, III, c."
+    },
+    "trap": "A EC 132/2023 ampliou o IPVA, mas excluiu plataformas móveis destinadas à exploração econômica em águas territoriais ou zona econômica exclusiva.",
+    "vade": "Vade: Constituição Federal, art. 155, III e § 6º, III, c; EC 132/2023.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-28": {
+    "title": "Inscrição em dívida ativa antes do fim do prazo para impugnação",
+    "subject": "Direito Tributário",
+    "correct": "B",
+    "basis": "Código Tributário Nacional, arts. 151, III, 201 e 202; Lei 6.830/1980, art. 2º.",
+    "summary": "A inscrição em dívida ativa pressupõe crédito definitivamente constituído e não pago. Enquanto está aberto prazo para impugnação administrativa, a exigibilidade pode estar suspensa e não cabe inscrição prematura.",
+    "correctReason": "José ainda estava no 20º dia de prazo de 30 dias para pagar ou impugnar. A inscrição em dívida ativa antes do fim do prazo de defesa é indevida, pois o crédito ainda não estava definitivamente constituído para cobrança executiva.",
+    "alternatives": {
+      "A": "INCORRETA. A existência de lançamento não significa que o crédito já esteja definitivamente constituído se ainda corre prazo para impugnação.",
+      "B": "CORRETA. A inscrição antes do vencimento do prazo para pagamento ou impugnação é prematura e indevida.",
+      "C": "INCORRETA. A lei não prevê inscrição provisória sob condição resolutiva para contornar o prazo de defesa.",
+      "D": "INCORRETA. Lançamento e inscrição em dívida ativa são atos distintos; a inscrição não constitui o crédito tributário."
+    },
+    "trap": "Lançamento não é inscrição em dívida ativa. Aguarde a constituição definitiva do crédito antes de inscrever.",
+    "vade": "Vade: CTN, arts. 151, III, 201 e 202; Lei 6.830/1980, art. 2º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-29": {
+    "title": "Vedação de isenção heterônoma de IPTU pela União",
+    "subject": "Direito Tributário",
+    "correct": "A",
+    "basis": "Constituição Federal, art. 151, III.",
+    "summary": "A União não pode instituir isenção de tributos da competência dos Estados, do Distrito Federal ou dos Municípios, ainda que exista calamidade pública ou concordância do prefeito.",
+    "correctReason": "O IPTU é tributo municipal. O art. 151, III, da Constituição veda à União instituir isenções de tributos da competência dos demais entes federativos. A isenção deveria ser concedida por lei municipal, não por lei federal ou decreto do prefeito que apenas a regulamente.",
+    "alternatives": {
+      "A": "CORRETA. A isenção de IPTU deve ser concedida por lei municipal; a União não pode conceder isenção heterônoma.",
+      "B": "INCORRETA. A calamidade pública não cria exceção geral à vedação constitucional de isenção heterônoma.",
+      "C": "INCORRETA. A União não pode condicionar transferências à renúncia de competência tributária municipal.",
+      "D": "INCORRETA. Decreto municipal não ratifica validamente isenção instituída por lei federal inconstitucional."
+    },
+    "trap": "Isenção heterônoma é vedada: União não concede isenção de IPTU municipal.",
+    "vade": "Vade: Constituição Federal, art. 151, III.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-30": {
+    "title": "Penhorabilidade dos bens de autarquia e sociedade de economia mista concorrencial",
+    "subject": "Direito Administrativo",
+    "correct": "D",
+    "basis": "Código Civil, art. 98; Constituição Federal, art. 173, § 1º, II; CPC, art. 833, IX.",
+    "summary": "Bens de autarquia são públicos e, em regra, impenhoráveis. Bens de sociedade de economia mista que explora atividade econômica em regime concorrencial e não estão afetados a serviço público são privados e penhoráveis.",
+    "correctReason": "A autarquia é pessoa jurídica de direito público e possui bens públicos, sujeitos ao regime de impenhorabilidade. A sociedade de economia mista que explora atividade econômica em regime concorrencial tem bens privados, especialmente quando não afetados à prestação de serviço público, podendo ser penhorados.",
+    "alternatives": {
+      "A": "INCORRETA. Os bens da autarquia são públicos e não se submetem à penhora comum.",
+      "B": "INCORRETA. Os bens da sociedade de economia mista concorrencial não são automaticamente públicos.",
+      "C": "INCORRETA. Inverte a natureza dos bens: autarquia possui bens públicos; sociedade de economia mista concorrencial possui bens privados.",
+      "D": "CORRETA. Bens da sociedade de economia mista concorrencial podem ser penhorados; bens da autarquia são públicos e impenhoráveis."
+    },
+    "trap": "Autarquia = bens públicos. Sociedade de economia mista concorrencial = bens privados, salvo afetação especial ao serviço público.",
+    "vade": "Vade: Código Civil, art. 98; CF, art. 173, § 1º, II; CPC, art. 833, IX.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-31": {
+    "title": "Impenhorabilidade e insuscetibilidade de desapropriação da pequena e média propriedade rural",
+    "subject": "Direito Administrativo",
+    "correct": "A",
+    "basis": "Constituição Federal, art. 185, I; Lei 8.629/1993, art. 4º.",
+    "summary": "A pequena e a média propriedade rural são insuscetíveis de desapropriação para reforma agrária quando o proprietário não possuir outra propriedade rural.",
+    "correctReason": "A Constituição, art. 185, I, protege a pequena e a média propriedade rural, assim definida em lei, desde que seu proprietário não possua outra. Como Jaílson pretende adquirir uma única propriedade média, ela não poderá ser desapropriada para fins de reforma agrária com base nessa hipótese.",
+    "alternatives": {
+      "A": "CORRETA. É a proteção expressa do art. 185, I, da Constituição.",
+      "B": "INCORRETA. Nem toda propriedade rural pode ser desapropriada para reforma agrária; há exceções constitucionais.",
+      "C": "INCORRETA. O tamanho da propriedade é relevante, e a pequena e média propriedade única também é protegida.",
+      "D": "INCORRETA. A desapropriação não se limita a latifúndios, e a produtividade é outro critério constitucional."
+    },
+    "trap": "Pequena ou média propriedade rural, se única do proprietário, é insuscetível de desapropriação para reforma agrária.",
+    "vade": "Vade: Constituição Federal, art. 185, I; Lei 8.629/1993, art. 4º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "44-32": {
+    "title": "Meios alternativos de solução de conflitos em contratos administrativos",
+    "subject": "Direito Administrativo",
+    "correct": "A",
+    "basis": "Lei 14.133/2021, arts. 151 a 154; art. 124, II, d.",
+    "summary": "A Lei 14.133/2021 admite conciliação, mediação, comitê de resolução de disputas e arbitragem para controvérsias patrimoniais disponíveis em contratos administrativos. A cláusula pode ser incluída por aditamento.",
+    "correctReason": "O art. 151 da Lei 14.133/2021 admite meios alternativos de prevenção e resolução de controvérsias, como conciliação, mediação, comitê de resolução de disputas e arbitragem. A ausência de previsão inicial não impede aditamento contratual para inserir mecanismo consensual.",
+    "alternatives": {
+      "A": "CORRETA. O contrato pode ser aditado para incluir meios alternativos de solução de controvérsias.",
+      "B": "INCORRETA. A escolha de árbitros deve observar critérios isonômicos, técnicos e transparentes, não podendo ser unilateral e arbitrária.",
+      "C": "INCORRETA. Conciliação e mediação são expressamente admitidas pela Lei 14.133/2021.",
+      "D": "INCORRETA. Controvérsias sobre equilíbrio econômico-financeiro podem ser submetidas a meios alternativos, por envolverem direitos patrimoniais disponíveis."
+    },
+    "trap": "A Lei 14.133/2021 admite conciliação, mediação, dispute board e arbitragem; a cláusula pode ser incluída por aditamento.",
+    "vade": "Vade: Lei 14.133/2021, arts. 151 a 154 e art. 124, II, d.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
