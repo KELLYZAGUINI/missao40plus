@@ -6120,5 +6120,141 @@
     "trap": "Atenção ao primeiro ano de mandato: o orçamento já foi aprovado no exercício anterior. Não confunda o primeiro ano do mandato com o primeiro ano de vigência de um PPA recém-elaborado.",
     "vade": "Vade Mecum: Constituição Federal, arts. 165 e 166. Para fechar a análise de todas as alternativas, conferir a alternativa D no PDF original da 41ª prova, pois o texto cadastrado está incompleto.",
     "status": "Fundamentação parcial: alternativa D está truncada no banco de questões. Gabarito cadastrado: A. Conferir PDF original antes de marcar a explicação como final."
+  },
+  "41-25": {
+    "title": "Ação declaratória e imunidade tributária de entidade religiosa",
+    "subject": "Direito Tributário",
+    "correct": "D",
+    "summary": "A imunidade dos templos alcança patrimônio, renda e serviços relacionados às finalidades essenciais da entidade religiosa. Como o caso exige produção de prova pericial sobre a destinação dos aluguéis, o mandado de segurança não é adequado; cabe ação declaratória.",
+    "basis": "Constituição Federal, art. 150, VI, b, e § 4º; Código Tributário Nacional, art. 14, aplicado às entidades abrangidas pela imunidade; Lei 12.016/2009, art. 1º (direito líquido e certo demonstrável de plano no mandado de segurança).",
+    "correctReason": "A alternativa D está correta. A organização busca declaração de inexistência de relação jurídico-tributária quanto ao IPTU, sustentando imunidade. Como será necessária perícia contábil para demonstrar a destinação dos rendimentos à finalidade essencial da entidade, a controvérsia exige dilação probatória, incompatível com o rito do mandado de segurança. A ação declaratória permite a produção dessa prova.",
+    "alternatives": {
+      "A": "INCORRETA. O mandado de segurança exige direito líquido e certo demonstrável por prova pré-constituída. O enunciado afirma que será necessária perícia contábil, o que exige dilação probatória.",
+      "B": "INCORRETA. A medida cautelar fiscal é instrumento de proteção do crédito tributário utilizado pelo Fisco, não a ação adequada para a entidade obter declaração de imunidade e impedir lançamento futuro.",
+      "C": "INCORRETA. A ação anulatória pressupõe, em regra, lançamento ou crédito tributário cuja validade se pretende desconstituir. O enunciado descreve risco de lançamento futuro e busca declaração de inexistência da obrigação.",
+      "D": "CORRETA. A ação declaratória é adequada para reconhecer a inexistência de relação jurídico-tributária, com possibilidade de produzir prova pericial sobre a destinação da renda."
+    },
+    "trap": "A imunidade pode alcançar renda de aluguel se aplicada às finalidades essenciais. Mas a pista decisiva da questão é a perícia: se precisa produzir prova, não cabe mandado de segurança.",
+    "vade": "Vade Mecum: Constituição Federal, art. 150, VI, b, e § 4º; Lei 12.016/2009, art. 1º; CTN, art. 14.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: D."
+  },
+  "41-26": {
+    "title": "Lançamento por homologação do ITCMD",
+    "subject": "Direito Tributário",
+    "correct": "C",
+    "summary": "No lançamento por homologação, o contribuinte apura o tributo, presta as informações e antecipa o pagamento sem prévio exame da autoridade administrativa, que posteriormente homologa expressa ou tacitamente a atividade.",
+    "basis": "Código Tributário Nacional, art. 150, caput e § 4º; art. 147 (lançamento por declaração), para distinção.",
+    "correctReason": "A alternativa C está correta. O sujeito passivo identifica os fatos geradores, calcula base de cálculo e alíquota, emite a guia e paga o ITCMD. O Fisco tem prazo decadencial para examinar e homologar a atividade. Essa dinâmica caracteriza lançamento por homologação.",
+    "alternatives": {
+      "A": "INCORRETA. No lançamento por declaração, o sujeito passivo presta informações de fato à autoridade, mas é a Administração que efetua o lançamento. Aqui, o contribuinte calcula e paga o tributo.",
+      "B": "INCORRETA. O arbitramento é técnica de apuração utilizada nas hipóteses do art. 148 do CTN, quando declarações ou documentos não merecem fé ou são omissos. Não é a modalidade descrita.",
+      "C": "CORRETA. O contribuinte apura e antecipa o pagamento, sujeito à posterior homologação pelo Fisco, conforme art. 150 do CTN.",
+      "D": "INCORRETA. No lançamento de ofício, a própria autoridade constitui o crédito tributário, nos casos previstos em lei, conforme art. 149 do CTN."
+    },
+    "trap": "A diferença central: se o contribuinte calcula e paga antes da conferência do Fisco, é por homologação. Se apenas informa dados e o Fisco calcula, é por declaração.",
+    "vade": "Vade Mecum: CTN, arts. 147, 149, 150 e 150, § 4º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: C."
+  },
+  "41-27": {
+    "title": "Impostos nos Territórios Federais",
+    "subject": "Direito Tributário",
+    "correct": "B",
+    "summary": "Compete à União instituir impostos estaduais nos Territórios Federais e, se estes não forem divididos em Municípios, também os impostos municipais. Quando o Território é dividido em Municípios, os impostos municipais pertencem aos respectivos Municípios.",
+    "basis": "Constituição Federal, art. 147.",
+    "correctReason": "A alternativa B está correta. A Constituição atribui à União os impostos federais e, nos Territórios Federais, os impostos estaduais. Como o enunciado determina que o Território seja dividido em Municípios, a competência para os impostos municipais é exercida em favor de cada Município.",
+    "alternatives": {
+      "A": "INCORRETA. A União pode instituir e arrecadar impostos estaduais nos Territórios Federais. Não é correto afirmar que impostos estaduais não podem ser cobrados.",
+      "B": "CORRETA. Os impostos federais e estaduais cabem à União; os impostos municipais pertencem aos Municípios em que o Território foi dividido.",
+      "C": "INCORRETA. Os impostos estaduais no Território Federal não pertencem aos Municípios; são de competência da União, conforme art. 147.",
+      "D": "INCORRETA. A regra de atribuição à União dos impostos municipais só se aplica ao Território Federal que não seja dividido em Municípios. O enunciado afirma expressamente que haverá divisão."
+    },
+    "trap": "Decore a condição do art. 147: Território dividido em Municípios = impostos municipais dos Municípios; se não dividido = União também exerce a competência municipal.",
+    "vade": "Vade Mecum: Constituição Federal, art. 147.",
+    "status": "Fundamentação constitucional individualizada. Gabarito cadastrado: B."
+  },
+  "41-28": {
+    "title": "Taxa de fiscalização não pode usar capital social como base de cálculo",
+    "subject": "Direito Tributário",
+    "correct": "D",
+    "summary": "A taxa decorre do exercício do poder de polícia ou da prestação de serviço público específico e divisível. Sua base de cálculo deve guardar relação com a atividade estatal, não podendo reproduzir base própria de imposto nem usar critério sem pertinência com o custo ou intensidade da fiscalização.",
+    "basis": "Constituição Federal, art. 145, II e § 2º; Código Tributário Nacional, arts. 77 e 78; Súmula Vinculante 29 do STF.",
+    "correctReason": "A alternativa D está correta. Embora o Município possa instituir taxa pelo exercício regular do poder de polícia, o capital social da empresa não mede, por si só, a intensidade ou o custo da fiscalização de segurança e urbanização. A cobrança utiliza critério inadequado como base de cálculo da taxa.",
+    "alternatives": {
+      "A": "INCORRETA. A competência municipal e a existência de poder de polícia não tornam válida qualquer base de cálculo. O valor da taxa precisa respeitar os limites constitucionais e legais.",
+      "B": "INCORRETA. A lei foi publicada em 30/09/2020 e a cobrança começou em 01/01/2021, respeitando a anterioridade anual. O problema apontado está na base de cálculo.",
+      "C": "INCORRETA. Progressividade e capacidade contributiva não autorizam fixar taxa com base no capital social sem relação com a atividade fiscalizatória. Taxa não se confunde com imposto.",
+      "D": "CORRETA. O capital social não constitui parâmetro adequado para mensurar o exercício do poder de polícia descrito, tornando ilegal a base de cálculo adotada."
+    },
+    "trap": "A banca mistura anterioridade, capacidade contributiva e poder de polícia. A taxa pode existir, mas a base de cálculo precisa ter relação com a atividade estatal; capital social é a armadilha.",
+    "vade": "Vade Mecum: Constituição Federal, art. 145, II e § 2º; CTN, arts. 77 e 78; Súmula Vinculante 29 do STF.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: D."
+  },
+  "41-29": {
+    "title": "Convênio CONFAZ para benefício fiscal de ICMS",
+    "subject": "Direito Tributário",
+    "correct": "C",
+    "summary": "A concessão de isenção, incentivo ou benefício fiscal de ICMS, inclusive crédito presumido, depende de deliberação dos Estados e do Distrito Federal por meio de convênio celebrado no âmbito do CONFAZ.",
+    "basis": "Constituição Federal, art. 155, § 2º, XII, g; Lei Complementar 24/1975, arts. 1º e 2º.",
+    "correctReason": "A alternativa C está correta. Benefícios fiscais relativos ao ICMS, inclusive crédito presumido, dependem de convênio interestadual celebrado no âmbito do CONFAZ, nos termos da LC 24/1975. A aprovação de lei estadual isolada, sem a autorização por convênio exigida, não basta.",
+    "alternatives": {
+      "A": "INCORRETA. A Constituição não exige maioria absoluta da Assembleia Legislativa para a aprovação de toda lei que trate do tema. O vício indicado na questão é a ausência de convênio no CONFAZ.",
+      "B": "INCORRETA. A iniciativa legislativa sobre matéria tributária, em regra, não é privativa do Chefe do Executivo apenas por envolver benefício fiscal, conforme orientação do STF. O problema é a exigência de convênio.",
+      "C": "CORRETA. O crédito presumido é benefício fiscal de ICMS e depende de prévia autorização por convênio celebrado no âmbito do CONFAZ.",
+      "D": "INCORRETA. O governador não pode conceder unilateralmente o benefício por decreto, dispensando lei e convênio. A exigência constitucional e da LC 24/1975 deve ser observada."
+    },
+    "trap": "Crédito presumido também é benefício fiscal. Para ICMS, lembre do convênio CONFAZ: não basta lei estadual ou decreto do governador.",
+    "vade": "Vade Mecum: Constituição Federal, art. 155, § 2º, XII, g; Lei Complementar 24/1975, arts. 1º e 2º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: C."
+  },
+  "41-30": {
+    "title": "Inexigibilidade de licitação por notória especialização",
+    "subject": "Direito Administrativo",
+    "correct": "A",
+    "summary": "A Lei 14.133/2021 permite inexigibilidade de licitação para serviços técnicos especializados de natureza predominantemente intelectual, quando houver notória especialização e inviabilidade de competição, observados os requisitos legais.",
+    "basis": "Lei 14.133/2021, art. 74, caput e inciso III, alínea c; § 3º. Consultorias e auditorias financeiras e tributárias estão entre os serviços técnicos especializados previstos no inciso III.",
+    "correctReason": "A alternativa A está correta. A contratação descrita envolve consultoria e auditoria financeira, serviços técnicos especializados de natureza predominantemente intelectual. O art. 74, III, admite inexigibilidade quando inviável a competição, e o § 3º define notória especialização pela reputação profissional ou empresarial que permita inferir que o trabalho é essencial e reconhecidamente adequado à plena satisfação do objeto.",
+    "alternatives": {
+      "A": "CORRETA. Reproduz o conceito legal de notória especialização do art. 74, § 3º, e reconhece a hipótese de inexigibilidade para serviço técnico especializado, se demonstrada a inviabilidade de competição.",
+      "B": "INCORRETA. A modalidade concurso não é exigida para a contratação descrita. A definição apresentada se aproxima de contratação emergencial, que é hipótese distinta.",
+      "C": "INCORRETA. A alternativa descreve serviços contínuos ou de necessidade permanente, mas confunde dispensa com inexigibilidade. O caso é de serviço técnico especializado com notória especialização.",
+      "D": "INCORRETA. Diálogo competitivo é modalidade licitatória para situações específicas de contratação complexa, não requisito para contratar serviço técnico especializado por inexigibilidade. A lei não exige contratação anterior aprovada por Tribunal de Contas para caracterizar notória especialização."
+    },
+    "trap": "A expressão “notória especialização” deve ser ligada ao art. 74, § 3º. Não confunda inexigibilidade (inviabilidade de competição) com dispensa (hipótese legal em que a competição seria possível).",
+    "vade": "Vade Mecum: Lei 14.133/2021, art. 74, III, c, e § 3º. Confira também o caput, que exige inviabilidade de competição.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: A."
+  },
+  "41-31": {
+    "title": "Julgamento das contas anuais do prefeito",
+    "subject": "Direito Constitucional",
+    "correct": "D",
+    "summary": "O parecer prévio do Tribunal de Contas sobre as contas anuais do prefeito só deixa de prevalecer por decisão de dois terços dos membros da Câmara Municipal, a quem compete o julgamento político-administrativo das contas.",
+    "basis": "Constituição Federal, art. 31, caput e §§ 1º e 2º.",
+    "correctReason": "A alternativa D está correta. O controle externo do Município é exercido pela Câmara Municipal com auxílio do Tribunal de Contas competente. O parecer prévio sobre as contas anuais do prefeito somente deixa de prevalecer por decisão de dois terços dos vereadores.",
+    "alternatives": {
+      "A": "INCORRETA. O Tribunal de Contas auxilia o controle externo, mas não julga sozinho as contas anuais do prefeito para fins do art. 31, § 2º. O julgamento cabe à Câmara Municipal.",
+      "B": "INCORRETA. A Câmara exerce o julgamento, mas não atua sem o parecer prévio do órgão de contas, que é constitucionalmente previsto.",
+      "C": "INCORRETA. As contas do prefeito são julgadas pela Câmara Municipal, e não pela Assembleia Legislativa estadual.",
+      "D": "CORRETA. O parecer prévio da Corte de Contas somente deixa de prevalecer por decisão de dois terços dos membros da Câmara Municipal."
+    },
+    "trap": "Não confunda parecer prévio do Tribunal de Contas com julgamento final das contas anuais do prefeito. Quem julga é a Câmara, e o parecer só é afastado por 2/3.",
+    "vade": "Vade Mecum: Constituição Federal, art. 31, especialmente §§ 1º e 2º.",
+    "status": "Fundamentação constitucional individualizada. Gabarito cadastrado: D."
+  },
+  "41-32": {
+    "title": "Desvio de finalidade na desapropriação",
+    "subject": "Direito Administrativo",
+    "correct": "C",
+    "summary": "Na ação de desapropriação, a contestação tem limites legais: pode discutir vício do processo judicial ou impugnar o preço. Outras questões, como desvio de finalidade do decreto expropriatório, devem ser discutidas em ação própria.",
+    "basis": "Decreto-Lei 3.365/1941, art. 20; princípios da finalidade e da legalidade administrativa; teoria dos motivos determinantes.",
+    "correctReason": "A alternativa C está correta. O enunciado descreve desvio de finalidade: o prefeito utiliza a competência expropriatória, formalmente invocando utilidade pública, para perseguir objetivo pessoal. Contudo, o art. 20 do Decreto-Lei 3.365/1941 restringe a contestação na ação de desapropriação à impugnação do preço ou a vício processual. A discussão sobre o desvio de finalidade deve ser levada em ação própria.",
+    "alternatives": {
+      "A": "INCORRETA. A existência formal de motivo de utilidade pública no decreto não legitima o uso da desapropriação para vingança pessoal. O ato está contaminado por desvio de finalidade.",
+      "B": "INCORRETA. A contestação na ação de desapropriação não admite qualquer matéria de fato ou de direito. O art. 20 estabelece limites específicos.",
+      "C": "CORRETA. O desvio de finalidade é vício do ato expropriatório e deve ser discutido em ação própria, pois a contestação da desapropriação fica limitada às matérias previstas no art. 20.",
+      "D": "INCORRETA. A desapropriação pode prosseguir judicialmente quando não há acordo administrativo. O acordo não é condição indispensável para o ajuizamento da ação."
+    },
+    "trap": "A questão cobra dois pontos ao mesmo tempo: desvio de finalidade torna o ato viciado, mas a contestação na ação expropriatória tem objeto limitado pelo art. 20 do DL 3.365/1941.",
+    "vade": "Vade Mecum: Decreto-Lei 3.365/1941, art. 20. Revise também os princípios da finalidade e da legalidade administrativa.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado: C."
   }
 }
