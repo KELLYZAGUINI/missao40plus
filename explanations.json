@@ -2246,5 +2246,59 @@
     "vade": "Vade Mecum: Lei 6.015/1973 (Lei de Registros Públicos) → art. 56, caput e §§ 1º a 4º. Confira a redação da Lei 14.382/2022. A paginação varia conforme a edição.",
     "example": "Uma pessoa de 19 anos que sempre foi conhecida por outro prenome pode comparecer pessoalmente ao Registro Civil e pedir a alteração imotivada do prenome, sem ajuizar ação. A via extrajudicial pode ser usada uma vez, observadas as formalidades legais.",
     "status": "Fundamentação conferida na Lei de Registros Públicos, com redação da Lei 14.382/2022. Gabarito definitivo do caderno Tipo 2: C."
+  },
+  "38-41": {
+    "title": "Passagem forçada e escolha do imóvel vizinho menos oneroso",
+    "subject": "Direito Civil",
+    "correct": "D",
+    "summary": "O proprietário de imóvel absolutamente encravado, sem acesso à via pública, pode exigir passagem forçada do vizinho cujo imóvel se preste de forma mais natural e menos onerosa ao acesso. A passagem exige pagamento de indenização cabal. Como o imóvel de Ricardo é o caminho mais natural e fácil, Antônio deve exigir a passagem dele e indenizá-lo.",
+    "basis": "Código Civil, art. 1.285, caput: o dono do prédio que não tiver acesso a via pública, nascente ou porto pode, mediante pagamento de indenização cabal, constranger o vizinho a lhe dar passagem. Art. 1.285, § 1º: sofrerá o constrangimento o vizinho cujo imóvel mais natural e facilmente se prestar à passagem.",
+    "correctReason": "O imóvel de Antônio não tem acesso à via pública, caracterizando encravamento absoluto. Entre os dois vizinhos, Ricardo oferece o caminho mais natural e fácil; o imóvel de Luíza exige trajeto mais difícil. Pelo § 1º do art. 1.285, a passagem deve recair sobre o imóvel de Ricardo. A passagem forçada é onerosa, exigindo indenização cabal, por isso a alternativa D é correta.",
+    "alternatives": {
+      "A": "INCORRETA. Antônio não pode escolher livremente o vizinho. A lei determina que a passagem recaia sobre o imóvel que mais naturalmente e com menor ônus permita o acesso. Além disso, a indenização é devida também a Ricardo.",
+      "B": "INCORRETA. Embora a passagem seja onerosa, Antônio não pode escolher qualquer dos dois imóveis a seu critério. Deve ser escolhido o caminho mais natural e menos oneroso, que é o de Ricardo.",
+      "C": "INCORRETA. A passagem forçada exige indenização cabal, conforme art. 1.285, caput. Não é servidão gratuita.",
+      "D": "CORRETA. Ricardo é o vizinho cujo imóvel mais naturalmente e facilmente permite a passagem, e a passagem forçada depende de indenização cabal."
+    },
+    "trap": "A FGV cobra dois requisitos: encravamento absoluto e escolha do imóvel que ofereça passagem mais natural e menos onerosa. E lembre: passagem forçada não é gratuita; exige indenização cabal.",
+    "vade": "Vade Mecum: Código Civil → art. 1.285, caput e § 1º. A paginação varia conforme a edição.",
+    "example": "Uma casa não tem saída para a rua e possui dois vizinhos. Se o terreno de um deles permite acesso mais curto e natural, a passagem deve ser estabelecida por esse imóvel, com pagamento de indenização cabal ao proprietário.",
+    "status": "Fundamentação conferida no Código Civil. Gabarito definitivo do caderno Tipo 2: D."
+  },
+  "38-42": {
+    "title": "Solidariedade passiva entre compradores e ausência de solidariedade ativa entre vendedores",
+    "subject": "Direito Civil",
+    "correct": "B",
+    "summary": "Os compradores Pedro e Mariana assumiram expressamente responsabilidade solidária pelo preço, de modo que cada um pode ser cobrado pela dívida integral. Eduardo e Letícia, como credores, não estipularam solidariedade ativa; por isso, cada um pode cobrar apenas sua quota-parte, presumida igual, de R$ 300 mil.",
+    "basis": "Código Civil, art. 257: em obrigação divisível com mais de um credor ou devedor, presume-se a divisão em tantas obrigações iguais e distintas quantos forem os credores ou devedores. Art. 265: a solidariedade não se presume; resulta da lei ou da vontade das partes. Art. 275: o credor pode exigir de um ou de alguns dos devedores solidários, parcial ou totalmente, a dívida comum. Arts. 267 e 268: cada credor solidário pode exigir a prestação integral, mas a solidariedade ativa precisa existir por lei ou vontade das partes.",
+    "correctReason": "O contrato estipulou solidariedade passiva de Pedro e Mariana, permitindo cobrar de qualquer um deles a dívida inteira. Porém, não houve cláusula de solidariedade ativa entre Eduardo e Letícia. Como o crédito é divisível e há dois credores, presume-se dividido em partes iguais: cada um pode cobrar R$ 300 mil. Assim, Letícia pode cobrar sua metade de Pedro, que responde solidariamente como devedor.",
+    "alternatives": {
+      "A": "INCORRETA. Eduardo não pode cobrar sozinho a integralidade do crédito, pois não foi estabelecida solidariedade ativa entre os vendedores. Cada credor tem direito à sua quota-parte.",
+      "B": "CORRETA. Letícia pode cobrar sua quota de R$ 300 mil de Pedro, pois o crédito se divide igualmente entre os dois vendedores e os dois compradores respondem solidariamente pela dívida.",
+      "C": "INCORRETA. A quota de Letícia é metade do crédito, e não um quarto. A pluralidade de dois credores gera divisão em partes iguais, conforme art. 257.",
+      "D": "INCORRETA. Cada credor pode cobrar individualmente sua parte, ainda que não haja solidariedade ativa. A solidariedade passiva permite exigir a quota devida de qualquer dos devedores solidários."
+    },
+    "trap": "Separe solidariedade ativa e passiva. Os compradores estipularam solidariedade passiva: cada um responde pela dívida toda. Os vendedores não estipularam solidariedade ativa: cada um cobra apenas sua metade. Solidariedade não se presume (art. 265).",
+    "vade": "Vade Mecum: Código Civil → arts. 257, 264, 265, 267, 268 e 275. A paginação varia conforme a edição.",
+    "example": "Dois irmãos vendem um imóvel por R$ 600 mil, e dois compradores assumem dívida solidária. Sem solidariedade ativa entre os irmãos, cada vendedor cobra R$ 300 mil; mas pode cobrar essa quota de qualquer um dos compradores, pois ambos são devedores solidários.",
+    "status": "Fundamentação conferida no Código Civil. Gabarito definitivo do caderno Tipo 2: B."
+  },
+  "38-43": {
+    "title": "Atendimento educacional especializado e profissional de apoio",
+    "subject": "Direito Constitucional",
+    "correct": "C",
+    "summary": "A criança com deficiência tem direito ao atendimento educacional especializado e aos serviços de apoio necessários para atender às suas peculiaridades. A falta de orçamento, invocada genericamente pelo Município, não afasta o dever constitucional e legal de assegurar o atendimento adequado, inclusive com profissional especializado quando necessário.",
+    "basis": "Constituição Federal, art. 208, III: dever do Estado de garantir atendimento educacional especializado às pessoas com deficiência, preferencialmente na rede regular de ensino. ECA, art. 54, III: dever estatal de assegurar atendimento educacional especializado. Lei 9.394/1996 (LDB), art. 4º, III: atendimento educacional especializado gratuito. Art. 58, § 1º: haverá, quando necessário, serviços de apoio especializado na escola regular. Art. 59, III: os sistemas de ensino assegurarão professores com especialização adequada para atendimento especializado e professores do ensino regular capacitados para integração dos educandos.",
+    "correctReason": "Joaquim tem necessidades especiais e precisa de acompanhamento por professor especializado para usufruir adequadamente da educação pública. A Constituição, o ECA e a LDB asseguram atendimento educacional especializado e serviços de apoio quando necessários. A alegação genérica de custo elevado não afasta o dever estatal; a Administração deve organizar o serviço para efetivar o direito fundamental à educação inclusiva.",
+    "alternatives": {
+      "A": "INCORRETA. O direito à educação inclusiva abrange atendimento educacional especializado e serviços de apoio quando necessários. Não é apenas um direito genérico à matrícula.",
+      "B": "INCORRETA. A presença de profissional especializado pode ser necessária e juridicamente exigível para atender às peculiaridades do aluno. A lei não limita o dever a metodologia especial sem apoio humano.",
+      "C": "CORRETA. O acompanhamento especializado é devido quando necessário, e a dificuldade orçamentária genérica não pode ser oposta para negar o núcleo do direito à educação inclusiva.",
+      "D": "INCORRETA. A reserva do possível não é justificativa automática para descumprir direitos fundamentais. O Município deve demonstrar impossibilidade concreta e adotar medidas para efetivar o direito, não simplesmente negar o profissional."
+    },
+    "trap": "A FGV quer que você reconheça que educação inclusiva não é só matrícula. Quando necessário, há direito a serviço de apoio especializado. A reserva do possível não pode ser invocada de forma genérica para negar o atendimento.",
+    "vade": "Vade Mecum: Constituição Federal → art. 208, III; ECA → art. 54, III; LDB → arts. 4º, III; 58, § 1º; e 59, III. A paginação varia conforme a edição.",
+    "example": "Uma criança com deficiência precisa de professor especializado para participar das atividades escolares. A escola pública deve organizar o apoio necessário, em vez de simplesmente alegar falta de orçamento para negar o atendimento.",
+    "status": "Fundamentação conferida na Constituição Federal, no ECA e na LDB. Gabarito definitivo do caderno Tipo 2: C."
   }
 }
