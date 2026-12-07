@@ -10608,5 +10608,141 @@
     "trap": "Cônjuges podem ser sócios, salvo comunhão universal ou separação obrigatória.",
     "vade": "Vade: Código Civil, art. 977.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-49": {
+    "title": "Venda extrajudicial de bem alienado fiduciariamente após comprovação da mora",
+    "subject": "Direito Empresarial",
+    "correct": "A",
+    "basis": "Decreto-Lei 911/1969, art. 2º, caput e § 2º; art. 3º.",
+    "summary": "Comprovada a mora do devedor fiduciante, o credor pode vender o bem a terceiros independentemente de leilão, hasta pública, avaliação prévia ou autorização judicial, salvo cláusula contratual em contrário.",
+    "correctReason": "A mora foi comprovada por carta registrada com aviso de recebimento entregue. O art. 2º do DL 911/1969 autoriza o credor fiduciário a vender os veículos a terceiros, sem leilão ou avaliação prévia, aplicando o preço ao crédito e às despesas e entregando eventual saldo ao devedor.",
+    "alternatives": {
+      "A": "CORRETA. É a prerrogativa prevista no art. 2º do DL 911/1969.",
+      "B": "INCORRETA. Não é necessária ação declaratória para constituir a mora nem alvará judicial para a venda.",
+      "C": "INCORRETA. O prazo de 15 dias não é condição para a venda extrajudicial prevista no art. 2º.",
+      "D": "INCORRETA. O credor não precisa ajuizar execução por quantia certa para vender o bem fiduciariamente alienado."
+    },
+    "trap": "Mora comprovada: venda extrajudicial sem leilão ou avaliação, salvo disposição contratual em contrário.",
+    "vade": "Vade: Decreto-Lei 911/1969, arts. 2º e 3º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-50": {
+    "title": "Proposta de terceiro na ação renovatória de locação",
+    "subject": "Direito Empresarial",
+    "correct": "C",
+    "basis": "Lei 8.245/1991, art. 72, II e §§ 1º e 2º.",
+    "summary": "Na ação renovatória, o locador pode apresentar proposta de terceiro em contestação. O locatário pode, em réplica, aceitar as condições oferecidas para obter a renovação.",
+    "correctReason": "O art. 72, II, da Lei do Inquilinato permite ao locador alegar que recebeu proposta de terceiro em melhores condições. O § 2º autoriza o locatário a manifestar, em réplica, aceitação das condições apresentadas pelo terceiro, observados os requisitos legais.",
+    "alternatives": {
+      "A": "INCORRETA. O locador pode apresentar proposta de terceiro em melhores condições na contestação.",
+      "B": "INCORRETA. A proposta deve observar os requisitos legais e não basta assinatura autenticada para dispensar formalidades exigidas.",
+      "C": "CORRETA. O locatário pode, em réplica, aceitar as condições da proposta de terceiro.",
+      "D": "INCORRETA. A proposta de terceiro deve atender aos requisitos do art. 72, inclusive a exploração do mesmo ramo de atividade, nos termos legais."
+    },
+    "trap": "Ação renovatória: locador apresenta proposta melhor; locatário pode aceitá-la em réplica.",
+    "vade": "Vade: Lei 8.245/1991, art. 72, II e §§ 1º e 2º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-51": {
+    "title": "Agravo de instrumento contra decisão que concede tutela provisória",
+    "subject": "Direito Processual Civil",
+    "correct": "B",
+    "basis": "Código de Processo Civil, art. 1.015, I.",
+    "summary": "A decisão interlocutória que concede tutela provisória de urgência é impugnável imediatamente por agravo de instrumento.",
+    "correctReason": "O juiz concedeu tutela provisória de urgência de natureza cautelar, determinando bloqueio de bens. O art. 1.015, I, do CPC prevê agravo de instrumento contra decisões interlocutórias que versarem sobre tutela provisória.",
+    "alternatives": {
+      "A": "INCORRETA. Cabe recurso imediato, pois a decisão versa sobre tutela provisória.",
+      "B": "CORRETA. O recurso cabível é agravo de instrumento.",
+      "C": "INCORRETA. A decisão que concede tutela provisória é interlocutória, não sentença.",
+      "D": "INCORRETA. Apelação é cabível contra sentença, não contra essa decisão interlocutória."
+    },
+    "trap": "Tutela provisória concedida ou negada: agravo de instrumento, art. 1.015, I.",
+    "vade": "Vade: CPC, art. 1.015, I.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-52": {
+    "title": "Reconvenção contra autor e terceiro",
+    "subject": "Direito Processual Civil",
+    "correct": "C",
+    "basis": "Código de Processo Civil, art. 343, §§ 1º, 2º e 3º.",
+    "summary": "A reconvenção pode ser proposta contra o autor e terceiro, mesmo que o terceiro não integre a ação originária. Também pode ser apresentada independentemente de contestação.",
+    "correctReason": "João e Regina podem reconvir contra Joana e Marcelo, terceiro que é fiador e possui relação jurídica com a pretensão reconvencional. O art. 343, § 3º, permite reconvenção contra o autor e terceiro; o § 6º admite reconvenção independentemente de contestação.",
+    "alternatives": {
+      "A": "INCORRETA. A desistência da ação principal não impede o prosseguimento da reconvenção, conforme art. 343, § 2º.",
+      "B": "INCORRETA. A intimação para responder à reconvenção ocorre na pessoa do advogado, não por citação pessoal; prazo de 15 dias.",
+      "C": "CORRETA. A reconvenção pode ser dirigida contra o autor e terceiro, mesmo que este não seja parte originária.",
+      "D": "INCORRETA. A reconvenção pode ser proposta independentemente de contestação, conforme art. 343, § 6º."
+    },
+    "trap": "Reconvenção pode envolver terceiro e pode existir sem contestação. O autor responde por seu advogado em 15 dias.",
+    "vade": "Vade: CPC, art. 343, §§ 1º, 2º, 3º e 6º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-53": {
+    "title": "Desconto em folha para pagamento de alimentos vencidos e vincendos",
+    "subject": "Direito Processual Civil",
+    "correct": "D",
+    "basis": "Código de Processo Civil, art. 529, §§ 1º e 3º; art. 528.",
+    "summary": "O desconto em folha pode ser determinado para alimentos vincendos e também para parcelas vencidas, desde que a soma não ultrapasse 50% dos ganhos líquidos do executado.",
+    "correctReason": "Leonardo é servidor público e recebe rendimentos líquidos. O art. 529, § 3º, do CPC permite descontar em folha a prestação alimentícia vincenda e o débito executado, desde que a soma não ultrapasse 50% dos ganhos líquidos.",
+    "alternatives": {
+      "A": "INCORRETA. A dificuldade financeira não justifica automaticamente o inadimplemento integral da obrigação alimentar.",
+      "B": "INCORRETA. O prazo de prisão civil é de um a três meses, e o cumprimento da prisão não extingue o débito.",
+      "C": "INCORRETA. A prisão civil alcança até as três prestações anteriores ao ajuizamento e as que vencerem no curso do processo, não cinco.",
+      "D": "CORRETA. O desconto em folha pode abranger vencidos e vincendos, limitado a 50% dos ganhos líquidos."
+    },
+    "trap": "Alimentos: desconto em folha de vencidos + vincendos, teto de 50% dos ganhos líquidos. Prisão: três últimas parcelas e as vincendas.",
+    "vade": "Vade: CPC, arts. 528 e 529, § 3º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-54": {
+    "title": "Inventário extrajudicial por escritura pública",
+    "subject": "Direito Processual Civil",
+    "correct": "A",
+    "basis": "Código de Processo Civil, art. 610, §§ 1º e 2º; Resolução CNJ 35/2007.",
+    "summary": "Havendo herdeiros capazes e concordes, o inventário e a partilha podem ser feitos por escritura pública, com assistência obrigatória de advogado ou defensor público.",
+    "correctReason": "Todos os herdeiros são capazes e concordam com a partilha. O art. 610, § 1º, do CPC permite inventário extrajudicial por escritura pública, que constitui título hábil para registro, sendo indispensável a assistência de advogado ou defensor público.",
+    "alternatives": {
+      "A": "CORRETA. Inventário extrajudicial por escritura pública, com assistência obrigatória de advogado ou defensor público.",
+      "B": "INCORRETA. Não há intervenção obrigatória do Ministério Público quando todos são capazes e concordes.",
+      "C": "INCORRETA. A via judicial não é obrigatória quando presentes os requisitos do inventário extrajudicial.",
+      "D": "INCORRETA. A assistência de advogado ou defensor público é obrigatória, mesmo havendo consenso."
+    },
+    "trap": "Inventário extrajudicial: herdeiros capazes e concordes, escritura pública e advogado obrigatório.",
+    "vade": "Vade: CPC, art. 610, §§ 1º e 2º; Resolução CNJ 35/2007.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-55": {
+    "title": "Termo inicial do prazo para impugnação ao cumprimento de sentença",
+    "subject": "Direito Processual Civil",
+    "correct": "B",
+    "basis": "Código de Processo Civil, art. 525, caput.",
+    "summary": "O prazo de 15 dias para impugnação ao cumprimento de sentença começa automaticamente após o término do prazo para pagamento voluntário, independentemente de nova intimação.",
+    "correctReason": "Alex foi intimado para pagar em 15 dias e não pagou. Pelo art. 525, caput, do CPC, transcorrido o prazo para pagamento voluntário, inicia-se automaticamente o prazo de 15 dias para impugnação, sem necessidade de nova intimação ou penhora.",
+    "alternatives": {
+      "A": "INCORRETA. Não é necessária nova intimação específica para impugnar.",
+      "B": "CORRETA. O prazo começa após o término do prazo de pagamento voluntário, independentemente de nova intimação.",
+      "C": "INCORRETA. Há prazo específico de 15 dias, e a impugnação é apresentada nos próprios autos.",
+      "D": "INCORRETA. Primeiro há prazo para pagamento voluntário; depois começa o prazo de impugnação."
+    },
+    "trap": "Pagamento voluntário em 15 dias; depois, automaticamente, impugnação em mais 15 dias.",
+    "vade": "Vade: CPC, art. 525, caput.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "45-56": {
+    "title": "Coisa julgada material em ação repetida",
+    "subject": "Direito Processual Civil",
+    "correct": "D",
+    "basis": "Código de Processo Civil, arts. 337, §§ 1º a 4º, e 485, V; art. 502.",
+    "summary": "Há coisa julgada quando se repete ação anteriormente decidida por sentença de mérito transitada em julgado, com identidade de partes, pedido e causa de pedir.",
+    "correctReason": "A ação anterior foi julgada improcedente por sentença de mérito transitada em julgado. A nova ação repete partes, pedido e causa de pedir. Incide coisa julgada material, que deve levar à extinção sem resolução do mérito, conforme art. 485, V, do CPC.",
+    "alternatives": {
+      "A": "INCORRETA. Conexão existe entre ações em curso com pedido ou causa de pedir comum, não quando uma já foi definitivamente julgada.",
+      "B": "INCORRETA. Litispendência exige ação idêntica ainda em curso; aqui houve trânsito em julgado.",
+      "C": "INCORRETA. Perempção decorre de situações específicas de abandono ou extinções anteriores, não de julgamento de mérito.",
+      "D": "CORRETA. Há coisa julgada material pela repetição de ação já decidida definitivamente com identidade de partes, pedido e causa de pedir."
+    },
+    "trap": "Ação idêntica em curso = litispendência. Ação idêntica já julgada definitivamente = coisa julgada.",
+    "vade": "Vade: CPC, arts. 337, §§ 1º a 4º, 485, V, e 502.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
