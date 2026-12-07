@@ -3578,5 +3578,95 @@
     "vade": "Vade Mecum: Constituição Federal → art. 225, caput e § 1º, IV; Lei 6.938/1981 → art. 4º, I e VI. A paginação varia conforme a edição.",
     "example": "Se estudos demonstram que uma fábrica lançará partículas em área já saturada, com poluição previsível, o órgão aplica prevenção e pode negar a licença. Se ainda há incerteza científica sobre risco grave, pode incidir a precaução.",
     "status": "Fundamentação conferida na Constituição Federal, na Lei 6.938/1981 e nos princípios gerais do Direito Ambiental. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "39-36": {
+    "title": "Estudo ambiental falso por omissão e aumento de pena por dano significativo",
+    "subject": "Direito Ambiental",
+    "correct": "C",
+    "summary": "O profissional que elabora ou apresenta, no licenciamento ambiental, estudo de impacto ambiental parcialmente falso ou enganoso, inclusive por omissão, pratica o crime do art. 69-A da Lei 9.605/1998. Se o uso da informação incompleta ou enganosa causar dano significativo ao meio ambiente, a pena é aumentada de um terço a dois terços.",
+    "basis": "Lei 9.605/1998, art. 69-A: elaborar ou apresentar, no licenciamento ou em outro procedimento administrativo, estudo, laudo ou relatório ambiental total ou parcialmente falso ou enganoso, inclusive por omissão, é crime. § 1º: prevê modalidade culposa. § 2º: aumenta a pena de um terço a dois terços se houver dano significativo ao meio ambiente decorrente do uso da informação falsa, incompleta ou enganosa. Lei 9.605/1998, art. 3º: pessoas jurídicas podem ser responsabilizadas administrativa, civil e penalmente, sem excluir a responsabilidade das pessoas físicas autoras, coautoras ou partícipes.",
+    "correctReason": "João, como profissional responsável, elaborou e apresentou dolosamente estudo de impacto ambiental parcialmente enganoso por omissão. A conduta se enquadra diretamente no art. 69-A. Como a licença foi concedida sem condicionantes e houve dano ambiental significativo decorrente do uso da informação incompleta, incide a causa de aumento do § 2º, de um terço a dois terços. A responsabilidade penal da pessoa física não é afastada pela responsabilidade do empreendedor.",
+    "alternatives": {
+      "A": "INCORRETA. O art. 69-A prevê expressamente crime praticado por elaboração ou apresentação de estudo falso ou enganoso, inclusive por omissão. Não é necessário que o crime seja comissivo puro.",
+      "B": "INCORRETA. A responsabilidade penal da pessoa jurídica não exclui a responsabilidade da pessoa física que elaborou ou apresentou o estudo enganoso. João pode responder individualmente.",
+      "C": "CORRETA. O art. 69-A tipifica a conduta e o § 2º aumenta a pena de um terço a dois terços quando o uso da informação falsa, incompleta ou enganosa causa dano significativo ao meio ambiente.",
+      "D": "INCORRETA. A lei não prevê diminuição da pena porque o profissional técnico elaborou o estudo. A participação individual é justamente o fundamento da responsabilidade penal, e o dano significativo aumenta a pena."
+    },
+    "trap": "Não confunda responsabilidade do empreendedor com responsabilidade do profissional. O art. 69-A alcança quem elabora ou apresenta estudo enganoso; dano significativo decorrente do uso da informação gera aumento de 1/3 a 2/3.",
+    "vade": "Vade Mecum: Lei 9.605/1998 → arts. 3º e 69-A, especialmente § 2º. A paginação varia conforme a edição.",
+    "example": "Um engenheiro omite deliberadamente dados sobre emissão de poluentes em EIA, permitindo licença sem condicionantes e causando dano ambiental significativo. Ele responde pelo art. 69-A, com aumento de pena do § 2º.",
+    "status": "Fundamentação conferida na Lei 9.605/1998. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "39-37": {
+    "title": "Convivência parental não pode ser suspensa como punição por inadimplemento alimentar",
+    "subject": "Direito de Família",
+    "correct": "C",
+    "summary": "O direito de convivência pertence principalmente aos filhos e não pode ser suspenso unilateralmente como punição pelo não pagamento de alimentos. Alimentos e convivência são relações jurídicas distintas. A cobrança ou revisão da pensão deve ser feita pela via própria, sem impedir o contato parental, salvo decisão judicial fundada em risco à criança.",
+    "basis": "Código Civil, art. 1.589: o genitor que não detém a guarda pode visitar e ter os filhos em sua companhia, segundo acordo com o outro genitor ou fixação judicial. Art. 1.634: compete a ambos os pais, qualquer que seja sua situação conjugal, o exercício do poder familiar. Estatuto da Criança e do Adolescente, art. 19: toda criança e adolescente tem direito a ser criado e educado no seio de sua família e, excepcionalmente, em família substituta, assegurada a convivência familiar e comunitária. ECA, art. 22: dever dos pais de sustento, guarda e educação.",
+    "correctReason": "Thayane não pode impedir a convivência de Júlio com os filhos apenas porque ele não aceitou o aumento de alimentos ou está inadimplente. O direito de convivência é dos filhos e não constitui prêmio ao genitor adimplente nem punição ao inadimplente. A questão alimentar deve ser discutida em ação própria de revisão ou execução; eventual restrição de convivência depende de decisão judicial e fundamento no melhor interesse dos menores.",
+    "alternatives": {
+      "A": "INCORRETA. A mãe não pode suspender unilateralmente a convivência como sanção pelo inadimplemento alimentar. Os alimentos devem ser cobrados pela via judicial própria.",
+      "B": "INCORRETA. A separação não transfere automaticamente o poder familiar exclusivamente à mãe. O poder familiar permanece com ambos os pais, salvo decisão judicial específica.",
+      "C": "CORRETA. A convivência é direito fundamental dos filhos e não pode ser impedida como punição pelo não pagamento de alimentos. As questões são juridicamente independentes.",
+      "D": "INCORRETA. A falta de homologação judicial do acordo verbal não autoriza a mãe a suspender unilateralmente a convivência. A regularização judicial é recomendável, mas o direito de convivência não desaparece por isso."
+    },
+    "trap": "Não misture alimentos e convivência. Pensão atrasada se cobra por execução; aumento se pede em revisional. Visitas/convivência não são moeda de troca e só podem ser restringidas por decisão judicial fundamentada no melhor interesse da criança.",
+    "vade": "Vade Mecum: Código Civil → arts. 1.589 e 1.634; ECA → arts. 19 e 22. A paginação varia conforme a edição.",
+    "example": "Se o pai deixa de pagar pensão, a mãe pode ajuizar execução de alimentos. Não pode, por conta própria, impedir que os filhos convivam com ele como punição, salvo situação de risco que justifique medida judicial.",
+    "status": "Fundamentação conferida no Código Civil e no ECA. Gabarito definitivo do caderno Tipo 1: C."
+  },
+  "39-38": {
+    "title": "Mora do locatário e responsabilidade por caso fortuito durante o atraso",
+    "subject": "Direito Civil",
+    "correct": "D",
+    "summary": "Marcelo deveria devolver o cavalo no dia 16, mas permaneceu com o animal e passou a utilizá-lo sem autorização. Desde então, estava em mora. O devedor em mora responde pela impossibilidade da prestação mesmo quando causada por caso fortuito ou força maior ocorrido durante o atraso, salvo se provar que o dano ocorreria mesmo com a entrega no prazo. Além do valor do animal, o haras pode cobrar lucros cessantes pela locação já reservada por outro jóquei.",
+    "basis": "Código Civil, art. 394: considera-se em mora o devedor que não efetua a prestação no tempo, lugar e forma estabelecidos. Art. 399: o devedor em mora responde pela impossibilidade da prestação, mesmo decorrente de caso fortuito ou força maior, se ocorridos durante o atraso, salvo prova de isenção de culpa ou de que o dano ocorreria mesmo com cumprimento oportuno. Art. 402: perdas e danos abrangem o que o credor efetivamente perdeu e o que razoavelmente deixou de lucrar. Art. 403: somente prejuízos efetivos e lucros cessantes por efeito direto e imediato.",
+    "correctReason": "Marcelo deveria devolver o cavalo no dia 16, mas permaneceu com ele e o utilizou para passeios. A partir do vencimento, ficou em mora. O acidente ocorreu no dia 20, durante o atraso, e o art. 399 atribui ao devedor em mora a responsabilidade mesmo por caso fortuito. Além disso, o haras tinha reserva confirmada para outro jóquei no dia 18; o aluguel perdido é lucro cessante concreto, não dano hipotético. Assim, são devidos o equivalente do cavalo e os lucros cessantes.",
+    "alternatives": {
+      "A": "INCORRETA. O caso fortuito ocorreu durante a mora, de modo que Marcelo responde pela impossibilidade da prestação, conforme art. 399. O aluguel reservado também é lucro cessante demonstrável.",
+      "B": "INCORRETA. O caso fortuito durante a mora não libera automaticamente o devedor. Além disso, a reserva do cavalo por outro jóquei demonstra lucro cessante concreto.",
+      "C": "INCORRETA. O aluguel perdido não é dano hipotético: havia reserva para o dia 18 e o cavalo não pôde ser alugado por causa da retenção indevida. O art. 402 inclui o que razoavelmente se deixou de lucrar.",
+      "D": "CORRETA. Marcelo estava em mora quando ocorreu o acidente e responde pelo equivalente do animal, além dos lucros cessantes relativos à locação reservada."
+    },
+    "trap": "A regra decisiva é o art. 399: caso fortuito durante a mora não exonera o devedor. E reserva confirmada de locação perdida é lucro cessante concreto, não mera expectativa abstrata.",
+    "vade": "Vade Mecum: Código Civil → arts. 394, 399, 402 e 403. A paginação varia conforme a edição.",
+    "example": "Um locatário deveria devolver um equipamento na segunda-feira, mas o mantém até quinta. Na quarta, um raio o destrói. Como o caso fortuito ocorreu durante a mora, o locatário responde pelo valor do bem, salvo prova de que o dano ocorreria mesmo com a devolução pontual.",
+    "status": "Fundamentação conferida no Código Civil. Gabarito definitivo do caderno Tipo 1: D."
+  },
+  "39-39": {
+    "title": "Prescrição da pretensão indenizatória de menor: prazo começa aos 16 anos",
+    "subject": "Direito Civil",
+    "correct": "B",
+    "summary": "A pretensão de reparação civil prescreve em três anos. A prescrição não corre contra absolutamente incapazes, que, no regime atual, são os menores de 16 anos. Ao completar 16 anos, o prazo começa a correr, ainda que o adolescente seja relativamente incapaz até os 18. Portanto, a pretensão de Felipe não estava prescrita quando ajuizada aos 18 anos, pois haviam transcorrido apenas dois anos.",
+    "basis": "Código Civil, art. 206, § 3º, V: prescreve em três anos a pretensão de reparação civil. Art. 198, I: não corre a prescrição contra os incapazes de que trata o art. 3º. Art. 3º: são absolutamente incapazes de exercer pessoalmente os atos da vida civil os menores de 16 anos. Art. 4º, I: são relativamente incapazes os maiores de 16 e menores de 18 anos. A Lei 13.146/2015 alterou o regime de incapacidade, mantendo a suspensão da prescrição apenas para os menores de 16 anos.",
+    "correctReason": "Felipe tinha dez anos no acidente, então a prescrição não corria contra ele enquanto menor de 16 anos. Ao completar 16, passou a ser relativamente incapaz e o prazo trienal do art. 206, § 3º, V, começou a correr. Ele ajuizou a ação ao completar 18 anos, após dois anos, portanto antes de consumado o prazo de três anos. O termo inicial é a data em que completou 16 anos.",
+    "alternatives": {
+      "A": "INCORRETA. O prazo não é quinquenal e não começa apenas aos 18 anos. A reparação civil prescreve em três anos, e a suspensão cessa aos 16 anos.",
+      "B": "CORRETA. O prazo trienal começa quando Felipe completa 16 anos, pois antes disso a prescrição não corria contra o absolutamente incapaz.",
+      "C": "INCORRETA. Os prazos prescricionais não podem ser alterados por acordo das partes, conforme art. 192 do Código Civil.",
+      "D": "INCORRETA. A renúncia à prescrição é admitida depois de consumada, expressa ou tacitamente, desde que não prejudique terceiro, conforme art. 191 do Código Civil."
+    },
+    "trap": "Não espere a maioridade de 18 anos. A prescrição não corre contra menores de 16 anos; aos 16, começa a correr mesmo que o adolescente ainda seja relativamente incapaz. Prazo de reparação civil: três anos.",
+    "vade": "Vade Mecum: Código Civil → arts. 3º, 4º, I, 191, 192, 198, I, e 206, § 3º, V. A paginação varia conforme a edição.",
+    "example": "Uma criança sofre dano aos 10 anos. O prazo de três anos não corre até os 16. Ao completar 16, começa a contagem; se ajuizar a ação aos 18, ainda estará dentro do prazo, pois passaram apenas dois anos.",
+    "status": "Fundamentação conferida no Código Civil, considerando as alterações da Lei 13.146/2015. Gabarito definitivo do caderno Tipo 1: B."
+  },
+  "39-40": {
+    "title": "Pagamento indevido recebido de má-fé e restituição dos rendimentos",
+    "subject": "Direito Civil",
+    "correct": "D",
+    "summary": "Quem recebe pagamento indevido deve restituí-lo. Se, após ser informado do erro, retém o valor e o investe, age de má-fé e deve devolver a quantia com os acréscimos da mora e os rendimentos/frutos percebidos com o dinheiro. A restituição não se limita ao valor nominal recebido.",
+    "basis": "Código Civil, art. 876: quem recebe o que não era devido fica obrigado a restituir. Art. 877: quem voluntariamente pagou o indevido deve provar que o fez por erro. Art. 878: aos frutos, acessões, benfeitorias e deteriorações sobrevindas à coisa dada em pagamento indevido aplicam-se as regras do possuidor de boa ou má-fé. Art. 1.216: o possuidor de má-fé responde pelos frutos colhidos e percebidos e pelos que, por culpa sua, deixou de perceber, desde que se constituiu de má-fé. Arts. 394, 397, parágrafo único, e 395: disciplina da mora e consequências do atraso; art. 884: vedação ao enriquecimento sem causa.",
+    "correctReason": "Ana transferiu R$ 60 mil por erro e comunicou imediatamente José Miguel, solicitando a restituição e enviando notificação extrajudicial. A partir da ciência inequívoca do erro, ele não pode reter o dinheiro nem os rendimentos obtidos com sua aplicação. Como possuidor de má-fé, deve restituir a quantia, os acréscimos da mora e os frutos/rendimentos que auferiu com o montante, conforme arts. 876 e 878 combinados com art. 1.216 do Código Civil.",
+    "alternatives": {
+      "A": "INCORRETA. Não houve doação: faltou intenção de liberalidade. O pagamento foi feito por erro e deve ser repetido, conforme art. 876 do Código Civil.",
+      "B": "INCORRETA. A restituição não se limita à quantia nominal quando o recebedor age de má-fé e obtém rendimentos com o dinheiro. Aplicam-se as regras sobre frutos do possuidor de má-fé.",
+      "C": "INCORRETA. O recebedor de má-fé não pode ficar com os rendimentos obtidos pela aplicação do valor indevido. Deve restituir também os frutos percebidos.",
+      "D": "CORRETA. José Miguel, ciente do erro e após notificação, tornou-se possuidor de má-fé e deve devolver o valor com os acréscimos da mora e os rendimentos auferidos."
+    },
+    "trap": "Pagamento indevido não é doação. O recebedor que sabe do erro e retém o dinheiro age de má-fé; além do principal, deve devolver os frutos/rendimentos que obteve com o valor.",
+    "vade": "Vade Mecum: Código Civil → arts. 876 a 878, 1.216 e 884; regras da mora nos arts. 394 a 397. A paginação varia conforme a edição.",
+    "example": "Uma pessoa recebe por PIX R$ 10 mil enviados por engano. O remetente avisa imediatamente e pede a devolução. Se o recebedor investe o dinheiro e se recusa a devolver, deve restituir o principal e os rendimentos obtidos, pois age de má-fé.",
+    "status": "Fundamentação conferida no Código Civil, especialmente nas regras de pagamento indevido e posse de má-fé. Gabarito definitivo do caderno Tipo 1: D."
   }
 }
