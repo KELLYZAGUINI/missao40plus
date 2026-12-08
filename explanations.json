@@ -11730,5 +11730,59 @@
     "vade": "Vade Mecum: Decreto-Lei nº 3.365/1941, arts. 7º, 11, 15 e 20.",
     "example": "Se o Estado desapropria imóvel localizado em comarca diversa da capital estadual, a ação deve ser proposta no foro da situação do imóvel, e não necessariamente na capital.",
     "status": "Comentário elaborado com base no Decreto-Lei nº 3.365/1941. Gabarito definitivo do 46º EOU, Tipo 1: A."
+  },
+  "46-32": {
+    "title": "Publicidade e gravação das reuniões de agências reguladoras: exceções legais",
+    "subject": "Direito Administrativo",
+    "correct": "B",
+    "summary": "A Lei nº 13.848/2019 estabelece como regra que as reuniões deliberativas dos conselhos diretores e diretorias colegiadas sejam públicas, gravadas e tenham pauta divulgada previamente. Contudo, o § 6º do art. 8º afasta a aplicação de todo esse artigo às deliberações que envolvam documentos classificados como sigilosos ou matéria de natureza administrativa.",
+    "basis": "Lei nº 13.848/2019, art. 8º, caput e §§ 1º a 6º. O § 6º, I e II, excepciona as deliberações que envolvam documentos sigilosos e matéria de natureza administrativa.",
+    "correctReason": "A alternativa B está correta. O enunciado informa que a reunião tratou justamente de documentos sigilosos e matérias administrativas. Nessas hipóteses, o art. 8º, § 6º, exclui a aplicação das regras de publicidade, gravação e divulgação prévia da pauta.",
+    "alternatives": {
+      "A": "INCORRETA. A gravação é regra geral, mas o § 6º do art. 8º excepciona reuniões que envolvam documentos classificados como sigilosos ou matéria administrativa.",
+      "B": "CORRETA. As duas matérias mencionadas no enunciado estão expressamente previstas nas exceções do art. 8º, § 6º, I e II.",
+      "C": "INCORRETA. A divulgação prévia da pauta também está afastada pela exceção do § 6º, que determina que não se aplica o disposto no artigo às deliberações ali indicadas.",
+      "D": "INCORRETA. Não é necessário demonstrar prejuízo para reconhecer a incidência da exceção legal. A questão é de aplicação direta do art. 8º, § 6º."
+    },
+    "trap": "A exceção do § 6º é ampla: não se aplica o disposto no artigo às deliberações sobre documentos sigilosos ou matéria administrativa. Não restrinja a exceção apenas à gravação.",
+    "vade": "Vade Mecum: Lei nº 13.848/2019, art. 8º, especialmente § 6º, I e II.",
+    "example": "Se o conselho diretor delibera sobre documento formalmente classificado como sigiloso ou sobre matéria administrativa, não incidem as exigências do art. 8º relativas à publicidade, gravação e divulgação prévia da pauta.",
+    "status": "Comentário elaborado com base no art. 8º, § 6º, da Lei nº 13.848/2019. Gabarito definitivo do 46º EOU, Tipo 1: B."
+  },
+  "46-33": {
+    "title": "Agravo de instrumento contra rejeição de preliminares na ação de improbidade",
+    "subject": "Direito Administrativo",
+    "correct": "B",
+    "summary": "Na ação de improbidade administrativa, a decisão interlocutória que rejeita questões preliminares suscitadas pelo réu em contestação é impugnável por agravo de instrumento. A Lei de Improbidade prevê expressamente essa hipótese.",
+    "basis": "Lei nº 8.429/1992, art. 17, § 9º-A: da decisão que rejeitar questões preliminares suscitadas pelo réu em sua contestação caberá agravo de instrumento. Art. 17, § 21: das decisões interlocutórias caberá agravo de instrumento, inclusive nessa hipótese.",
+    "correctReason": "A alternativa B está correta. A decisão que rejeitou as preliminares é interlocutória e a própria Lei nº 8.429/1992 prevê o agravo de instrumento como recurso cabível. Não é necessário aguardar a sentença para questionar essa decisão.",
+    "alternatives": {
+      "A": "INCORRETA. Apelação é recurso contra sentença, não contra a decisão interlocutória que rejeita preliminares na contestação.",
+      "B": "CORRETA. O art. 17, § 9º-A, da Lei nº 8.429/1992 prevê expressamente o agravo de instrumento nessa situação.",
+      "C": "INCORRETA. Existe recurso legalmente previsto: agravo de instrumento. O pedido de reconsideração não substitui o recurso cabível.",
+      "D": "INCORRETA. A decisão interlocutória é impugnável por agravo de instrumento, conforme previsão expressa da Lei de Improbidade."
+    },
+    "trap": "Atenção à Lei nº 14.230/2021, que reformou a Lei de Improbidade. Não aplique automaticamente a regra geral do CPC sem conferir a previsão específica do art. 17, § 9º-A.",
+    "vade": "Vade Mecum: Lei nº 8.429/1992, art. 17, §§ 9º-A e 21; Código de Processo Civil, arts. 1.015 e seguintes.",
+    "example": "Se o juiz rejeita uma preliminar de ilegitimidade passiva na contestação de ação de improbidade, a defesa pode interpor agravo de instrumento contra a decisão interlocutória.",
+    "status": "Comentário elaborado com base no art. 17, §§ 9º-A e 21, da Lei nº 8.429/1992. Gabarito definitivo do 46º EOU, Tipo 1: B."
+  },
+  "46-34": {
+    "title": "Competências administrativas que não podem ser delegadas",
+    "subject": "Direito Administrativo",
+    "correct": "A",
+    "summary": "A Lei nº 9.784/1999 permite a delegação de parte da competência administrativa até mesmo a órgão que não seja hierarquicamente subordinado. Entretanto, estabelece matérias indelegáveis, entre elas a decisão de recursos administrativos.",
+    "basis": "Lei nº 9.784/1999, arts. 12 e 13, II. O art. 12 admite delegação a outros órgãos ou titulares, ainda que não subordinados hierarquicamente. O art. 13, II, proíbe delegar a decisão de recursos administrativos.",
+    "correctReason": "A alternativa A está correta. Embora a delegação tenha sido formalizada e possa alcançar órgão não subordinado, a decisão de recursos administrativos é competência legalmente indelegável, conforme art. 13, II, da Lei nº 9.784/1999.",
+    "alternatives": {
+      "A": "CORRETA. O art. 13, II, da Lei nº 9.784/1999 proíbe expressamente a delegação da decisão de recursos administrativos.",
+      "B": "INCORRETA. O ato de delegação é revogável a qualquer tempo pela autoridade delegante, conforme art. 14, § 2º. Avocação é instituto distinto e excepcional, disciplinado pelo art. 15.",
+      "C": "INCORRETA. O art. 12 permite delegação a outros órgãos ou titulares, ainda que não sejam hierarquicamente subordinados, desde que não haja impedimento legal e estejam presentes razões de conveniência.",
+      "D": "INCORRETA. As decisões adotadas por delegação devem mencionar essa qualidade, mas consideram-se editadas pelo delegado, e não pela autoridade delegante, conforme art. 14, § 3º."
+    },
+    "trap": "Decore as três matérias indelegáveis do art. 13: atos normativos, decisão de recursos administrativos e matérias de competência exclusiva. A subordinação hierárquica não é requisito absoluto para delegar.",
+    "vade": "Vade Mecum: Lei nº 9.784/1999, arts. 11 a 15, especialmente art. 13, II, e art. 14, §§ 2º e 3º.",
+    "example": "Um ministério pode delegar atribuições administrativas a outro órgão não subordinado, mas não pode transferir a ele a competência para julgar recurso administrativo quando incide a vedação do art. 13, II.",
+    "status": "Comentário elaborado com base nos arts. 12, 13 e 14 da Lei nº 9.784/1999. Gabarito definitivo do 46º EOU, Tipo 1: A."
   }
 }
