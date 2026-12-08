@@ -13152,5 +13152,149 @@
     "vade": "Vade Mecum: Lei nº 14.133/2021, art. 74, II e § 2º; art. 72 (instrução da contratação direta).",
     "example": "Município contrata cantora consagrada por meio de empresário que possui exclusividade permanente e contínua de representação. A contratação pode ocorrer por inexigibilidade, com instrução do processo nos termos da lei.",
     "status": "Comentário elaborado com base no art. 74, II e § 2º, da Lei nº 14.133/2021. Gabarito definitivo do 47º EOU, Tipo 1: C."
+  },
+  "47-34": {
+    "title": "Encampação de concessão de serviço público",
+    "subject": "Direito Administrativo",
+    "correct": "D",
+    "summary": "A encampação é a retomada do serviço pelo poder concedente durante o prazo da concessão, por motivo de interesse público. Exige lei autorizativa específica e prévio pagamento da indenização, na forma da lei. Não se confunde com caducidade, que decorre de inadimplemento da concessionária.",
+    "basis": "Lei nº 8.987/1995, art. 37: considera-se encampação a retomada do serviço pelo poder concedente durante o prazo da concessão, por motivo de interesse público, mediante lei autorizativa específica e após prévio pagamento da indenização, na forma do art. 36.",
+    "correctReason": "A alternativa D está correta. O Estado pode retomar o serviço por encampação, mas não basta decreto do Chefe do Executivo e alegação de interesse público. É necessária lei autorizativa específica e pagamento prévio da indenização devida à concessionária.",
+    "alternatives": {
+      "A": "INCORRETA. A indenização prévia é requisito expresso do art. 37 da Lei nº 8.987/1995.",
+      "B": "INCORRETA. A caducidade decorre de inadimplemento da concessionária. A retomada por motivo de interesse público, sem culpa da empresa, é encampação.",
+      "C": "INCORRETA. A Administração pode retomar o serviço por encampação mesmo sem inadimplemento da concessionária, desde que cumpra os requisitos legais.",
+      "D": "CORRETA. A encampação exige motivo de interesse público, lei autorizativa específica e prévio pagamento da indenização."
+    },
+    "trap": "Encampação = interesse público + lei autorizativa específica + indenização prévia. Caducidade = inadimplemento da concessionária.",
+    "vade": "Vade Mecum: Lei nº 8.987/1995, arts. 35 a 37, especialmente art. 37.",
+    "example": "O Estado decide reassumir serviço concedido por razões de interesse público, sem falha da concessionária. Deve obter lei autorizativa específica e indenizar previamente a empresa.",
+    "status": "Comentário elaborado com base no art. 37 da Lei nº 8.987/1995. Gabarito definitivo do 47º EOU, Tipo 1: D."
+  },
+  "47-35": {
+    "title": "Estudo prévio de impacto ambiental e competência estadual",
+    "subject": "Direito Ambiental",
+    "correct": "C",
+    "summary": "A Constituição exige estudo prévio de impacto ambiental para instalação de obra ou atividade potencialmente causadora de significativa degradação ambiental. Os Estados podem legislar de forma suplementar em matéria ambiental, mas não podem dispensar genericamente a exigência constitucional quando a atividade é potencialmente causadora de significativa degradação.",
+    "basis": "Constituição Federal, art. 225, § 1º, IV (exigência de estudo prévio de impacto ambiental para atividade potencialmente causadora de significativa degradação); arts. 23, VI e VII, e 24, VI e VIII (competência comum e concorrente em matéria ambiental). Resolução CONAMA nº 237/1997, conforme o enquadramento da atividade.",
+    "correctReason": "A alternativa C está correta. O Estado não pode afastar por lei a exigência de estudo de impacto ambiental quando a atividade se enquadra na hipótese constitucional de significativa degradação. A competência suplementar estadual não autoriza reduzir o nível de proteção ambiental imposto pela Constituição.",
+    "alternatives": {
+      "A": "INCORRETA. A competência legislativa ambiental é concorrente, não privativa dos Estados. Além disso, a competência suplementar não permite afastar exigência constitucional de EIA.",
+      "B": "INCORRETA. A inconstitucionalidade não decorre de superioridade hierárquica da resolução do CONAMA sobre a lei estadual, mas da violação direta ao art. 225, § 1º, IV, da Constituição.",
+      "C": "CORRETA. O Estado não pode dispensar o estudo prévio de impacto ambiental quando a atividade é potencialmente causadora de significativa degradação ambiental.",
+      "D": "INCORRETA. A lei estadual não prevalece sobre a Constituição nem pode reduzir o patamar constitucional de proteção ambiental sob o argumento de hierarquia entre lei e ato administrativo."
+    },
+    "trap": "Não diga que a resolução do CONAMA é hierarquicamente superior à lei estadual. O fundamento decisivo é a Constituição: EIA é obrigatório para atividade potencialmente causadora de significativa degradação.",
+    "vade": "Vade Mecum: Constituição Federal, arts. 23, VI e VII, 24, VI e VIII, e 225, § 1º, IV; Resolução CONAMA nº 237/1997.",
+    "example": "Lei estadual não pode dispensar EIA de atividade potencialmente causadora de significativa degradação apenas para facilitar empreendimento econômico.",
+    "status": "Comentário elaborado com base no art. 225, § 1º, IV, da Constituição Federal. Gabarito definitivo do 47º EOU, Tipo 1: C."
+  },
+  "47-36": {
+    "title": "Responsabilidade penal da pessoa jurídica por crime ambiental",
+    "subject": "Direito Ambiental",
+    "correct": "D",
+    "summary": "A Constituição e a Lei de Crimes Ambientais admitem a responsabilização penal da pessoa jurídica por infração ambiental quando a conduta decorre de decisão de representante legal ou contratual, ou de órgão colegiado, no interesse ou benefício da entidade. A responsabilização da pessoa jurídica não exclui a das pessoas naturais autoras, coautoras ou partícipes.",
+    "basis": "Constituição Federal, art. 225, § 3º; Lei nº 9.605/1998, art. 3º e parágrafo único: pessoas jurídicas serão responsabilizadas administrativa, civil e penalmente quando a infração for cometida por decisão de seu representante legal ou contratual, ou de órgão colegiado, no interesse ou benefício da entidade; a responsabilidade da pessoa jurídica não exclui a das pessoas naturais autoras, coautoras ou partícipes.",
+    "correctReason": "A alternativa D está correta. O delito foi praticado por decisão de João, representante legal, em benefício da sociedade empresária. Estão presentes os requisitos do art. 3º da Lei nº 9.605/1998. A empresa pode responder penalmente, sem excluir a responsabilidade de João.",
+    "alternatives": {
+      "A": "INCORRETA. A responsabilidade penal não é objetiva. Exige os requisitos do art. 3º da Lei nº 9.605/1998, especialmente decisão de representante ou órgão colegiado e benefício da entidade.",
+      "B": "INCORRETA. A responsabilidade penal da pessoa jurídica não é meramente subsidiária nem depende da impossibilidade de identificar a pessoa natural.",
+      "C": "INCORRETA. Há previsão constitucional e legal expressa de responsabilidade penal da pessoa jurídica por crimes ambientais.",
+      "D": "CORRETA. A infração decorreu de decisão do representante legal e foi praticada em benefício da empresa. A responsabilização da pessoa jurídica não exclui a pessoa natural."
+    },
+    "trap": "A responsabilidade penal ambiental da pessoa jurídica não é objetiva nem subsidiária. Verifique decisão de representante ou órgão colegiado e interesse ou benefício da entidade.",
+    "vade": "Vade Mecum: Constituição Federal, art. 225, § 3º; Lei nº 9.605/1998, art. 3º e parágrafo único.",
+    "example": "Diretor determina descarte ilegal de resíduos para reduzir custos da empresa. Se a decisão foi tomada em benefício da entidade, a pessoa jurídica pode responder penalmente, sem excluir o diretor.",
+    "status": "Comentário elaborado com base no art. 225, § 3º, da Constituição e art. 3º da Lei nº 9.605/1998. Gabarito definitivo do 47º EOU, Tipo 1: D."
+  },
+  "47-37": {
+    "title": "Obrigação alimentar avoenga: complementar e subsidiária",
+    "subject": "Direito Civil",
+    "correct": "C",
+    "summary": "A obrigação alimentar dos avós é complementar e subsidiária à dos pais. Pode ser exigida quando demonstrada a impossibilidade total ou parcial de os genitores cumprirem o dever alimentar, não sendo necessário aguardar suspensão do poder familiar ou sentença declaratória de ausência.",
+    "basis": "Código Civil, arts. 1.694, 1.696 e 1.698 (obrigação alimentar entre parentes e chamamento dos parentes de grau imediato); Súmula 596 do STJ: a obrigação alimentar dos avós tem natureza complementar e subsidiária, somente se configurando no caso de impossibilidade total ou parcial de seu cumprimento pelos pais.",
+    "correctReason": "A alternativa C está correta. O pai está em local incerto e não sabido e não presta assistência. Demonstrada a impossibilidade de obter dele os alimentos, os avós paternos podem ser chamados a complementar ou suprir a obrigação, observada a natureza subsidiária e a análise das possibilidades de cada obrigado.",
+    "alternatives": {
+      "A": "INCORRETA. A obrigação avoenga não depende da suspensão ou perda do poder familiar do genitor; depende da impossibilidade total ou parcial de cumprimento pelos pais.",
+      "B": "INCORRETA. A declaração judicial de ausência não é requisito indispensável para a fixação de alimentos avoengos. É necessário demonstrar a impossibilidade ou insuficiência da prestação pelos pais.",
+      "C": "CORRETA. A obrigação dos avós é subsidiária e complementar, podendo ser exigida diante da impossibilidade total ou parcial de cumprimento pelos pais.",
+      "D": "INCORRETA. Não há exigência de trânsito em julgado prévio de ação contra o pai para ajuizar alimentos avoengos; a situação concreta de impossibilidade pode ser demonstrada na própria demanda."
+    },
+    "trap": "A obrigação dos avós não é solidária nem principal: é complementar e subsidiária. Não se exige suspensão do poder familiar ou declaração formal de ausência.",
+    "vade": "Vade Mecum: Código Civil, arts. 1.694, 1.696 e 1.698; Súmula 596 do STJ.",
+    "example": "Se o pai desaparece e não pode prestar alimentos, a criança pode buscar alimentos dos avós, desde que demonstrada a impossibilidade total ou parcial de cumprimento pelos genitores.",
+    "status": "Comentário elaborado com base no Código Civil e na Súmula 596 do STJ. Gabarito definitivo do 47º EOU, Tipo 1: C."
+  },
+  "47-38": {
+    "title": "Responsabilidade do condomínio por ato de empregado no exercício da função",
+    "subject": "Direito Civil",
+    "correct": "A",
+    "summary": "O empregador ou comitente responde objetivamente pelos atos de seus empregados e prepostos praticados no exercício do trabalho que lhes competir ou em razão dele. O descumprimento de normas internas pelo empregado não afasta, por si só, o nexo funcional e a responsabilidade do condomínio perante a vítima.",
+    "basis": "Código Civil, arts. 932, III (responsabilidade do empregador ou comitente por atos de empregados, serviçais e prepostos no exercício do trabalho ou em razão dele) e 933 (responsabilidade independentemente de culpa própria).",
+    "correctReason": "A alternativa A está correta. O porteiro se ausentou da portaria durante o horário de trabalho e em razão de suas atribuições de controle de acesso. O abandono indevido do posto constitui falha no desempenho da função e não rompe automaticamente o nexo funcional. O condomínio responde objetivamente perante a moradora, sem prejuízo de eventual ação regressiva contra o empregado.",
+    "alternatives": {
+      "A": "CORRETA. O condomínio responde pelos atos de seus empregados no exercício do trabalho ou em razão dele, independentemente de culpa própria, conforme arts. 932, III, e 933 do Código Civil.",
+      "B": "INCORRETA. A responsabilidade do empregador perante a vítima é objetiva, dispensando prova de culpa da administração, desde que demonstrados dano, ato e nexo funcional.",
+      "C": "INCORRETA. A conduta ocorreu durante o horário de trabalho e envolveu a atividade de controle de acesso, mantendo nexo com a função de porteiro.",
+      "D": "INCORRETA. A responsabilidade não recai exclusivamente sobre o porteiro. O Código Civil prevê responsabilidade do empregador ou comitente perante o terceiro prejudicado."
+    },
+    "trap": "O empregador responde objetivamente por atos do empregado no exercício do trabalho ou em razão dele. A desobediência a ordem interna não afasta automaticamente o nexo funcional.",
+    "vade": "Vade Mecum: Código Civil, arts. 186, 927, 932, III, 933 e 934.",
+    "example": "Porteiro abandona a portaria durante o expediente e, nesse intervalo, terceiro entra no prédio e furta unidade. O condomínio pode responder perante a vítima se demonstrado o nexo com a falha do serviço de portaria.",
+    "status": "Comentário elaborado com base nos arts. 932, III, e 933 do Código Civil. Gabarito definitivo do 47º EOU, Tipo 1: A."
+  },
+  "47-39": {
+    "title": "Desapropriação judicial privada por posse-trabalho coletiva",
+    "subject": "Direito Civil",
+    "correct": "D",
+    "summary": "O Código Civil admite que o proprietário seja privado do imóvel quando extensa área estiver na posse ininterrupta e de boa-fé, por mais de cinco anos, de considerável número de pessoas que nela tenham realizado obras e serviços de relevante interesse social e econômico. O juiz fixa justa indenização e, após o pagamento, a sentença serve como título para registro da propriedade em nome dos possuidores.",
+    "basis": "Código Civil, art. 1.228, §§ 4º e 5º: o proprietário pode ser privado da coisa quando extensa área estiver na posse ininterrupta e de boa-fé, por mais de cinco anos, de considerável número de pessoas que tenham realizado obras e serviços considerados pelo juiz de relevante interesse social e econômico; o juiz fixa justa indenização.",
+    "correctReason": "A alternativa D está correta. A ocupação é coletiva, pacífica, de boa-fé e superior a cinco anos, com moradias, infraestrutura e atividades econômicas relevantes. Estão presentes os requisitos da chamada desapropriação judicial privada por posse-trabalho, cabendo ao juiz fixar justa indenização.",
+    "alternatives": {
+      "A": "INCORRETA. O direito de retenção por benfeitorias não resolve a hipótese específica do art. 1.228, §§ 4º e 5º, que permite a privação da propriedade mediante justa indenização.",
+      "B": "INCORRETA. A titularidade registral não é suficiente para assegurar a procedência da reivindicatória quando presentes os requisitos legais da posse-trabalho coletiva.",
+      "C": "INCORRETA. O art. 1.228, §§ 4º e 5º, permite a privação judicial da propriedade mediante justa indenização, sem exigir prévia desapropriação administrativa pelo Poder Executivo.",
+      "D": "CORRETA. O juiz pode privar o proprietário da coisa mediante justa indenização, e a sentença, após o pagamento, vale como título para registro em nome dos possuidores."
+    },
+    "trap": "Não confunda a desapropriação administrativa com a hipótese do art. 1.228, §§ 4º e 5º, do Código Civil. A posse coletiva qualificada pode levar à perda judicial da propriedade mediante justa indenização.",
+    "vade": "Vade Mecum: Código Civil, art. 1.228, §§ 4º e 5º; Constituição Federal, art. 5º, XXII e XXIII.",
+    "example": "Grande terreno urbano é ocupado de boa-fé por dezenas de famílias por mais de cinco anos, com moradias e serviços comunitários relevantes. O juiz pode aplicar o art. 1.228, §§ 4º e 5º, fixando justa indenização.",
+    "status": "Comentário elaborado com base no art. 1.228, §§ 4º e 5º, do Código Civil. Gabarito definitivo do 47º EOU, Tipo 1: D."
+  },
+  "47-40": {
+    "title": "Bases legais para tratamento de dados pessoais na LGPD",
+    "subject": "Direito Digital",
+    "correct": "A",
+    "summary": "A LGPD prevê diversas bases legais para o tratamento de dados pessoais, não apenas o consentimento. Entre elas estão o cumprimento de obrigação legal ou regulatória e o legítimo interesse do controlador, desde que observados os requisitos, princípios e limites da lei.",
+    "basis": "Lei nº 13.709/2018 (LGPD), arts. 7º, I (consentimento), II (cumprimento de obrigação legal ou regulatória) e IX (legítimo interesse do controlador ou terceiro); arts. 6º (princípios), 10 (legítimo interesse) e 11 (bases específicas para dados pessoais sensíveis).",
+    "correctReason": "A alternativa A está correta. A LGPD admite diferentes bases legais. O tratamento para cumprir obrigação legal ou ordem judicial pode ocorrer sem novo consentimento, e o legítimo interesse pode fundamentar tratamentos compatíveis, necessários e proporcionais, respeitados os direitos do titular.",
+    "alternatives": {
+      "A": "CORRETA. Consentimento, cumprimento de obrigação legal e legítimo interesse são bases legais expressamente previstas no art. 7º da LGPD.",
+      "B": "INCORRETA. O consentimento é apenas uma das bases legais. A LGPD prevê outras hipóteses que autorizam o tratamento sem consentimento.",
+      "C": "INCORRETA. O tratamento para finalidades estatísticas, segurança e outras atividades pode se apoiar em base legal diversa do consentimento, desde que presentes os requisitos da LGPD.",
+      "D": "INCORRETA. O compartilhamento necessário ao cumprimento de obrigação legal, regulatória ou ordem judicial pode ocorrer sem consentimento, observados os limites legais e os princípios da LGPD."
+    },
+    "trap": "A LGPD não adota consentimento como base exclusiva. Identifique a finalidade e verifique qual base legal do art. 7º autoriza o tratamento.",
+    "vade": "Vade Mecum: Lei nº 13.709/2018, arts. 6º, 7º, 10 e 11.",
+    "example": "Empresa pode tratar dados necessários para cumprir ordem judicial sem pedir novo consentimento, desde que limite o tratamento à finalidade legal e respeite os princípios da LGPD.",
+    "status": "Comentário elaborado com base na Lei nº 13.709/2018. Gabarito definitivo do 47º EOU, Tipo 1: A."
+  },
+  "47-41": {
+    "title": "Uso não autorizado de imagem após o término da autorização",
+    "subject": "Direito Civil",
+    "correct": "D",
+    "summary": "A autorização para uso de imagem tem limites de finalidade, forma e prazo. Encerrado o período autorizado, a continuação da divulgação comercial configura violação ao direito da personalidade, permitindo exigir a cessação do uso e indenização. Em divulgação não autorizada com finalidade comercial, o dano moral é presumido segundo a Súmula 403 do STJ.",
+    "basis": "Código Civil, arts. 11 e 20 (direitos da personalidade e tutela da imagem); Constituição Federal, art. 5º, X (inviolabilidade da imagem e direito à indenização); Súmula 403 do STJ: independe de prova do prejuízo a indenização pela publicação não autorizada da imagem de pessoa com fins econômicos ou comerciais.",
+    "correctReason": "A alternativa D está correta. Carla autorizou o uso por seis meses. Depois desse prazo, a empresa continuou utilizando a imagem em campanhas comerciais e associando-a a novos produtos. O uso excede a autorização e viola o direito de imagem, autorizando a cessação da divulgação e a reparação dos danos.",
+    "alternatives": {
+      "A": "INCORRETA. A autorização de uso de imagem não é irretratável nem ilimitada. Deve respeitar o prazo e a finalidade pactuados.",
+      "B": "INCORRETA. Para uso comercial não autorizado, a Súmula 403 do STJ dispensa prova do prejuízo para a indenização por dano moral.",
+      "C": "INCORRETA. A empresa não possui direito de exploração econômica ilimitado. O uso deve observar a autorização concedida pela titular da imagem.",
+      "D": "CORRETA. O uso após o término da autorização viola direito da personalidade e permite exigir cessação da divulgação e indenização, conforme art. 20 do CC e Súmula 403 do STJ."
+    },
+    "trap": "A autorização para uso de imagem é delimitada. Uso comercial fora do prazo ou da finalidade autorizada pode gerar indenização, sem necessidade de provar prejuízo econômico direto.",
+    "vade": "Vade Mecum: Constituição Federal, art. 5º, X; Código Civil, arts. 11 e 20; Súmula 403 do STJ.",
+    "example": "Atriz autoriza campanha por seis meses. Se a marca continua usando sua fotografia após o prazo, pode ser obrigada a retirar o material e indenizar a atriz.",
+    "status": "Comentário elaborado com base no art. 20 do Código Civil e na Súmula 403 do STJ. Gabarito definitivo do 47º EOU, Tipo 1: D."
   }
 }
