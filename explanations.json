@@ -11424,5 +11424,23 @@
     "trap": "Subsídios de Prefeito, Vice e Secretários: lei de iniciativa da Câmara Municipal.",
     "vade": "Vade: Constituição Federal, art. 29, V, e art. 37, XI.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "46-17": {
+    "title": "Direitos territoriais indígenas e afastamento do marco temporal",
+    "subject": "Direitos Humanos e Direito Constitucional",
+    "correct": "B",
+    "summary": "A proteção constitucional das terras tradicionalmente ocupadas pelos povos indígenas não depende de comprovação de ocupação física em 5 de outubro de 1988 nem de conflito possessório ou controvérsia judicial persistente naquela data. A tradicionalidade deve ser examinada conforme os critérios do art. 231, § 1º, da Constituição e os usos, costumes e tradições do povo.",
+    "basis": "Constituição Federal, art. 231, caput e §§ 1º, 2º e 6º; art. 232. STF, RE 1.017.365/SC, Tema 1.031 da repercussão geral, especialmente tese III; Convenção nº 169 da OIT.",
+    "correctReason": "A alternativa B está correta porque o STF, no Tema 1.031, afastou a exigência de marco temporal em 5/10/1988 e também afastou a necessidade de renitente esbulho entendido como conflito físico ou controvérsia judicial persistente naquela data. A proteção decorre do direito originário previsto no art. 231 da Constituição. O fato de o conflito descrito ser anterior à Constituição não impede, por si só, o reconhecimento da tradicionalidade: a análise deve considerar os elementos constitucionais e antropológicos da ocupação tradicional. A tese do STF também reconhece que os povos indígenas têm capacidade civil e postulatória e podem ser partes nos processos relativos aos seus interesses.",
+    "alternatives": {
+      "A": "INCORRETA. A comunidade indígena não é juridicamente incapaz ou despersonalizada para fins de defesa judicial de seus direitos coletivos. O art. 232 da Constituição reconhece legitimidade aos índios, suas comunidades e organizações para ingressar em juízo em defesa de seus direitos e interesses. A proteção de um direito coletivo não autoriza concluir que qualquer integrante possa, indistintamente, substituir sozinho toda a coletividade.",
+      "B": "CORRETA. O STF afastou o marco temporal de 5/10/1988 e a exigência de renitente esbulho como conflito físico ou controvérsia judicial persistente naquela data. A tradicionalidade é apurada segundo o art. 231, § 1º, da Constituição, e não por um corte temporal rígido.",
+      "C": "INCORRETA. As terras tradicionalmente ocupadas pelos indígenas são bens da União e destinam-se à posse permanente dos povos indígenas, sendo inalienáveis e indisponíveis, e os direitos sobre elas imprescritíveis (CF, art. 231, § 4º). A comunidade não pode simplesmente aliená-las por acordo, ainda que o valor fosse destinado a seus integrantes.",
+      "D": "INCORRETA. A representação judicial por órgão governamental não é obrigatória. O art. 232 da Constituição assegura aos próprios índios, às suas comunidades e organizações legitimidade para ingressar em juízo, com intervenção do Ministério Público nos atos do processo. A atuação da FUNAI não elimina essa capacidade."
+    },
+    "trap": "A FGV tenta confundir três ideias: marco temporal, renitente esbulho e capacidade processual indígena. Guarde: o STF afastou o marco de 5/10/1988; as comunidades indígenas podem defender seus direitos em juízo; e as terras tradicionalmente ocupadas são inalienáveis e indisponíveis.",
+    "vade": "Vade Mecum: Constituição Federal → art. 231, caput e §§ 1º, 2º, 4º e 6º; art. 232. Jurisprudência: STF, RE 1.017.365/SC, Tema 1.031 da repercussão geral.",
+    "example": "Imagine uma comunidade que foi expulsa de seu território tradicional antes de 1988 e permaneceu impedida de retornar. A data de 5/10/1988, isoladamente, não encerra a discussão: devem ser investigados os vínculos tradicionais com a terra, conforme os critérios constitucionais e as provas pertinentes. A comunidade pode participar do processo judicial em defesa de seus direitos.",
+    "status": "Fundamentação individualizada incluída. Gabarito B conferido no cadastro; revisar atualização jurisprudencial específica antes da liberação final da prova."
   }
 }
