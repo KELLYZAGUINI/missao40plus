@@ -12072,5 +12072,149 @@
     "vade": "Vade Mecum: Código Civil, arts. 966 e 967.",
     "example": "Uma empresa que organiza capital, trabalho e insumos para fabricar roupas exerce atividade econômica organizada e se enquadra no conceito de empresário.",
     "status": "Comentário elaborado com base nos arts. 966 e 967 do Código Civil. Gabarito definitivo do 46º EOU, Tipo 1: C."
+  },
+  "46-51": {
+    "title": "Liquidação de capítulo ilíquido da sentença durante a apelação",
+    "subject": "Processo Civil",
+    "correct": "B",
+    "summary": "Quando a sentença contém um capítulo líquido e outro ilíquido, a parte líquida pode ser executada desde logo e a liquidação do capítulo ilíquido pode ocorrer mesmo enquanto tramita recurso, em autos apartados, a requerimento do credor e por sua iniciativa e responsabilidade.",
+    "basis": "Código de Processo Civil, art. 509, § 1º (liquidação de parte da sentença); art. 512 (liquidação na pendência de recurso, em autos apartados, no juízo de origem, a requerimento do credor e por sua iniciativa e responsabilidade).",
+    "correctReason": "A alternativa B está correta. A apelação do réu não impede que o autor requeira desde logo a liquidação do capítulo referente aos danos materiais, que foi reconhecido, mas depende de apuração do valor. O CPC autoriza expressamente a liquidação na pendência de recurso.",
+    "alternatives": {
+      "A": "INCORRETA. O art. 512 do CPC permite a liquidação na pendência de recurso, em autos apartados, a requerimento do credor.",
+      "B": "CORRETA. O capítulo ilíquido pode ser liquidado durante a tramitação do recurso, em autos apartados, por iniciativa e responsabilidade do credor.",
+      "C": "INCORRETA. O CPC não reserva a liquidação exclusivamente ao credor; a legitimidade e o interesse devem ser aferidos conforme a posição processual e a obrigação reconhecida. A alternativa B é a orientação expressa do art. 512.",
+      "D": "INCORRETA. Na liquidação é vedado rediscutir a lide ou modificar a sentença, conforme art. 509, § 4º, do CPC."
+    },
+    "trap": "A existência de apelação não paralisa necessariamente a liquidação. O CPC permite liquidar o capítulo ilíquido em autos apartados enquanto o recurso tramita.",
+    "vade": "Vade Mecum: Código de Processo Civil, arts. 509, §§ 1º e 4º, e 512.",
+    "example": "A sentença condena ao pagamento de R$ 5 mil por dano moral e reconhece danos materiais cujo valor será apurado. Mesmo com apelação do réu, o autor pode iniciar a liquidação dos danos materiais em autos apartados.",
+    "status": "Comentário elaborado com base nos arts. 509 e 512 do CPC. Gabarito definitivo do 46º EOU, Tipo 1: B."
+  },
+  "46-52": {
+    "title": "Pagamento voluntário parcial antes do cumprimento de sentença",
+    "subject": "Processo Civil",
+    "correct": "C",
+    "summary": "O CPC permite que o devedor compareça antes de ser intimado para o cumprimento de sentença e ofereça em pagamento o valor que entende devido, com depósito. O credor é ouvido; se não se opuser, o juiz declara satisfeita a obrigação, ainda que o valor depositado seja inferior ao da condenação.",
+    "basis": "Código de Processo Civil, art. 526, caput e §§ 1º a 3º. O devedor pode comparecer antes de ser intimado para o cumprimento e oferecer o pagamento; se o credor não se opuser, o juiz declara satisfeita a obrigação.",
+    "correctReason": "A alternativa C está correta. Carla compareceu espontaneamente e depositou R$ 15 mil antes de qualquer intimação para cumprimento. Se Juciara não se opuser ao valor ofertado, o juiz reconhecerá a satisfação da obrigação e extinguirá o processo, nos termos do art. 526, § 3º.",
+    "alternatives": {
+      "A": "INCORRETA. Se o credor se opuser e o juiz considerar insuficiente o depósito, a multa e os honorários do art. 523, § 1º, incidem sobre o restante, e não sobre o total já depositado.",
+      "B": "INCORRETA. O credor pode levantar desde logo a parcela depositada, sem prejuízo da discussão sobre eventual insuficiência, conforme art. 526, § 1º.",
+      "C": "CORRETA. A ausência de oposição do credor ao valor oferecido leva ao reconhecimento da satisfação da obrigação, mesmo que o depósito seja inferior ao montante da condenação.",
+      "D": "INCORRETA. O art. 526 permite que o próprio devedor compareça e ofereça pagamento antes de ser intimado para o cumprimento de sentença."
+    },
+    "trap": "Não confunda depósito voluntário anterior à intimação com o pagamento no prazo do art. 523. O art. 526 disciplina a iniciativa espontânea do devedor e prevê a consequência da ausência de oposição do credor.",
+    "vade": "Vade Mecum: Código de Processo Civil, arts. 523 e 526, especialmente art. 526, §§ 1º a 3º.",
+    "example": "O devedor deposita espontaneamente R$ 15 mil de uma condenação de R$ 20 mil. Se o credor não impugnar o valor oferecido, o juiz reconhece a satisfação da obrigação conforme o art. 526, § 3º.",
+    "status": "Comentário elaborado com base no art. 526 do CPC. Gabarito definitivo do 46º EOU, Tipo 1: C."
+  },
+  "46-53": {
+    "title": "Recurso extraordinário contra decisão de Turma Recursal",
+    "subject": "Processo Civil",
+    "correct": "C",
+    "summary": "Das decisões das Turmas Recursais dos Juizados Especiais cabe recurso extraordinário quando houver questão constitucional e estiverem presentes os requisitos constitucionais de admissibilidade. Não cabe recurso especial contra decisão de órgão de segundo grau dos Juizados Especiais.",
+    "basis": "Constituição Federal, art. 102, III (recurso extraordinário); Súmula 640 do STF (cabe recurso extraordinário contra decisão de juiz de primeiro grau nas causas de alçada ou de Turma Recursal de Juizado Especial Cível e Criminal); Súmula 203 do STJ (não cabe recurso especial contra decisão de órgão de segundo grau dos Juizados Especiais).",
+    "correctReason": "A alternativa C está correta. A Turma Recursal aplicou incorretamente norma constitucional, a matéria está pré-questionada e o enunciado afasta vícios próprios de embargos de declaração. O recurso cabível para levar a questão constitucional ao STF é o recurso extraordinário.",
+    "alternatives": {
+      "A": "INCORRETA. Cabe recurso extraordinário contra decisão de Turma Recursal quando presentes os requisitos constitucionais, conforme Súmula 640 do STF.",
+      "B": "INCORRETA. Embargos de declaração destinam-se a sanar omissão, contradição, obscuridade ou erro material. O enunciado informa que esses vícios não existem.",
+      "C": "CORRETA. A alegada violação direta à Constituição permite recurso extraordinário, desde que atendidos os requisitos do art. 102, III, da Constituição.",
+      "D": "INCORRETA. Embora o recurso extraordinário seja cabível para matéria constitucional, não cabe recurso especial contra decisão de Turma Recursal, conforme Súmula 203 do STJ."
+    },
+    "trap": "Atenção à diferença entre recurso especial e extraordinário nos Juizados Especiais: não cabe REsp contra decisão de Turma Recursal, mas pode caber RE quando houver questão constitucional.",
+    "vade": "Vade Mecum: Constituição Federal, art. 102, III; Súmula 640 do STF; Súmula 203 do STJ; Lei nº 9.099/1995.",
+    "example": "Se a Turma Recursal viola diretamente dispositivo constitucional e a questão foi pré-questionada, a parte pode interpor recurso extraordinário, observados os demais requisitos.",
+    "status": "Comentário elaborado com base na Constituição e nas Súmulas 640 do STF e 203 do STJ. Gabarito definitivo do 46º EOU, Tipo 1: C."
+  },
+  "46-54": {
+    "title": "Apelação adesiva apresentada nas contrarrazões",
+    "subject": "Processo Civil",
+    "correct": "C",
+    "summary": "O recurso adesivo é subordinado ao recurso principal e deve ser interposto no prazo de resposta ao recurso da parte contrária. Na apelação, a parte pode apresentar contrarrazões e, no mesmo prazo, interpor apelação adesiva. Se a apelação principal for inadmitida ou houver desistência, o recurso adesivo não será conhecido.",
+    "basis": "Código de Processo Civil, art. 997, §§ 1º e 2º, especialmente § 2º, III (cabimento na apelação), e art. 1.003, § 5º (prazo recursal de 15 dias, ressalvados embargos de declaração).",
+    "correctReason": "A alternativa C está correta. Betina foi vencida parcialmente e Aziz interpôs apelação. Ela pode, no prazo das contrarrazões, apresentar apelação adesiva. Por ser subordinado ao recurso principal, o adesivo não será conhecido se a apelação de Aziz for inadmitida ou se houver desistência.",
+    "alternatives": {
+      "A": "INCORRETA. O prazo é contado em dias úteis, conforme art. 219 do CPC, e não em dias corridos.",
+      "B": "INCORRETA. A apelação adesiva deve ser interposta no mesmo prazo de resposta ao recurso principal, não em prazo subsequente autônomo.",
+      "C": "CORRETA. A apelação adesiva pode ser apresentada no prazo das contrarrazões e fica subordinada ao recurso principal, conforme art. 997, § 2º.",
+      "D": "INCORRETA. A apelação é uma das hipóteses expressas de cabimento do recurso adesivo, conforme art. 997, § 2º, III, do CPC."
+    },
+    "trap": "O recurso adesivo não tem prazo próprio posterior: ele é interposto no prazo das contrarrazões. E depende do recurso principal para ser conhecido.",
+    "vade": "Vade Mecum: Código de Processo Civil, arts. 219, 997, §§ 1º e 2º, e 1.003, § 5º.",
+    "example": "O autor apela para aumentar a indenização. O réu, que também ficou parcialmente vencido, pode apresentar contrarrazões e apelação adesiva no mesmo prazo de 15 dias úteis.",
+    "status": "Comentário elaborado com base nos arts. 219 e 997 do CPC. Gabarito definitivo do 46º EOU, Tipo 1: C."
+  },
+  "46-55": {
+    "title": "Ação de exigir contas e apresentação das contas na contestação",
+    "subject": "Processo Civil",
+    "correct": "A",
+    "summary": "Na ação de exigir contas, se o réu afirma que já prestou as contas e apresenta demonstrativo com a contestação, o autor deve ser ouvido para se manifestar sobre as contas apresentadas. O procedimento não é extinto automaticamente por falta de interesse.",
+    "basis": "Código de Processo Civil, art. 550, especialmente §§ 2º e 3º: o réu deve prestar as contas ou contestar; se apresentar as contas com a contestação, o autor será ouvido no prazo de 15 dias.",
+    "correctReason": "A alternativa A está correta. Vinícius juntou a prestação de contas com a contestação. O próximo passo processual é intimar João para se manifestar no prazo de 15 dias, conforme a regra específica do art. 550 do CPC.",
+    "alternatives": {
+      "A": "CORRETA. O autor deve ser ouvido em 15 dias sobre as contas apresentadas com a contestação, conforme art. 550 do CPC.",
+      "B": "INCORRETA. A apresentação das contas não conduz automaticamente ao julgamento antecipado com imposição do dever de prestar contas; o autor deve ter oportunidade de se manifestar.",
+      "C": "INCORRETA. A apresentação das contas em juízo não elimina automaticamente o interesse processual; é necessário permitir a manifestação do autor e prosseguir conforme o procedimento legal.",
+      "D": "INCORRETA. O CPC não exige necessariamente audiência de instrução e julgamento nessa etapa. A providência inicial é ouvir o autor em 15 dias."
+    },
+    "trap": "Na ação de exigir contas, observe a sequência do art. 550: contestação e eventual apresentação das contas; se vierem com a contestação, o autor fala em 15 dias.",
+    "vade": "Vade Mecum: Código de Processo Civil, art. 550, §§ 2º e 3º.",
+    "example": "O administrador apresenta as contas junto com a contestação. O sócio autor é intimado para analisá-las e se manifestar em 15 dias.",
+    "status": "Comentário elaborado com base no art. 550 do CPC. Gabarito definitivo do 46º EOU, Tipo 1: A."
+  },
+  "46-56": {
+    "title": "Abandono da ação civil pública pela associação autora",
+    "subject": "Processo Civil",
+    "correct": "B",
+    "summary": "Quando a associação legitimada abandona ou desiste infundadamente da ação civil pública, o Ministério Público ou outro legitimado pode assumir a titularidade ativa. A tutela coletiva não deve ser automaticamente encerrada sem que se observe a regra de sucessão prevista em lei.",
+    "basis": "Lei nº 7.347/1985, art. 5º, § 3º: em caso de desistência infundada ou abandono da ação por associação legitimada, o Ministério Público ou outro legitimado assumirá a titularidade ativa.",
+    "correctReason": "A alternativa B está correta. Diante do abandono imotivado da ação pela ADUS, o Ministério Público ou outra associação legitimada poderá assumir a titularidade ativa, nos termos do art. 5º, § 3º, da Lei da Ação Civil Pública.",
+    "alternatives": {
+      "A": "INCORRETA. A lei admite a intervenção de entes públicos legitimados na ação coletiva; não há vedação geral à habilitação do Poder Público como litisconsorte.",
+      "B": "CORRETA. O art. 5º, § 3º, autoriza o Ministério Público ou outro legitimado a assumir a titularidade ativa diante de abandono ou desistência infundada pela associação.",
+      "C": "INCORRETA. A lei prevê a possibilidade de assunção da titularidade ativa por outro legitimado, não a extinção automática do processo.",
+      "D": "INCORRETA. A Lei nº 7.347/1985 admite dispensa judicial do requisito de pré-constituição de um ano quando houver manifesto interesse social evidenciado pela dimensão ou característica do dano, ou pela relevância do bem jurídico tutelado, conforme art. 5º, § 4º."
+    },
+    "trap": "O abandono da associação não encerra necessariamente a ação coletiva. O sistema protege a tutela coletiva permitindo que outro legitimado assuma o polo ativo.",
+    "vade": "Vade Mecum: Lei nº 7.347/1985, art. 5º, §§ 3º e 4º; Código de Defesa do Consumidor, arts. 81 e 82.",
+    "example": "Uma associação deixa de impulsionar ação civil pública sobre defeito de produto. O Ministério Público ou outra entidade legitimada pode assumir a ação para que a tutela coletiva prossiga.",
+    "status": "Comentário elaborado com base no art. 5º, §§ 3º e 4º, da Lei nº 7.347/1985. Gabarito definitivo do 46º EOU, Tipo 1: B."
+  },
+  "46-57": {
+    "title": "Tentativa de estupro e irrelevância da reconciliação posterior",
+    "subject": "Direito Penal",
+    "correct": "B",
+    "summary": "Daniel iniciou a execução do crime de estupro mediante violência física, mas foi impedido por circunstâncias alheias à sua vontade, pois vizinhos intervieram antes da consumação. Trata-se de tentativa, com redução de pena de um a dois terços. A reconciliação posterior do casal não apaga a tentativa nem configura retratação ou perdão.",
+    "basis": "Código Penal, art. 14, II e parágrafo único (tentativa e redução da pena de um a dois terços); art. 213 (estupro). A ação penal relativa aos crimes contra a liberdade sexual é pública incondicionada, conforme art. 225 do Código Penal.",
+    "correctReason": "A alternativa B está correta. A execução foi iniciada com violência e intenção de praticar conjunção carnal, mas a consumação foi impedida por intervenção de terceiros, circunstância alheia à vontade do agente. Incide a causa de diminuição da tentativa.",
+    "alternatives": {
+      "A": "INCORRETA. Não houve retratação de representação, pois o crime de estupro é de ação penal pública incondicionada. Além disso, a reconciliação não equivale a retratação.",
+      "B": "CORRETA. O crime não se consumou por circunstâncias alheias à vontade do agente, configurando tentativa nos termos do art. 14, II, do Código Penal.",
+      "C": "INCORRETA. O casamento não confere direito de constranger sexualmente o cônjuge. Não existe exercício regular de direito para a prática de violência sexual.",
+      "D": "INCORRETA. A manutenção ou retomada da sociedade conjugal não extingue a punibilidade nem configura perdão tácito para crime de ação penal pública incondicionada."
+    },
+    "trap": "A relação conjugal não afasta a tipicidade do estupro. Se a execução começou e a consumação foi impedida por terceiros, há tentativa, independentemente de reconciliação posterior.",
+    "vade": "Vade Mecum: Código Penal, arts. 14, II e parágrafo único, 213 e 225.",
+    "example": "O agente usa violência para iniciar a prática do estupro, mas é impedido por vizinhos antes da consumação. Responde por estupro tentado, com a redução legal.",
+    "status": "Comentário elaborado com base nos arts. 14, 213 e 225 do Código Penal. Gabarito definitivo do 46º EOU, Tipo 1: B."
+  },
+  "46-58": {
+    "title": "Desistência voluntária e responsabilidade pelos atos já praticados",
+    "subject": "Direito Penal",
+    "correct": "D",
+    "summary": "Hermenegildo iniciou a execução do homicídio ao disparar contra a vítima, mas interrompeu voluntariamente a execução, embora ainda pudesse prosseguir. Configura-se desistência voluntária: o agente responde somente pelos atos já praticados, e não por tentativa de homicídio.",
+    "basis": "Código Penal, art. 15: o agente que, voluntariamente, desiste de prosseguir na execução ou impede que o resultado se produza, responde somente pelos atos já praticados.",
+    "correctReason": "A alternativa D está correta. O agente ainda tinha munição e possibilidade de continuar a execução, mas decidiu abandonar a arma e ir embora após a lembrança evocada pela vítima. A interrupção foi voluntária, caracterizando desistência voluntária, e ele responderá apenas pelo delito correspondente aos atos já praticados, como a lesão corporal, conforme o caso.",
+    "alternatives": {
+      "A": "INCORRETA. Arrependimento eficaz ocorre quando o agente esgota os atos executórios e depois impede a produção do resultado. Aqui, ele interrompeu a execução antes de esgotá-la.",
+      "B": "INCORRETA. Não houve ineficácia absoluta do meio ou impropriedade absoluta do objeto. O disparo atingiu a vítima, de modo que o meio era apto a produzir o resultado.",
+      "C": "INCORRETA. Não se trata de tentativa imperfeita punível, pois a interrupção foi voluntária e ainda havia possibilidade de prosseguir na execução. Incide o art. 15 do Código Penal.",
+      "D": "CORRETA. Houve desistência voluntária: o agente podia prosseguir, mas voluntariamente interrompeu a execução. Responde apenas pelos atos já praticados."
+    },
+    "trap": "Diferencie tentativa, desistência voluntária e arrependimento eficaz: na desistência, o agente para antes de esgotar os atos executórios; no arrependimento eficaz, já praticou todos os atos, mas impede o resultado.",
+    "vade": "Vade Mecum: Código Penal, arts. 14, II, 15 e 129.",
+    "example": "O agente dispara uma vez, percebe que ainda poderia continuar atirando, mas decide parar voluntariamente. Responde pelo resultado já causado (por exemplo, lesão corporal), e não por tentativa de homicídio, se caracterizada a desistência voluntária.",
+    "status": "Comentário elaborado com base no art. 15 do Código Penal. Gabarito definitivo do 46º EOU, Tipo 1: D."
   }
 }
