@@ -11496,5 +11496,149 @@
     "vade": "Vade Mecum: Constituição Federal, art. 5º, § 3º; Decreto Legislativo nº 261/2015; Decreto nº 9.522/2018 (Tratado de Marraqueche).",
     "example": "O Tratado de Marraqueche trata da facilitação de acesso a obras publicadas por pessoas cegas ou com deficiência visual e foi aprovado pelo rito constitucional qualificado.",
     "status": "Fundamentação elaborada com base na Constituição e nos atos oficiais de aprovação e promulgação. Gabarito definitivo Tipo 1: D, conforme PDF oficial do 47º EOU."
+  },
+  "46-19": {
+    "title": "Domicílio eleitoral como condição de elegibilidade",
+    "subject": "Direito Eleitoral",
+    "correct": "A",
+    "summary": "Para concorrer ao Senado por determinado Estado, Maria precisa possuir domicílio eleitoral na respectiva circunscrição pelo prazo legal. O fato de ter nascido no Estado Alfa, possuir imóveis em outros Estados ou passar mais tempo em um deles não substitui, por si só, o requisito jurídico do domicílio eleitoral.",
+    "basis": "Constituição Federal, art. 14, § 3º, IV (domicílio eleitoral na circunscrição); Código Eleitoral, art. 42, parágrafo único (conceito de domicílio eleitoral); Lei nº 9.504/1997, art. 9º (prazo de seis meses antes do pleito).",
+    "correctReason": "A alternativa A está correta: Maria somente poderá concorrer pelo Estado em que tiver domicílio eleitoral, observando o prazo mínimo de seis meses antes da eleição. O domicílio eleitoral não se confunde necessariamente com o local de nascimento ou com o endereço em que a pessoa permanece fisicamente por mais tempo.",
+    "alternatives": {
+      "A": "CORRETA. Exige-se domicílio eleitoral na circunscrição em que pretende concorrer, pelo prazo de seis meses previsto no art. 9º da Lei nº 9.504/1997.",
+      "B": "INCORRETA. O domicílio eleitoral não é definido no momento do registro. Deve existir previamente e respeitar o prazo legal de seis meses.",
+      "C": "INCORRETA. O cargo de Senador é estadual quanto à circunscrição eleitoral. O caráter nacional do Senado não dispensa o vínculo eleitoral com o Estado pelo qual se concorre.",
+      "D": "INCORRETA. O domicílio eleitoral não é determinado exclusivamente pelo tempo de permanência física. O conceito admite vínculos políticos, sociais, patrimoniais e afetivos, conforme a legislação e a jurisprudência eleitoral."
+    },
+    "trap": "Não confunda domicílio civil com domicílio eleitoral. O vínculo eleitoral pode ser demonstrado por diferentes relações com a localidade; o requisito é estar domiciliado eleitoralmente na circunscrição da candidatura.",
+    "vade": "Vade Mecum: Constituição Federal, art. 14, § 3º, IV; Código Eleitoral, art. 42, parágrafo único; Lei nº 9.504/1997, art. 9º.",
+    "example": "Uma pessoa que nasceu em um Estado, mas transferiu regularmente seu domicílio eleitoral para outro, poderá concorrer pelo segundo Estado se cumprir os demais requisitos e o prazo de seis meses.",
+    "status": "Comentário elaborado com base nos dispositivos legais indicados. Gabarito definitivo do 46º EOU, Tipo 1: A."
+  },
+  "46-20": {
+    "title": "Doação eleitoral estimável em dinheiro por OSCIP",
+    "subject": "Direito Eleitoral",
+    "correct": "A",
+    "summary": "A publicidade feita em benefício da candidata por uma organização da sociedade civil de interesse público configura doação estimável em dinheiro. A Lei das Eleições proíbe que candidatos e partidos recebam, direta ou indiretamente, doações dessa origem, inclusive por publicidade.",
+    "basis": "Lei nº 9.504/1997, art. 24, caput e XI (vedação de doação por OSCIP, inclusive estimável em dinheiro e por publicidade); art. 30-A, caput e § 1º (representação por captação ou gastos ilícitos de recursos, no prazo de 15 dias da diplomação, com procedimento do art. 22 da LC nº 64/1990).",
+    "correctReason": "A alternativa A é a correta. A publicidade em benefício da candidata representa vantagem economicamente estimável, ainda que não tenha havido transferência de dinheiro. Como a origem é uma OSCIP, incide a vedação do art. 24, XI. A medida específica é a representação do art. 30-A da Lei nº 9.504/1997, cujo procedimento segue o art. 22 da LC nº 64/1990 (rito da investigação judicial eleitoral).",
+    "alternatives": {
+      "A": "CORRETA. A publicidade é doação estimável em dinheiro e a origem (OSCIP) está entre as fontes vedadas. A apuração pode ocorrer por representação do art. 30-A, observando o procedimento do art. 22 da LC nº 64/1990.",
+      "B": "INCORRETA. A lei veda também doações estimáveis em dinheiro, inclusive por meio de publicidade. Não é necessária transferência financeira.",
+      "C": "INCORRETA. A diplomação não impede a medida: o art. 30-A prevê expressamente prazo de 15 dias contado da diplomação.",
+      "D": "INCORRETA. A lei admite doações estimáveis em dinheiro em situações permitidas, mas proíbe as provenientes de OSCIP. Além disso, a consequência específica do art. 30-A é a negativa ou cassação do diploma do candidato, não a aplicação automática da multa descrita à OSCIP e à candidata."
+    },
+    "trap": "A FGV tenta induzir a pensar que só existe doação eleitoral quando há dinheiro. A lei também considera bens, serviços e publicidade com valor econômico.",
+    "vade": "Vade Mecum: Lei nº 9.504/1997, art. 24, caput e XI; art. 30-A; Lei Complementar nº 64/1990, art. 22.",
+    "example": "Se uma entidade proibida custeia ou oferece publicidade para beneficiar uma candidatura, a vantagem pode ser contabilizada como doação estimável em dinheiro, mesmo sem depósito na conta da campanha.",
+    "status": "Comentário elaborado com base na Lei nº 9.504/1997 e na LC nº 64/1990. Gabarito definitivo do 46º EOU, Tipo 1: A."
+  },
+  "46-21": {
+    "title": "Competência exclusiva brasileira em sucessão com bens no Brasil",
+    "subject": "Direito Internacional",
+    "correct": "D",
+    "summary": "Mesmo que o falecido fosse domiciliado no exterior e os herdeiros tenham realizado procedimento consensual perante autoridade estrangeira, a confirmação de testamento particular e a partilha de bens situados no Brasil pertencem à competência exclusiva da autoridade judiciária brasileira.",
+    "basis": "Código de Processo Civil, art. 23, II: compete à autoridade judiciária brasileira, com exclusão de qualquer outra, confirmar testamento particular e realizar inventário e partilha de bens situados no Brasil, ainda que o autor da herança seja estrangeiro ou domiciliado fora do País.",
+    "correctReason": "A alternativa D está correta. A competência exclusiva brasileira alcança a confirmação do testamento particular e a partilha dos bens localizados no território nacional. O consenso entre herdeiros e a validade do ato no país de origem não afastam a regra de competência exclusiva.",
+    "alternatives": {
+      "A": "INCORRETA. O CPC não limita a homologação, em geral, apenas a decisões judiciais: atos não judiciais que, pela lei brasileira, tenham natureza jurisdicional também podem ser submetidos ao procedimento cabível. O obstáculo do caso é a competência exclusiva brasileira sobre os bens situados no Brasil.",
+      "B": "INCORRETA. A capacidade dos herdeiros e o consentimento não afastam a competência exclusiva prevista no art. 23, II, do CPC.",
+      "C": "INCORRETA. Não há produção automática de efeitos no Brasil sobre a confirmação de testamento particular e a partilha de bens aqui situados, pois a matéria está reservada à autoridade brasileira.",
+      "D": "CORRETA. O art. 23, II, do CPC reserva à autoridade brasileira, com exclusão de qualquer outra, a confirmação de testamento particular e a partilha de bens situados no Brasil."
+    },
+    "trap": "Em Direito Internacional Privado, separe a regra geral de reconhecimento de atos estrangeiros da exceção de competência exclusiva brasileira. A localização dos bens é decisiva na sucessão.",
+    "vade": "Vade Mecum: Código de Processo Civil, art. 23, II; para comparação, arts. 960 e seguintes (homologação de decisão estrangeira).",
+    "example": "Um inventário feito no exterior pode tratar dos bens estrangeiros, mas não substitui a competência brasileira para a partilha dos imóveis e demais bens situados no Brasil.",
+    "status": "Comentário elaborado com base no art. 23, II, do CPC. Gabarito definitivo do 46º EOU, Tipo 1: D."
+  },
+  "46-22": {
+    "title": "Lei aplicável ao regime de bens no casamento internacional",
+    "subject": "Direito Internacional",
+    "correct": "C",
+    "summary": "Quando os nubentes possuíam domicílio diverso, a LINDB determina que o regime de bens seja regido pela lei do país do primeiro domicílio conjugal. Como o primeiro domicílio conjugal de François e Maria foi Frankfurt, aplica-se a lei alemã.",
+    "basis": "Decreto-Lei nº 4.657/1942 (LINDB), art. 7º, § 4º: o regime de bens, legal ou convencional, obedece à lei do país em que os nubentes tiverem domicílio e, se este for diverso, à do primeiro domicílio conjugal.",
+    "correctReason": "A alternativa C está correta. Os cônjuges tinham domicílios diferentes no momento relevante, de modo que se utiliza o critério subsidiário expressamente previsto no art. 7º, § 4º, da LINDB: o primeiro domicílio conjugal. O casal estabeleceu esse domicílio na Alemanha.",
+    "alternatives": {
+      "A": "INCORRETA. A nacionalidade francesa de François não determina, por si só, a lei aplicável ao regime de bens.",
+      "B": "INCORRETA. O retorno de Maria ao Brasil e o eventual ajuizamento do divórcio no País não alteram retroativamente a lei que rege o regime de bens.",
+      "C": "CORRETA. Alemanha era o país do primeiro domicílio conjugal, critério adotado pelo art. 7º, § 4º, da LINDB quando os nubentes têm domicílios diversos.",
+      "D": "INCORRETA. A residência posterior de François na Holanda não substitui o primeiro domicílio conjugal como elemento de conexão."
+    },
+    "trap": "Não confunda nacionalidade, domicílio atual e local de celebração do casamento. Para o regime de bens, a LINDB utiliza o domicílio dos nubentes e, se diverso, o primeiro domicílio conjugal.",
+    "vade": "Vade Mecum: LINDB (Decreto-Lei nº 4.657/1942), art. 7º, especialmente § 4º.",
+    "example": "Se os nubentes moravam em países diferentes quando se casaram e passaram a viver juntos pela primeira vez na Itália, a lei italiana será o elemento de conexão para o regime de bens.",
+    "status": "Comentário elaborado com base no art. 7º, § 4º, da LINDB. Gabarito definitivo do 46º EOU, Tipo 1: C."
+  },
+  "46-23": {
+    "title": "Vedação de empréstimo para pagamento de despesas com pessoal",
+    "subject": "Direito Financeiro",
+    "correct": "A",
+    "summary": "A Constituição proíbe que os Governos Federal e Estaduais e suas instituições financeiras concedam empréstimos aos Estados, ao Distrito Federal e aos Municípios para pagar despesas com pessoal ativo, inativo e pensionistas. A oferta de terrenos como garantia não afasta a proibição.",
+    "basis": "Constituição Federal, art. 167, X: vedação à transferência voluntária de recursos e à concessão de empréstimos, inclusive por antecipação de receita, pelos Governos Federal e Estaduais e suas instituições financeiras, para pagamento de despesas com pessoal dos Estados, do Distrito Federal e dos Municípios.",
+    "correctReason": "A alternativa A está correta. O Município pretende usar o empréstimo para quitar remunerações atrasadas, finalidade expressamente vedada pelo art. 167, X, da Constituição. A suficiência ou o valor das garantias oferecidas não torna lícita uma operação constitucionalmente proibida.",
+    "alternatives": {
+      "A": "CORRETA. O empréstimo para pagamento de despesas com pessoal municipal é vedado pelo art. 167, X, da Constituição Federal.",
+      "B": "INCORRETA. Garantia superior ao valor do empréstimo não supera a vedação constitucional, que decorre da finalidade da operação.",
+      "C": "INCORRETA. A instituição financeira não possui discricionariedade para autorizar operação que a Constituição proíbe.",
+      "D": "INCORRETA. A vedação constitucional alcança os Governos Federal e Estaduais e suas instituições financeiras; não é uma regra que autorize o empréstimo apenas por instituição controlada pelo mesmo Estado do Município."
+    },
+    "trap": "A banca apresenta uma garantia robusta para desviar a atenção. Em operação de crédito público, primeiro verifique se a finalidade é constitucionalmente permitida; garantia não convalida finalidade proibida.",
+    "vade": "Vade Mecum: Constituição Federal, art. 167, X.",
+    "example": "Um Município não pode contratar empréstimo de instituição financeira federal para pagar salários atrasados, ainda que ofereça imóvel público de alto valor em garantia.",
+    "status": "Comentário elaborado com base no art. 167, X, da Constituição Federal. Gabarito definitivo do 46º EOU, Tipo 1: A."
+  },
+  "46-24": {
+    "title": "Previsões plurianuais de despesas na Lei Orçamentária Anual",
+    "subject": "Direito Financeiro",
+    "correct": "C",
+    "summary": "A Constituição permite expressamente que a Lei Orçamentária Anual contenha previsões de despesas para exercícios seguintes, especificando investimentos plurianuais e aqueles que já estão em andamento. Portanto, a inclusão descrita no enunciado é constitucional.",
+    "basis": "Constituição Federal, art. 165, § 14, incluído pela Emenda Constitucional nº 102/2019: a LOA poderá conter previsões de despesas para exercícios seguintes, com a especificação dos investimentos plurianuais e daqueles em andamento.",
+    "correctReason": "A alternativa C está correta porque reproduz a autorização expressa do art. 165, § 14, da Constituição. A regra não retira do PPA sua função de planejamento plurianual; apenas permite que a LOA traga essas previsões para os exercícios seguintes.",
+    "alternatives": {
+      "A": "INCORRETA. A Constituição passou a autorizar expressamente a inclusão dessas previsões na LOA, no art. 165, § 14.",
+      "B": "INCORRETA. A previsão não é matéria exclusiva da LDO; o texto constitucional autoriza sua presença na LOA.",
+      "C": "CORRETA. A inclusão de previsões de despesas para exercícios seguintes, com investimentos plurianuais e em andamento, está autorizada pelo art. 165, § 14.",
+      "D": "INCORRETA. O dispositivo não restringe a previsão apenas aos investimentos já em andamento: também menciona expressamente os investimentos plurianuais."
+    },
+    "trap": "Atenção à alteração constitucional promovida pela EC nº 102/2019. A LOA pode conter previsões para exercícios seguintes, não apenas despesas do exercício corrente.",
+    "vade": "Vade Mecum: Constituição Federal, art. 165, § 14; Emenda Constitucional nº 102/2019.",
+    "example": "A LOA pode apresentar, além das despesas do exercício, previsões para os anos seguintes referentes a investimentos plurianuais e projetos em andamento.",
+    "status": "Comentário elaborado com base no art. 165, § 14, da Constituição Federal. Gabarito definitivo do 46º EOU, Tipo 1: C."
+  },
+  "46-25": {
+    "title": "Contribuição residual para a seguridade social e anterioridade",
+    "subject": "Direito Tributário",
+    "correct": "B",
+    "summary": "A União pode criar outras fontes de custeio da seguridade social, mas deve observar o art. 154, I, da Constituição, inclusive a exigência de lei complementar. Além disso, as contribuições sociais do art. 195 submetem-se à anterioridade nonagesimal, mas não à anterioridade anual.",
+    "basis": "Constituição Federal, art. 195, § 4º (outras fontes de custeio devem observar o art. 154, I); art. 154, I (reserva de lei complementar e requisitos da competência residual); art. 195, § 6º (anterioridade de 90 dias, sem anterioridade anual).",
+    "correctReason": "A alternativa B está correta. A nova contribuição residual não poderia ser instituída por lei ordinária, pois o art. 195, § 4º, remete aos requisitos do art. 154, I, que exige lei complementar. A cobrança também não poderia começar em 1º de novembro, pois não haviam transcorrido 90 dias desde a publicação em 1º de setembro. Não se exige, contudo, anterioridade anual para essas contribuições.",
+    "alternatives": {
+      "A": "INCORRETA. Há violação à reserva de lei complementar e à noventena, mas não à anterioridade anual, afastada pelo art. 195, § 6º.",
+      "B": "CORRETA. A contribuição residual exige lei complementar e deve respeitar a anterioridade nonagesimal, sem se submeter à anterioridade anual.",
+      "C": "INCORRETA. A contribuição residual não pode ser instituída livremente por lei ordinária e não está dispensada da noventena.",
+      "D": "INCORRETA. Embora exista reserva de lei complementar, também deve ser observado o prazo de 90 dias previsto no art. 195, § 6º."
+    },
+    "trap": "Memorize a combinação: contribuição residual para a seguridade social = lei complementar + não cumulatividade e fato gerador/base distintos (art. 154, I) + noventena. Não confunda com anterioridade anual.",
+    "vade": "Vade Mecum: Constituição Federal, arts. 154, I, e 195, §§ 4º e 6º.",
+    "example": "Se a lei que institui contribuição residual é publicada em 1º de setembro, a cobrança não pode começar em 1º de novembro, pois ainda não transcorreu o prazo mínimo de 90 dias.",
+    "status": "Comentário elaborado com base nos arts. 154, I, e 195, §§ 4º e 6º, da Constituição Federal. Gabarito definitivo do 46º EOU, Tipo 1: B."
+  },
+  "46-26": {
+    "title": "Prescrição intercorrente na execução fiscal: suspensão de um ano e prazo quinquenal",
+    "subject": "Direito Tributário",
+    "correct": "D",
+    "summary": "Quando o devedor não é localizado ou não são encontrados bens penhoráveis, o art. 40 da Lei de Execução Fiscal prevê suspensão do processo por um ano. Somente depois desse período começa a correr o prazo prescricional aplicável, que, para crédito tributário, é de cinco anos. No caso, em julho de 2025 ainda não havia transcorrido o ano de suspensão somado aos cinco anos de prescrição.",
+    "basis": "Lei nº 6.830/1980, art. 40, §§ 1º a 4º; Código Tributário Nacional, art. 174; STJ, REsp 1.340.553/RS, Tema Repetitivo 566 e Temas 567 e 569: o prazo de um ano tem início automático com a ciência da Fazenda sobre a não localização do devedor ou a inexistência de bens; encerrado esse ano, inicia-se automaticamente o prazo prescricional aplicável.",
+    "correctReason": "A alternativa D está correta. A Fazenda tomou ciência em abril de 2020. A partir daí corre automaticamente o período de suspensão de um ano, até abril de 2021. Só então começa o prazo de cinco anos da prescrição intercorrente, que, em princípio, se completaria em abril de 2026. Em julho de 2025, o prazo ainda não havia terminado.",
+    "alternatives": {
+      "A": "INCORRETA. Não se trata de prescrição direta do crédito antes do ajuizamento, mas de possível prescrição intercorrente durante a execução fiscal.",
+      "B": "INCORRETA. A ausência de localização e de bens não impede a prescrição intercorrente; o art. 40 da LEF disciplina justamente essa situação.",
+      "C": "INCORRETA. Embora a prescrição intercorrente seja aplicável, o prazo ainda não se completou, pois deve ser considerado primeiro o período de suspensão de um ano.",
+      "D": "CORRETA. O período de um ano de suspensão deve ser contado antes do prazo prescricional de cinco anos. Em julho de 2025, ainda não haviam transcorrido os seis anos contados da ciência da Fazenda em abril de 2020."
+    },
+    "trap": "Não some apenas cinco anos desde a ciência da Fazenda. Primeiro corre um ano de suspensão; depois começa o prazo prescricional de cinco anos. A contagem é automática, conforme o STJ, mas respeita essa sequência.",
+    "vade": "Vade Mecum: Lei nº 6.830/1980, art. 40; Código Tributário Nacional, art. 174; STJ, REsp 1.340.553/RS, Temas 566, 567 e 569.",
+    "example": "Ciência da Fazenda em abril de 2020: suspensão por um ano até abril de 2021; depois, prazo prescricional de cinco anos. Sem causa interruptiva, a prescrição intercorrente só se completaria em abril de 2026.",
+    "status": "Comentário elaborado com base no art. 40 da LEF, art. 174 do CTN e precedentes repetitivos do STJ. Gabarito definitivo do 46º EOU, Tipo 1: D."
   }
 }
