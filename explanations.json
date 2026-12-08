@@ -13422,5 +13422,149 @@
     "vade": "Vade Mecum: Código Civil, arts. 1.071, V, 1.076, II, 1.113 e 1.114; Lei nº 14.451/2022.",
     "example": "Contrato social de Ltda. prevê a possibilidade de transformação em S.A. A deliberação pode ser aprovada por votos que representem mais da metade do capital social, observadas as regras sobre retirada dos dissidentes.",
     "status": "Comentário elaborado com base nos arts. 1.071, 1.076, 1.113 e 1.114 do Código Civil, com redação vigente. Gabarito definitivo do 47º EOU, Tipo 1: A."
+  },
+  "47-50": {
+    "title": "Juros de mora após a decretação da falência",
+    "subject": "Direito Empresarial",
+    "correct": "D",
+    "summary": "A decretação da falência não impede a habilitação do crédito nem afasta os juros vencidos até essa data. Após a decretação, os juros previstos em lei ou contrato somente são exigíveis se o ativo apurado bastar para o pagamento dos credores subordinados.",
+    "basis": "Lei nº 11.101/2005, art. 124: contra a massa falida não são exigíveis juros vencidos após a decretação da falência, previstos em lei ou contrato, se o ativo apurado não bastar para o pagamento dos credores subordinados.",
+    "correctReason": "A alternativa D está correta. Os juros de mora incidem desde o vencimento do crédito até a decretação da falência. Depois desse marco, a exigibilidade dos juros fica condicionada à suficiência do ativo para pagar os credores subordinados, conforme art. 124 da Lei nº 11.101/2005.",
+    "alternatives": {
+      "A": "INCORRETA. Os juros anteriores à decretação da falência continuam devidos; a restrição do art. 124 alcança os juros vencidos após a decretação, conforme a suficiência do ativo.",
+      "B": "INCORRETA. Os juros não começam a incidir apenas com a decretação da falência. O crédito já vencido gera juros desde o vencimento até a data da quebra.",
+      "C": "INCORRETA. A exigibilidade dos juros posteriores à falência depende da suficiência do ativo para o pagamento dos credores subordinados, não apenas os juros de credores subordinados.",
+      "D": "CORRETA. Juros até a decretação são devidos; juros posteriores dependem da suficiência do ativo para o pagamento dos credores subordinados."
+    },
+    "trap": "O marco temporal é a decretação da falência: juros anteriores são exigíveis; juros posteriores dependem da suficiência do ativo para pagar os credores subordinados.",
+    "vade": "Vade Mecum: Lei nº 11.101/2005, art. 124; arts. 83 e 84 (classificação dos créditos).",
+    "example": "Crédito quirografário venceu antes da falência. O credor habilita principal e juros até a decretação; juros posteriores só serão pagos se houver ativo suficiente para os subordinados.",
+    "status": "Comentário elaborado com base no art. 124 da Lei nº 11.101/2005. Gabarito definitivo do 47º EOU, Tipo 1: D."
+  },
+  "47-51": {
+    "title": "Requisitos para liminar de reintegração de posse",
+    "subject": "Processo Civil",
+    "correct": "B",
+    "summary": "Na ação de reintegração de posse, o autor deve provar sua posse anterior, o esbulho praticado pelo réu e a data do esbulho, além da perda da posse. Como o esbulho ocorreu há dois meses, trata-se de força nova, permitindo a liminar possessória do procedimento especial.",
+    "basis": "Código de Processo Civil, arts. 560 e 561 (proteção possessória e requisitos para manutenção ou reintegração); art. 562 (liminar possessória quando a inicial estiver devidamente instruída).",
+    "correctReason": "A alternativa B está correta. Para obter liminar de reintegração de posse, José deve demonstrar os requisitos do art. 561 do CPC: posse anterior, esbulho, data do esbulho e perda da posse. Como o esbulho ocorreu há menos de ano e dia, aplica-se o procedimento especial e a liminar do art. 562.",
+    "alternatives": {
+      "A": "INCORRETA. A prova da posse, isoladamente, não basta. É necessário demonstrar também o esbulho, sua data e a perda da posse.",
+      "B": "CORRETA. A prova da posse anterior, do esbulho e de sua data, somada à perda da posse, atende aos requisitos do art. 561 do CPC.",
+      "C": "INCORRETA. A ação possessória protege a posse, não exige prova de propriedade ou justo título.",
+      "D": "INCORRETA. O perigo da demora é requisito geral de tutela provisória, mas a liminar possessória de força nova segue os requisitos específicos do art. 561 do CPC."
+    },
+    "trap": "A ação possessória protege a posse, não o domínio. Para a liminar, memorize o art. 561: posse, esbulho, data e perda da posse.",
+    "vade": "Vade Mecum: Código de Processo Civil, arts. 560, 561 e 562.",
+    "example": "Proprietário que exercia a posse e foi retirado do imóvel há dois meses deve demonstrar a posse anterior, o esbulho, a data e a perda da posse para obter reintegração liminar.",
+    "status": "Comentário elaborado com base nos arts. 560 a 562 do CPC. Gabarito definitivo do 47º EOU, Tipo 1: B."
+  },
+  "47-52": {
+    "title": "Parcelamento do débito no cumprimento de sentença",
+    "subject": "Processo Civil",
+    "correct": "B",
+    "summary": "O parcelamento legal do art. 916 do CPC é aplicável à execução de título extrajudicial, no prazo para embargos, mediante reconhecimento do crédito, depósito de 30% e pagamento do restante em até seis parcelas. O dispositivo não se aplica ao cumprimento de sentença, conforme § 7º.",
+    "basis": "Código de Processo Civil, art. 916, caput e § 7º: parcelamento no prazo para embargos à execução; o disposto no artigo não se aplica ao cumprimento de sentença.",
+    "correctReason": "A alternativa B está correta. A dívida decorre de sentença transitada em julgado e está em fase de cumprimento de sentença. O parcelamento do art. 916 não se aplica a essa fase, por expressa vedação do § 7º.",
+    "alternatives": {
+      "A": "INCORRETA. O parcelamento legal não se aplica indistintamente a qualquer execução; o § 7º exclui expressamente o cumprimento de sentença.",
+      "B": "CORRETA. O parcelamento do art. 916 é cabível no prazo para embargos à execução de título extrajudicial, não no cumprimento de sentença.",
+      "C": "INCORRETA. O juiz não pode conceder automaticamente o parcelamento legal em cumprimento de sentença com base apenas em razoabilidade e proporcionalidade. Eventual acordo depende da concordância do credor.",
+      "D": "INCORRETA. A lei não autoriza o parcelamento unilateral em qualquer fase executiva; há requisitos e limite expresso no art. 916, § 7º."
+    },
+    "trap": "O parcelamento do art. 916 não vale para cumprimento de sentença. A própria lei exclui essa hipótese no § 7º.",
+    "vade": "Vade Mecum: Código de Processo Civil, art. 916, especialmente § 7º; arts. 523 e seguintes (cumprimento de sentença).",
+    "example": "Devedor condenado por sentença não pode impor ao credor o parcelamento de 30% mais seis parcelas com base no art. 916. Essa regra é própria da execução de título extrajudicial.",
+    "status": "Comentário elaborado com base no art. 916, § 7º, do CPC. Gabarito definitivo do 47º EOU, Tipo 1: B."
+  },
+  "47-53": {
+    "title": "Consignação em pagamento diante da recusa injustificada do credor",
+    "subject": "Processo Civil",
+    "correct": "C",
+    "summary": "Quando o credor se recusa injustificadamente a receber o pagamento ou dar quitação, o devedor pode ajuizar ação de consignação em pagamento para realizar o depósito judicial da prestação e afastar os efeitos da mora, desde que observados os requisitos legais.",
+    "basis": "Código Civil, art. 335, I (consignação quando o credor não puder ou, sem justa causa, recusar receber o pagamento ou dar quitação); Código de Processo Civil, arts. 539 a 549 (procedimento da consignação em pagamento).",
+    "correctReason": "A alternativa C está correta. William recusou sem justificativa o recebimento do aluguel. Laura deve propor ação de consignação em pagamento, depositando a prestação devida para se liberar da obrigação e evitar os efeitos da mora.",
+    "alternatives": {
+      "A": "INCORRETA. A ação monitória é adequada para cobrança de obrigação documentada sem força executiva, não para depositar pagamento recusado pelo credor.",
+      "B": "INCORRETA. A execução serve para exigir obrigação inadimplida, não para permitir que o devedor pague quando o credor recusa injustificadamente o recebimento.",
+      "C": "CORRETA. A consignação em pagamento é o meio processual adequado quando o credor recusa sem justa causa receber a prestação ou dar quitação.",
+      "D": "INCORRETA. Mandado de segurança não é a via adequada para resolver a recusa de recebimento em relação contratual privada; cabe consignação em pagamento."
+    },
+    "trap": "Quando o credor recusa injustificadamente o pagamento, o devedor não precisa esperar a mora: pode consignar judicialmente a prestação.",
+    "vade": "Vade Mecum: Código Civil, arts. 334 e 335, I; Código de Processo Civil, arts. 539 a 549.",
+    "example": "Locador se recusa sem motivo a receber aluguel. O inquilino pode ajuizar consignação em pagamento e depositar judicialmente o valor para afastar os efeitos da mora.",
+    "status": "Comentário elaborado com base no art. 335, I, do Código Civil e arts. 539 a 549 do CPC. Gabarito definitivo do 47º EOU, Tipo 1: C."
+  },
+  "47-54": {
+    "title": "Recurso do advogado sobre honorários de sucumbência e preparo",
+    "subject": "Processo Civil",
+    "correct": "D",
+    "summary": "Os honorários de sucumbência pertencem ao advogado, que possui legitimidade autônoma para recorrer da decisão que os fixa. A gratuidade de justiça concedida à parte não se estende automaticamente ao advogado, que deve demonstrar individualmente o direito ao benefício se não tiver condições de pagar o preparo.",
+    "basis": "Código de Processo Civil, art. 85, § 14 (honorários pertencem ao advogado e têm natureza alimentar); art. 99, §§ 5º e 6º (gratuidade é pessoal e o recurso que verse exclusivamente sobre honorários fixados em favor de advogado de parte beneficiária exige preparo, salvo se o próprio advogado demonstrar direito à gratuidade).",
+    "correctReason": "A alternativa D está correta. Paula, como titular dos honorários sucumbenciais, pode recorrer exclusivamente para majorá-los. Como possui recursos suficientes e a gratuidade foi concedida apenas à cliente Juliana, Paula deve recolher o preparo do próprio recurso.",
+    "alternatives": {
+      "A": "INCORRETA. O advogado possui legitimidade para recorrer da decisão sobre honorários sucumbenciais, pois a verba lhe pertence.",
+      "B": "INCORRETA. A gratuidade concedida à cliente não se estende automaticamente à advogada. O art. 99, § 5º, exige preparo, salvo demonstração de direito próprio à gratuidade.",
+      "C": "INCORRETA. A advogada não precisa dividir custas já pagas pelas partes; a questão é o preparo do recurso que trata exclusivamente de honorários.",
+      "D": "CORRETA. Paula pode recorrer para majorar os honorários, mas deve pagar o preparo porque não é beneficiária da gratuidade e possui recursos para tanto."
+    },
+    "trap": "A gratuidade de justiça é pessoal. A parte beneficiária não transmite automaticamente o benefício ao advogado que recorre apenas sobre honorários.",
+    "vade": "Vade Mecum: Código de Processo Civil, arts. 85, § 14, e 99, §§ 5º e 6º.",
+    "example": "Cliente tem gratuidade de justiça, mas sua advogada recorre apenas para aumentar honorários sucumbenciais. Se a advogada tem condições financeiras, deve recolher o preparo.",
+    "status": "Comentário elaborado com base nos arts. 85 e 99 do CPC. Gabarito definitivo do 47º EOU, Tipo 1: D."
+  },
+  "47-55": {
+    "title": "Cabimento da ação meramente declaratória após violação do direito",
+    "subject": "Processo Civil",
+    "correct": "B",
+    "summary": "O interesse do autor pode limitar-se à declaração da existência, inexistência ou modo de ser de uma relação jurídica. O CPC admite expressamente a ação meramente declaratória mesmo quando já ocorreu a violação do direito, não sendo obrigatório formular pedido condenatório.",
+    "basis": "Código de Processo Civil, art. 19, I e II (ação declaratória de existência, inexistência ou modo de ser de relação jurídica e autenticidade ou falsidade de documento); art. 20: é admissível ação meramente declaratória ainda que tenha ocorrido a violação do direito.",
+    "correctReason": "A alternativa B está correta. Paulo pretende obter declaração judicial de que não participou dos fatos imputados no relatório. O art. 20 do CPC admite ação meramente declaratória mesmo após violação do direito, razão pela qual a petição inicial não poderia ser indeferida apenas por esse fundamento.",
+    "alternatives": {
+      "A": "INCORRETA. O juízo de retratação na apelação contra indeferimento da inicial ocorre em cinco dias, não dez, conforme art. 331 do CPC.",
+      "B": "CORRETA. O art. 20 do CPC admite ação meramente declaratória mesmo quando já tenha ocorrido a violação do direito.",
+      "C": "INCORRETA. A lei expressamente permite ação declaratória após a violação do direito, conforme art. 20 do CPC.",
+      "D": "INCORRETA. Não existe exigência geral de pedido condenatório para que a Fazenda Pública seja demandada em ação declaratória. A declaração pode ser tutela jurisdicional autônoma."
+    },
+    "trap": "Memorize o art. 20 do CPC: a ação meramente declaratória é admissível ainda que tenha ocorrido a violação do direito. Não é obrigatório cumular pedido condenatório.",
+    "vade": "Vade Mecum: Código de Processo Civil, arts. 19, 20 e 331.",
+    "example": "Pessoa citada em relatório oficial como envolvida em fraude, sem ter participado dos fatos, pode buscar declaração judicial de inexistência da relação jurídica ou do fato imputado, mesmo após a divulgação.",
+    "status": "Comentário elaborado com base nos arts. 19, 20 e 331 do CPC. Gabarito definitivo do 47º EOU, Tipo 1: B."
+  },
+  "47-56": {
+    "title": "Cumprimento de sentença quando o valor depende apenas de cálculo aritmético",
+    "subject": "Processo Civil",
+    "correct": "D",
+    "summary": "Se a sentença fixa os critérios necessários para apuração do valor e a quantificação depende apenas de cálculo aritmético, não é necessária liquidação de sentença. O credor pode iniciar diretamente o cumprimento, apresentando memória discriminada e atualizada do cálculo.",
+    "basis": "Código de Processo Civil, art. 509, § 2º: quando a apuração do valor depender apenas de cálculo aritmético, o credor poderá promover desde logo o cumprimento da sentença. Art. 524: o requerimento de cumprimento será instruído com demonstrativo discriminado e atualizado do crédito.",
+    "correctReason": "A alternativa D está correta. A sentença já definiu os documentos que compõem o crédito, a correção monetária e os juros. Como não há necessidade de prova nova nem arbitramento, basta cálculo aritmético, podendo o credor promover diretamente o cumprimento com memória de cálculo.",
+    "alternatives": {
+      "A": "INCORRETA. A ausência de valor numérico na sentença não torna obrigatória a liquidação por arbitramento. O critério é a necessidade ou não de atividade probatória para apurar o valor.",
+      "B": "INCORRETA. A liquidação não é necessária quando o valor pode ser encontrado por simples cálculo aritmético.",
+      "C": "INCORRETA. O enunciado informa que não há necessidade de novas provas nem controvérsia sobre os documentos; a apuração é meramente aritmética.",
+      "D": "CORRETA. O art. 509, § 2º, permite cumprimento imediato quando a apuração depende apenas de cálculo aritmético, com demonstrativo nos termos do art. 524."
+    },
+    "trap": "Nem toda sentença sem valor final exige liquidação. Se basta aplicar os critérios definidos na sentença a documentos e operações matemáticas, o cumprimento pode começar diretamente.",
+    "vade": "Vade Mecum: Código de Processo Civil, arts. 509, § 2º, 523 e 524.",
+    "example": "Sentença reconhece dívida e fixa correção desde cada vencimento e juros desde a citação. O credor soma as notas fiscais e aplica os índices e juros, juntando memória de cálculo ao cumprimento.",
+    "status": "Comentário elaborado com base nos arts. 509, § 2º, e 524 do CPC. Gabarito definitivo do 47º EOU, Tipo 1: D."
+  },
+  "47-57": {
+    "title": "Escusa absolutória entre ascendente e descendente no crime patrimonial",
+    "subject": "Direito Penal",
+    "correct": "B",
+    "summary": "Nos crimes patrimoniais praticados sem violência ou grave ameaça, o Código Penal isenta de pena o ascendente que subtrai bem de descendente. Trata-se de escusa absolutória, causa pessoal de isenção de pena, e não de atipicidade ou exclusão da ilicitude.",
+    "basis": "Código Penal, art. 181, II: é isento de pena quem comete crime patrimonial em prejuízo de descendente. Art. 183, I e III: a escusa não se aplica quando o crime é de roubo ou extorsão, ou quando praticado contra pessoa com idade igual ou superior a 60 anos, entre outras exceções.",
+    "correctReason": "A alternativa B está correta. Teobaldo é pai de Túlio e praticou furto contra o próprio filho. Não houve violência ou grave ameaça e a vítima tem 20 anos. Incide a escusa absolutória do art. 181, II, do Código Penal: o fato é típico e ilícito, mas o agente fica isento de pena.",
+    "alternatives": {
+      "A": "INCORRETA. Embora a conduta possa preencher o tipo de furto qualificado pelo rompimento de obstáculo, incide a escusa absolutória do art. 181, II, pois o agente é ascendente da vítima e não há exceção do art. 183.",
+      "B": "CORRETA. O ascendente que pratica crime patrimonial contra descendente é isento de pena, nos termos do art. 181, II, do Código Penal, ressalvadas as exceções legais.",
+      "C": "INCORRETA. A relação de parentesco não exclui a ilicitude. A consequência é isenção de pena, não legítima defesa, estado de necessidade ou outra excludente.",
+      "D": "INCORRETA. O valor elevado do relógio e a situação patrimonial da vítima não configuram princípio da insignificância. A razão da isenção é a escusa absolutória familiar."
+    },
+    "trap": "Escusa absolutória não torna o fato atípico nem lícito. O fato é típico e ilícito, mas a lei isenta o agente de pena por razão de política criminal familiar.",
+    "vade": "Vade Mecum: Código Penal, arts. 181, II, e 183.",
+    "example": "Pai subtrai bem do filho maior de idade, sem violência ou grave ameaça. Em regra, incide a isenção de pena do art. 181, II, desde que não haja exceção do art. 183.",
+    "status": "Comentário elaborado com base nos arts. 181, II, e 183 do Código Penal. Gabarito definitivo do 47º EOU, Tipo 1: B."
   }
 }
