@@ -13008,5 +13008,149 @@
     "vade": "Vade Mecum: Constituição Federal, art. 155, I e § 1º, I e II.",
     "example": "Pai domiciliado em Minas Gerais doa ao filho domiciliado no Espírito Santo um apartamento situado na Bahia. O ITCMD sobre a doação do imóvel é devido à Bahia.",
     "status": "Comentário elaborado com base no art. 155, § 1º, I, da Constituição Federal. Gabarito definitivo do 47º EOU, Tipo 1: B."
+  },
+  "47-26": {
+    "title": "Imunidade do ITBI na integralização de capital social com imóvel",
+    "subject": "Direito Tributário",
+    "correct": "B",
+    "summary": "A Constituição prevê imunidade do ITBI na transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica em realização de capital. Como o valor do imóvel corresponde exatamente ao valor das ações subscritas e integralizadas, a transmissão está abrangida pela imunidade, sem excedente tributável.",
+    "basis": "Constituição Federal, art. 156, § 2º, I: o ITBI não incide sobre a transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica em realização de capital, nem sobre reorganizações societárias, ressalvada a atividade preponderante imobiliária nas hipóteses constitucionais. STF, Tema 796: a imunidade não alcança o valor que exceder o limite do capital social a ser integralizado.",
+    "correctReason": "A alternativa B está correta. Marcelo transferiu o imóvel para integralizar o capital social, recebendo ações de valor equivalente ao valor de mercado do bem. Não houve excedente ao capital a integralizar, de modo que a operação está abrangida pela imunidade do art. 156, § 2º, I, da Constituição.",
+    "alternatives": {
+      "A": "INCORRETA. A operação não representa aquisição onerosa de valores mobiliários sujeita ao IOF; trata-se de integralização de capital com bem imóvel, submetida à imunidade constitucional do ITBI.",
+      "B": "CORRETA. A transferência do imóvel para integralização de capital social está protegida pela imunidade do ITBI, desde que respeitado o limite do capital a integralizar e observadas as demais condições constitucionais.",
+      "C": "INCORRETA. A operação não é doação, pois há integralização de capital em troca de ações. Não incide ITCMD.",
+      "D": "INCORRETA. Além de a operação estar abrangida pela imunidade, o ITBI, quando devido, é de competência do Município da situação do imóvel, não do domicílio do transmitente."
+    },
+    "trap": "Atenção ao Tema 796 do STF: a imunidade cobre o valor destinado à integralização do capital social, mas não eventual excedente que seja destinado a reserva de capital.",
+    "vade": "Vade Mecum: Constituição Federal, art. 156, II e § 2º, I; STF, Tema 796 da repercussão geral.",
+    "example": "Sócio transfere imóvel avaliado em R$ 500 mil para integralizar exatamente R$ 500 mil de capital social. A transmissão é imune ao ITBI, observadas as condições constitucionais.",
+    "status": "Comentário elaborado com base no art. 156, § 2º, I, da Constituição e no Tema 796 do STF. Gabarito definitivo do 47º EOU, Tipo 1: B."
+  },
+  "47-27": {
+    "title": "Vedação à isenção heterônoma de IPTU pela União",
+    "subject": "Direito Tributário",
+    "correct": "A",
+    "summary": "A União não pode conceder isenção de tributo que pertence à competência tributária dos Estados, Distrito Federal ou Municípios. A isenção de IPTU por lei federal viola a autonomia tributária municipal, ainda que seja motivada por razões humanitárias ou calamidade pública.",
+    "basis": "Constituição Federal, art. 151, III: é vedado à União instituir isenções de tributos da competência dos Estados, do Distrito Federal ou dos Municípios. A regra consagra a vedação à isenção heterônoma.",
+    "correctReason": "A alternativa A está correta. O IPTU é tributo municipal. A União não pode conceder isenção de IPTU por lei federal, pois isso viola a autonomia tributária do Município e a vedação do art. 151, III, da Constituição.",
+    "alternatives": {
+      "A": "CORRETA. A União não pode conceder isenção de IPTU, tributo de competência municipal, conforme art. 151, III, da Constituição.",
+      "B": "INCORRETA. A anterioridade não resolve o vício: a União sequer tem competência para conceder a isenção de tributo municipal.",
+      "C": "INCORRETA. A lei é inconstitucional por violação à autonomia tributária municipal, não por falta de observância da anterioridade nonagesimal.",
+      "D": "INCORRETA. A calamidade pública não cria exceção geral à vedação de isenção heterônoma. A União não pode conceder isenção de tributo municipal por lei federal."
+    },
+    "trap": "Não confunda auxílio financeiro federal a Município com concessão de isenção de tributo municipal. A União pode transferir recursos, mas não pode dispensar o pagamento de IPTU por lei federal.",
+    "vade": "Vade Mecum: Constituição Federal, arts. 18, 30, III, 151, III, e 156, I.",
+    "example": "A União pode transferir recursos ao Município atingido por enchentes, mas não pode, por lei federal, isentar os moradores do IPTU municipal.",
+    "status": "Comentário elaborado com base no art. 151, III, da Constituição Federal. Gabarito definitivo do 47º EOU, Tipo 1: A."
+  },
+  "47-28": {
+    "title": "Delegação de funções de arrecadação e fiscalização tributária",
+    "subject": "Direito Tributário",
+    "correct": "B",
+    "summary": "A competência tributária para instituir tributos é indelegável, mas as funções administrativas de arrecadar, fiscalizar e executar leis, serviços, atos ou decisões administrativas em matéria tributária podem ser atribuídas a outra pessoa jurídica de direito público. A cobrança extrajudicial e judicial pode integrar a delegação nos termos do CTN.",
+    "basis": "Código Tributário Nacional, art. 7º, caput e §§ 1º e 3º: a competência tributária é indelegável, mas as funções de arrecadação, fiscalização e execução de leis, serviços, atos ou decisões administrativas podem ser atribuídas a outra pessoa jurídica de direito público; a atribuição compreende as garantias e privilégios processuais da pessoa jurídica que a confere. A função não pode ser atribuída a pessoa jurídica de direito privado nos termos do § 3º.",
+    "correctReason": "A alternativa B está correta. O Município não transferiu a competência para instituir IPTU, mas atribuiu ao Estado Beta funções administrativas de fiscalização e arrecadação por convênio. O CTN permite a atribuição dessas funções a outra pessoa jurídica de direito público, inclusive com as prerrogativas correspondentes.",
+    "alternatives": {
+      "A": "INCORRETA. O CTN permite atribuir a outra pessoa jurídica de direito público não apenas fiscalização, mas também arrecadação e funções administrativas correlatas. A alternativa cria restrição não prevista no art. 7º.",
+      "B": "CORRETA. A delegação de funções de arrecadação e fiscalização a outro ente público é permitida pelo art. 7º do CTN, sem transferência da competência tributária para instituir o imposto.",
+      "C": "INCORRETA. O CTN já contém autorização nacional para a atribuição das funções administrativas. Não é necessária lei complementar específica para cada convênio.",
+      "D": "INCORRETA. A competência para instituir o IPTU é municipal e indelegável, mas as funções administrativas de arrecadação e fiscalização podem ser atribuídas a outra pessoa jurídica de direito público."
+    },
+    "trap": "A competência tributária é indelegável; as funções de arrecadar e fiscalizar podem ser atribuídas a outra pessoa jurídica de direito público. Essa distinção está no art. 7º do CTN.",
+    "vade": "Vade Mecum: Código Tributário Nacional, art. 7º, caput e §§ 1º e 3º; Constituição Federal, art. 156, I.",
+    "example": "O Município mantém a competência para instituir IPTU, mas pode celebrar convênio com o Estado para que este exerça funções de fiscalização e arrecadação, nos termos do CTN.",
+    "status": "Comentário elaborado com base no art. 7º do CTN. Gabarito definitivo do 47º EOU, Tipo 1: B."
+  },
+  "47-29": {
+    "title": "Certidão positiva com efeitos de negativa: crédito não vencido e exigibilidade suspensa",
+    "subject": "Direito Tributário",
+    "correct": "D",
+    "summary": "A certidão positiva com efeitos de negativa pode ser emitida quando existem créditos tributários não vencidos ou com exigibilidade suspensa. No caso, o IPTU ainda não venceu e a taxa está com exigibilidade suspensa por liminar em mandado de segurança. A empresa não tem direito a certidão negativa pura, mas faz jus à certidão positiva com efeitos de negativa.",
+    "basis": "Código Tributário Nacional, arts. 151, IV (liminar em mandado de segurança suspende a exigibilidade do crédito tributário), 205 (certidão negativa) e 206 (certidão positiva com efeitos de negativa para créditos não vencidos, em execução com penhora efetivada ou com exigibilidade suspensa).",
+    "correctReason": "A alternativa D está correta. Há dois créditos tributários relacionados à empresa, o que impede certidão negativa. Porém, o IPTU ainda não venceu e a exigibilidade da taxa está suspensa por liminar. As duas situações permitem certidão positiva com efeitos de negativa, conforme art. 206 do CTN.",
+    "alternatives": {
+      "A": "INCORRETA. Os débitos com exigibilidade suspensa não devem ser tratados como impedimento à certidão positiva com efeitos de negativa. O mesmo vale para crédito ainda não vencido.",
+      "B": "INCORRETA. Não é exigida quitação efetiva de todos os tributos para a certidão positiva com efeitos de negativa; o CTN prevê hipóteses específicas de emissão.",
+      "C": "INCORRETA. O crédito de IPTU ainda não vencido também permite certidão positiva com efeitos de negativa, conforme art. 206 do CTN.",
+      "D": "CORRETA. A empresa não obtém certidão negativa, mas tem direito à certidão positiva com efeitos de negativa porque os créditos estão não vencido e com exigibilidade suspensa."
+    },
+    "trap": "Diferencie certidão negativa de certidão positiva com efeitos de negativa. Crédito não vencido ou com exigibilidade suspensa permite a certidão do art. 206 do CTN.",
+    "vade": "Vade Mecum: CTN, arts. 151, IV, 205 e 206.",
+    "example": "Empresa tem IPTU cujo vencimento ainda não ocorreu e taxa com cobrança suspensa por liminar. Pode obter certidão positiva com efeitos de negativa para participar de licitação.",
+    "status": "Comentário elaborado com base nos arts. 151, IV, 205 e 206 do CTN. Gabarito definitivo do 47º EOU, Tipo 1: D."
+  },
+  "47-30": {
+    "title": "Controle judicial da omissão administrativa em ato vinculado e discricionário",
+    "subject": "Direito Administrativo",
+    "correct": "C",
+    "summary": "Quando a Administração permanece inerte diante de pedido de ato vinculado cujos requisitos legais estão preenchidos, o interessado possui direito subjetivo à prática do ato, e o Judiciário pode reconhecer esse direito. Já quanto a ato discricionário, o controle judicial pode exigir que a Administração se manifeste, mas não substituir a escolha administrativa legítima.",
+    "basis": "Constituição Federal, art. 5º, XXXV (inafastabilidade da jurisdição); princípios da legalidade e eficiência, art. 37, caput; Lei nº 9.784/1999, arts. 48 e 49 (dever de decidir e prazo para decisão).",
+    "correctReason": "A alternativa C está correta. Para o ato vinculado, o preenchimento dos requisitos legais gera direito subjetivo ao deferimento, que pode ser reconhecido judicialmente. Para o ato discricionário, o Judiciário pode reconhecer a omissão e determinar que a autoridade decida, mas não substituir o mérito administrativo.",
+    "alternatives": {
+      "A": "INCORRETA. Em relação ao ato vinculado, o Judiciário pode reconhecer o direito subjetivo ao ato quando os requisitos legais estão preenchidos.",
+      "B": "INCORRETA. Atos discricionários também estão sujeitos ao controle jurisdicional quanto à legalidade, competência, finalidade, forma e motivação; a Administração não pode permanecer indefinidamente inerte.",
+      "C": "CORRETA. O ato vinculado pode ser judicialmente reconhecido como direito subjetivo se todos os requisitos estiverem presentes; no ato discricionário, cabe determinar que a Administração se manifeste, sem substituir o mérito.",
+      "D": "INCORRETA. A apresentação de documentos para ato discricionário não gera direito subjetivo automático ao deferimento, pois ainda há espaço legítimo de escolha administrativa."
+    },
+    "trap": "A diferença é o alcance da tutela judicial: ato vinculado com requisitos preenchidos pode ser concedido; ato discricionário exige decisão administrativa, sem substituição judicial do mérito.",
+    "vade": "Vade Mecum: Constituição Federal, arts. 5º, XXXV, e 37, caput; Lei nº 9.784/1999, arts. 48 e 49.",
+    "example": "Se a Administração demora para conceder licença vinculada e o requerente preenche todos os requisitos, o Judiciário pode reconhecer o direito à licença. Se o pedido envolve autorização discricionária, pode exigir decisão, mas não escolher no lugar da Administração.",
+    "status": "Comentário elaborado com base na Constituição e na Lei nº 9.784/1999. Gabarito definitivo do 47º EOU, Tipo 1: C."
+  },
+  "47-31": {
+    "title": "Indelegabilidade da decisão de recurso administrativo",
+    "subject": "Direito Administrativo",
+    "correct": "B",
+    "summary": "A Lei nº 9.784/1999 permite delegação de competências administrativas, inclusive a órgãos ou titulares que não sejam hierarquicamente subordinados. Contudo, estabelece matérias indelegáveis, entre elas a decisão de recursos administrativos.",
+    "basis": "Lei nº 9.784/1999, arts. 12 e 13, II. O art. 12 permite delegação a outros órgãos ou titulares, ainda que não subordinados hierarquicamente; o art. 13, II, proíbe delegar a decisão de recursos administrativos.",
+    "correctReason": "A alternativa B está correta. João delegou a Guilherme a decisão de um recurso administrativo. A decisão de recursos é matéria expressamente indelegável pelo art. 13, II, da Lei nº 9.784/1999, ainda que o delegado possua maior conhecimento técnico.",
+    "alternatives": {
+      "A": "INCORRETA. A concordância do delegado não afasta a vedação legal. A decisão de recurso administrativo é indelegável por determinação do art. 13, II.",
+      "B": "CORRETA. O art. 13, II, da Lei nº 9.784/1999 proíbe expressamente a delegação da decisão de recursos administrativos.",
+      "C": "INCORRETA. Avocação ocorre quando autoridade superior chama para si competência de órgão inferior, em caráter excepcional e temporário. O enunciado descreve tentativa de delegação, vedada pelo art. 13, II.",
+      "D": "INCORRETA. O princípio da eficiência não autoriza delegar matéria que a lei expressamente considera indelegável."
+    },
+    "trap": "Decore as três matérias indelegáveis do art. 13: atos normativos, decisão de recursos administrativos e matérias de competência exclusiva.",
+    "vade": "Vade Mecum: Lei nº 9.784/1999, arts. 12, 13, II, e 15.",
+    "example": "Autoridade administrativa não pode transferir a outro servidor a competência para julgar recurso administrativo, mesmo que o servidor tenha mais experiência técnica.",
+    "status": "Comentário elaborado com base nos arts. 12 e 13 da Lei nº 9.784/1999. Gabarito definitivo do 47º EOU, Tipo 1: B."
+  },
+  "47-32": {
+    "title": "Indenização de benfeitorias após declaração de utilidade pública",
+    "subject": "Direito Administrativo",
+    "correct": "C",
+    "summary": "Após a declaração de utilidade pública, as benfeitorias necessárias realizadas no imóvel são indenizáveis. As benfeitorias úteis somente são indenizadas quando realizadas com autorização do expropriante. As voluptuárias não são indenizadas nessa hipótese.",
+    "basis": "Decreto-Lei nº 3.365/1941, art. 26, § 1º: serão atendidas as benfeitorias necessárias feitas após a declaração de utilidade pública e as úteis quando feitas com autorização do expropriante.",
+    "correctReason": "A alternativa C está correta. João realizou as benfeitorias após a declaração de utilidade pública e sem concordância do Estado. Nesse cenário, apenas as necessárias são indenizáveis; as úteis dependem de autorização do expropriante e as voluptuárias não são abrangidas pela regra.",
+    "alternatives": {
+      "A": "INCORRETA. As benfeitorias úteis posteriores à declaração somente são indenizadas se realizadas com autorização do expropriante. O enunciado informa que não houve concordância.",
+      "B": "INCORRETA. Não são indenizadas indistintamente todas as benfeitorias realizadas após a declaração de utilidade pública.",
+      "C": "CORRETA. O art. 26, § 1º, assegura indenização das benfeitorias necessárias e das úteis somente quando autorizadas pelo expropriante.",
+      "D": "INCORRETA. A declaração de utilidade pública não exclui toda e qualquer indenização de benfeitorias; as necessárias continuam indenizáveis."
+    },
+    "trap": "Depois da declaração de utilidade pública, memorize: necessárias = indenizáveis; úteis = somente com autorização; voluptuárias = não indenizáveis.",
+    "vade": "Vade Mecum: Decreto-Lei nº 3.365/1941, art. 26, § 1º.",
+    "example": "Após decreto de utilidade pública, proprietário faz reparo estrutural indispensável no imóvel: a benfeitoria necessária é indenizável. Uma ampliação útil sem autorização não gera indenização pela regra do art. 26, § 1º.",
+    "status": "Comentário elaborado com base no art. 26, § 1º, do Decreto-Lei nº 3.365/1941. Gabarito definitivo do 47º EOU, Tipo 1: C."
+  },
+  "47-33": {
+    "title": "Inexigibilidade de licitação para contratação de artista consagrado",
+    "subject": "Direito Administrativo",
+    "correct": "C",
+    "summary": "A contratação de profissional do setor artístico diretamente ou por meio de empresário exclusivo pode ocorrer por inexigibilidade de licitação quando o artista é consagrado pela crítica especializada ou pela opinião pública. A inviabilidade de competição decorre das características singulares da apresentação artística.",
+    "basis": "Lei nº 14.133/2021, art. 74, II: é inexigível a licitação para contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública. Art. 74, § 2º, define empresário exclusivo.",
+    "correctReason": "A alternativa C está correta. Lúcia é consagrada pela crítica e pela opinião pública e será contratada por meio de empresário exclusivo. A hipótese se enquadra na inexigibilidade do art. 74, II, da Lei nº 14.133/2021, independentemente do valor do cachê.",
+    "alternatives": {
+      "A": "INCORRETA. A hipótese não é de dispensa por valor. A contratação de artista consagrado é hipótese de inexigibilidade, fundada na inviabilidade de competição.",
+      "B": "INCORRETA. O diálogo competitivo não é a modalidade adequada para contratação de artista consagrado nessas circunstâncias.",
+      "C": "CORRETA. O art. 74, II, prevê inexigibilidade para contratação de profissional do setor artístico consagrado, diretamente ou por empresário exclusivo.",
+      "D": "INCORRETA. A lei não exige três orçamentos de artistas equivalentes para caracterizar inexigibilidade. Devem ser observados os requisitos legais, inclusive a exclusividade quando a contratação se der por empresário."
+    },
+    "trap": "Não confunda dispensa e inexigibilidade. Para artista consagrado, a hipótese é de inexigibilidade por inviabilidade de competição, não dispensa por valor.",
+    "vade": "Vade Mecum: Lei nº 14.133/2021, art. 74, II e § 2º; art. 72 (instrução da contratação direta).",
+    "example": "Município contrata cantora consagrada por meio de empresário que possui exclusividade permanente e contínua de representação. A contratação pode ocorrer por inexigibilidade, com instrução do processo nos termos da lei.",
+    "status": "Comentário elaborado com base no art. 74, II e § 2º, da Lei nº 14.133/2021. Gabarito definitivo do 47º EOU, Tipo 1: C."
   }
 }
