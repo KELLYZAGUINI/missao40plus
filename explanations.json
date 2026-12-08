@@ -12864,5 +12864,149 @@
     "vade": "Vade Mecum: Constituição Federal, art. 5º, LI; Lei nº 13.445/2017 (Lei de Migração), dispositivos sobre extradição.",
     "example": "Pessoa naturalizada brasileira pode ser extraditada por crime comum praticado antes da naturalização, desde que observados os demais requisitos constitucionais e legais do pedido.",
     "status": "Comentário elaborado com base no art. 5º, LI, da Constituição Federal. Gabarito definitivo do 47º EOU, Tipo 1: A."
+  },
+  "47-18": {
+    "title": "Competência temporal do Tribunal Penal Internacional",
+    "subject": "Direitos Humanos",
+    "correct": "A",
+    "summary": "O Tribunal Penal Internacional exerce jurisdição sobre crimes cometidos após a entrada em vigor do Estatuto de Roma. Para Estados que aderiram posteriormente, a competência temporal começa, em regra, na entrada em vigor do Estatuto para aquele Estado, salvo declaração de aceitação de jurisdição em período anterior, nos termos do próprio tratado.",
+    "basis": "Estatuto de Roma, arts. 11 (competência temporal), 12 (condições prévias ao exercício da jurisdição), 13 (exercício da jurisdição), 15 (iniciativa do Procurador) e 25 (responsabilidade penal individual).",
+    "correctReason": "A alternativa A está correta. O art. 11 do Estatuto de Roma estabelece que o Tribunal só tem competência quanto a crimes cometidos após a entrada em vigor do Estatuto, observadas as regras específicas para Estados que se tornem partes posteriormente.",
+    "alternatives": {
+      "A": "CORRETA. O art. 11 do Estatuto de Roma limita a competência temporal do TPI aos crimes praticados após a entrada em vigor do Estatuto, observadas as regras para adesões posteriores.",
+      "B": "INCORRETA. O Estatuto prevê medidas cautelares e mandados de prisão, inclusive a prisão preventiva da pessoa cuja detenção seja necessária para assegurar sua presença e proteger a investigação, nos termos do art. 58.",
+      "C": "INCORRETA. O Procurador pode iniciar investigação por iniciativa própria (proprio motu), com autorização da Câmara de Questões Preliminares, conforme arts. 13, c, e 15.",
+      "D": "INCORRETA. O TPI julga pessoas naturais, independentemente de ocuparem cargo público ou integrarem a estrutura estatal. O art. 25 estabelece responsabilidade penal individual."
+    },
+    "trap": "O TPI julga pessoas naturais, não Estados. Sua jurisdição é complementar às jurisdições nacionais e tem limite temporal definido no art. 11.",
+    "vade": "Estatuto de Roma, arts. 11, 12, 13, 15, 25 e 27.",
+    "example": "Um crime cometido antes da entrada em vigor do Estatuto de Roma não pode ser julgado pelo TPI com base apenas no Estatuto, ainda que seja gravíssimo.",
+    "status": "Comentário elaborado com base no Estatuto de Roma. Gabarito definitivo do 47º EOU, Tipo 1: A."
+  },
+  "47-19": {
+    "title": "Legitimidade de candidato para impugnar registro por inelegibilidade",
+    "subject": "Direito Eleitoral",
+    "correct": "C",
+    "summary": "A candidatura pode ser impugnada no prazo legal por candidato, partido político, federação, coligação e Ministério Público. O candidato possui legitimidade própria, independentemente de autorização do partido ao qual é filiado, para alegar causa infraconstitucional de inelegibilidade.",
+    "basis": "Lei Complementar nº 64/1990, art. 3º, caput: caberá a qualquer candidato, a partido político, coligação ou ao Ministério Público, no prazo de cinco dias da publicação do pedido de registro, impugná-lo em petição fundamentada. Lei nº 9.504/1997, art. 11.",
+    "correctReason": "A alternativa C está correta. Maria, na condição de candidata ao mesmo cargo, possui legitimidade própria para ajuizar Ação de Impugnação de Registro de Candidatura (AIRC) no prazo de cinco dias, mesmo que seu partido tenha decidido não adotar providência.",
+    "alternatives": {
+      "A": "INCORRETA. As causas de inelegibilidade são examinadas no processo de registro de candidatura e podem fundamentar a impugnação do registro.",
+      "B": "INCORRETA. A lei inclui também o candidato entre os legitimados para impugnar o registro. A legitimidade não é exclusiva do partido, federação, coligação e Ministério Público.",
+      "C": "CORRETA. O candidato tem legitimidade individual para impugnar registro por causa de inelegibilidade infraconstitucional, no prazo legal.",
+      "D": "INCORRETA. Qualquer cidadão pode apresentar notícia de inelegibilidade, mas não possui a mesma legitimidade processual para ajuizar AIRC. A legitimidade ativa é restrita aos sujeitos do art. 3º da LC nº 64/1990."
+    },
+    "trap": "Diferencie candidato e cidadão. Candidato é legitimado para AIRC; qualquer cidadão pode levar notícia de inelegibilidade ao conhecimento da Justiça Eleitoral, mas não ajuizar a impugnação como parte.",
+    "vade": "Vade Mecum: Lei Complementar nº 64/1990, arts. 3º e 4º; Lei nº 9.504/1997, art. 11.",
+    "example": "Se o partido não impugna a candidatura adversária, a candidata concorrente pode, em nome próprio, ajuizar AIRC no prazo de cinco dias da publicação do pedido de registro.",
+    "status": "Comentário elaborado com base no art. 3º da LC nº 64/1990. Gabarito definitivo do 47º EOU, Tipo 1: C."
+  },
+  "47-20": {
+    "title": "Captação ilícita de sufrágio e prazo para representação",
+    "subject": "Direito Eleitoral",
+    "correct": "B",
+    "summary": "A promessa de vantagem pessoal a eleitor, com a finalidade de obter seu voto, pode configurar captação ilícita de sufrágio. A representação fundada no art. 41-A da Lei das Eleições pode ser ajuizada até a data da diplomação. Não é necessário que o eleitor aceite a oferta nem que haja pedido explícito de voto em palavras sacramentais.",
+    "basis": "Lei nº 9.504/1997, art. 41-A, caput e § 3º: constitui captação ilícita de sufrágio doar, oferecer, prometer ou entregar ao eleitor bem ou vantagem pessoal de qualquer natureza, inclusive emprego ou função pública, com o fim de obter-lhe o voto; a representação pode ser ajuizada até a data da diplomação.",
+    "correctReason": "A alternativa B está correta. João ofereceu vantagem pessoal (pintura da casa) a eleitor determinado em troca do voto. A representação por captação ilícita de sufrágio pode ser ajuizada até a diplomação, conforme art. 41-A, § 3º.",
+    "alternatives": {
+      "A": "INCORRETA. O pedido explícito de voto não é indispensável. Basta a oferta ou promessa de vantagem com a finalidade específica de obter o voto.",
+      "B": "CORRETA. A representação por captação ilícita de sufrágio pode ser ajuizada até a data da diplomação, nos termos do art. 41-A, § 3º.",
+      "C": "INCORRETA. A configuração não depende de aceitação da oferta pelo eleitor; é suficiente a prática da conduta com finalidade de obter o voto. O rito também não se confunde integralmente com a AIJE.",
+      "D": "INCORRETA. Não se exige potencialidade para alterar o resultado da eleição nem pluralidade de eleitores. A captação ilícita pode atingir um único eleitor."
+    },
+    "trap": "A captação ilícita de sufrágio exige finalidade de obter voto, mas não exige pedido explícito, aceitação da vantagem ou potencialidade para desequilibrar a eleição.",
+    "vade": "Vade Mecum: Lei nº 9.504/1997, art. 41-A, caput e § 3º; LC nº 64/1990, art. 22 (para diferenciar o rito da AIJE).",
+    "example": "Candidato promete pagar a pintura da casa de um eleitor se ele votar nele. A oferta pode caracterizar captação ilícita de sufrágio, mesmo que o eleitor não aceite.",
+    "status": "Comentário elaborado com base no art. 41-A da Lei nº 9.504/1997. Gabarito definitivo do 47º EOU, Tipo 1: B."
+  },
+  "47-21": {
+    "title": "Conclusão do processo de internalização dos tratados internacionais",
+    "subject": "Direito Internacional",
+    "correct": "A",
+    "summary": "No Brasil, a internalização de tratado internacional envolve negociação e assinatura pelo Executivo, aprovação congressual por decreto legislativo, ratificação no plano internacional e promulgação/publicação por decreto presidencial. No plano doméstico, a promulgação e publicação conferem executoriedade interna ao tratado.",
+    "basis": "Constituição Federal, arts. 49, I (competência exclusiva do Congresso Nacional para resolver definitivamente sobre tratados que acarretem encargos ou compromissos gravosos ao patrimônio nacional) e 84, VIII (competência do Presidente da República para celebrar tratados, sujeitos a referendo do Congresso). Jurisprudência do STF sobre promulgação e publicação do decreto presidencial.",
+    "correctReason": "A alternativa A está correta. Após a aprovação pelo Congresso e a ratificação internacional, o tratado é promulgado e publicado por decreto presidencial. Esse ato encerra o procedimento de incorporação no plano doméstico e permite sua execução interna.",
+    "alternatives": {
+      "A": "CORRETA. A promulgação por decreto presidencial, acompanhada da publicação oficial, encerra o processo de internalização no plano doméstico.",
+      "B": "INCORRETA. A análise de tratados não se inicia no Senado isoladamente. O Congresso Nacional delibera por meio das duas Casas, a partir da atuação do Executivo.",
+      "C": "INCORRETA. Tratados tributários não exigem, como regra geral, aprovação por quórum de lei complementar. O procedimento de aprovação de tratados segue os arts. 49, I, e 84, VIII, da Constituição.",
+      "D": "INCORRETA. A promulgação e publicação do decreto presidencial cabem ao Presidente da República, e não ao Presidente do Congresso Nacional, inclusive nos tratados de direitos humanos aprovados pelo rito do art. 5º, § 3º."
+    },
+    "trap": "Não confunda decreto legislativo (aprovação pelo Congresso) com decreto presidencial (promulgação interna). São atos distintos e praticados por autoridades diferentes.",
+    "vade": "Vade Mecum: Constituição Federal, arts. 49, I, 84, VIII, e 5º, § 3º; Decreto nº 7.030/2009 (Convenção de Viena sobre o Direito dos Tratados).",
+    "example": "Depois de aprovado pelo Congresso e ratificado pelo Brasil no plano internacional, o tratado é promulgado e publicado por decreto presidencial para produzir efeitos internos.",
+    "status": "Comentário elaborado com base nos arts. 49, I, e 84, VIII, da Constituição e na jurisprudência do STF. Gabarito definitivo do 47º EOU, Tipo 1: A."
+  },
+  "47-22": {
+    "title": "Lei aplicável ao regime de bens no Direito Internacional Privado",
+    "subject": "Direito Internacional",
+    "correct": "C",
+    "summary": "Quando os nubentes têm domicílios diferentes, o regime de bens, legal ou convencional, é regido pela lei do país do primeiro domicílio conjugal. A regra está expressamente prevista na LINDB e não depende da nacionalidade dos cônjuges.",
+    "basis": "LINDB (Decreto-Lei nº 4.657/1942), art. 7º, § 4º: o regime de bens, legal ou convencional, obedece à lei do país em que os nubentes tiverem domicílio e, se este for diverso, à do primeiro domicílio conjugal.",
+    "correctReason": "A alternativa C está correta porque reproduz o art. 7º, § 4º, da LINDB. Quando os nubentes têm domicílios diversos, utiliza-se a lei do primeiro domicílio conjugal como elemento de conexão.",
+    "alternatives": {
+      "A": "INCORRETA. A prova de fatos ocorridos no estrangeiro segue a lei que rege a prova no lugar em que se produziu, nos termos do art. 13 da LINDB, ressalvadas as regras brasileiras sobre ônus e meios de prova.",
+      "B": "INCORRETA. A sucessão por morte ou ausência obedece à lei do país em que era domiciliado o falecido ou desaparecido, conforme art. 10 da LINDB, e não necessariamente à lei de sua nacionalidade.",
+      "C": "CORRETA. A regra do art. 7º, § 4º, da LINDB determina a aplicação da lei do primeiro domicílio conjugal quando os nubentes têm domicílios diversos.",
+      "D": "INCORRETA. A competência brasileira para ações relativas a imóveis situados no Brasil é exclusiva, conforme art. 23, I, do CPC, sem exceção pelo fato de um proprietário ser estrangeiro."
+    },
+    "trap": "Atenção aos elementos de conexão da LINDB: regime de bens = domicílio dos nubentes e, se diferentes, primeiro domicílio conjugal; sucessão = domicílio do falecido.",
+    "vade": "Vade Mecum: LINDB, arts. 7º, § 4º, 10 e 13; CPC, art. 23, I.",
+    "example": "Dois nubentes domiciliados em países diferentes passam a viver juntos pela primeira vez em Portugal. O regime de bens será regido, em regra, pela lei portuguesa.",
+    "status": "Comentário elaborado com base na LINDB e no CPC. Gabarito definitivo do 47º EOU, Tipo 1: C."
+  },
+  "47-23": {
+    "title": "Teto remuneratório e empresa estatal não dependente",
+    "subject": "Direito Financeiro",
+    "correct": "A",
+    "summary": "A Lei de Responsabilidade Fiscal define empresa estatal dependente como a controlada que recebe recursos do ente controlador para pagamento de despesas com pessoal, custeio ou capital, ressalvada a aquisição de participação acionária. A estatal não dependente não se submete aos limites de despesa total com pessoal da LRF como se fosse órgão ou entidade dependente. O teto do art. 37, XI, também depende da hipótese constitucional do § 9º.",
+    "basis": "Lei Complementar nº 101/2000, art. 2º, III (conceito de empresa estatal dependente) e art. 18 (despesa total com pessoal). Constituição Federal, art. 37, § 9º (aplicação do teto às empresas públicas e sociedades de economia mista e suas subsidiárias que recebam recursos do ente controlador para pagamento de despesas de pessoal ou custeio em geral).",
+    "correctReason": "A alternativa A está correta. O Banco XYZ é sociedade de economia mista federal não dependente e não recebe recursos públicos para pagamento de pessoal ou custeio. Por isso, não se sujeita aos limites de despesa total com pessoal previstos na LRF para os entes e empresas estatais dependentes.",
+    "alternatives": {
+      "A": "CORRETA. A estatal não dependente não integra o cálculo dos limites de despesa total com pessoal da LRF, que considera a empresa estatal dependente nos termos do art. 2º, III.",
+      "B": "INCORRETA. A responsabilização pessoal não decorre automaticamente do recebimento de remuneração acima do teto, e a própria incidência do teto constitucional depende do enquadramento no art. 37, § 9º.",
+      "C": "INCORRETA. Se a empresa é estatal não dependente, suas despesas não são computadas nos limites da LRF aplicáveis à despesa total com pessoal do ente controlador.",
+      "D": "INCORRETA. A LRF não contém a proibição específica afirmada. A incidência do teto remuneratório decorre da Constituição, especialmente do art. 37, § 9º, conforme o recebimento de recursos do controlador."
+    },
+    "trap": "Diferencie estatal dependente e não dependente. A dependente recebe recursos do controlador para pessoal, custeio ou capital; a não dependente possui autonomia financeira e não entra nos limites da LRF para despesa total com pessoal.",
+    "vade": "Vade Mecum: LC nº 101/2000, arts. 1º, 2º, III, e 18; Constituição Federal, art. 37, XI e § 9º.",
+    "example": "Sociedade de economia mista que paga suas despesas com receitas próprias e não recebe recursos do Tesouro para pessoal ou custeio é estatal não dependente e não integra os limites de despesa de pessoal da LRF.",
+    "status": "Comentário elaborado com base na LRF e no art. 37, § 9º, da Constituição Federal. Gabarito definitivo do 47º EOU, Tipo 1: A."
+  },
+  "47-24": {
+    "title": "Restituição de saldo financeiro não utilizado ao final do exercício",
+    "subject": "Direito Financeiro",
+    "correct": "C",
+    "summary": "Os recursos financeiros correspondentes às dotações orçamentárias dos órgãos dos Poderes e instituições autônomas são entregues por duodécimos. Ao final do exercício, o saldo financeiro não utilizado deve ser restituído ao caixa único do Tesouro do ente federativo ou deduzido das primeiras parcelas duodecimais do exercício seguinte.",
+    "basis": "Constituição Federal, art. 168, § 2º, incluído pela EC nº 109/2021: o saldo financeiro decorrente dos recursos entregues na forma do caput deve ser restituído ao caixa único do Tesouro do ente federativo ou terá seu valor deduzido das primeiras parcelas duodecimais do exercício seguinte.",
+    "correctReason": "A alternativa C está correta. O TRT, como órgão do Poder Judiciário da União, deve devolver o saldo ao caixa único do Tesouro da União ou permitir que o valor seja deduzido das primeiras parcelas duodecimais do exercício seguinte, conforme art. 168, § 2º, da Constituição.",
+    "alternatives": {
+      "A": "INCORRETA. A Constituição determina a restituição do saldo ou sua dedução dos primeiros duodécimos do exercício seguinte; não permite retenção sem ajuste.",
+      "B": "INCORRETA. O saldo não deve ser restituído ao caixa do STF, pois o caixa único pertinente é o do Tesouro do ente federativo, no caso, a União.",
+      "C": "CORRETA. Reproduz a regra do art. 168, § 2º, da Constituição Federal.",
+      "D": "INCORRETA. A existência de saldo não utilizado não configura, por si só, má gestão nem gera automaticamente responsabilidade criminal ou administrativa."
+    },
+    "trap": "Não confunda autonomia financeira do Poder com propriedade definitiva do saldo. O saldo financeiro não utilizado deve retornar ao Tesouro ou ser abatido dos duodécimos seguintes.",
+    "vade": "Vade Mecum: Constituição Federal, art. 168, caput e § 2º; EC nº 109/2021.",
+    "example": "Se um Tribunal Regional do Trabalho encerra o exercício com saldo dos duodécimos, deve restituí-lo ao caixa único do Tesouro da União ou ter o valor abatido das primeiras parcelas do ano seguinte.",
+    "status": "Comentário elaborado com base no art. 168, § 2º, da Constituição Federal. Gabarito definitivo do 47º EOU, Tipo 1: C."
+  },
+  "47-25": {
+    "title": "Competência para cobrança do ITCMD na doação de imóvel",
+    "subject": "Direito Tributário",
+    "correct": "B",
+    "summary": "Na doação de bem imóvel e respectivos direitos, o ITCMD compete ao Estado da situação do bem. A residência ou domicílio do doador e do donatário não altera essa regra de competência.",
+    "basis": "Constituição Federal, art. 155, § 1º, I: relativamente a bens imóveis e respectivos direitos, compete ao Estado da situação do bem ou ao Distrito Federal instituir o ITCMD.",
+    "correctReason": "A alternativa B está correta. O imóvel está situado em Salvador, Bahia. Assim, o ITCMD incidente sobre a doação é devido ao Estado da Bahia, independentemente de José residir em Minas Gerais e Mário no Espírito Santo.",
+    "alternatives": {
+      "A": "INCORRETA. O domicílio do donatário não define a competência do ITCMD quando a transmissão é de bem imóvel.",
+      "B": "CORRETA. O Estado da situação do imóvel é competente para instituir e cobrar o ITCMD sobre sua doação, conforme art. 155, § 1º, I.",
+      "C": "INCORRETA. O domicílio do doador é critério relevante para doação de bens móveis, títulos e créditos, mas não para imóvel.",
+      "D": "INCORRETA. O ITCMD é imposto de competência estadual ou distrital, não municipal."
+    },
+    "trap": "Para ITCMD, memorize: imóvel = Estado da situação do bem; bem móvel, título ou crédito = regras de domicílio do doador ou do falecido, conforme a hipótese constitucional.",
+    "vade": "Vade Mecum: Constituição Federal, art. 155, I e § 1º, I e II.",
+    "example": "Pai domiciliado em Minas Gerais doa ao filho domiciliado no Espírito Santo um apartamento situado na Bahia. O ITCMD sobre a doação do imóvel é devido à Bahia.",
+    "status": "Comentário elaborado com base no art. 155, § 1º, I, da Constituição Federal. Gabarito definitivo do 47º EOU, Tipo 1: B."
   }
 }
