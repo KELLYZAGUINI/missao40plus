@@ -265,13 +265,15 @@ function renderMindMap(index){
  const host=$('materialMapPreview');host.innerHTML='';const item=studyMaterials[index];if(!item)return;
  const root=document.createElement('div');root.className='tool-item';root.style.textAlign='center';root.style.border='2px solid var(--accent,#a78bfa)';root.style.borderRadius='14px';root.style.fontWeight='700';root.style.padding='14px';root.textContent=item.title;host.append(root);
  const branches=document.createElement('div');branches.style.display='grid';branches.style.gridTemplateColumns='repeat(auto-fit,minmax(170px,1fr))';branches.style.gap='10px';branches.style.marginTop='10px';
- const lines=item.body.split(/\\r?\\n/);const groups=[];let current=null;
- lines.forEach(raw=>{
-  if(!raw.trim())return;
-  const isChild=/^\\s+|^\\s*[>↳]/.test(raw);
-  const clean=raw.replace(/^\\s*(?:[-•*#>↳]+\\s*)?/,'').trim();if(!clean)return;
+ const groups=[];let current=null;
+ item.body.split(String.fromCharCode(10)).forEach(raw=>{
+  const trimmed=raw.trim();if(!trimmed)return;
+  const isChild=raw.length!==raw.trimStart().length||trimmed.startsWith('>')||trimmed.startsWith('↳');
+  let clean=trimmed;
+  while(['-','•','*','#','>','↳'].includes(clean.charAt(0)))clean=clean.slice(1).trim();
+  if(!clean)return;
   if(isChild&&current){current.children.push(clean);return}
-  current={title:clean.replace(/:$/,''),children:[]};groups.push(current);
+  current={title:clean.endsWith(':')?clean.slice(0,-1):clean,children:[]};groups.push(current);
  });
  if(!groups.length){const empty=document.createElement('p');empty.className='small';empty.textContent='Escreva cada ramo principal em uma linha. Use “-” para ramos e “>” ou espaço no início para detalhes.';branches.append(empty)}
  groups.forEach(group=>{
