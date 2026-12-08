@@ -55,9 +55,9 @@ h2,h3{letter-spacing:-.4px}.sub{color:var(--muted);font-size:13px}.brand{display
 <section class="card" id="pendingCard"><h3>🔎 Conferência de integridade</h3><p class="small">As edições 37ª–41ª e 43ª–47ª foram extraídas e associadas ao tipo de caderno identificado nos PDFs enviados. A 42ª edição está bloqueada temporariamente porque o texto do PDF veio com codificação ilegível na extração automática. Não exibimos questões nem respostas dessa edição até conferir o original visualmente. O gabarito da 43ª marca questões anuladas como “ANULADA”.</p></section>
 <p class="small"><b>Estudo por matéria:</b> classificação automática preliminar pelo texto das questões. É uma organização inicial, não uma conferência jurídica individual. Questões sem identificação ficam em “Todas as matérias”.</p><p class="small">A opção “Professora Brava” usa a melhor voz em português disponível no aparelho e ajusta ritmo e entonação. Ela não baixa uma nova voz de IA; vozes neurais personalizadas exigem integração com um serviço externo.</p><p class="small">Os gabaritos são identificados como preliminares ou definitivos conforme o material de origem. As fundamentações jurídicas são inseridas após conferência individual; quando um comentário ainda não estiver validado, isso será informado claramente, sem inventar artigos ou justificativas. O histórico de estudo fica salvo neste navegador e não sincroniza automaticamente entre dispositivos.</p>
 <footer class="creator-credit">Criado por <strong>Kelly Zaguini</strong></footer></main><script>
-const DB_URL='database.json';const EXPLANATIONS_URL='explanations.json';let EXPLANATIONS={};let DB=[],exam=null,idx=0,answered={},audioOn=true,history=JSON.parse(localStorage.getItem('missao40_history')||'[]'),recognition=null,remoteAudio=null;
+const DB_URL='database.json';const EXPLANATIONS_URL='explanations.json';let EXPLANATIONS={};let RAPOSA_FALAS={};let DB=[],exam=null,idx=0,answered={},audioOn=true,history=JSON.parse(localStorage.getItem('missao40_history')||'[]'),recognition=null,remoteAudio=null;
 const $=id=>document.getElementById(id);const examNames={37:'37º Exame',38:'38º Exame',39:'39º Exame',40:'40º Exame',41:'41º Exame',42:'42º Exame',43:'43º Exame',44:'44º Exame',45:'45º Exame',46:'46º Exame',47:'47º Exame'};
-async function init(){try{const [r,er]=await Promise.all([fetch(DB_URL+'?v=20261207',{cache:'no-store'}),fetch(EXPLANATIONS_URL+'?v=20261207',{cache:'no-store'})]);DB=await r.json();if(er.ok)EXPLANATIONS=await er.json();history.forEach(h=>{if(Number.isInteger(h.index))answered[h.edition+'-'+h.index]=h});const sel=$('edition');DB.forEach(e=>{let o=document.createElement('option');o.value=e.edition;o.textContent=examNames[e.edition]+' · Tipo '+e.type+' '+e.color+(e.questions.length?'':' · em conferência');sel.append(o)});sel.value='37';exam=DB[0];render();loadVoices()}catch(e){$('status').textContent='Não foi possível carregar o banco de questões.'}}
+async function init(){try{const [r,er,fr]=await Promise.all([fetch(DB_URL+'?v=20261207',{cache:'no-store'}),fetch(EXPLANATIONS_URL+'?v=20261207',{cache:'no-store'}),fetch('raposa-falas.json?v=20261208',{cache:'no-store'})]);DB=await r.json();if(er.ok)EXPLANATIONS=await er.json();if(fr.ok)RAPOSA_FALAS=await fr.json();history.forEach(h=>{if(Number.isInteger(h.index))answered[h.edition+'-'+h.index]=h});const sel=$('edition');DB.forEach(e=>{let o=document.createElement('option');o.value=e.edition;o.textContent=examNames[e.edition]+' · Tipo '+e.type+' '+e.color+(e.questions.length?'':' · em conferência');sel.append(o)});sel.value='37';exam=DB[0];render();loadVoices()}catch(e){$('status').textContent='Não foi possível carregar o banco de questões.'}}
 function speakLocal(text){
  if(!audioOn){$('status').textContent='Áudio desligado.';return}
  if(!('speechSynthesis'in window)){$('status').textContent='Este navegador não oferece leitura em voz alta.';return}
@@ -157,60 +157,45 @@ function current(){return activeQuestions()[idx]?.q}
 function render(){if(!exam)return;const list=activeQuestions();const q=current();$('examLabel').textContent=examNames[exam.edition]+' · TIPO '+exam.type+' — '+exam.color.toUpperCase()+' · GABARITO '+exam.key_status.toUpperCase()+' · MATÉRIA PRELIMINAR';if(!exam.questions.length){$('qCounter').textContent='Questões bloqueadas';$('prompt').textContent='Esta prova está em conferência técnica. O texto extraído do PDF não ficou legível o suficiente para garantir fidelidade. Não vamos inventar nem reconstruir por suposição.';$('options').innerHTML='';$('result').classList.add('hidden');$('sourceInfo').textContent=exam.note||'Aguardando conferência manual do PDF original.';$('progress').style.width='0%';$('previous').disabled=true;$('next').disabled=true;return}$('next').disabled=false;if(!list.length){$('qCounter').textContent='Nenhuma questão nesta matéria';$('prompt').textContent='Não encontrei questões desta matéria nesta edição. Escolha outra matéria ou “Todas as matérias”. A classificação automática ainda precisa de conferência humana.';$('options').innerHTML='';$('result').classList.add('hidden');$('sourceInfo').textContent='A classificação é preliminar. Questões não identificadas permanecem em “Todas as matérias”.';$('progress').style.width='0%';$('previous').disabled=true;$('next').disabled=true;return}if(idx>=list.length)idx=list.length-1;const originalIndex=currentIndex();$('qCounter').textContent='Questão '+(idx+1)+' de '+list.length+' nesta seleção · nº '+q.number;$('progress').style.width=((idx+1)/list.length*100)+'%';$('prompt').textContent=q.prompt;$('options').innerHTML='';q.options.forEach(o=>{let b=document.createElement('button');b.className='option';b.textContent=o.letter+') '+o.text;b.disabled=!!answered[exam.edition+'-'+originalIndex];if(answered[exam.edition+'-'+originalIndex]?.chosen===o.letter)b.classList.add('chosen');b.onclick=()=>answer(o.letter);$('options').append(b)});$('result').classList.add('hidden');let rec=answered[exam.edition+'-'+originalIndex];if(rec)showResult(rec,q);$('sourceInfo').textContent='Fonte: PDF “provas antigas da OAB 37 a 47” · página '+q.source_pdf_page+' · caderno Tipo '+exam.type+'. Gabarito: '+exam.key_status+'. Matéria estimada automaticamente: '+list[idx].subject+'.';$('previous').disabled=idx===0;$('next').textContent=idx===list.length-1?'Fim da seleção':'Próxima →';}
 function explanationHtml(q,rec){const e=EXPLANATIONS[exam.edition+'-'+q.number];if(e&&e.correct==='ANULADA')return '<div class="explain"><h3>⚖️ '+e.title+'</h3><p>'+e.summary+'</p><p class="legal">'+e.status+'</p></div>';if(!e)return '<div class="explain"><h3>⚖️ Fundamentação jurídica</h3><p>O comentário individual desta questão ainda está em conferência jurídica. Não vamos inventar artigo, súmula ou justificativa. A questão e o gabarito permanecem identificados conforme o arquivo da prova.</p><p class="legal">Esta questão ainda não possui comentário validado na plataforma.</p></div>';const chosen=rec&&rec.chosen;return '<div class="explain"><h3>⚖️ '+e.title+'</h3><p><b>Entenda a questão:</b> '+e.summary+'</p>'+(chosen&&chosen!==e.correct?'<h4>❌ Você marcou '+chosen+' — por que está errada?</h4><p>'+((e.alternatives&&e.alternatives[chosen])||'A justificativa específica desta alternativa ainda precisa ser conferida.')+'</p>':'')+'<h4>📚 Fundamento legal da questão</h4><p>'+e.basis+'</p><h4>🎯 Por que o gabarito '+e.correct+' está correto?</h4><p>'+e.correctReason+'</p><h4>🔎 TODAS AS ALTERNATIVAS — uma por uma</h4>'+Object.entries(e.alternatives||{}).map(([k,v])=>'<div class="alt"><b>'+k+') '+(k===chosen&&chosen!==e.correct?'❌ SUA RESPOSTA — ':'')+(k===e.correct?'✅ GABARITO — ':'')+'</b>'+v+'</div>').join('')+(e.example?'<h4>💡 Exemplo prático</h4><p>'+e.example+'</p>':'')+'<h4>⚠️ Pegadinha da FGV</h4><p>'+e.trap+'</p><h4>📖 Onde encontrar no Vade Mecum</h4><p>'+e.vade+'</p><p class="legal">'+e.status+'</p></div>'}
 function showResult(rec,q){let annul=q.answer==='ANULADA';let ok=annul||rec.chosen===q.answer;$('result').className='result '+(ok?'good':'wrong');$('result').innerHTML=annul?'<b>⚖️ Questão anulada no gabarito.</b><br>Esta questão não conta como erro nem acerto.':(ok?'<b>✅ Acertou!</b>':'<b>❌ Errou. Atenção!</b>')+'<br>Você marcou: <b>'+rec.chosen+'</b> · Gabarito do banco: <b>'+q.answer+'</b><br><span class="small">'+(exam.key_status==='Definitivo'?'Gabarito definitivo':'Gabarito preliminar')+'.</span>'+explanationHtml(q,rec);$('result').classList.remove('hidden')}
-let lastWrongMessage='';
+const lastRaposaMessage={};
+function raposaLine(category,values={}){
+ const bank=RAPOSA_FALAS[category]||[];
+ if(!bank.length)return category==='acerto'?'Muito bem! Continue assim.':'Atenção, futura advogada! Revise o fundamento e siga.';
+ const previous=lastRaposaMessage[category];
+ const choices=bank.filter(line=>line!==previous);
+ let line=choices[Math.floor(Math.random()*choices.length)]||bank[0];
+ Object.entries(values).forEach(([key,value])=>{line=line.replaceAll('{'+key+'}',String(value))});
+ lastRaposaMessage[category]=line;
+ return line;
+}
 function answer(letter){
  const q=current(),key=exam.edition+'-'+currentIndex();
  if(answered[key])return;
  const rec={edition:exam.edition,index:currentIndex(),number:q.number,chosen:letter,correct:q.answer,annulled:q.answer==='ANULADA',date:new Date().toISOString()};
  answered[key]=rec;history.push(rec);localStorage.setItem('missao40_history',JSON.stringify(history));render();
- const tone=$('personality').value;let msg;
+ let msg='';
  if(q.answer==='ANULADA'){
-  msg='Questão anulada no gabarito oficial! Ela não entra na conta de acertos ou erros. Aproveite para seguir firme.';
- }else if(letter===q.answer){
-  const wins={
-   brava:['Acertou! Muito bem. Agora mantenha esse padrão até a questão 80.','Boa leitura de prova! Você encontrou a alternativa certa. Não diminua o ritmo.','Ponto para você! Mas quero esse cuidado em todas as questões, não só nas fáceis.'],
-   debochada:['Olha só quem veio preparada! Acertou. A professora vai até fingir que não ficou surpresa.','Resposta certeira! Hoje a banca não conseguiu te enrolar. Próxima!','Aí sim! Pode comemorar por três segundos. Depois volta para a batalha.'],
-   calma:['Muito bem! Sua resposta coincide com o gabarito. Continue observando os detalhes do enunciado.','Acerto registrado. Um passo de cada vez, com atenção e constância.','Excelente! Guarde o raciocínio que levou você a essa resposta.']
-  };
-  const arr=wins[tone]||wins.calma;msg=arr[Math.floor(Math.random()*arr.length)];
+  msg='Questão anulada no gabarito oficial! Essa não entra na conta. '+raposaLine('incentivo');
  }else{
-  const banks={
-   brava:[
-    'Alerta de prova! Você marcou '+letter+', mas o gabarito indica '+q.answer+'. Não chute a próxima: volte ao enunciado e descubra qual detalhe deixou passar.',
-    'Essa escapou! Sua escolha foi '+letter+'; a resposta do gabarito é '+q.answer+'. Respira, releia e identifique a regra jurídica que a questão está cobrando.',
-    'A banca ganhou essa rodada, não a guerra. Você marcou '+letter+' e o gabarito aponta '+q.answer+'. Registre o motivo do erro e não repita a queda.',
-    'Olho vivo! A alternativa '+letter+' não bate com o gabarito '+q.answer+'. Quero revisão ativa: explique para si mesma por que as outras opções não servem.',
-    'Não passe por cima desse erro! Marcou '+letter+'; o gabarito traz '+q.answer+'. É justamente aqui que se conquista ponto na próxima prova.',
-    'Pausa estratégica: sua resposta foi '+letter+' e o gabarito indica '+q.answer+'. Volte às palavras-chave do enunciado. A pressa costuma cobrar caro.'
-   ],
-   debochada:[
-    'Ô minha filha, hoje você acordou com vontade de errar? 😂 Marcou '+letter+'; o gabarito é '+q.answer+'. Bora estudar essa danada!',
-    'BURRA? Não, só está dando confiança demais para a FGV! 😂 Você marcou '+letter+' e o gabarito aponta '+q.answer+'. Releia e aprende essa!',
-    'Amiga, pelo amor do Vade Mecum! 😂 A letra '+letter+' não era a resposta. O gabarito é '+q.answer+'. Vai revisar antes que eu esconda seu marca-texto!',
-    'Acorda, futura advogada! Essa alternativa te enganou direitinho. Você marcou '+letter+'; o gabarito traz '+q.answer+'. Não deixa a banca fazer festa!',
-    'Ô criatura teimosa! 😂 A resposta era '+q.answer+', não '+letter+'. Volta no enunciado e encontra a pegadinha!',
-    'Hoje o cérebro pediu folga bem na hora da questão? 😂 Você marcou '+letter+'; o gabarito é '+q.answer+'. Bora acordar e buscar esse ponto!',
-    'Ih, a FGV tentou uma rasteira e você deu uma mãozinha! Marcou '+letter+'; o gabarito é '+q.answer+'. Vamos descobrir a pegadinha?',
-    'Essa alternativa '+letter+' não passou pela portaria da OAB! O gabarito aponta '+q.answer+'. Releia com carinho — e desconfiança.',
-    'A banca está se achando depois dessa! Você marcou '+letter+', mas a resposta é '+q.answer+'. Não dê esse gostinho de novo: revise o fundamento.',
-    'Plot twist: não era a letra '+letter+'! O gabarito indica '+q.answer+'. Volta duas casas, lê o comando e caça a palavra decisiva.',
-    'A alternativa errada tentou te seduzir e conseguiu. Você marcou '+letter+'; o gabarito é '+q.answer+'. Na próxima, quero você mais desconfiada.',
-    'A professora tirou os óculos para conferir… e confirmou: era '+q.answer+', não '+letter+'. Bora entender onde a questão te pegou!'
-   ],
-   calma:[
-    'Desta vez não foi. Você marcou '+letter+' e o gabarito indica '+q.answer+'. Releia o enunciado com calma e identifique o ponto jurídico central.',
-    'Vamos transformar esse erro em aprendizado: sua escolha foi '+letter+'; a resposta do gabarito é '+q.answer+'. Observe o comando e as palavras-chave.',
-    'Tudo bem errar durante o treino. O importante é entender: você marcou '+letter+' e o gabarito aponta '+q.answer+'. Anote a dúvida para revisar.',
-    'Essa questão merece uma segunda leitura. A alternativa correta no gabarito é '+q.answer+', não '+letter+'. Procure o fundamento antes de avançar.',
-    'Erro identificado, oportunidade de revisão aberta. Você escolheu '+letter+'; o gabarito indica '+q.answer+'. Continue com atenção.',
-    'Não desanime. O treino serve justamente para encontrar esses pontos. Marcou '+letter+'; o gabarito traz '+q.answer+'. Revise e siga.'
-   ]
-  };
-  const arr=banks[tone]||banks.calma;const choices=arr.filter(x=>x!==lastWrongMessage);msg=choices[Math.floor(Math.random()*choices.length)];lastWrongMessage=msg;
+  let streak=0;
+  for(let i=history.length-1;i>=0;i--){
+   const item=history[i];
+   if(item.annulled)break;
+   const itemCorrect=item.chosen===item.correct;
+   if(itemCorrect!==(letter===q.answer))break;
+   streak++;
+  }
+  if(letter===q.answer){
+   msg=streak>=3?raposaLine('sequencia'):raposaLine('acerto');
+  }else{
+   msg=streak>=2
+    ?raposaLine('reincidencia',{letter,correct:q.answer})
+    :raposaLine('bronca',{letter,correct:q.answer});
+  }
  }
  speak(msg);
 }
-$('edition').onchange=()=>{exam=DB.find(x=>x.edition===Number($('edition').value));idx=0;render()};$('subjectFilter').onchange=()=>{idx=0;render()};$('readQuestion').onclick=()=>{const q=current();if(!q)return;speak('Questão '+q.number+'. '+q.prompt+' '+q.options.map(o=>o.letter+'. '+o.text).join('. '))};$('mic').onclick=()=>{const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){$('status').textContent='Reconhecimento de voz indisponível neste navegador. Toque numa alternativa.';return}recognition=new SR();recognition.lang='pt-BR';recognition.interimResults=false;recognition.maxAlternatives=3;$('status').textContent='🎙️ Diga: alternativa A, B, C ou D.';recognition.onresult=e=>{let t=e.results[0][0].transcript.toLowerCase();let m=t.match(/(?:alternativa|letra|opção)?\s*([abcd])\b/);if(m)answer(m[1].toUpperCase());else $('status').textContent='Não identifiquei a letra. Diga, por exemplo, “letra C”.'};recognition.onerror=()=>$('status').textContent='Microfone não captou. Verifique a permissão ou toque na alternativa.';try{recognition.start()}catch(e){$('status').textContent='Não foi possível iniciar o microfone.'}};$('audioToggle').onclick=()=>{audioOn=!audioOn;$('audioToggle').textContent=audioOn?'🔊 Áudio ligado':'🔇 Áudio desligado';if(!audioOn){if(window.speechSynthesis)speechSynthesis.cancel();if(remoteAudio){remoteAudio.pause();remoteAudio=null}}};$('testAudio').onclick=()=>speak('Olá! Aqui é a professora do Missão 40+. Vamos estudar com atenção e disciplina!');$('next').onclick=()=>{if(idx<activeQuestions().length-1){idx++;render()}else $('status').textContent='Fim das questões disponíveis desta matéria/edição.'};$('previous').onclick=()=>{if(idx>0){idx--;render()}};
+$('edition').onchange=()=>{exam=DB.find(x=>x.edition===Number($('edition').value));idx=0;render()};$('subjectFilter').onchange=()=>{idx=0;render()};$('readQuestion').onclick=()=>{const q=current();if(!q)return;speak('Questão '+q.number+'. '+q.prompt+' '+q.options.map(o=>o.letter+'. '+o.text).join('. '))};$('mic').onclick=()=>{const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){$('status').textContent='Reconhecimento de voz indisponível neste navegador. Toque numa alternativa.';return}recognition=new SR();recognition.lang='pt-BR';recognition.interimResults=false;recognition.maxAlternatives=3;$('status').textContent='🎙️ Diga: alternativa A, B, C ou D.';recognition.onresult=e=>{let t=e.results[0][0].transcript.toLowerCase();let m=t.match(/(?:alternativa|letra|opção)?\s*([abcd])\b/);if(m)answer(m[1].toUpperCase());else $('status').textContent='Não identifiquei a letra. Diga, por exemplo, “letra C”.'};recognition.onerror=()=>$('status').textContent='Microfone não captou. Verifique a permissão ou toque na alternativa.';try{recognition.start()}catch(e){$('status').textContent='Não foi possível iniciar o microfone.'}};$('audioToggle').onclick=()=>{audioOn=!audioOn;$('audioToggle').textContent=audioOn?'🔊 Áudio ligado':'🔇 Áudio desligado';if(!audioOn){if(window.speechSynthesis)speechSynthesis.cancel();if(remoteAudio){remoteAudio.pause();remoteAudio=null}}};$('testAudio').onclick=()=>speak('Olá! Aqui é a Professora Raposa. '+raposaLine('incentivo'));$('next').onclick=()=>{if(idx<activeQuestions().length-1){idx++;render()}else $('status').textContent='Fim das questões disponíveis desta matéria/edição.'};$('previous').onclick=()=>{if(idx>0){idx--;render()}};
 function showTab(which){['studyView','errorsView','statsView'].forEach(id=>$(id).classList.add('hidden'));$(which).classList.remove('hidden');['studyTab','errorsTab','statsTab'].forEach(id=>$(id).classList.remove('active'));({studyView:'studyTab',errorsView:'errorsTab',statsView:'statsTab'})[which].classList.add('active')}
 function renderErrors(){
  const host=$('errorsList');host.innerHTML='';
