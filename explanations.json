@@ -13710,5 +13710,275 @@
     "vade": "Vade Mecum: Constituição Federal, art. 129, I; Código de Processo Penal, arts. 24 e 29; Código Penal, art. 157.",
     "example": "Relógio roubado é recuperado e devolvido à vítima. Ainda assim, o Ministério Público pode oferecer denúncia por roubo; a devolução não extingue a punibilidade.",
     "status": "Comentário elaborado com base no art. 157 do CP e arts. 24 e 29 do CPP. Gabarito definitivo do 47º EOU, Tipo 1: D."
+  },
+  "47-66": {
+    "title": "Embargos infringentes contra decisão não unânime desfavorável ao réu",
+    "subject": "Direito Penal",
+    "correct": "C",
+    "summary": "Quando a decisão de segunda instância não é unânime e é desfavorável ao réu, cabe embargos infringentes e de nulidade, limitados à matéria objeto da divergência. No caso, o voto vencido favorecia a defesa ao reduzir a pena, e o acórdão manteve a condenação mais gravosa.",
+    "basis": "Código de Processo Penal, art. 609, parágrafo único: quando não for unânime a decisão de segunda instância desfavorável ao réu, admitem-se embargos infringentes e de nulidade, no prazo de dez dias, contados da publicação do acórdão, restritos à matéria divergente.",
+    "correctReason": "A alternativa C está correta. Houve divergência no julgamento da apelação e o voto vencido era favorável ao réu quanto à dosimetria da pena. A defesa deve opor embargos infringentes para buscar prevalência do voto vencido na parte em que houve divergência.",
+    "alternatives": {
+      "A": "INCORRETA. Revisão criminal é ação autônoma de impugnação de condenação transitada em julgado, não o recurso adequado contra acórdão não unânime desfavorável.",
+      "B": "INCORRETA. Agravo em execução é cabível contra decisões do juízo da execução penal, não contra acórdão que julgou apelação.",
+      "C": "CORRETA. O art. 609, parágrafo único, do CPP prevê embargos infringentes e de nulidade contra decisão não unânime desfavorável ao réu, limitados à divergência.",
+      "D": "INCORRETA. Embargos de divergência são recursos destinados à uniformização de jurisprudência em tribunais superiores, não à hipótese descrita."
+    },
+    "trap": "Embargos infringentes exigem decisão não unânime e desfavorável ao réu. O recurso fica limitado ao ponto em que houve voto vencido.",
+    "vade": "Vade Mecum: Código de Processo Penal, art. 609, parágrafo único.",
+    "example": "Tribunal mantém pena de seis anos por maioria, mas o voto vencido reduzia para dois anos. A defesa pode opor embargos infringentes para buscar prevalência do voto minoritário na dosimetria.",
+    "status": "Comentário elaborado com base no art. 609, parágrafo único, do CPP. Gabarito definitivo do 47º EOU, Tipo 1: C."
+  },
+  "47-67": {
+    "title": "Acordo de não persecução penal em crime sem violência com pena mínima inferior a quatro anos",
+    "subject": "Direito Penal",
+    "correct": "B",
+    "summary": "O acordo de não persecução penal pode ser proposto para infração penal sem violência ou grave ameaça e com pena mínima inferior a quatro anos, desde que presentes os demais requisitos do art. 28-A do CPP. A existência de outra investigação em curso, por si só, não impede automaticamente o acordo; é necessário verificar reincidência ou elementos concretos de habitualidade, reiteração ou profissionalismo criminoso.",
+    "basis": "Código de Processo Penal, art. 28-A, caput e § 2º, II e IV: cabimento do ANPP para infração sem violência ou grave ameaça e com pena mínima inferior a quatro anos; impedimentos específicos em caso de reincidência ou elementos de conduta criminal habitual, reiterada ou profissional, e quando cabível transação penal.",
+    "correctReason": "A alternativa B está correta. O delito de receptação de animais tem pena mínima de dois anos e não envolve violência ou grave ameaça. A investigação paralela por tráfico internacional não gera, isoladamente, impedimento automático; o Ministério Público deve avaliar os requisitos e a ausência de elementos concretos de habitualidade ou profissionalismo criminoso.",
+    "alternatives": {
+      "A": "INCORRETA. Suspensão condicional da pena é benefício posterior à condenação, não proposta negocial pré-processual a ser formulada pelo Ministério Público.",
+      "B": "CORRETA. O ANPP é o instituto cabível em tese, pois o crime imputado não envolve violência ou grave ameaça e tem pena mínima inferior a quatro anos, devendo ser verificados os demais requisitos legais.",
+      "C": "INCORRETA. Colaboração premiada é meio de obtenção de prova e acordo distinto, não a solução indicada para a hipótese descrita.",
+      "D": "INCORRETA. Suspensão condicional do processo exige pena mínima igual ou inferior a um ano, nos termos do art. 89 da Lei nº 9.099/1995. O delito do art. 180-A tem pena mínima de dois anos."
+    },
+    "trap": "Não confunda ANPP com suspensão condicional do processo. O ANPP exige pena mínima inferior a quatro anos e ausência de violência ou grave ameaça; a suspensão do processo exige pena mínima igual ou inferior a um ano.",
+    "vade": "Vade Mecum: Código de Processo Penal, art. 28-A, caput e § 2º; Lei nº 9.099/1995, art. 89; Código Penal, art. 180-A.",
+    "example": "Investigado primário responde por crime sem violência com pena mínima de dois anos. Em tese, pode receber proposta de ANPP se confessar formal e circunstancialmente e cumprir os demais requisitos legais.",
+    "status": "Comentário elaborado com base no art. 28-A do CPP. Gabarito definitivo do 47º EOU, Tipo 1: B."
+  },
+  "47-68": {
+    "title": "Princípio da comunhão da prova",
+    "subject": "Direito Penal",
+    "correct": "B",
+    "summary": "Uma vez produzida, a prova passa a pertencer ao processo, e não exclusivamente à parte que a requereu. Por isso, o Ministério Público não pode simplesmente desconsiderar testemunho que arrolou apenas porque o depoimento favoreceu a defesa.",
+    "basis": "Princípio da comunhão ou aquisição da prova, decorrente do sistema acusatório e do contraditório, previsto no art. 5º, LV, da Constituição Federal e refletido no Código de Processo Penal.",
+    "correctReason": "A alternativa B está correta. Júlio foi ouvido como testemunha de acusação, mas seu depoimento favoreceu Cesar. Depois de produzida, a prova integra o processo e pode ser utilizada por qualquer das partes, inclusive pela defesa.",
+    "alternatives": {
+      "A": "INCORRETA. O princípio da oportunidade não explica a impossibilidade de o Ministério Público retirar ou desconsiderar unilateralmente prova já produzida.",
+      "B": "CORRETA. O princípio da comunhão da prova determina que a prova produzida pertence ao processo, independentemente de quem a requereu.",
+      "C": "INCORRETA. A presunção de inocência é garantia fundamental, mas o princípio específico para impedir a desconsideração seletiva da testemunha é a comunhão da prova.",
+      "D": "INCORRETA. A obrigatoriedade da ação penal pública trata do dever de promover a ação quando presentes os requisitos legais, não da utilização de prova já produzida."
+    },
+    "trap": "A prova não pertence à parte que a indicou. Depois de produzida, integra o processo e pode beneficiar qualquer sujeito processual.",
+    "vade": "Vade Mecum: Constituição Federal, art. 5º, LV; Código de Processo Penal, arts. 155 e 156; princípio da comunhão da prova.",
+    "example": "Ministério Público arrola testemunha que, em audiência, confirma a versão defensiva. A defesa pode utilizar o depoimento, ainda que a acusação queira desconsiderá-lo.",
+    "status": "Comentário elaborado com base no contraditório e no princípio da comunhão da prova. Gabarito definitivo do 47º EOU, Tipo 1: B."
+  },
+  "47-69": {
+    "title": "Benefício por incapacidade temporária após acidente de qualquer natureza",
+    "subject": "Direito Previdenciário",
+    "correct": "B",
+    "summary": "O benefício por incapacidade temporária pode ser concedido quando o segurado fica incapacitado para sua atividade habitual por mais de 15 dias consecutivos. A carência de 12 contribuições é dispensada quando a incapacidade decorre de acidente de qualquer natureza ou causa, mesmo que o acidente não tenha relação com o trabalho.",
+    "basis": "Lei nº 8.213/1991, art. 25, I (carência ordinária de 12 contribuições); art. 26, II (dispensa de carência em caso de acidente de qualquer natureza ou causa); art. 59 (incapacidade para o trabalho ou atividade habitual por mais de 15 dias consecutivos).",
+    "correctReason": "A alternativa B está correta. Manuel sofreu acidente esportivo fora do trabalho, mas a lei dispensa carência para incapacidade decorrente de acidente de qualquer natureza ou causa. Como ficará afastado por mais de 15 dias, poderá requerer benefício por incapacidade temporária, desde que comprovados os demais requisitos.",
+    "alternatives": {
+      "A": "INCORRETA. O auxílio-acidente exige sequela permanente que reduza a capacidade para o trabalho habitual e não é benefício devido apenas porque a incapacidade ultrapassa 30 dias.",
+      "B": "CORRETA. O acidente de qualquer natureza dispensa carência para o benefício por incapacidade temporária, conforme art. 26, II, da Lei nº 8.213/1991.",
+      "C": "INCORRETA. Afastamento por um ano não gera presunção automática de incapacidade permanente. É necessária avaliação médico-pericial e impossibilidade de reabilitação para atividade que garanta subsistência.",
+      "D": "INCORRETA. A lei dispensa carência para acidente de qualquer natureza, mesmo sem relação com o trabalho. O acidente esportivo pode gerar benefício previdenciário."
+    },
+    "trap": "A dispensa de carência não se limita a acidente do trabalho. O art. 26, II, fala em acidente de qualquer natureza ou causa.",
+    "vade": "Vade Mecum: Lei nº 8.213/1991, arts. 25, I, 26, II, 42, 59 e 86.",
+    "example": "Segurado sofre acidente esportivo no fim de semana e fica incapaz por mais de 15 dias. Pode receber benefício por incapacidade temporária sem cumprir 12 contribuições, desde que mantenha a qualidade de segurado e comprove a incapacidade.",
+    "status": "Comentário elaborado com base nos arts. 25, 26 e 59 da Lei nº 8.213/1991. Gabarito definitivo do 47º EOU, Tipo 1: B."
+  },
+  "47-70": {
+    "title": "Filiação simultânea ao RPPS e ao RGPS por atividades distintas",
+    "subject": "Direito Previdenciário",
+    "correct": "D",
+    "summary": "O servidor público vinculado a Regime Próprio de Previdência Social não pode filiar-se ao RGPS como segurado facultativo, mas será segurado obrigatório do RGPS se exercer outra atividade remunerada abrangida pelo regime geral, concomitantemente ao cargo público.",
+    "basis": "Lei nº 8.213/1991, art. 11, § 3º (exercício concomitante de atividades abrangidas pelo RGPS); art. 13 (segurado facultativo); Lei nº 8.212/1991, art. 12, § 1º. Constituição Federal, art. 201.",
+    "correctReason": "A alternativa D está correta. Jorge já está coberto pelo RPPS em razão do cargo federal. Se exercer outra atividade remunerada sujeita ao RGPS, será segurado obrigatório desse regime em relação à atividade concomitante, contribuindo para ambos os regimes.",
+    "alternatives": {
+      "A": "INCORRETA. Quem já participa de regime próprio de previdência social não pode filiar-se ao RGPS na condição de segurado facultativo, conforme art. 13 da Lei nº 8.213/1991.",
+      "B": "INCORRETA. A filiação simultânea é possível quando o servidor exerce outra atividade remunerada abrangida pelo RGPS.",
+      "C": "INCORRETA. A condição de empregador doméstico não é a hipótese descrita e não confere, por si, a filiação como segurado obrigatório do RGPS nos termos apresentados.",
+      "D": "CORRETA. O servidor vinculado ao RPPS que exerce atividade remunerada concomitante sujeita ao RGPS também será segurado obrigatório deste último."
+    },
+    "trap": "Servidor vinculado ao RPPS não pode ser segurado facultativo do RGPS, mas pode ser segurado obrigatório se exercer outra atividade remunerada abrangida pelo Regime Geral.",
+    "vade": "Vade Mecum: Constituição Federal, art. 201; Lei nº 8.213/1991, arts. 11, § 3º, e 13; Lei nº 8.212/1991, art. 12, § 1º.",
+    "example": "Servidor federal com RPPS também trabalha como professor contratado por empresa privada. Pela atividade privada, filia-se obrigatoriamente ao RGPS.",
+    "status": "Comentário elaborado com base nas Leis nº 8.213/1991 e 8.212/1991. Gabarito definitivo do 47º EOU, Tipo 1: D."
+  },
+  "47-71": {
+    "title": "Banco de horas por acordo individual escrito: prazo de seis meses",
+    "subject": "Direito do Trabalho",
+    "correct": "A",
+    "summary": "O banco de horas pode ser pactuado por acordo individual escrito, desde que a compensação ocorra no período máximo de seis meses. Se as horas não forem compensadas dentro do prazo, devem ser pagas como extraordinárias, com o adicional legal.",
+    "basis": "CLT, art. 59, § 5º: banco de horas por acordo individual escrito, desde que a compensação ocorra no período máximo de seis meses. Art. 59, § 1º: remuneração da hora extra com adicional mínimo de 50%.",
+    "correctReason": "A alternativa A está correta. A empresa instituiu banco de horas por acordo individual escrito e estipulou prazo de seis meses, em conformidade com o art. 59, § 5º. As horas que não forem compensadas no período devem ser pagas como extras, com o adicional devido.",
+    "alternatives": {
+      "A": "CORRETA. O banco de horas individual escrito é válido se a compensação ocorrer em até seis meses; horas não compensadas devem ser pagas como extras.",
+      "B": "INCORRETA. A CLT permite expressamente banco de horas por acordo individual escrito, com compensação em até seis meses.",
+      "C": "INCORRETA. O prazo máximo de um ano é aplicável ao banco de horas instituído por negociação coletiva, não ao acordo individual escrito.",
+      "D": "INCORRETA. A compensação no mesmo mês corresponde a regime de compensação mensal, não ao banco de horas semestral permitido pelo art. 59, § 5º."
+    },
+    "trap": "Memorize os prazos: acordo individual escrito = até seis meses; acordo ou convenção coletiva = até um ano; acordo individual tácito ou escrito para compensação no mesmo mês.",
+    "vade": "Vade Mecum: CLT, art. 59, §§ 1º, 2º, 5º e 6º.",
+    "example": "Empregado acumula horas extras em banco de horas pactuado individualmente por escrito. Se não houver compensação em até seis meses, a empresa deve pagar o saldo como horas extras.",
+    "status": "Comentário elaborado com base no art. 59 da CLT. Gabarito definitivo do 47º EOU, Tipo 1: A."
+  },
+  "47-72": {
+    "title": "Equiparação salarial e quadro de carreira ainda não vigente",
+    "subject": "Direito do Trabalho",
+    "correct": "D",
+    "summary": "A equiparação salarial exige identidade de função, trabalho de igual valor, mesmo empregador e estabelecimento, além dos limites temporais do art. 461 da CLT. Um quadro de carreira apenas futuro, ainda não implantado, não afasta o direito à equiparação.",
+    "basis": "CLT, art. 461, caput e § 1º (requisitos da equiparação salarial); art. 461, § 2º (exclusão da equiparação quando houver quadro de carreira ou plano de cargos e salários efetivamente adotado).",
+    "correctReason": "A alternativa D está correta. Paula e Carla exercem a mesma função, com igual produtividade e perfeição técnica. A diferença de tempo na função não ultrapassa dois anos e a diferença de tempo de serviço para o empregador não ultrapassa quatro anos. O quadro de carreira ainda não entrou em vigor e não afasta a equiparação.",
+    "alternatives": {
+      "A": "INCORRETA. Joana foi promovida e passou a exercer função distinta, não servindo como paradigma para equiparação com Paula na função de júnior.",
+      "B": "INCORRETA. A contratação de empregada com salário superior para a mesma função pode gerar equiparação se preenchidos os requisitos do art. 461.",
+      "C": "INCORRETA. Um quadro de carreira futuro, ainda não implementado, não afasta a equiparação salarial. É necessário que o plano esteja efetivamente adotado.",
+      "D": "CORRETA. Paula e Carla exercem a mesma função, com igual produtividade e perfeição técnica, e estão dentro dos limites temporais do art. 461, § 1º."
+    },
+    "trap": "Não basta a empresa anunciar que terá quadro de carreira. Para afastar a equiparação, o plano deve estar efetivamente adotado e atender aos requisitos legais.",
+    "vade": "Vade Mecum: CLT, art. 461, caput e §§ 1º a 3º.",
+    "example": "Empregada exerce a mesma função que colega recém-contratada, com produtividade e técnica equivalentes, dentro dos limites de tempo. Um plano de carreira que ainda não entrou em vigor não impede equiparação.",
+    "status": "Comentário elaborado com base no art. 461 da CLT. Gabarito definitivo do 47º EOU, Tipo 1: D."
+  },
+  "47-73": {
+    "title": "Estabilidade provisória da gestante e desconhecimento do empregador",
+    "subject": "Direito do Trabalho",
+    "correct": "B",
+    "summary": "A empregada gestante possui estabilidade provisória desde a confirmação da gravidez até cinco meses após o parto. O desconhecimento do estado gravídico pelo empregador no momento da dispensa não afasta o direito. Se a reintegração for possível dentro do período estabilitário, pode ser determinada; caso contrário, é devida indenização substitutiva.",
+    "basis": "Constituição Federal, ADCT, art. 10, II, b (estabilidade da gestante desde a confirmação da gravidez até cinco meses após o parto); Súmula 244, I e II, do TST (desconhecimento do estado gravídico pelo empregador não afasta o direito; reintegração se ainda vigente a estabilidade, ou indenização substitutiva).",
+    "correctReason": "A alternativa B está correta. Mariana já estava grávida no momento da dispensa. O desconhecimento do empregador é irrelevante para a garantia provisória. Ela tem direito à reintegração se ainda estiver no período de estabilidade, ou à indenização substitutiva correspondente.",
+    "alternatives": {
+      "A": "INCORRETA. A reintegração pode ser devida se ainda estiver em curso o período de estabilidade; a garantia não se limita necessariamente à indenização.",
+      "B": "CORRETA. A estabilidade existe desde a confirmação da gravidez e independe do conhecimento do empregador, cabendo reintegração ou indenização substitutiva conforme o momento.",
+      "C": "INCORRETA. A comunicação prévia por atestado médico não é requisito para a estabilidade. O desconhecimento do empregador não afasta o direito.",
+      "D": "INCORRETA. O desconhecimento do empregador não elimina a estabilidade gestante, conforme Súmula 244, I, do TST."
+    },
+    "trap": "A estabilidade gestante independe de comunicação ou conhecimento do empregador. O que importa é que a gravidez já existia na data da dispensa.",
+    "vade": "Vade Mecum: Constituição Federal, ADCT, art. 10, II, b; Súmula 244 do TST.",
+    "example": "Empregada é dispensada sem saber que estava grávida. Confirmada a gravidez existente na data da dispensa, tem direito à estabilidade, mesmo que o empregador também desconhecesse a situação.",
+    "status": "Comentário elaborado com base no art. 10, II, b, do ADCT e na Súmula 244 do TST. Gabarito definitivo do 47º EOU, Tipo 1: B."
+  },
+  "47-74": {
+    "title": "Desconto salarial por dano causado pelo empregado",
+    "subject": "Direito do Trabalho",
+    "correct": "A",
+    "summary": "A CLT veda descontos salariais, salvo hipóteses legais. Em caso de dano causado pelo empregado, o desconto é lícito se houver dolo ou, no caso de culpa, se essa possibilidade tiver sido previamente acordada. Como não houve dolo nem cláusula contratual autorizando desconto por culpa, a retenção é ilícita.",
+    "basis": "CLT, art. 462, caput e § 1º: ao empregador é vedado efetuar descontos no salário, salvo adiantamentos, dispositivos de lei ou contrato coletivo; em caso de dano causado pelo empregado, o desconto é lícito se essa possibilidade tiver sido acordada ou na ocorrência de dolo do empregado.",
+    "correctReason": "A alternativa A está correta. Mário não agiu com dolo e o contrato não continha previsão expressa permitindo desconto por culpa. A empresa não poderia descontar os prejuízos do salário com base apenas na alegação de imprudência.",
+    "alternatives": {
+      "A": "CORRETA. Sem dolo e sem acordo prévio autorizando desconto por culpa, o desconto salarial é vedado pelo art. 462, § 1º, da CLT.",
+      "B": "INCORRETA. A CLT admite descontos em hipóteses legais e contratuais, inclusive por dano causado pelo empregado quando houver dolo ou previsão contratual para culpa.",
+      "C": "INCORRETA. Se houver dolo, o desconto pode ser efetuado mesmo sem cláusula prévia; se houver culpa, exige-se previsão acordada.",
+      "D": "INCORRETA. A responsabilidade por dano não autoriza desconto automático. É necessário observar os requisitos do art. 462, § 1º."
+    },
+    "trap": "Dano por dolo: desconto permitido. Dano por culpa: só se houver previsão acordada. Sem dolo e sem cláusula, desconto é ilícito.",
+    "vade": "Vade Mecum: CLT, art. 462, caput e § 1º.",
+    "example": "Empregado causa acidente por imprudência e danifica caminhão. Se não houve dolo e o contrato não previa desconto por culpa, o empregador não pode descontar o prejuízo do salário.",
+    "status": "Comentário elaborado com base no art. 462, § 1º, da CLT. Gabarito definitivo do 47º EOU, Tipo 1: A."
+  },
+  "47-75": {
+    "title": "Suspensão disciplinar superior a 30 dias consecutivos",
+    "subject": "Direito do Trabalho",
+    "correct": "D",
+    "summary": "A suspensão disciplinar do empregado por mais de 30 dias consecutivos importa na rescisão injusta do contrato de trabalho. A penalidade de 45 dias ultrapassa o limite legal e não pode ser justificada pelo poder diretivo do empregador.",
+    "basis": "CLT, art. 474: a suspensão do empregado por mais de 30 dias consecutivos importa na rescisão injusta do contrato de trabalho.",
+    "correctReason": "A alternativa D está correta. O empregador aplicou suspensão de 45 dias, ultrapassando o limite máximo de 30 dias consecutivos previsto no art. 474 da CLT. A consequência legal é considerar rescindido injustamente o contrato de trabalho.",
+    "alternatives": {
+      "A": "INCORRETA. O poder disciplinar do empregador está limitado pela lei. A suspensão não pode exceder 30 dias consecutivos.",
+      "B": "INCORRETA. A lei não determina pagamento dos salários do período para validar a suspensão; o excesso de 30 dias gera rescisão injusta do contrato.",
+      "C": "INCORRETA. A CLT não permite suspensão disciplinar por até 90 dias. O limite legal é de 30 dias consecutivos.",
+      "D": "CORRETA. Suspensão superior a 30 dias consecutivos importa em rescisão injusta do contrato, conforme art. 474 da CLT."
+    },
+    "trap": "O limite é objetivo: suspensão disciplinar superior a 30 dias consecutivos gera rescisão injusta. Não existe autorização para 45 ou 90 dias.",
+    "vade": "Vade Mecum: CLT, art. 474.",
+    "example": "Empregador suspende empregado por 45 dias como punição. A suspensão excede o limite legal e produz a consequência prevista no art. 474 da CLT.",
+    "status": "Comentário elaborado com base no art. 474 da CLT. Gabarito definitivo do 47º EOU, Tipo 1: D."
+  },
+  "47-76": {
+    "title": "Homologação judicial de acordo extrajudicial trabalhista",
+    "subject": "Direito do Trabalho",
+    "correct": "A",
+    "summary": "A homologação de acordo extrajudicial trabalhista é requerida por petição conjunta das partes, cada uma representada por advogado distinto. O juiz pode designar audiência e analisa a validade e a legalidade do ajuste, não estando obrigado a homologá-lo integralmente.",
+    "basis": "CLT, arts. 855-B a 855-E. O art. 855-B exige petição conjunta e representação por advogados distintos, vedada a representação de ambas as partes pelo mesmo advogado. O art. 855-D autoriza o juiz a analisar o acordo e designar audiência se entender necessário.",
+    "correctReason": "A alternativa A está correta. As partes devem apresentar petição conjunta ao Juízo competente. O juiz analisará o acordo e poderá designar audiência se entender necessário, proferindo decisão sobre a homologação.",
+    "alternatives": {
+      "A": "CORRETA. O procedimento exige petição conjunta, advogados distintos e permite ao juiz designar audiência se considerar necessário, conforme arts. 855-B e 855-D da CLT.",
+      "B": "INCORRETA. A CLT prevê expressamente o procedimento de homologação de acordo extrajudicial nos arts. 855-B a 855-E.",
+      "C": "INCORRETA. A lei prevê a possibilidade de audiência, que pode ser designada pelo juiz se entender necessário, conforme art. 855-D.",
+      "D": "INCORRETA. O juiz não é obrigado a homologar o acordo e pode verificar sua validade, legalidade e eventual vício de vontade."
+    },
+    "trap": "Acordo extrajudicial trabalhista: petição conjunta, advogados distintos e homologação judicial não automática. O juiz pode marcar audiência e controlar a legalidade.",
+    "vade": "Vade Mecum: CLT, arts. 855-B, 855-C, 855-D e 855-E.",
+    "example": "Empregado e empregador negociam acordo após a rescisão. Apresentam petição conjunta, cada qual com seu advogado; o juiz pode designar audiência e decidir se homologa.",
+    "status": "Comentário elaborado com base nos arts. 855-B a 855-E da CLT. Gabarito definitivo do 47º EOU, Tipo 1: A."
+  },
+  "47-77": {
+    "title": "Competência da Justiça do Trabalho para verbas, danos morais e PLR",
+    "subject": "Direito do Trabalho",
+    "correct": "B",
+    "summary": "Compete à Justiça do Trabalho julgar ações oriundas da relação de trabalho, incluindo verbas rescisórias, indenização por danos morais decorrentes do vínculo e controvérsias sobre participação nos lucros ou resultados pactuada na relação empregatícia.",
+    "basis": "Constituição Federal, art. 114, I (ações oriundas da relação de trabalho) e VI (ações de indenização por dano moral ou patrimonial decorrentes da relação de trabalho); Lei nº 10.101/2000 (participação nos lucros ou resultados).",
+    "correctReason": "A alternativa B está correta. Todos os pedidos de Joana decorrem da relação de emprego: verbas rescisórias, assédio sexual no ambiente de trabalho e validade do acordo de PLR. A competência é da Justiça do Trabalho, conforme art. 114 da Constituição.",
+    "alternatives": {
+      "A": "INCORRETA. A Justiça do Trabalho não se limita às verbas rescisórias; também julga danos morais decorrentes do vínculo e controvérsias sobre PLR.",
+      "B": "CORRETA. Todos os pedidos decorrem da relação de trabalho e estão abrangidos pela competência do art. 114 da Constituição.",
+      "C": "INCORRETA. A controvérsia sobre PLR pactuada no contrato de trabalho também decorre da relação laboral e é julgada pela Justiça do Trabalho.",
+      "D": "INCORRETA. A indenização por dano moral decorrente de assédio no ambiente de trabalho é expressamente abrangida pelo art. 114, VI, da Constituição."
+    },
+    "trap": "A Justiça do Trabalho julga não apenas salários e verbas rescisórias, mas também danos morais decorrentes do trabalho e controvérsias sobre PLR vinculada ao contrato.",
+    "vade": "Vade Mecum: Constituição Federal, art. 114, I e VI; Lei nº 10.101/2000.",
+    "example": "Empregada ajuíza ação sobre verbas rescisórias, assédio sexual e pagamento de PLR previsto no contrato. Todos os pedidos podem ser julgados pela Justiça do Trabalho.",
+    "status": "Comentário elaborado com base no art. 114 da Constituição Federal e Lei nº 10.101/2000. Gabarito definitivo do 47º EOU, Tipo 1: B."
+  },
+  "47-78": {
+    "title": "Preparo do recurso ordinário trabalhista: custas e depósito recursal",
+    "subject": "Direito do Trabalho",
+    "correct": "D",
+    "summary": "A empresa condenada em sentença trabalhista, não beneficiária de isenção ou gratuidade, deve recolher custas processuais e depósito recursal nos valores e prazos legais para que o recurso ordinário seja conhecido. A falta de preparo regular pode gerar deserção.",
+    "basis": "CLT, arts. 789 (custas), 899 (depósito recursal) e 895, I (recurso ordinário). Súmula 128 do TST (depósito recursal como pressuposto de admissibilidade, observadas as hipóteses legais de redução ou isenção).",
+    "correctReason": "A alternativa D está correta. A sociedade empresária não está em recuperação judicial, falência ou gratuidade e não se enquadra em hipótese de isenção. Deve recolher custas e depósito recursal integralmente, dentro dos limites e prazos legais, sob pena de deserção.",
+    "alternatives": {
+      "A": "INCORRETA. O depósito recursal é exigível também na fase de conhecimento, como garantia do juízo para admissibilidade do recurso ordinário.",
+      "B": "INCORRETA. O valor da condenação ser inferior a 100 salários mínimos não gera isenção automática do depósito recursal.",
+      "C": "INCORRETA. A CLT não prevê parcelamento unilateral do depósito recursal em seis vezes por dificuldade financeira.",
+      "D": "CORRETA. Sem hipótese de isenção ou redução, a empresa deve recolher custas e depósito recursal de forma regular, sob pena de deserção."
+    },
+    "trap": "Depósito recursal é pressuposto de admissibilidade na fase de conhecimento. Não confunda com garantia na execução nem com o valor da condenação.",
+    "vade": "Vade Mecum: CLT, arts. 789, 895 e 899; Súmula 128 do TST.",
+    "example": "Empresa condenada em R$ 80 mil interpõe recurso ordinário. Deve recolher custas e depósito recursal nos valores legais, respeitando os limites atualizados do TST.",
+    "status": "Comentário elaborado com base nos arts. 789, 895 e 899 da CLT e Súmula 128 do TST. Gabarito definitivo do 47º EOU, Tipo 1: D."
+  },
+  "47-79": {
+    "title": "Recurso adesivo no processo do trabalho",
+    "subject": "Direito do Trabalho",
+    "correct": "C",
+    "summary": "O recurso adesivo é admitido no processo do trabalho e pode ser interposto no prazo das contrarrazões ao recurso principal. Ele é subordinado ao recurso principal e permite que a parte que não recorreu no prazo original impugne capítulo da sentença que lhe foi desfavorável.",
+    "basis": "CPC, art. 997, §§ 1º e 2º, aplicado subsidiariamente ao processo do trabalho por força do art. 769 da CLT; Súmula 283 do TST (cabimento do recurso adesivo no processo do trabalho).",
+    "correctReason": "A alternativa C está correta. A microempresa interpôs recurso ordinário e Paulo foi intimado para contrarrazoar. Nesse prazo, pode apresentar recurso ordinário adesivo para discutir o adicional de insalubridade, observada a subordinação ao recurso principal.",
+    "alternatives": {
+      "A": "INCORRETA. Embargos de declaração não servem para rediscutir mérito ou reabrir prazo recursal para atacar capítulo da sentença.",
+      "B": "INCORRETA. Recurso de revista não é interposto diretamente contra sentença de primeiro grau; exige decisão de TRT em recurso ordinário e pressupostos próprios.",
+      "C": "CORRETA. O recurso adesivo é admitido no processo do trabalho e pode ser interposto no prazo das contrarrazões, conforme Súmula 283 do TST e art. 997 do CPC.",
+      "D": "INCORRETA. A perda do prazo do recurso ordinário principal não impede recurso adesivo quando a parte contrária interpõe recurso e abre prazo para resposta."
+    },
+    "trap": "O recurso adesivo é interposto no prazo das contrarrazões e segue a sorte do recurso principal. A Súmula 283 do TST admite expressamente essa modalidade no processo do trabalho.",
+    "vade": "Vade Mecum: CLT, art. 769; CPC, art. 997, §§ 1º e 2º; Súmula 283 do TST.",
+    "example": "Empresa interpõe recurso ordinário. O empregado, que não recorreu no prazo inicial, pode apresentar recurso adesivo no prazo das contrarrazões para questionar capítulo em que perdeu.",
+    "status": "Comentário elaborado com base no art. 997 do CPC e Súmula 283 do TST. Gabarito definitivo do 47º EOU, Tipo 1: C."
+  },
+  "47-80": {
+    "title": "Ação de cumprimento de sentença normativa",
+    "subject": "Direito do Trabalho",
+    "correct": "A",
+    "summary": "A sentença normativa proferida em dissídio coletivo estabelece condições de trabalho que devem ser observadas pelos integrantes das categorias abrangidas. O empregado individualmente ou o sindicato pode ajuizar ação de cumprimento para exigir a observância das obrigações, sem necessidade de assistência sindical individual.",
+    "basis": "CLT, art. 872, parágrafo único: quando os empregadores deixarem de satisfazer o pagamento de salários ou o cumprimento de condições estabelecidas em sentença normativa, poderão os empregados ou seus sindicatos, independentemente de outorga de poderes de seus associados, apresentar reclamação à Vara do Trabalho para cumprimento da decisão.",
+    "correctReason": "A alternativa A está correta. O empregado individualmente ou o sindicato da categoria pode ajuizar ação de cumprimento para exigir os reajustes e condições fixados na sentença normativa. O empregado não precisa de assistência sindical para propor a ação.",
+    "alternatives": {
+      "A": "CORRETA. O art. 872, parágrafo único, da CLT permite que empregados ou sindicatos ajuízem ação de cumprimento para exigir as condições estabelecidas em sentença normativa.",
+      "B": "INCORRETA. A sentença normativa produz efeitos obrigatórios para as categorias abrangidas e pode ser exigida judicialmente por ação de cumprimento.",
+      "C": "INCORRETA. A ação de cumprimento é justamente o instrumento processual destinado a exigir as obrigações previstas em sentença normativa; não é necessária apenas uma reclamação individual genérica.",
+      "D": "INCORRETA. O sindicato não possui legitimidade exclusiva. A CLT permite que o próprio empregado ajuíze ação de cumprimento."
+    },
+    "trap": "A ação de cumprimento pode ser ajuizada pelo empregado individualmente ou pelo sindicato. Não é exclusiva da entidade sindical.",
+    "vade": "Vade Mecum: CLT, art. 872, parágrafo único; Constituição Federal, art. 114.",
+    "example": "Empresa não paga reajuste previsto em sentença normativa. O empregado pode ajuizar ação de cumprimento individualmente, sem depender de assistência do sindicato.",
+    "status": "Comentário elaborado com base no art. 872, parágrafo único, da CLT. Gabarito definitivo do 47º EOU, Tipo 1: A."
   }
 }
