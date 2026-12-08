@@ -11442,5 +11442,23 @@
     "vade": "Vade Mecum: Constituição Federal → art. 231, caput e §§ 1º, 2º, 4º e 6º; art. 232. Jurisprudência: STF, RE 1.017.365/SC, Tema 1.031 da repercussão geral.",
     "example": "Imagine uma comunidade que foi expulsa de seu território tradicional antes de 1988 e permaneceu impedida de retornar. A data de 5/10/1988, isoladamente, não encerra a discussão: devem ser investigados os vínculos tradicionais com a terra, conforme os critérios constitucionais e as provas pertinentes. A comunidade pode participar do processo judicial em defesa de seus direitos.",
     "status": "Fundamentação individualizada incluída. Gabarito B conferido no cadastro; revisar atualização jurisprudencial específica antes da liberação final da prova."
+  },
+  "46-18": {
+    "title": "Hierarquia dos tratados internacionais de direitos humanos anteriores à EC 45/2004",
+    "subject": "Direito Constitucional e Direitos Humanos",
+    "correct": "D",
+    "summary": "Segundo a jurisprudência consolidada do STF, os tratados internacionais de direitos humanos incorporados pelo rito comum, inclusive os internalizados antes da EC 45/2004, possuem status supralegal: ficam abaixo da Constituição, mas acima das leis ordinárias. Se aprovados pelo rito qualificado do art. 5º, § 3º, da Constituição, equivalem a emendas constitucionais.",
+    "basis": "Constituição Federal, art. 5º, §§ 2º e 3º. STF, RE 466.343/SP, Tribunal Pleno, julgamento em 3/12/2008; RE 349.703/RS; HC 87.585/TO; Súmula Vinculante 25.",
+    "correctReason": "A alternativa D está correta. O STF firmou que os tratados de direitos humanos incorporados pelo procedimento legislativo comum — inclusive os que ingressaram antes da EC 45/2004 — têm hierarquia supralegal. Isso significa que não se sobrepõem à Constituição, mas prevalecem sobre a legislação infraconstitucional conflitante. A EC 45/2004 acrescentou o § 3º ao art. 5º, permitindo que tratados de direitos humanos aprovados, em cada Casa do Congresso, em dois turnos, por três quintos dos votos, tenham equivalência às emendas constitucionais. O tratado anterior, aprovado pelo rito comum, não recebeu automaticamente esse status constitucional.",
+    "alternatives": {
+      "A": "INCORRETA. Não permanecem com status de lei ordinária. O STF superou essa compreensão para os tratados internacionais de direitos humanos incorporados pelo rito comum e reconheceu sua posição supralegal, acima das leis e abaixo da Constituição.",
+      "B": "INCORRETA. Supraconstitucionalidade significaria que o tratado estaria acima da própria Constituição. Não é essa a posição adotada pelo STF. A Corte reconhece hierarquia supralegal, isto é, intermediária entre a Constituição e a legislação ordinária.",
+      "C": "INCORRETA. O art. 5º, § 2º, reconhece a abertura do catálogo de direitos fundamentais, mas não atribui automaticamente status constitucional formal a todo tratado de direitos humanos. Para equivalência a emenda constitucional, exige-se o rito do § 3º.",
+      "D": "CORRETA. Os tratados de direitos humanos aprovados pelo rito comum, inclusive antes da EC 45/2004, possuem status supralegal conforme a orientação firmada pelo STF no RE 466.343/SP."
+    },
+    "trap": "Não confunda os três níveis: tratado comum = lei ordinária; tratado de direitos humanos aprovado pelo rito comum = supralegal; tratado de direitos humanos aprovado pelo rito do art. 5º, § 3º = equivalente a emenda constitucional. Supralegal não significa supraconstitucional.",
+    "vade": "Vade Mecum: Constituição Federal → art. 5º, §§ 2º e 3º. Jurisprudência para revisão: STF, RE 466.343/SP e Súmula Vinculante 25.",
+    "example": "O Pacto de São José da Costa Rica foi incorporado pelo rito comum. Por isso, segundo o STF, tem status supralegal. Foi essa hierarquia que levou ao afastamento da legislação infraconstitucional que permitia a prisão civil do depositário infiel, consolidado na Súmula Vinculante 25.",
+    "status": "Fundamentação individualizada incluída. Gabarito D conferido no cadastro. Entendimento respaldado pela jurisprudência oficial do STF."
   }
 }
