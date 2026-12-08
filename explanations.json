@@ -11928,5 +11928,149 @@
     "vade": "Vade Mecum: Código Civil, arts. 682, II, e 689. Verifique também os poderes especiais para alienação previstos no art. 661, § 1º.",
     "example": "Uma mãe outorga procuração para o filho vender seu imóvel, mas posteriormente é interditada. O mandato se extingue pela regra do art. 682, II, e o filho não pode continuar a venda com base na procuração antiga.",
     "status": "Comentário elaborado com base no art. 682, II, do Código Civil. Gabarito definitivo do 46º EOU, Tipo 1: B."
+  },
+  "46-43": {
+    "title": "Hipóteses legais de internação de adolescente",
+    "subject": "ECA",
+    "correct": "D",
+    "summary": "A internação é a medida socioeducativa mais gravosa e somente pode ser aplicada nas hipóteses taxativas do art. 122 do ECA: ato infracional com violência ou grave ameaça à pessoa, reiteração no cometimento de outras infrações graves ou descumprimento reiterado e injustificável de medida anteriormente imposta. O furto simples narrado não se enquadra nessas hipóteses.",
+    "basis": "Estatuto da Criança e do Adolescente, art. 122, I a III e § 2º. A internação não será aplicada havendo outra medida adequada.",
+    "correctReason": "A alternativa D está correta. Enzo praticou ato infracional análogo a furto simples, sem violência ou grave ameaça. Além disso, é sua primeira passagem, não havendo reiteração em infrações graves. Não está presente nenhuma das hipóteses do art. 122 do ECA para internação.",
+    "alternatives": {
+      "A": "INCORRETA. A advertência pode ser aplicada quando presentes os requisitos do art. 115 do ECA; a primariedade não a impede.",
+      "B": "INCORRETA. A internação não pode ser escolhida com base em juízo genérico de afastamento do meio criminoso. Ela depende das hipóteses taxativas do art. 122.",
+      "C": "INCORRETA. A semiliberdade não decorre automaticamente da prática de furto. A medida deve ser individualizada segundo as circunstâncias e os critérios do ECA.",
+      "D": "CORRETA. Furto simples, sem violência ou grave ameaça e sem reiteração em infrações graves, não autoriza internação nas hipóteses do art. 122."
+    },
+    "trap": "Não basta o ato infracional ser grave em termos patrimoniais ou envolver valor elevado. A internação exige uma das situações taxativas do art. 122 do ECA.",
+    "vade": "Vade Mecum: ECA, arts. 112, 115 e 122.",
+    "example": "Adolescente primário que pratica furto sem violência não pode receber internação apenas para afastá-lo do convívio social; devem ser consideradas medidas adequadas menos gravosas.",
+    "status": "Comentário elaborado com base no art. 122 do ECA. Gabarito definitivo do 46º EOU, Tipo 1: D."
+  },
+  "46-44": {
+    "title": "Trabalho noturno do adolescente entre 22h e 5h",
+    "subject": "ECA",
+    "correct": "C",
+    "summary": "O adolescente de 17 anos pode trabalhar, mas está sujeito às proteções especiais do trabalho do menor de 18 anos. O ECA proíbe expressamente o trabalho noturno entre 22h de um dia e 5h do dia seguinte.",
+    "basis": "Estatuto da Criança e do Adolescente, arts. 60 a 67, especialmente art. 67, I (vedação do trabalho noturno entre 22h e 5h). Constituição Federal, art. 7º, XXXIII (proibição de trabalho noturno, perigoso ou insalubre a menores de 18 anos).",
+    "correctReason": "A alternativa C está correta. Matheus, por ter 17 anos, pode ingressar no mercado de trabalho, mas não pode exercer a atividade no horário proposto, que abrange a madrugada e está integralmente dentro do período legalmente proibido.",
+    "alternatives": {
+      "A": "INCORRETA. A adolescência não elimina as restrições constitucionais e legais ao trabalho de menores de 18 anos.",
+      "B": "INCORRETA. O adolescente pode trabalhar a partir da idade mínima constitucional e legal, observadas as restrições protetivas. Não é necessário completar 18 anos para todo trabalho.",
+      "C": "CORRETA. O art. 67, I, do ECA proíbe o trabalho noturno entre 22h e 5h para adolescentes.",
+      "D": "INCORRETA. A frequência escolar não afasta a proibição específica do trabalho noturno. A vedação é objetiva."
+    },
+    "trap": "O adolescente de 16 ou 17 anos pode trabalhar, mas não em horário noturno, perigoso ou insalubre. A regra de 22h às 5h não admite flexibilização por autorização dos pais.",
+    "vade": "Vade Mecum: Constituição Federal, art. 7º, XXXIII; ECA, arts. 60, 67, I, e 69.",
+    "example": "Um jovem de 17 anos pode trabalhar em supermercado durante o dia, mas não pode ser escalado para abastecer prateleiras entre meia-noite e 4h.",
+    "status": "Comentário elaborado com base no art. 67, I, do ECA e no art. 7º, XXXIII, da Constituição. Gabarito definitivo do 46º EOU, Tipo 1: C."
+  },
+  "46-45": {
+    "title": "Ausência injustificada de credor na audiência de superendividamento",
+    "subject": "Direito do Consumidor",
+    "correct": "B",
+    "summary": "No processo de repactuação de dívidas por superendividamento, o não comparecimento injustificado do credor, ou de procurador com poderes especiais e plenos para transigir, acarreta suspensão da exigibilidade do débito e interrupção dos encargos da mora. Se o valor for certo e conhecido, pode haver sujeição compulsória ao plano.",
+    "basis": "Código de Defesa do Consumidor, art. 104-A, caput e § 2º, incluído pela Lei nº 14.181/2021.",
+    "correctReason": "A alternativa B está correta. O banco faltou injustificadamente à audiência conciliatória. A consequência legal expressa é a interrupção dos encargos da mora, além da suspensão da exigibilidade do débito e, se presentes os requisitos legais, sujeição compulsória ao plano de pagamento.",
+    "alternatives": {
+      "A": "INCORRETA. A ausência do credor não provoca vencimento antecipado da dívida do consumidor. O CDC prevê consequências protetivas ao devedor superendividado.",
+      "B": "CORRETA. O art. 104-A, § 2º, prevê expressamente a interrupção dos encargos da mora e a suspensão da exigibilidade do débito.",
+      "C": "INCORRETA. A consequência legal não é simplesmente liberar o credor para cobrar individualmente, mas aplicar as medidas previstas no § 2º do art. 104-A.",
+      "D": "INCORRETA. A sujeição compulsória ao plano depende de o montante devido ser certo e conhecido pelo consumidor; não ocorre automaticamente em qualquer situação. A alternativa B indica a consequência direta e incondicionada prevista no dispositivo."
+    },
+    "trap": "Leia o § 2º com atenção: suspensão da exigibilidade, interrupção dos encargos da mora e possível sujeição compulsória ao plano, se o valor for certo e conhecido.",
+    "vade": "Vade Mecum: Código de Defesa do Consumidor, art. 104-A, especialmente § 2º; Lei nº 14.181/2021.",
+    "example": "Se o banco é intimado e, sem justificativa, não comparece à audiência de repactuação, os encargos de mora de seu crédito são interrompidos nos termos do CDC.",
+    "status": "Comentário elaborado com base no art. 104-A, § 2º, do CDC. Gabarito definitivo do 46º EOU, Tipo 1: B."
+  },
+  "46-46": {
+    "title": "Débito automático do pagamento mínimo da fatura de cartão de crédito",
+    "subject": "Direito do Consumidor",
+    "correct": "D",
+    "summary": "Cartão de crédito e conta-corrente são contratos distintos. O banco somente pode debitar automaticamente o pagamento mínimo da fatura inadimplida se houver autorização contratual expressa, clara e destacada do consumidor.",
+    "basis": "Código de Defesa do Consumidor, arts. 6º, III, e 46 (dever de informação e conhecimento prévio das cláusulas). STJ, Quarta Turma, julgamento divulgado em 22/06/2021: não é abusiva a cláusula que autoriza o débito automático do valor mínimo da fatura em atraso, desde que exista previsão contratual.",
+    "correctReason": "A alternativa D está correta. A existência de conta-corrente e cartão no mesmo banco não permite compensação automática sem autorização. O débito do mínimo da fatura depende de cláusula contratual expressa e adequadamente informada ao consumidor.",
+    "alternatives": {
+      "A": "INCORRETA. O banco não pode debitar o valor integral da fatura sem autorização contratual apenas porque transcorreu determinado prazo e houve notificação.",
+      "B": "INCORRETA. A existência de relação bancária única não elimina a autonomia dos contratos de conta-corrente e cartão de crédito nem dispensa autorização.",
+      "C": "INCORRETA. A existência de saldo e a notificação não substituem a autorização contratual expressa para o débito automático.",
+      "D": "CORRETA. O débito do pagamento mínimo só é permitido quando houver previsão expressa, clara e destacada no contrato celebrado com a instituição financeira."
+    },
+    "trap": "Não confunda ser correntista do banco com autorizar o débito de qualquer obrigação. A autorização para pagamento mínimo da fatura deve constar claramente do contrato.",
+    "vade": "Vade Mecum: Código de Defesa do Consumidor, arts. 6º, III, e 46. STJ, Quarta Turma, notícia institucional de 22/06/2021 sobre débito automático do valor mínimo da fatura.",
+    "example": "A cliente possui conta e cartão no mesmo banco, mas o contrato do cartão não autoriza o débito automático. O banco não pode retirar unilateralmente o valor mínimo da fatura da conta.",
+    "status": "Comentário elaborado com base no CDC e no entendimento divulgado pelo STJ em 22/06/2021. Gabarito definitivo do 46º EOU, Tipo 1: D."
+  },
+  "46-47": {
+    "title": "Interrupção da prescrição cambial pelo protesto da nota promissória",
+    "subject": "Direito Empresarial",
+    "correct": "A",
+    "summary": "A pretensão executiva contra o emitente da nota promissória prescreve em três anos contados do vencimento, por aplicação da Lei Uniforme de Genebra. O protesto cambial é causa interruptiva da prescrição. Como o protesto foi realizado antes do término do prazo trienal, a execução ainda pode ser proposta.",
+    "basis": "Decreto nº 57.663/1966 (Lei Uniforme de Genebra), arts. 70, 71, 77 e 78: prazo prescricional de três anos para a ação contra o obrigado principal, aplicável à nota promissória; a interrupção produz efeitos em relação à pessoa contra quem foi realizada. Código Civil, art. 202, III (protesto cambial como causa de interrupção da prescrição).",
+    "correctReason": "A alternativa A está correta. O vencimento ocorreu em 19/12/2021 e o protesto foi lavrado em dezembro de 2023, antes de completados três anos. O protesto interrompeu a prescrição em relação ao emitente, permitindo a execução dentro do novo prazo aplicável.",
+    "alternatives": {
+      "A": "CORRETA. O protesto cambial interrompe a prescrição, nos termos do art. 202, III, do Código Civil. Foi realizado antes de transcorridos três anos do vencimento.",
+      "B": "INCORRETA. O prazo de cinco anos não é o prazo da ação cambial executiva contra o emitente da nota promissória. Aplica-se o prazo trienal da Lei Uniforme de Genebra.",
+      "C": "INCORRETA. O prazo trienal é aplicável, mas não se consumou porque o protesto ocorreu antes de seu término e interrompeu a prescrição.",
+      "D": "INCORRETA. A nota promissória não perde automaticamente a força executiva pela falta de apresentação no primeiro dia útil após o vencimento, e o protesto foi realizado dentro do prazo prescricional."
+    },
+    "trap": "O prazo da execução cambial da nota promissória contra o emitente é de três anos, não cinco. Lembre que o protesto cambial pode interromper a prescrição, observados os efeitos subjetivos da interrupção.",
+    "vade": "Vade Mecum: Decreto nº 57.663/1966, arts. 70, 71, 77 e 78; Código Civil, art. 202, III.",
+    "example": "Nota promissória vencida em 19/12/2021 e protestada em dezembro de 2023: o protesto ocorre antes de completar o prazo trienal e interrompe a prescrição em relação ao emitente.",
+    "status": "Comentário elaborado com base na Lei Uniforme de Genebra e no art. 202, III, do Código Civil. Gabarito definitivo do 46º EOU, Tipo 1: A."
+  },
+  "46-48": {
+    "title": "Depósito elisivo no pedido de falência",
+    "subject": "Direito Empresarial",
+    "correct": "B",
+    "summary": "No pedido de falência fundado em impontualidade injustificada ou execução frustrada, o devedor pode realizar depósito elisivo no prazo da contestação. O depósito deve corresponder ao total do crédito, acrescido de correção monetária, juros e honorários advocatícios.",
+    "basis": "Lei nº 11.101/2005, art. 98, caput e parágrafo único. Nos pedidos baseados nos incisos I e II do art. 94, o devedor pode depositar, no prazo da contestação, o total do crédito com correção monetária, juros e honorários.",
+    "correctReason": "A alternativa B está correta. O depósito elisivo deve ser integral e incluir os acessórios expressamente previstos no art. 98, parágrafo único, da Lei de Falências: correção monetária, juros e honorários advocatícios.",
+    "alternatives": {
+      "A": "INCORRETA. O prazo não é de quinze dias. O depósito deve ser realizado no prazo da contestação, que é de dez dias, conforme art. 98, caput.",
+      "B": "CORRETA. O depósito elisivo compreende o total do crédito, correção monetária, juros e honorários advocatícios.",
+      "C": "INCORRETA. O depósito elisivo não suspende o processo pelo prazo descrito; sua finalidade é impedir a decretação da falência se preenchidos os requisitos legais.",
+      "D": "INCORRETA. A lei prevê depósito em dinheiro do valor integral, e não substituição por caução real ou fidejussória no prazo de cinco dias."
+    },
+    "trap": "O depósito elisivo deve ser integral e tempestivo. Não basta depositar apenas o principal ou oferecer garantia em substituição ao dinheiro.",
+    "vade": "Vade Mecum: Lei nº 11.101/2005, arts. 94 e 98, especialmente parágrafo único.",
+    "example": "Uma empresa citada em pedido de falência por impontualidade pode evitar a decretação da falência mediante depósito, no prazo de contestação, de todo o crédito atualizado, juros e honorários.",
+    "status": "Comentário elaborado com base no art. 98, parágrafo único, da Lei nº 11.101/2005. Gabarito definitivo do 46º EOU, Tipo 1: B."
+  },
+  "46-49": {
+    "title": "Impedimento ao registro de marca por conflito com título de estabelecimento anterior",
+    "subject": "Direito Empresarial",
+    "correct": "C",
+    "summary": "A Lei de Propriedade Industrial impede o registro de marca que reproduza ou imite elemento característico ou diferenciador de título de estabelecimento de terceiro, quando houver possibilidade de confusão ou associação. O uso anterior do título de estabelecimento pode ser protegido mesmo sem registro como marca no INPI.",
+    "basis": "Lei nº 9.279/1996, art. 124, V: não são registráveis como marca a reprodução ou imitação de elemento característico ou diferenciador de título de estabelecimento ou nome de empresa de terceiros, suscetível de causar confusão ou associação.",
+    "correctReason": "A alternativa C está correta. O título de estabelecimento Pancadão é anterior e identifica estabelecimento que atua no mesmo contexto comercial e geográfico. O registro da marca com o mesmo sinal pode gerar confusão ou associação entre os estabelecimentos e os produtos, incidindo a proibição do art. 124, V, da LPI.",
+    "alternatives": {
+      "A": "INCORRETA. A lei protege elemento característico de título de estabelecimento anterior quando a reprodução for suscetível de causar confusão ou associação.",
+      "B": "INCORRETA. A proteção do título de estabelecimento não depende exclusivamente de registro como marca no INPI. O art. 124, V, protege o sinal distintivo anterior nas condições legais.",
+      "C": "CORRETA. A reprodução de elemento característico de título de estabelecimento de terceiro, com possibilidade de confusão ou associação, impede o registro como marca.",
+      "D": "INCORRETA. A proteção não decorre automaticamente de prioridade nacional pela inscrição do empresário na Junta Comercial. O fundamento é a proibição específica do art. 124, V, e a possibilidade de confusão ou associação."
+    },
+    "trap": "Não confunda registro de marca com proteção do título de estabelecimento. A ausência de registro no INPI não torna livre a reprodução de sinal distintivo anterior quando houver risco de confusão.",
+    "vade": "Vade Mecum: Lei nº 9.279/1996, art. 124, V; Código Civil, art. 1.155 (nome empresarial), para distinção conceitual.",
+    "example": "Um bar utiliza há anos o nome Pancadão e uma empresa tenta registrar o mesmo sinal para alimentos vendidos na mesma região. Se houver risco de associação ou confusão, o registro pode ser impedido pelo art. 124, V, da LPI.",
+    "status": "Comentário elaborado com base no art. 124, V, da Lei nº 9.279/1996. Gabarito definitivo do 46º EOU, Tipo 1: C."
+  },
+  "46-50": {
+    "title": "Conceito legal de empresário",
+    "subject": "Direito Empresarial",
+    "correct": "C",
+    "summary": "O Código Civil adota o conceito de empresário como aquele que exerce profissionalmente atividade econômica organizada para a produção ou circulação de bens ou serviços. O conceito não se limita aos antigos atos de comércio e inclui a prestação de serviços quando presentes os elementos legais.",
+    "basis": "Código Civil, art. 966, caput: considera-se empresário quem exerce profissionalmente atividade econômica organizada para a produção ou circulação de bens ou de serviços. Parágrafo único: exclui, em regra, o exercício de profissão intelectual, salvo quando constituir elemento de empresa.",
+    "correctReason": "A alternativa C está correta porque reproduz o conceito do art. 966, caput, do Código Civil. A atividade deve ser econômica, organizada e exercida profissionalmente, podendo ter por objeto a produção ou circulação de bens ou serviços.",
+    "alternatives": {
+      "A": "INCORRETA. O conceito atual não se limita aos atos de comércio e inclui expressamente a produção ou circulação de serviços.",
+      "B": "INCORRETA. O profissional intelectual pode ser considerado empresário quando o exercício da profissão constituir elemento de empresa, conforme exceção do parágrafo único do art. 966.",
+      "C": "CORRETA. Reproduz o conceito legal de empresário previsto no art. 966, caput, do Código Civil.",
+      "D": "INCORRETA. A inscrição no Registro Público de Empresas Mercantis é obrigatória antes do início da atividade, conforme art. 967, mas não é elemento conceitual suficiente para caracterizar empresário. O conceito decorre do exercício profissional de atividade econômica organizada."
+    },
+    "trap": "A banca costuma cobrar a diferença entre o conceito material do art. 966 e a obrigação de inscrição do art. 967. Inscrição não substitui os elementos da atividade empresarial.",
+    "vade": "Vade Mecum: Código Civil, arts. 966 e 967.",
+    "example": "Uma empresa que organiza capital, trabalho e insumos para fabricar roupas exerce atividade econômica organizada e se enquadra no conceito de empresário.",
+    "status": "Comentário elaborado com base nos arts. 966 e 967 do Código Civil. Gabarito definitivo do 46º EOU, Tipo 1: C."
   }
 }
