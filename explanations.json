@@ -12720,5 +12720,149 @@
     "vade": "Vade Mecum: Lei nº 8.906/1994, art. 10, §§ 1º e 2º.",
     "example": "Advogado inscrito na Paraíba atua em quatro processos no Rio Grande do Norte durante o ano. Não precisa de inscrição suplementar, pois não ultrapassou cinco causas naquela Seccional.",
     "status": "Comentário elaborado com base no art. 10, § 2º, do Estatuto da Advocacia. Gabarito definitivo do 47º EOU, Tipo 1: B."
+  },
+  "47-9": {
+    "title": "Jusnaturalismo e positivismo jurídico: validade e justiça",
+    "subject": "Filosofia do Direito",
+    "correct": "D",
+    "summary": "O jusnaturalismo sustenta a existência de direitos e princípios anteriores e superiores ao direito posto, que podem servir de parâmetro crítico para avaliar leis injustas. O positivismo jurídico, em sua formulação clássica, distingue a validade jurídica da norma de sua avaliação moral.",
+    "basis": "Fundamentos teóricos do jusnaturalismo (direito natural como parâmetro superior ao direito positivo) e do positivismo jurídico (validade aferida a partir de critérios de produção e pertencimento ao sistema jurídico, sem identificação necessária com a moral).",
+    "correctReason": "A alternativa D está correta. O jusnaturalismo admite direitos anteriores ao Estado e ao direito positivo, que podem fundamentar a crítica de leis injustas. O positivismo clássico, por sua vez, separa a questão da validade jurídica da avaliação moral do conteúdo da norma.",
+    "alternatives": {
+      "A": "INCORRETA. A afirmação descreve uma posição próxima ao positivismo jurídico, não ao jusnaturalismo, que admite critérios de justiça superiores ao direito posto.",
+      "B": "INCORRETA. As correntes não concordam que a validade dependa exclusivamente do procedimento legislativo. O jusnaturalismo também considera a conformidade com princípios de direito natural.",
+      "C": "INCORRETA. A alternativa atribui ao positivismo jurídico a exigência de conformidade moral universal, critério que não integra sua concepção clássica de validade.",
+      "D": "CORRETA. O jusnaturalismo reconhece direitos anteriores e superiores ao direito positivo; o positivismo clássico distingue validade jurídica e mérito moral da norma."
+    },
+    "trap": "A pegadinha é inverter as correntes: jusnaturalismo conecta direito e justiça natural; positivismo clássico separa a validade da norma de sua avaliação moral.",
+    "vade": "Material de Filosofia do Direito: jusnaturalismo, positivismo jurídico e distinção entre validade, eficácia e justiça da norma.",
+    "example": "Uma lei pode ter sido aprovada conforme o procedimento legislativo, mas ser considerada profundamente injusta. O jusnaturalista pode criticá-la com base em direitos naturais; o positivista clássico analisa sua validade segundo os critérios do sistema jurídico.",
+    "status": "Comentário elaborado com base nas concepções clássicas de jusnaturalismo e positivismo jurídico. Gabarito definitivo do 47º EOU, Tipo 1: D."
+  },
+  "47-10": {
+    "title": "Rousseau e a vontade geral como expressão do interesse comum",
+    "subject": "Filosofia do Direito",
+    "correct": "C",
+    "summary": "Em Rousseau, a vontade geral não é a simples soma das vontades particulares nem se confunde necessariamente com a vontade da maioria. Ela se orienta ao interesse comum. Por isso, a lei deve ser geral e abstrata, sem se dirigir a destinatários individualizados ou favorecer interesses setoriais.",
+    "basis": "Jean-Jacques Rousseau, O Contrato Social, Livro II, especialmente capítulos sobre a vontade geral e a lei. A lei é expressão da vontade geral e possui generalidade quanto à origem e ao objeto.",
+    "correctReason": "A alternativa C está correta. Como a vontade geral visa ao bem comum, a lei deve ter caráter geral e abstrato, não podendo ser instrumento para privilegiar pessoas determinadas ou interesses particulares.",
+    "alternatives": {
+      "A": "INCORRETA. A vontade geral não legitima normas particularizadas voltadas a destinatários determinados, pois a lei deve conservar a generalidade.",
+      "B": "INCORRETA. A vontade geral não se confunde com a vontade da maioria nem com a prevalência de interesses predominantes. O critério é o interesse comum.",
+      "C": "CORRETA. A vontade geral, por buscar o interesse comum, exige generalidade e abstração das leis, incompatíveis com normas voltadas a destinatários determinados ou interesses setoriais.",
+      "D": "INCORRETA. A vontade geral não é simplesmente a vontade da maioria formalmente aprovada. A legitimidade depende de sua orientação ao bem comum."
+    },
+    "trap": "Não confunda vontade geral com vontade de todos ou vontade da maioria. Para Rousseau, a vontade geral busca o interesse comum e fundamenta leis gerais.",
+    "vade": "Material de Filosofia do Direito: Rousseau, O Contrato Social, Livro II, capítulos sobre a vontade geral e a lei.",
+    "example": "Uma lei que concede benefício individual a um grupo específico por interesse particular não expressa necessariamente a vontade geral, ainda que tenha sido aprovada pela maioria.",
+    "status": "Comentário elaborado com base em O Contrato Social, de Jean-Jacques Rousseau. Gabarito definitivo do 47º EOU, Tipo 1: C."
+  },
+  "47-11": {
+    "title": "Iniciativa legislativa para criação de Varas Judiciárias estaduais",
+    "subject": "Direito Constitucional",
+    "correct": "C",
+    "summary": "A criação de novas Varas Judiciárias integra a organização e a divisão judiciárias. A Constituição atribui ao Tribunal de Justiça a iniciativa legislativa sobre a alteração da organização e da divisão judiciárias, não cabendo ao Governador iniciar o projeto de lei descrito.",
+    "basis": "Constituição Federal, art. 96, II, especialmente alínea d: compete privativamente aos Tribunais propor ao Poder Legislativo a alteração da organização e da divisão judiciárias. Constituição do Estado e legislação local devem observar essa reserva de iniciativa.",
+    "correctReason": "A alternativa C está correta. A criação de novas Varas Judiciárias modifica a organização e a divisão judiciárias. A iniciativa do projeto é privativa do Tribunal de Justiça, nos termos do art. 96, II, d, da Constituição Federal. O Governador não poderia deflagrar o processo legislativo nessa matéria.",
+    "alternatives": {
+      "A": "INCORRETA. A necessidade de ampliar o acesso à Justiça não altera a reserva constitucional de iniciativa do Tribunal de Justiça.",
+      "B": "INCORRETA. Não basta que o Tribunal de Justiça concorde previamente com projeto iniciado pelo Governador. A iniciativa deve partir do próprio Tribunal.",
+      "C": "CORRETA. A criação de Varas Judiciárias integra a organização e divisão judiciárias, matéria de iniciativa privativa do Tribunal de Justiça.",
+      "D": "INCORRETA. A iniciativa não é de qualquer parlamentar; a Constituição reserva a iniciativa ao Tribunal de Justiça."
+    },
+    "trap": "Em questões sobre criação de cargos, órgãos e Varas do Judiciário, verifique a iniciativa reservada ao próprio Tribunal. Não confunda iniciativa do Executivo com sanção posterior.",
+    "vade": "Vade Mecum: Constituição Federal, art. 96, II, especialmente alínea d; art. 125, § 1º.",
+    "example": "Se o Estado pretende criar novas Varas em uma comarca, o projeto de lei deve partir do Tribunal de Justiça, cabendo à Assembleia Legislativa deliberar sobre a proposta.",
+    "status": "Comentário elaborado com base no art. 96, II, d, da Constituição Federal. Gabarito definitivo do 47º EOU, Tipo 1: C."
+  },
+  "47-12": {
+    "title": "Intervenção estadual no Município por descumprimento do mínimo em educação",
+    "subject": "Direito Constitucional",
+    "correct": "A",
+    "summary": "A Constituição autoriza a intervenção do Estado em Município quando não tiver sido aplicado o mínimo exigido da receita municipal na manutenção e desenvolvimento do ensino e nas ações e serviços públicos de saúde. Nessa hipótese, a intervenção é decretada pelo Governador, sem necessidade de prévia autorização judicial.",
+    "basis": "Constituição Federal, art. 35, III: o Estado não intervirá em seus Municípios, exceto quando não tiver sido aplicado o mínimo exigido da receita municipal na manutenção e desenvolvimento do ensino e nas ações e serviços públicos de saúde. Art. 36 disciplina a decretação e o controle da intervenção.",
+    "correctReason": "A alternativa A está correta. O desvio de recursos do FUNDEB e o descumprimento do mínimo constitucional de aplicação em educação configuram hipótese do art. 35, III, da Constituição. A intervenção pode ser decretada pelo Governador, observados os procedimentos constitucionais, sem depender de ação judicial prévia.",
+    "alternatives": {
+      "A": "CORRETA. O art. 35, III, autoriza a intervenção estadual quando o Município deixa de aplicar o mínimo exigido em educação e saúde. A hipótese não exige prévia autorização judicial.",
+      "B": "INCORRETA. A Constituição não condiciona essa hipótese ao ajuizamento de ação civil pública e a uma decisão judicial confirmatória.",
+      "C": "INCORRETA. A autorização prévia do Tribunal de Justiça não é requisito para a hipótese do art. 35, III. O procedimento judicial previsto no art. 36 refere-se a outras hipóteses de intervenção.",
+      "D": "INCORRETA. A Constituição não exige aprovação prévia da Assembleia Legislativa para decretar a intervenção nessa hipótese; devem ser observadas as regras constitucionais de controle e apreciação."
+    },
+    "trap": "Diferencie as hipóteses de intervenção municipal. O descumprimento dos mínimos constitucionais de educação e saúde está no art. 35, III, e não depende de ação interventiva judicial.",
+    "vade": "Vade Mecum: Constituição Federal, arts. 35, III, e 36.",
+    "example": "Se o Município deixa de aplicar o mínimo constitucional em manutenção e desenvolvimento do ensino, o Estado pode decretar intervenção para assegurar o cumprimento da Constituição.",
+    "status": "Comentário elaborado com base nos arts. 35, III, e 36 da Constituição Federal. Gabarito definitivo do 47º EOU, Tipo 1: A."
+  },
+  "47-13": {
+    "title": "Recepção de lei pré-constitucional pela Constituição de 1988",
+    "subject": "Direito Constitucional",
+    "correct": "D",
+    "summary": "A recepção de normas anteriores à Constituição de 1988 depende de compatibilidade material com a nova Constituição. Não se exige compatibilidade formal com o novo processo legislativo, pois a norma é recepcionada com o status que a Constituição atual atribui à matéria.",
+    "basis": "Teoria da recepção constitucional, conforme jurisprudência do STF. A compatibilidade exigida é material; a forma e o procedimento legislativo são analisados à luz do ordenamento vigente quando a norma foi editada, sem impedir sua recepção por diferença formal superveniente.",
+    "correctReason": "A alternativa D está correta. A lei foi editada em 1985, sob a Constituição anterior. Para verificar se foi recepcionada em 1988, examina-se sua compatibilidade material com o novo texto constitucional, e não a compatibilidade formal ou procedimental com as regras atuais.",
+    "alternatives": {
+      "A": "INCORRETA. A compatibilidade formal com o processo legislativo da Constituição de 1988 não é requisito de recepção de norma anterior.",
+      "B": "INCORRETA. A recepção não exige compatibilidade simultânea formal e material com a Constituição nova; o critério decisivo é a compatibilidade material.",
+      "C": "INCORRETA. A recepção não é automática e necessária. A norma anterior deixa de ser recepcionada se seu conteúdo contrariar a nova Constituição.",
+      "D": "CORRETA. A recepção de norma pré-constitucional exige compatibilidade material com a Constituição de 1988, não compatibilidade formal ou procedimental."
+    },
+    "trap": "Na recepção, memorize: compatibilidade material, não formal. Se o conteúdo contrariar a nova Constituição, a norma não é recepcionada, ainda que tenha sido válida quando editada.",
+    "vade": "Vade Mecum: Constituição Federal de 1988; teoria da recepção constitucional e jurisprudência do STF sobre normas pré-constitucionais.",
+    "example": "Uma lei de 1985 editada como lei ordinária pode ser recepcionada com força de lei complementar pela Constituição de 1988, se seu conteúdo for materialmente compatível e a nova Constituição exigir lei complementar para a matéria.",
+    "status": "Comentário elaborado com base na teoria da recepção constitucional e na jurisprudência do STF. Gabarito definitivo do 47º EOU, Tipo 1: D."
+  },
+  "47-14": {
+    "title": "Medida provisória não pode disciplinar direito eleitoral",
+    "subject": "Direito Constitucional",
+    "correct": "C",
+    "summary": "A Constituição veda expressamente a edição de medidas provisórias sobre determinadas matérias, entre elas direitos políticos, partidos políticos e direito eleitoral. Assim, o Presidente não pode criar novas hipóteses de inelegibilidade por medida provisória, ainda que alegue relevância e urgência.",
+    "basis": "Constituição Federal, art. 62, § 1º, I, a: é vedada a edição de medidas provisórias sobre nacionalidade, cidadania, direitos políticos, partidos políticos e direito eleitoral. Art. 14, § 9º, disciplina a lei complementar sobre outras hipóteses de inelegibilidade.",
+    "correctReason": "A alternativa C está correta. Inelegibilidade integra o campo dos direitos políticos e do direito eleitoral. O art. 62, § 1º, I, a, proíbe expressamente o uso de medida provisória para disciplinar essa matéria, independentemente da relevância ou urgência.",
+    "alternatives": {
+      "A": "INCORRETA. O vício não depende do calendário eleitoral; a Constituição proíbe a medida provisória sobre direito eleitoral em razão da matéria.",
+      "B": "INCORRETA. Os pressupostos de relevância e urgência não afastam as vedações materiais do art. 62, § 1º.",
+      "C": "CORRETA. A Constituição impede medida provisória sobre direitos políticos e direito eleitoral, matérias que abrangem as hipóteses de inelegibilidade.",
+      "D": "INCORRETA. A Constituição não esgota todas as hipóteses de inelegibilidade; o art. 14, § 9º, prevê disciplina por lei complementar. O problema é o uso de medida provisória, não a impossibilidade de legislação posterior adequada."
+    },
+    "trap": "Mesmo quando há relevância e urgência, a medida provisória não pode tratar das matérias vedadas no art. 62, § 1º. Direito eleitoral e direitos políticos estão expressamente na lista.",
+    "vade": "Vade Mecum: Constituição Federal, arts. 14, § 9º, e 62, § 1º, I, a.",
+    "example": "O Presidente não pode editar medida provisória para criar nova hipótese de inelegibilidade. A matéria deve observar o instrumento legislativo constitucionalmente adequado.",
+    "status": "Comentário elaborado com base nos arts. 14, § 9º, e 62, § 1º, I, a, da Constituição Federal. Gabarito definitivo do 47º EOU, Tipo 1: C."
+  },
+  "47-15": {
+    "title": "Competência legislativa sobre desapropriação e indenização prévia",
+    "subject": "Direito Constitucional",
+    "correct": "C",
+    "summary": "Compete privativamente à União legislar sobre desapropriação. Além disso, a desapropriação por necessidade ou utilidade pública, ou por interesse social, exige justa e prévia indenização em dinheiro, ressalvadas as hipóteses constitucionais específicas. A lei municipal descrita viola ambos os parâmetros.",
+    "basis": "Constituição Federal, art. 22, II (competência privativa da União para legislar sobre desapropriação); art. 5º, XXIV (desapropriação mediante justa e prévia indenização em dinheiro, ressalvados os casos previstos na Constituição).",
+    "correctReason": "A alternativa C está correta. O Município não pode criar hipótese própria de desapropriação, pois a matéria é de competência legislativa privativa da União. A previsão de indenização somente após o trânsito em julgado também contraria a exigência constitucional de indenização prévia, justa e em dinheiro.",
+    "alternatives": {
+      "A": "INCORRETA. Embora a indenização deva ser prévia, a matéria não pode ser disciplinada pelo Município, pois a competência legislativa é privativa da União.",
+      "B": "INCORRETA. A questão não se resolve apenas pela demonstração de reiteração dos ilícitos. Há vício de competência legislativa e violação ao regime constitucional de indenização.",
+      "C": "CORRETA. A lei municipal invade competência privativa da União para legislar sobre desapropriação e prevê indenização posterior, em desconformidade com o art. 5º, XXIV.",
+      "D": "INCORRETA. A finalidade de segurança urbana não autoriza o Município a legislar sobre desapropriação nem afasta a garantia constitucional de indenização prévia."
+    },
+    "trap": "Em desapropriação, verifique dois pontos: competência legislativa da União (art. 22, II) e garantia de justa e prévia indenização (art. 5º, XXIV).",
+    "vade": "Vade Mecum: Constituição Federal, arts. 5º, XXIV, e 22, II; Decreto-Lei nº 3.365/1941.",
+    "example": "Município não pode criar por lei própria nova hipótese de desapropriação e determinar que o proprietário só receba após o fim do processo. A matéria é regida pela legislação federal e pela garantia constitucional.",
+    "status": "Comentário elaborado com base nos arts. 5º, XXIV, e 22, II, da Constituição Federal. Gabarito definitivo do 47º EOU, Tipo 1: C."
+  },
+  "47-16": {
+    "title": "Extradição de brasileiro naturalizado por crime comum anterior à naturalização",
+    "subject": "Direito Constitucional",
+    "correct": "A",
+    "summary": "O brasileiro naturalizado pode ser extraditado em duas hipóteses constitucionais: crime comum praticado antes da naturalização ou comprovado envolvimento com tráfico ilícito de entorpecentes e drogas afins, na forma da lei. O caso descreve crime comum anterior à naturalização.",
+    "basis": "Constituição Federal, art. 5º, LI: nenhum brasileiro será extraditado, salvo o naturalizado, em caso de crime comum praticado antes da naturalização ou de comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins, na forma da lei.",
+    "correctReason": "A alternativa A está correta. Antônio é brasileiro naturalizado, mas o crime comum imputado teria sido praticado antes da conclusão do processo de naturalização. Essa é uma das exceções expressas do art. 5º, LI, da Constituição, permitindo a análise e eventual deferimento do pedido de extradição.",
+    "alternatives": {
+      "A": "CORRETA. O art. 5º, LI, autoriza a extradição do brasileiro naturalizado por crime comum praticado antes da naturalização.",
+      "B": "INCORRETA. A naturalização não impede a extradição por crime comum anterior à aquisição da nacionalidade brasileira.",
+      "C": "INCORRETA. O tráfico de drogas é uma hipótese autônoma de extradição do naturalizado, mas não é a única. Também se admite extradição por crime comum anterior à naturalização.",
+      "D": "INCORRETA. A gravidade do delito não é o critério constitucional decisivo. O momento da prática do crime em relação à naturalização é relevante."
+    },
+    "trap": "Memorize as duas exceções do art. 5º, LI: crime comum anterior à naturalização; ou comprovado envolvimento com tráfico ilícito de drogas, na forma da lei.",
+    "vade": "Vade Mecum: Constituição Federal, art. 5º, LI; Lei nº 13.445/2017 (Lei de Migração), dispositivos sobre extradição.",
+    "example": "Pessoa naturalizada brasileira pode ser extraditada por crime comum praticado antes da naturalização, desde que observados os demais requisitos constitucionais e legais do pedido.",
+    "status": "Comentário elaborado com base no art. 5º, LI, da Constituição Federal. Gabarito definitivo do 47º EOU, Tipo 1: A."
   }
 }
