@@ -11784,5 +11784,149 @@
     "vade": "Vade Mecum: Lei nº 9.784/1999, arts. 11 a 15, especialmente art. 13, II, e art. 14, §§ 2º e 3º.",
     "example": "Um ministério pode delegar atribuições administrativas a outro órgão não subordinado, mas não pode transferir a ele a competência para julgar recurso administrativo quando incide a vedação do art. 13, II.",
     "status": "Comentário elaborado com base nos arts. 12, 13 e 14 da Lei nº 9.784/1999. Gabarito definitivo do 46º EOU, Tipo 1: A."
+  },
+  "46-35": {
+    "title": "Cobrança pelo uso de recursos hídricos e princípio do usuário-pagador",
+    "subject": "Direito Ambiental",
+    "correct": "C",
+    "summary": "A cobrança pelo uso de água não depende da ocorrência de dano ambiental. É instrumento de gestão que reconhece a água como bem econômico, incentiva o uso racional e atribui ao usuário um custo pelo uso privativo do recurso natural.",
+    "basis": "Lei nº 9.433/1997, arts. 19 a 22. O art. 19 estabelece os objetivos da cobrança pelo uso dos recursos hídricos: reconhecer a água como bem econômico, indicar seu valor real e obter recursos para financiar programas e intervenções previstos nos planos de recursos hídricos. Art. 20: são cobrados os usos sujeitos a outorga.",
+    "correctReason": "A alternativa C está correta. O empreendedor deve pagar pelo uso da água com fundamento no princípio do usuário-pagador. A cobrança não é indenização por dano nem depende de prova de poluição; decorre da utilização de recurso hídrico sujeito a outorga.",
+    "alternatives": {
+      "A": "INCORRETA. A cobrança não depende de dano ambiental efetivo. O uso de recurso hídrico sujeito a outorga pode ser cobrado independentemente de dano.",
+      "B": "INCORRETA. A cobrança pelo uso da água não é antecipação de indenização por dano futuro. Trata-se de instrumento de gestão e aplicação do princípio do usuário-pagador.",
+      "C": "CORRETA. O usuário que utiliza privativamente recurso hídrico deve contribuir financeiramente, nos termos da Lei nº 9.433/1997, como expressão do princípio do usuário-pagador.",
+      "D": "INCORRETA. A cobrança não depende de perícia, dano efetivo ou demonstração de nexo causal. Esses elementos dizem respeito à responsabilidade civil ambiental, não à cobrança pelo uso regular da água."
+    },
+    "trap": "Não confunda usuário-pagador com poluidor-pagador. O primeiro está relacionado ao uso de recurso ambiental, ainda que lícito; o segundo, à responsabilização de quem causa poluição ou degradação.",
+    "vade": "Vade Mecum: Lei nº 9.433/1997, arts. 19, 20, 21 e 22; Constituição Federal, art. 225.",
+    "example": "Uma indústria que capta água subterrânea para seu processo produtivo pode estar sujeita à cobrança pelo volume utilizado, mesmo que cumpra as normas ambientais e não cause dano.",
+    "status": "Comentário elaborado com base na Lei nº 9.433/1997. Gabarito definitivo do 46º EOU, Tipo 1: C."
+  },
+  "46-36": {
+    "title": "Área de Proteção Ambiental: propriedade privada e visitação",
+    "subject": "Direito Ambiental",
+    "correct": "A",
+    "summary": "A Área de Proteção Ambiental (APA) é unidade de conservação de uso sustentável e pode abranger terras públicas ou privadas. Quando a área está sob domínio privado, cabe ao proprietário estabelecer as condições para pesquisa e visitação pública, respeitadas as exigências e restrições legais.",
+    "basis": "Lei nº 9.985/2000, art. 15, caput e §§ 1º a 4º. A APA pode ser constituída por terras públicas ou privadas; nas áreas sob propriedade privada, o § 4º atribui ao proprietário a definição das condições para pesquisa e visitação pública, observadas as restrições legais.",
+    "correctReason": "A alternativa A está correta. Como a propriedade de Adélia está dentro de uma APA e permanece privada, é a proprietária quem estabelece as condições para pesquisa e visitação pública, sempre dentro dos limites legais e das regras ambientais aplicáveis.",
+    "alternatives": {
+      "A": "CORRETA. O art. 15, § 4º, da Lei nº 9.985/2000 atribui ao proprietário da área privada inserida em APA a definição das condições para pesquisa e visitação pública, respeitadas as exigências legais.",
+      "B": "INCORRETA. A APA pode ser criada por ato do Poder Público, não exclusivamente por lei. A Lei do SNUC não exige lei formal para a criação de APA.",
+      "C": "INCORRETA. A APA pode abranger propriedades privadas; a inclusão em APA não gera, por si só, dever de desapropriação.",
+      "D": "INCORRETA. A APA integra o grupo das unidades de uso sustentável, e não o de proteção integral. A classificação está no art. 14, I, combinado com o art. 7º, § 2º, da Lei nº 9.985/2000."
+    },
+    "trap": "Atenção à diferença entre APA e unidades de proteção integral. A APA admite terras privadas e não implica desapropriação automática.",
+    "vade": "Vade Mecum: Lei nº 9.985/2000, arts. 7º, § 2º, 14, I, e 15, especialmente § 4º.",
+    "example": "Uma propriedade rural particular incluída em APA continua privada. O proprietário pode estabelecer regras de visitação e pesquisa, desde que respeite a legislação ambiental e as restrições da unidade.",
+    "status": "Comentário elaborado com base na Lei nº 9.985/2000. Gabarito definitivo do 46º EOU, Tipo 1: A."
+  },
+  "46-37": {
+    "title": "Emancipação pelo casamento e capacidade civil",
+    "subject": "Direito Civil",
+    "correct": "A",
+    "summary": "O casamento válido emancipa o menor de 18 anos, fazendo cessar a incapacidade civil. Já a simples matrícula ou frequência em curso superior não é causa legal de emancipação.",
+    "basis": "Código Civil, art. 5º, caput: a menoridade cessa aos 18 anos completos. Parágrafo único, II: cessa a incapacidade pelo casamento. As demais hipóteses de emancipação estão previstas nos incisos do mesmo parágrafo.",
+    "correctReason": "A alternativa A está correta. Clarice, aos 17 anos, casou-se com autorização dos pais e, por força do art. 5º, parágrafo único, II, do Código Civil, tornou-se civilmente capaz. Maria permanece relativamente incapaz enquanto menor de 18 anos, pois ingressar em universidade não emancipa.",
+    "alternatives": {
+      "A": "CORRETA. O casamento é causa legal de emancipação, conforme art. 5º, parágrafo único, II, do Código Civil.",
+      "B": "INCORRETA. A colação de grau em curso superior pode ser causa de emancipação, mas a mera matrícula ou frequência no ensino superior não é suficiente.",
+      "C": "INCORRETA. Clarice não permanece relativamente incapaz: foi emancipada pelo casamento.",
+      "D": "INCORRETA. Menores entre 16 e 18 anos são relativamente incapazes, conforme art. 4º, I, do Código Civil. Absolutamente incapazes são apenas os menores de 16 anos, nos termos do art. 3º."
+    },
+    "trap": "A FGV troca matrícula por colação de grau. O Código Civil prevê como causa de emancipação a colação de grau em curso de ensino superior, não o simples ingresso ou frequência.",
+    "vade": "Vade Mecum: Código Civil, arts. 3º, 4º, I, e 5º, parágrafo único, II e IV.",
+    "example": "Uma pessoa de 17 anos que se casa validamente é emancipada. Outra pessoa da mesma idade que apenas começa a faculdade continua relativamente incapaz, salvo outra causa legal de emancipação.",
+    "status": "Comentário elaborado com base nos arts. 3º, 4º e 5º do Código Civil. Gabarito definitivo do 46º EOU, Tipo 1: A."
+  },
+  "46-38": {
+    "title": "Separação obrigatória de bens: idade e causa suspensiva",
+    "subject": "Direito Civil",
+    "correct": "D",
+    "summary": "Joaquim tem 71 anos, hipótese em que o Código Civil prevê separação obrigatória de bens. Além disso, a falta de partilha do casamento anterior, quando há filhos, configura causa suspensiva do casamento e também conduz à imposição do regime de separação legal, salvo afastamento nos termos permitidos pela lei.",
+    "basis": "Código Civil, art. 1.641, II (pessoa maior de 70 anos); arts. 1.523, I, e 1.641, I (causa suspensiva relacionada à falta de partilha do casamento anterior). A interpretação do art. 1.641, II, deve considerar o entendimento do STF no Tema 1.236 sobre possibilidade de afastamento da obrigatoriedade por manifestação expressa em escritura pública.",
+    "correctReason": "A alternativa D está correta no caso apresentado. Joaquim tem mais de 70 anos e não há notícia de manifestação expressa em escritura pública afastando a regra legal. Soma-se a isso a ausência de partilha do casamento anterior, que também constitui causa suspensiva. Assim, a orientação é o regime de separação obrigatória de bens.",
+    "alternatives": {
+      "A": "INCORRETA. A separação convencional é escolhida pelos nubentes por pacto antenupcial; o enunciado trata de hipótese legal de separação obrigatória, na ausência de manifestação válida para afastá-la.",
+      "B": "INCORRETA. A autonomia privada não permite escolher livremente qualquer regime quando incide causa legal de separação obrigatória, ressalvada a possibilidade reconhecida pelo STF para maiores de 70 anos mediante manifestação expressa em escritura pública.",
+      "C": "INCORRETA. A comunhão parcial não é o regime imposto pela lei nas hipóteses de separação obrigatória descritas no enunciado.",
+      "D": "CORRETA. O art. 1.641, II, prevê separação obrigatória para pessoa maior de 70 anos; a falta de partilha do casamento anterior também é causa suspensiva relevante, nos termos dos arts. 1.523, I, e 1.641, I."
+    },
+    "trap": "Atenção à redação atual do art. 1.641, II, após o STF no Tema 1.236: pessoas maiores de 70 anos podem afastar a separação legal por manifestação expressa em escritura pública. O enunciado não informa essa escolha.",
+    "vade": "Vade Mecum: Código Civil, arts. 1.523, I, e 1.641, I e II. STF, Tema 1.236 da repercussão geral.",
+    "example": "Uma pessoa de 72 anos que pretende casar sem escritura pública expressa afastando a separação legal permanece submetida ao regime obrigatório previsto no Código Civil.",
+    "status": "Comentário elaborado com base no Código Civil e na orientação do STF no Tema 1.236. Gabarito definitivo do 46º EOU, Tipo 1: D."
+  },
+  "46-39": {
+    "title": "Legitimidade do Ministério Público para ação de indignidade",
+    "subject": "Direito Civil",
+    "correct": "B",
+    "summary": "O Código Civil prevê que o Ministério Público tem legitimidade para demandar a exclusão do herdeiro ou legatário por indignidade quando a causa for a prática de homicídio doloso ou tentativa contra o autor da herança, seu cônjuge, companheiro, ascendente ou descendente. A hipótese narrada envolve homicídio doloso dos pais pelo herdeiro.",
+    "basis": "Código Civil, art. 1.814, I (causa de indignidade por homicídio doloso ou tentativa); art. 1.815, caput e § 2º (declaração judicial e legitimidade do Ministério Público na hipótese do inciso I do art. 1.814). Lei nº 13.532/2017.",
+    "correctReason": "A alternativa B está correta. Lucas praticou homicídio doloso contra os autores da herança, situação enquadrada no art. 1.814, I. Nessa hipótese, o art. 1.815, § 2º, confere legitimidade ao Ministério Público para ajuizar a ação de exclusão, protegendo também os interesses do herdeiro menor.",
+    "alternatives": {
+      "A": "INCORRETA. Mateus não precisa aguardar a maioridade para que a exclusão seja buscada judicialmente. A lei confere legitimidade ao Ministério Público na hipótese de homicídio doloso.",
+      "B": "CORRETA. O Ministério Público tem legitimidade expressa no art. 1.815, § 2º, do Código Civil, quando a indignidade se funda no art. 1.814, I.",
+      "C": "INCORRETA. Ricardo não detém legitimidade exclusiva. A lei confere legitimidade própria ao Ministério Público nessa hipótese.",
+      "D": "INCORRETA. A exclusão por indignidade depende de declaração judicial e não fica condicionada à concordância do tutor, especialmente diante da legitimidade legal do Ministério Público."
+    },
+    "trap": "A legitimidade do Ministério Público não existe para toda e qualquer causa de indignidade: o art. 1.815, § 2º, faz remissão específica à hipótese do art. 1.814, I.",
+    "vade": "Vade Mecum: Código Civil, arts. 1.814, I, e 1.815, § 2º; Lei nº 13.532/2017.",
+    "example": "Se um herdeiro mata dolosamente o autor da herança, o Ministério Público pode propor ação para excluí-lo da sucessão, ainda que outro herdeiro seja menor e seu tutor não queira agir.",
+    "status": "Comentário elaborado com base nos arts. 1.814, I, e 1.815, § 2º, do Código Civil. Gabarito definitivo do 46º EOU, Tipo 1: B."
+  },
+  "46-40": {
+    "title": "Forma pública na compra e venda de imóvel de alto valor e conversão do negócio",
+    "subject": "Direito Civil",
+    "correct": "B",
+    "summary": "A transferência de direito real sobre imóvel de valor superior a 30 vezes o maior salário mínimo exige escritura pública, salvo exceção legal. O instrumento particular apresentado não atende à forma essencial e o negócio é nulo; contudo, pode ser convertido em promessa de compra e venda se preencher os requisitos desse outro negócio.",
+    "basis": "Código Civil, art. 108 (escritura pública essencial para negócios que transfiram direitos reais sobre imóveis de valor superior a 30 salários mínimos); art. 166, IV (nulidade por falta da forma prescrita); art. 170 (conversão do negócio jurídico nulo quando contiver os requisitos de outro negócio).",
+    "correctReason": "A alternativa B está correta. O imóvel vale R$ 2 milhões, valor superior ao limite do art. 108 do Código Civil. A compra e venda definitiva celebrada por instrumento particular é nula por vício de forma. Porém, o instrumento pode ser aproveitado como promessa de compra e venda se contiver os requisitos desse negócio e essa conversão corresponder à finalidade das partes.",
+    "alternatives": {
+      "A": "INCORRETA. A presença de duas testemunhas não substitui a escritura pública exigida pelo art. 108 do Código Civil para negócio que transfere direito real sobre imóvel acima do limite legal.",
+      "B": "CORRETA. O negócio é nulo por falta de forma essencial, mas pode ser convertido em promessa de compra e venda, conforme art. 170 do Código Civil.",
+      "C": "INCORRETA. O vício gera nulidade, não anulabilidade. Negócio nulo não se convalida pelo decurso do tempo.",
+      "D": "INCORRETA. Reconhecimento de firmas não supre a exigência de escritura pública nem transforma negócio nulo em válido. A solução possível é a conversão, nos termos do art. 170, se presentes os requisitos."
+    },
+    "trap": "Duas testemunhas podem conferir força executiva ao documento particular em certas situações, mas não substituem a escritura pública exigida para validade do negócio imobiliário.",
+    "vade": "Vade Mecum: Código Civil, arts. 108, 166, IV, 169 e 170.",
+    "example": "As partes assinam contrato particular de compra e venda de imóvel de valor muito superior a 30 salários mínimos. O instrumento não transfere validamente o direito real, mas pode valer como promessa de compra e venda se preenchidos os requisitos legais.",
+    "status": "Comentário elaborado com base nos arts. 108, 166, IV, e 170 do Código Civil. Gabarito definitivo do 46º EOU, Tipo 1: B."
+  },
+  "46-41": {
+    "title": "Direito de preempção convencional e efeitos da venda a terceiro",
+    "subject": "Direito Civil",
+    "correct": "A",
+    "summary": "Na preempção convencional, o vendedor que não é avisado da intenção de revenda não tem, em regra, direito de recuperar o imóvel do terceiro adquirente. O comprador que desrespeita o dever de comunicar o preço e as vantagens oferecidas responde por perdas e danos; o adquirente só responde solidariamente se agir de má-fé.",
+    "basis": "Código Civil, arts. 513 a 520, especialmente art. 518: o comprador responde por perdas e danos se alienar a coisa sem dar ao vendedor ciência do preço e das vantagens oferecidas; o adquirente responde solidariamente se tiver procedido de má-fé.",
+    "correctReason": "A alternativa A está correta. Clara descumpriu a obrigação de comunicar Eduardo sobre a proposta e permitir o exercício da preferência. Contudo, como Flávio não tinha conhecimento da cláusula e não agiu de má-fé, Eduardo não pode haver o imóvel para si. Pode exigir perdas e danos de Clara, se demonstrar o prejuízo.",
+    "alternatives": {
+      "A": "CORRETA. O art. 518 prevê perdas e danos contra o comprador que desrespeita a preempção. O adquirente só responde solidariamente se agir de má-fé.",
+      "B": "INCORRETA. A lei exige comunicação pelo comprador ao vendedor para que este exerça a preferência; a notificação posterior ou unilateral ao terceiro não substitui o procedimento legal.",
+      "C": "INCORRETA. A falta de ciência do adquirente não extingue o direito contratual de preferência contra o comprador; ela afasta, em princípio, a responsabilidade solidária do terceiro de boa-fé.",
+      "D": "INCORRETA. O prazo de 180 dias mencionado no Código Civil refere-se à coisa móvel. Para imóvel, o prazo máximo convencionado é de dois anos, e o art. 518 não concede automaticamente direito de reaver o bem de terceiro de boa-fé."
+    },
+    "trap": "Não confunda preempção convencional com direito real de aquisição. O descumprimento gera perdas e danos contra o comprador; o terceiro só responde solidariamente se tiver agido de má-fé.",
+    "vade": "Vade Mecum: Código Civil, arts. 513 a 520, especialmente arts. 516 e 518.",
+    "example": "O vendedor pactua preferência, mas o comprador vende o imóvel sem avisá-lo a terceiro de boa-fé. O vendedor poderá buscar indenização do comprador, mas não simplesmente tomar o imóvel do terceiro.",
+    "status": "Comentário elaborado com base nos arts. 513 a 520 do Código Civil. Gabarito definitivo do 46º EOU, Tipo 1: A."
+  },
+  "46-42": {
+    "title": "Extinção do mandato pela interdição do mandante",
+    "subject": "Direito Civil",
+    "correct": "B",
+    "summary": "O mandato cessa pela morte ou interdição de uma das partes, conforme regra expressa do Código Civil. Assim, a interdição de Sara extinguiu o mandato anteriormente outorgado ao filho, ainda que a procuração tivesse prazo determinado e fosse válida quando concedida.",
+    "basis": "Código Civil, art. 682, II: cessa o mandato pela morte ou interdição de uma das partes. A regra não é afastada pelo fato de o instrumento ter sido público ou de a mandante ser plenamente capaz no momento da outorga.",
+    "correctReason": "A alternativa B está correta. A interdição de Sara extinguiu o mandato, de modo que Vítor não pode mais representá-la com base naquela procuração para vender o imóvel. A duração originalmente prevista no instrumento não impede a extinção legal superveniente.",
+    "alternatives": {
+      "A": "INCORRETA. O enunciado não aponta conflito de interesses entre mãe e filho como fundamento determinante. O motivo jurídico decisivo é a extinção do mandato pela interdição.",
+      "B": "CORRETA. O art. 682, II, do Código Civil estabelece que o mandato cessa pela interdição de uma das partes.",
+      "C": "INCORRETA. O prazo determinado não mantém o mandato eficaz diante de causa legal de extinção superveniente.",
+      "D": "INCORRETA. A forma pública e a capacidade existente no momento da outorga não afastam a extinção prevista no art. 682, II, do Código Civil."
+    },
+    "trap": "A procuração pública não é irrevogável nem imune às causas legais de extinção. Leia o art. 682: morte ou interdição de uma das partes extingue o mandato.",
+    "vade": "Vade Mecum: Código Civil, arts. 682, II, e 689. Verifique também os poderes especiais para alienação previstos no art. 661, § 1º.",
+    "example": "Uma mãe outorga procuração para o filho vender seu imóvel, mas posteriormente é interditada. O mandato se extingue pela regra do art. 682, II, e o filho não pode continuar a venda com base na procuração antiga.",
+    "status": "Comentário elaborado com base no art. 682, II, do Código Civil. Gabarito definitivo do 46º EOU, Tipo 1: B."
   }
 }
