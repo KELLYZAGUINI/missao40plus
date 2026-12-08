@@ -83,7 +83,7 @@ async function speak(text){
  if(remoteAudio){remoteAudio.pause();remoteAudio=null}
  $('status').textContent='🎙️ Preparando a voz de IA…';
  try{
-  const response=await fetch('/.netlify/functions/tts',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text,voice_id:chosen.slice(7),speed:Number($('speed').value),personality:$('personality').value})});
+  const response=await fetch('/api/tts',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text,voice_id:chosen.slice(7),speed:Number($('speed').value),personality:$('personality').value})});
   if(!response.ok){let msg='Não foi possível gerar a voz de IA.';try{const data=await response.json();if(data.error)msg=data.error}catch(e){}throw new Error(msg)}
   const blob=await response.blob();const url=URL.createObjectURL(blob);
   remoteAudio=new Audio(url);remoteAudio.onplay=()=>$('status').textContent='🔊 Professora Brava falando…';
@@ -104,7 +104,7 @@ function loadLocalVoices(){
 async function loadVoices(){
  loadLocalVoices();
  try{
-  const r=await fetch('/.netlify/functions/tts');
+  const r=await fetch('/api/tts');
   if(!r.ok)throw new Error('Não foi possível consultar as vozes.');
   const data=await r.json();
   const s=$('voice');
