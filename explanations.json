@@ -14,7 +14,8 @@
     },
     "trap": "A FGV tenta fazer você aplicar automaticamente o art. 581, I, do CPP ou confundir o recurso criminal com o recurso inominado do Juizado Cível. A palavra-chave é JECRIM: procure primeiro a regra especial da Lei 9.099/1995.",
     "vade": "Vade Mecum: Lei 9.099/1995 → Capítulo III (Dos Juizados Especiais Criminais) → art. 82. Para comparar: CPP, arts. 581, I, e 639; Lei 9.099/1995, art. 41 (Juizado Cível). A paginação varia conforme a edição.",
-    "status": "Fundamentação conferida com o texto legal e o caderno da prova. Gabarito oficial: A."
+    "status": "Fundamentação conferida com o texto legal e o caderno da prova. Gabarito oficial: A.",
+    "example": "No Juizado Especial Criminal, se o juiz rejeita queixa-crime por decadência, a parte deve interpor apelação no prazo legal previsto na Lei nº 9.099/1995."
   },
   "46-69": {
     "title": "Idade e carência para aposentadoria no RGPS",
@@ -31,7 +32,8 @@
     },
     "trap": "A pegadinha é misturar a antiga aposentadoria por tempo de contribuição (35 anos para homem) com a aposentadoria programada por idade após a Reforma da Previdência. O enunciado destaca 65 anos e 30 anos de atividade: ele já ultrapassou os requisitos relevantes.",
     "vade": "Vade Mecum: Constituição Federal → art. 201, § 7º, I; Emenda Constitucional 103/2019 → arts. 18 e 19; Lei 8.213/1991 → art. 25, II (carência de 180 contribuições). A paginação varia conforme a edição.",
-    "status": "Gabarito conferido com o gabarito definitivo oficial da OAB (Tipo 1). Fundamentação conferida na legislação federal."
+    "status": "Gabarito conferido com o gabarito definitivo oficial da OAB (Tipo 1). Fundamentação conferida na legislação federal.",
+    "example": "Segurado homem que completa 65 anos e possui 30 anos de contribuições já supera a idade mínima e a carência de 180 contribuições para aposentadoria, observadas as regras de transição aplicáveis."
   },
   "37-1": {
     "title": "Notificação no processo disciplinar da OAB",
@@ -11168,7 +11170,8 @@
     },
     "trap": "Gestante: vaga reservada e entrada sem detector. Não se limita à Justiça Federal.",
     "vade": "Vade: Estatuto da OAB, art. 7º-A, I, a e II; Lei 13.363/2016.",
-    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido.",
+    "example": "Advogada gestante que comparece a uma Vara Estadual tem direito à vaga reservada na garagem do Fórum e à entrada sem detector de metais, nos termos do Estatuto da OAB."
   },
   "46-2": {
     "title": "Procurador-Geral e exercício exclusivo da advocacia vinculada à função",
@@ -11185,7 +11188,8 @@
     },
     "trap": "Procurador-Geral: advocacia exclusiva vinculada à função, durante a investidura.",
     "vade": "Vade: Estatuto da OAB, arts. 28, III, e 29.",
-    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido.",
+    "example": "Procurador-Geral do Estado não pode continuar patrocinando causas privadas durante a investidura, pois o cargo gera incompatibilidade total com a advocacia, ressalvada a atuação vinculada às atribuições do cargo."
   },
   "46-3": {
     "title": "Inscrição como estagiário da OAB após a conclusão do curso de Direito",
@@ -11202,7 +11206,8 @@
     },
     "trap": "Bacharel pode fazer estágio profissional para inscrição na OAB, mesmo depois de formado.",
     "vade": "Vade: Estatuto da OAB, art. 9º, § 4º.",
-    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido.",
+    "example": "Bacharel em Direito que já concluiu a graduação pode cumprir estágio profissional em escritório credenciado pela OAB e inscrever-se no quadro de estagiários, observados os requisitos e o prazo legal."
   },
   "46-4": {
     "title": "Conflito de interesses entre clientes representados por sócios da mesma sociedade",
@@ -11219,7 +11224,8 @@
     },
     "trap": "Mesmo escritório, lados opostos: vedado. Não adianta separar equipes ou avisar o juiz.",
     "vade": "Vade: Estatuto da OAB, art. 15, § 6º; Código de Ética, arts. 19 e 20.",
-    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido.",
+    "example": "Dois advogados sócios do mesmo escritório não podem representar simultaneamente marido e esposa em ação de alimentos, pois os interesses dos clientes são opostos."
   },
   "46-5": {
     "title": "Circunstância atenuante no processo disciplinar da OAB",
@@ -11236,7 +11242,8 @@
     },
     "trap": "Atuação assídua e proficiente em órgão da OAB é atenuante disciplinar.",
     "vade": "Vade: Estatuto da OAB, arts. 36, parágrafo único, e 40, II, b.",
-    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido.",
+    "example": "Advogado que exerce de forma assídua e proficiente mandato em órgão da OAB pode ter essa circunstância considerada como atenuante na aplicação da sanção disciplinar."
   },
   "46-6": {
     "title": "Liberação de até 20% de bens bloqueados para honorários advocatícios",
@@ -11253,7 +11260,8 @@
     },
     "trap": "Bloqueio universal de bens: advogado pode pedir liberação de até 20% para honorários e defesa.",
     "vade": "Vade: Estatuto da OAB, art. 24-A; Código de Ética, art. 50.",
-    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido.",
+    "example": "Se os bens do cliente estão bloqueados em investigação criminal, o advogado pode requerer ao juízo a liberação de valores legalmente admitidos para custear a defesa, desde que demonstre os requisitos legais; a quota litis deve observar as regras éticas e ser expressa em pecúnia."
   },
   "46-7": {
     "title": "Vedação de publicidade conjunta da advocacia com construção civil",
@@ -11270,7 +11278,8 @@
     },
     "trap": "Advocacia + atividade empresarial na mesma publicidade: vedado, ainda que haja afinidade.",
     "vade": "Vade: Estatuto da OAB, art. 1º, § 3º; Código de Ética, arts. 39 e 40.",
-    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido.",
+    "example": "Advogado que também atua como incorporador imobiliário não pode divulgar em uma mesma campanha os serviços jurídicos e a atividade de construção civil, ainda que exista afinidade entre as áreas."
   },
   "46-8": {
     "title": "Proibição de colaboração premiada contra cliente atual ou antigo",
@@ -11287,7 +11296,8 @@
     },
     "trap": "Sigilo e lealdade persistem após o mandato: não pode delatar cliente atual nem antigo.",
     "vade": "Vade: Estatuto da OAB, art. 7º, § 6º-I; Lei 14.365/2022.",
-    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido.",
+    "example": "Advogado que defende cliente em investigação não pode celebrar colaboração premiada fornecendo informações contra esse cliente; a vedação também alcança quem já foi seu cliente."
   },
   "46-9": {
     "title": "Enfoque zetético e questionamento do conceito jurídico",
@@ -11304,7 +11314,8 @@
     },
     "trap": "Zetética pergunta “o que é?” e mantém a dúvida aberta; dogmática pergunta “como decidir?” a partir de premissas.",
     "vade": "Revisão: Tércio Sampaio Ferraz Jr., Introdução ao Estudo do Direito, zetética e dogmática.",
-    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido.",
+    "example": "Ao perguntar o que significa ser ladrão antes de aplicar o conceito a uma pessoa, Sócrates questiona a própria definição e adota enfoque zetético, aberto à investigação e à dúvida."
   },
   "46-10": {
     "title": "Analogia como técnica de integração das lacunas",
@@ -11321,7 +11332,8 @@
     },
     "trap": "Analogia = lacuna + regra de caso semelhante. Não confunda com costume ou equidade.",
     "vade": "Vade: LINDB, art. 4º; CPC, art. 140; STF, MI 708 e MI 712.",
-    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido.",
+    "example": "Se o STF aplica a lei de greve dos trabalhadores privados para suprir a ausência de regulamentação do direito de greve dos servidores públicos, utiliza analogia para integrar a lacuna normativa."
   },
   "46-11": {
     "title": "Habeas data para retificação de informações pessoais em banco público",
@@ -11338,7 +11350,8 @@
     },
     "trap": "Habeas data: conhecer E retificar dados pessoais. Para impetrar judicialmente, precisa de advogado.",
     "vade": "Vade: CF, art. 5º, LXXII; Lei 9.507/1997, arts. 7º, II, e 8º.",
-    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido.",
+    "example": "Pessoa cujo nome foi inserido indevidamente em cadastro público de devedores pode impetrar habeas data para conhecer e retificar os próprios dados, com representação por advogado."
   },
   "46-12": {
     "title": "Participação de Estados e Municípios nos resultados da exploração de petróleo",
@@ -11355,7 +11368,8 @@
     },
     "trap": "Recurso mineral pertence à União, mas royalties/participações são repartidos conforme art. 20, § 1º.",
     "vade": "Vade: Constituição Federal, art. 20, § 1º; Leis 7.990/1989 e 9.478/1997.",
-    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido.",
+    "example": "Município em cujo território ocorre exploração de petróleo pode receber participação nos resultados ou compensação financeira, nos termos da lei, juntamente com os demais entes previstos na Constituição."
   },
   "46-13": {
     "title": "Ausência de efeito vinculante sobre a função legislativa típica",
@@ -11372,7 +11386,8 @@
     },
     "trap": "Efeito vinculante atinge Judiciário e Administração, não o Legislativo na função típica de legislar.",
     "vade": "Vade: CF, art. 102, § 2º; Lei 9.868/1999, art. 28, parágrafo único.",
-    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido.",
+    "example": "Após o STF declarar uma lei inconstitucional em ADI, o Legislativo ainda pode editar nova lei com conteúdo semelhante no exercício da função legislativa típica; a nova norma poderá ser objeto de outra ADI."
   },
   "46-14": {
     "title": "Intervenção estadual por falta de prestação de contas municipais",
@@ -11389,7 +11404,8 @@
     },
     "trap": "Art. 35, II: falta de prestação de contas. Decreto do Governador e controle legislativo posterior.",
     "vade": "Vade: Constituição Federal, arts. 35, II, e 36, § 1º.",
-    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido.",
+    "example": "Se o Município deixa de prestar as contas devidas na forma da lei, o Governador pode decretar intervenção estadual na hipótese do art. 35, II, da Constituição, observando o procedimento constitucional."
   },
   "46-15": {
     "title": "Decisão do Tribunal de Contas como título executivo extrajudicial",
@@ -11406,7 +11422,8 @@
     },
     "trap": "Acórdão do TCE com débito ou multa = título executivo extrajudicial, art. 71, § 3º.",
     "vade": "Vade: Constituição Federal, art. 71, § 3º; Lei 6.830/1980, arts. 1º e 2º.",
-    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido.",
+    "example": "Após decisão definitiva do Tribunal de Contas que imputa débito a gestor, a Fazenda Pública pode promover a execução do título extrajudicial sem ajuizar ação declaratória para validar a decisão."
   },
   "46-16": {
     "title": "Iniciativa legislativa para fixação dos subsídios do Prefeito e Vice-Prefeito",
@@ -11423,7 +11440,8 @@
     },
     "trap": "Subsídios de Prefeito, Vice e Secretários: lei de iniciativa da Câmara Municipal.",
     "vade": "Vade: Constituição Federal, art. 29, V, e art. 37, XI.",
-    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido.",
+    "example": "A fixação dos subsídios do Prefeito e do Vice-Prefeito deve ocorrer por lei de iniciativa da Câmara Municipal, para produzir efeitos na legislatura seguinte."
   },
   "46-17": {
     "title": "Direitos territoriais indígenas e afastamento do marco temporal",
