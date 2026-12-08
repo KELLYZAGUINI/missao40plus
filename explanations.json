@@ -12216,5 +12216,149 @@
     "vade": "Vade Mecum: Código Penal, arts. 14, II, 15 e 129.",
     "example": "O agente dispara uma vez, percebe que ainda poderia continuar atirando, mas decide parar voluntariamente. Responde pelo resultado já causado (por exemplo, lesão corporal), e não por tentativa de homicídio, se caracterizada a desistência voluntária.",
     "status": "Comentário elaborado com base no art. 15 do Código Penal. Gabarito definitivo do 46º EOU, Tipo 1: D."
+  },
+  "46-59": {
+    "title": "Participação no homicídio: contribuição consciente para a execução",
+    "subject": "Direito Penal",
+    "correct": "A",
+    "summary": "José e Luciano sabiam do plano homicida e, mesmo sem manusear as armas, transportaram os executores até o local para viabilizar a prática do crime. A contribuição consciente e voluntária para a execução caracteriza participação em concurso de pessoas.",
+    "basis": "Código Penal, art. 29, caput: quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas, na medida de sua culpabilidade. Art. 30: circunstâncias e condições de caráter pessoal não se comunicam, salvo quando elementares do crime.",
+    "correctReason": "A alternativa A está correta. Os motoristas conheciam o plano e contribuíram materialmente para sua execução ao transportar os autores ao local. A ausência de manuseio das armas não exclui a participação, pois o art. 29 admite contribuição de qualquer modo relevante para o crime.",
+    "alternatives": {
+      "A": "CORRETA. O transporte consciente dos executores ao local do homicídio constitui auxílio material prestado com conhecimento do plano, caracterizando participação nos termos do art. 29 do Código Penal.",
+      "B": "INCORRETA. Os motoristas não praticaram tentativa de roubo: o enunciado demonstra que sabiam do plano homicida e auxiliaram sua execução.",
+      "C": "INCORRETA. Não há autoria colateral quando existe atuação conjunta e consciente. Os agentes atuaram em concurso de pessoas, com divisão de tarefas.",
+      "D": "INCORRETA. O domínio final da empreitada não é requisito para a participação. O partícipe responde quando contribui dolosamente para o crime, ainda que não execute o núcleo do tipo."
+    },
+    "trap": "Não confunda coautoria com participação. Quem não executa o verbo do tipo ainda pode responder como partícipe se presta auxílio consciente e relevante à prática criminosa.",
+    "vade": "Vade Mecum: Código Penal, arts. 29 e 30.",
+    "example": "Uma pessoa que sabe que terceiros vão cometer homicídio e os transporta deliberadamente até o local para facilitar a execução pode responder como partícipe.",
+    "status": "Comentário elaborado com base no art. 29 do Código Penal. Gabarito definitivo do 46º EOU, Tipo 1: A."
+  },
+  "46-60": {
+    "title": "Homicídio com dolo eventual",
+    "subject": "Direito Penal",
+    "correct": "A",
+    "summary": "Paulo disparou diversas vezes em direção a local lotado, sabendo do risco concreto de atingir e matar pessoas e assumindo esse risco. Embora não desejasse diretamente a morte de uma vítima determinada, agiu com dolo eventual.",
+    "basis": "Código Penal, art. 18, I: o crime é doloso quando o agente quis o resultado ou assumiu o risco de produzi-lo. Art. 121: homicídio.",
+    "correctReason": "A alternativa A está correta. O enunciado afirma que Paulo não queria diretamente matar alguém, mas assumiu o risco de fazê-lo ao disparar contra uma estação lotada. Isso corresponde ao dolo eventual, não à culpa consciente ou ao preterdolo.",
+    "alternatives": {
+      "A": "CORRETA. Paulo assumiu o risco de causar a morte ao efetuar disparos em local cheio, caracterizando dolo eventual, nos termos do art. 18, I, do Código Penal.",
+      "B": "INCORRETA. A ausência de intenção direta de matar não torna o fato culposo. O dolo eventual ocorre quando o agente prevê e assume o risco do resultado.",
+      "C": "INCORRETA. O homicídio foi consumado, pois uma pessoa morreu em razão dos disparos.",
+      "D": "INCORRETA. Não há preterdolo, pois a morte não foi resultado culposo de um crime doloso antecedente; o agente assumiu o risco do resultado morte."
+    },
+    "trap": "A diferença entre dolo eventual e culpa consciente está na atitude do agente diante do risco: no dolo eventual, assume o risco; na culpa consciente, prevê o resultado, mas acredita sinceramente que ele não ocorrerá.",
+    "vade": "Vade Mecum: Código Penal, arts. 18, I, e 121.",
+    "example": "Atirar repetidamente em direção a uma multidão, sabendo que pessoas podem morrer e aceitando esse risco, pode configurar homicídio com dolo eventual.",
+    "status": "Comentário elaborado com base no art. 18, I, do Código Penal. Gabarito definitivo do 46º EOU, Tipo 1: A."
+  },
+  "46-61": {
+    "title": "Remição da pena por estudo a distância",
+    "subject": "Direito Penal",
+    "correct": "B",
+    "summary": "A Lei de Execução Penal admite remição da pena por estudo, inclusive por metodologia de ensino a distância, desde que as atividades sejam certificadas pelas autoridades educacionais competentes. A proporção é de um dia de pena a cada 12 horas de frequência escolar, divididas em pelo menos três dias.",
+    "basis": "Lei nº 7.210/1984 (LEP), art. 126, caput, § 1º, I, e § 2º (remição por estudo presencial ou a distância); art. 127 (em falta grave, revogação de até um terço do tempo remido).",
+    "correctReason": "A alternativa B está correta. Os cursos profissionalizantes a distância podem gerar remição, desde que certificados e cumpridos os requisitos legais. A lei não exige que o estudo seja presencial.",
+    "alternatives": {
+      "A": "INCORRETA. A proporção não é de um dia de pena por dia de estudo. A regra é um dia de pena a cada 12 horas de frequência escolar, distribuídas em pelo menos três dias.",
+      "B": "CORRETA. O art. 126, § 2º, da LEP admite expressamente atividades de estudo por metodologia de ensino a distância, desde que certificadas.",
+      "C": "INCORRETA. Em caso de falta grave, o juiz pode revogar até um terço do tempo remido, e não a integralidade, conforme art. 127 da LEP.",
+      "D": "INCORRETA. O trabalho gera remição de um dia a cada três dias trabalhados; o estudo gera um dia a cada 12 horas distribuídas em ao menos três dias. Não há a superioridade automática afirmada."
+    },
+    "trap": "A remição por estudo pode ocorrer a distância. Memorize as proporções: estudo = 12 horas em pelo menos três dias para remir um dia; trabalho = três dias trabalhados para remir um dia.",
+    "vade": "Vade Mecum: Lei de Execução Penal, art. 126, § 1º, I e II, e § 2º; art. 127.",
+    "example": "Um preso que conclui curso profissionalizante EAD certificado pode obter remição, desde que comprove 12 horas de frequência escolar distribuídas em pelo menos três dias.",
+    "status": "Comentário elaborado com base no art. 126 da Lei de Execução Penal. Gabarito definitivo do 46º EOU, Tipo 1: B."
+  },
+  "46-62": {
+    "title": "Tráfico de drogas e tipo penal misto alternativo",
+    "subject": "Direito Penal",
+    "correct": "C",
+    "summary": "O art. 33 da Lei de Drogas contém vários verbos nucleares em um tipo penal misto alternativo. Quando o mesmo agente, no mesmo contexto e em relação à mesma droga, pratica mais de uma das condutas descritas no tipo, em regra há crime único, pela aplicação do princípio da alternatividade.",
+    "basis": "Lei nº 11.343/2006, art. 33, caput (importar, preparar, produzir, fabricar, adquirir, vender, expor à venda, oferecer, ter em depósito, transportar, trazer consigo e outros verbos). Princípio da alternatividade dos tipos mistos alternativos.",
+    "correctReason": "A alternativa C está correta. Pedro praticou diferentes verbos do mesmo tipo penal em relação à mesma produção de maconha: importou sementes, plantou, fabricou, manteve em depósito e vendeu. No contexto narrado, as condutas configuram crime único de tráfico, e não cinco crimes autônomos.",
+    "alternatives": {
+      "A": "INCORRETA. A finalidade lucrativa, o cultivo para produção e a venda a terceiros afastam a hipótese de porte para consumo pessoal descrita no art. 28.",
+      "B": "INCORRETA. A prática de vários verbos do mesmo tipo misto alternativo, no mesmo contexto e em relação ao mesmo objeto material, não gera automaticamente continuidade delitiva.",
+      "C": "CORRETA. O art. 33 é tipo misto alternativo. A realização de vários núcleos típicos no mesmo contexto configura, em regra, crime único, por força do princípio da alternatividade.",
+      "D": "INCORRETA. Não há concurso formal apenas porque foram praticados diversos verbos do tipo. A hipótese é de tipo misto alternativo e crime único."
+    },
+    "trap": "Não conte cada verbo do art. 33 como um crime. Quando as condutas se referem à mesma droga e ao mesmo contexto, aplica-se o princípio da alternatividade.",
+    "vade": "Vade Mecum: Lei nº 11.343/2006, arts. 28 e 33, caput.",
+    "example": "O agente compra, guarda e vende a mesma quantidade de droga no contexto de uma operação de tráfico. Em regra, essas condutas alternativas integram um único crime do art. 33.",
+    "status": "Comentário elaborado com base no art. 33 da Lei nº 11.343/2006 e no princípio da alternatividade. Gabarito definitivo do 46º EOU, Tipo 1: C."
+  },
+  "46-63": {
+    "title": "Colaboração premiada isolada não autoriza recebimento da denúncia",
+    "subject": "Direito Penal",
+    "correct": "D",
+    "summary": "A palavra do colaborador, isoladamente, não pode fundamentar o recebimento de denúncia ou queixa-crime. A Lei das Organizações Criminosas exige elementos de corroboração independentes das declarações do colaborador.",
+    "basis": "Lei nº 12.850/2013, art. 4º, § 16, II, com redação dada pela Lei nº 13.964/2019: nenhuma das medidas ali enumeradas, inclusive o recebimento de denúncia ou queixa-crime, será decretada ou proferida com fundamento apenas nas declarações do colaborador.",
+    "correctReason": "A alternativa D está correta. A denúncia contra Marivaldo está lastreada exclusivamente no depoimento de Sérgio, colaborador premiado. O art. 4º, § 16, II, impede o recebimento da denúncia com fundamento apenas nessas declarações, por ausência de corroboração externa.",
+    "alternatives": {
+      "A": "INCORRETA. O prazo de resposta à acusação não é o ponto central do problema. A questão apresenta vício anterior: falta de justa causa para o recebimento da denúncia baseada apenas na palavra do colaborador.",
+      "B": "INCORRETA. A contagem de prazo não resolve a vedação probatória expressa no art. 4º, § 16, II, da Lei nº 12.850/2013.",
+      "C": "INCORRETA. O corréu delatado não tem direito de participar das tratativas de colaboração premiada. A questão é a insuficiência da palavra isolada do colaborador para fundamentar o recebimento da denúncia.",
+      "D": "CORRETA. A denúncia não pode ser recebida com fundamento exclusivo nas declarações do colaborador, conforme art. 4º, § 16, II, da Lei nº 12.850/2013."
+    },
+    "trap": "A colaboração premiada é meio de obtenção de prova, e as declarações do colaborador precisam de corroboração. A lei veda expressamente o recebimento de denúncia baseado apenas nelas.",
+    "vade": "Vade Mecum: Lei nº 12.850/2013, art. 4º, §§ 16 e 17; Código de Processo Penal, art. 395, III (falta de justa causa).",
+    "example": "Se a acusação de organização criminosa se apoia apenas na fala de um colaborador, sem qualquer elemento externo de confirmação, não pode ser recebida com base exclusiva nesse depoimento.",
+    "status": "Comentário elaborado com base no art. 4º, § 16, II, da Lei nº 12.850/2013. Gabarito definitivo do 46º EOU, Tipo 1: D."
+  },
+  "46-64": {
+    "title": "Princípio da correlação entre acusação e sentença",
+    "subject": "Direito Penal",
+    "correct": "B",
+    "summary": "A sentença deve guardar correspondência com os fatos descritos na denúncia. Se a prova revela elemento ou circunstância que modifica a definição jurídica do fato, o Ministério Público deve aditar a denúncia, observando o procedimento de mutatio libelli. O juiz não pode condenar diretamente por crime mais grave com base em fato não imputado.",
+    "basis": "Código de Processo Penal, arts. 383 e 384. O art. 384 disciplina o aditamento da denúncia quando, durante a instrução, surge prova de elemento ou circunstância da infração penal não contida na acusação.",
+    "correctReason": "A alternativa B está correta. Vanessa foi denunciada por furto, mas acabou condenada por roubo, que exige grave ameaça ou violência. Como esse elemento não constava da denúncia, era necessário aditamento pelo Ministério Público, nos termos do art. 384 do CPP. A condenação direta viola o princípio da correlação.",
+    "alternatives": {
+      "A": "INCORRETA. O problema não é dupla punição pelo mesmo fato, mas condenação por fato ou circunstância não descrita na acusação.",
+      "B": "CORRETA. A condenação por roubo, sem aditamento da denúncia após a prova de grave ameaça, viola a correlação entre acusação e sentença.",
+      "C": "INCORRETA. A prova testemunhal pode fundamentar condenação, desde que respeitados o contraditório e os limites da imputação. O vício é a ausência de aditamento.",
+      "D": "INCORRETA. O reconhecimento pessoal não é requisito absoluto para toda condenação por roubo. A questão central é a alteração fática da imputação sem aditamento."
+    },
+    "trap": "Emendatio libelli (art. 383) permite nova definição jurídica sem alterar os fatos narrados. Mutatio libelli (art. 384) ocorre quando surge elemento ou circunstância fática nova e exige aditamento.",
+    "vade": "Vade Mecum: Código de Processo Penal, arts. 383 e 384; Constituição Federal, art. 5º, LV.",
+    "example": "A denúncia descreve subtração sem violência (furto), mas a instrução revela grave ameaça. Para condenar por roubo, é necessário aditamento da denúncia e oportunidade de defesa.",
+    "status": "Comentário elaborado com base nos arts. 383 e 384 do CPP. Gabarito definitivo do 46º EOU, Tipo 1: B."
+  },
+  "46-65": {
+    "title": "Acesso do advogado aos elementos já documentados no inquérito",
+    "subject": "Direito Penal",
+    "correct": "D",
+    "summary": "O sigilo do inquérito não autoriza impedir o advogado constituído de acessar elementos de prova que já estejam documentados e digam respeito ao exercício da defesa. A restrição pode alcançar diligências ainda em andamento e não documentadas, quando o acesso puder comprometer sua eficácia.",
+    "basis": "Estatuto da Advocacia (Lei nº 8.906/1994), art. 7º, XIV e §§ 10 e 11; Súmula Vinculante 14 do STF. É assegurado ao defensor acesso aos elementos de prova já documentados em procedimento investigatório, ressalvadas diligências em andamento e ainda não documentadas, nos limites legais.",
+    "correctReason": "A alternativa D está correta. A investigação já foi concluída quanto às diligências mencionadas e não há providências pendentes. Assim, o advogado regularmente constituído tem direito de examinar os elementos documentados, inclusive os extratos bancários e fiscais que fundamentaram o indiciamento.",
+    "alternatives": {
+      "A": "INCORRETA. O princípio in dubio pro reo é regra de julgamento e não fundamenta o direito de acesso aos autos da investigação.",
+      "B": "INCORRETA. O acesso não é absoluto em qualquer hipótese: diligências em andamento e ainda não documentadas podem ter acesso temporariamente limitado, conforme o art. 7º, § 11, do Estatuto da OAB.",
+      "C": "INCORRETA. O inquérito pode ser sigiloso para terceiros e para proteger diligências em curso. O fundamento do acesso defensivo é a Súmula Vinculante 14 e o art. 7º do Estatuto da OAB.",
+      "D": "CORRETA. O advogado constituído tem direito de acessar elementos de prova já documentados que interessem à defesa, especialmente quando não há diligências pendentes."
+    },
+    "trap": "O sigilo do inquérito não é oponível de forma irrestrita à defesa. A distinção essencial é entre prova já documentada (acesso assegurado) e diligência em andamento ainda não documentada (acesso pode ser limitado).",
+    "vade": "Vade Mecum: Lei nº 8.906/1994, art. 7º, XIV e §§ 10 e 11; Súmula Vinculante 14 do STF.",
+    "example": "Após o indiciamento e o encerramento das diligências, o advogado pode consultar os extratos bancários e fiscais juntados ao inquérito, pois já estão documentados e interessam à defesa.",
+    "status": "Comentário elaborado com base no art. 7º do Estatuto da OAB e na Súmula Vinculante 14 do STF. Gabarito definitivo do 46º EOU, Tipo 1: D."
+  },
+  "46-66": {
+    "title": "Autonomia do direito de queixa de cada vítima",
+    "subject": "Direito Penal",
+    "correct": "B",
+    "summary": "Quando um mesmo fato atinge vítimas distintas, cada ofendido possui direito próprio de queixa nos crimes de ação penal privada. A decadência do direito de uma vítima não extingue automaticamente o direito da outra, pois a renúncia ou decadência de um ofendido não prejudica o direito dos demais.",
+    "basis": "Código Penal, art. 104 (renúncia ao direito de queixa); art. 106, II (o perdão concedido por um dos ofendidos não prejudica o direito dos outros). Código de Processo Penal, arts. 38 e 48. Súmula 714 do STF, sobre legitimidade concorrente nos crimes contra a honra de servidor público em razão do exercício de suas funções.",
+    "correctReason": "A alternativa B está correta. Robson exerceu tempestivamente seu direito de queixa. A decadência sofrida por Carlos não extingue o direito autônomo de Robson, pois são vítimas distintas e cada uma possui legitimidade própria para propor a ação privada.",
+    "alternatives": {
+      "A": "INCORRETA. O princípio da eventualidade não trata da autonomia do direito de queixa nem dos efeitos da decadência entre vítimas diferentes.",
+      "B": "CORRETA. O direito de queixa pertence individualmente a cada ofendido; a decadência de Carlos não prejudica o direito de Robson.",
+      "C": "INCORRETA. A decadência é causa extintiva da punibilidade, nos termos do art. 107, IV, do Código Penal, e não mera causa de diminuição de pena.",
+      "D": "INCORRETA. A queixa de Robson não interrompe nem suspende o prazo decadencial de Carlos. São direitos autônomos de vítimas diferentes."
+    },
+    "trap": "Não confunda indivisibilidade da ação penal privada em relação aos autores do crime com autonomia do direito de queixa de vítimas diferentes. A decadência de uma vítima não elimina o direito da outra.",
+    "vade": "Vade Mecum: Código Penal, arts. 103, 104, 106, II, e 107, IV; Código de Processo Penal, arts. 38 e 48; Súmula 714 do STF.",
+    "example": "Duas pessoas são vítimas de injúria no mesmo episódio. Uma oferece queixa dentro do prazo; a outra deixa transcorrer a decadência. A perda do direito da segunda não extingue a ação proposta pela primeira.",
+    "status": "Comentário elaborado com base no Código Penal, CPP e jurisprudência sumulada do STF. Gabarito definitivo do 46º EOU, Tipo 1: B."
   }
 }
