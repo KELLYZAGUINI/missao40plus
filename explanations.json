@@ -11663,19 +11663,19 @@
     "title": "Redução e restabelecimento da alíquota da CIDE-Combustíveis por decreto",
     "subject": "Direito Tributário",
     "correct": "C",
-    "summary": "A Constituição autoriza expressamente que a alíquota da CIDE incidente sobre combustíveis seja reduzida e restabelecida por ato do Poder Executivo. Para essa hipótese específica, afasta-se também a anterioridade anual e a noventena indicadas no texto constitucional.",
-    "basis": "Constituição Federal, art. 177, § 4º, I, alínea b: a alíquota da CIDE-Combustíveis pode ser reduzida e restabelecida por ato do Poder Executivo, não se aplicando o disposto no art. 150, III, b (anterioridade anual). O dispositivo também prevê a exceção à alínea c, relativa à noventena.",
-    "correctReason": "A alternativa C está correta. A autorização constitucional permite tanto a redução quanto o restabelecimento da alíquota por decreto. A exceção está expressa no art. 177, § 4º, I, b, da Constituição, razão pela qual o restabelecimento não viola a legalidade tributária nem a anterioridade anual ou nonagesimal.",
+    "summary": "A Constituição autoriza expressamente que a alíquota da CIDE incidente sobre combustíveis seja reduzida e restabelecida por ato do Poder Executivo. Essa exceção afasta a anterioridade anual, mas não dispensa a observância da noventena.",
+    "basis": "Constituição Federal, art. 177, § 4º, I, alínea b: a alíquota da CIDE-Combustíveis pode ser reduzida e restabelecida por ato do Poder Executivo, não se aplicando a anterioridade anual do art. 150, III, b. A noventena do art. 150, III, c, permanece aplicável.",
+    "correctReason": "A alternativa C está correta. A Constituição permite tanto a redução quanto o restabelecimento da alíquota por decreto. O restabelecimento, contudo, deve respeitar a anterioridade nonagesimal. Como o Decreto nº YYY foi publicado em 1º de fevereiro e os efeitos foram previstos para 3 de junho, o intervalo supera 90 dias. A anterioridade anual não se aplica a essa hipótese.",
     "alternatives": {
-      "A": "INCORRETA. A CIDE-Combustíveis está excepcionada da anterioridade anual na hipótese constitucional de redução e restabelecimento da alíquota.",
-      "B": "INCORRETA. A própria Constituição autoriza que a alíquota seja reduzida por ato do Poder Executivo; a redução não é inconstitucional.",
-      "C": "CORRETA. A redução e o restabelecimento da alíquota podem ser realizados por decreto, nos termos do art. 177, § 4º, I, b, da Constituição.",
+      "A": "INCORRETA. O art. 177, § 4º, I, b, afasta a anterioridade anual para a redução e o restabelecimento da CIDE-Combustíveis.",
+      "B": "INCORRETA. A Constituição autoriza que a alíquota seja reduzida por ato do Poder Executivo; a redução não é inconstitucional.",
+      "C": "CORRETA. A redução e o restabelecimento podem ser realizados por decreto, nos termos do art. 177, § 4º, I, b. O restabelecimento deve, porém, respeitar a noventena, cumprida no caso concreto.",
       "D": "INCORRETA. Não há violação à legalidade porque a autorização para reduzir e restabelecer por ato do Executivo está prevista diretamente na Constituição."
     },
-    "trap": "A regra geral é a legalidade tributária, mas a Constituição traz exceção expressa para a CIDE-Combustíveis: a alíquota pode ser reduzida e restabelecida por ato do Executivo.",
-    "vade": "Vade Mecum: Constituição Federal, art. 177, § 4º, I, especialmente alínea b.",
-    "example": "Se a alíquota da CIDE-Combustíveis foi reduzida por decreto, o Executivo pode restabelecê-la ao patamar legal anterior por novo decreto, observada a autorização constitucional.",
-    "status": "Comentário elaborado com base no art. 177, § 4º, I, b, da Constituição Federal. Gabarito definitivo do 46º EOU, Tipo 1: C."
+    "trap": "Atenção: a exceção expressa afasta a anterioridade anual (art. 150, III, b), mas não menciona a noventena (art. 150, III, c). O intervalo de 90 dias precisa ser respeitado.",
+    "vade": "Vade Mecum: Constituição Federal, arts. 150, III, b e c, e 177, § 4º, I, b.",
+    "example": "Decreto publicado em 1º de fevereiro restabelece a alíquota com efeitos em 3 de junho: o intervalo supera 90 dias, de modo que a noventena é observada, sem necessidade de aguardar o exercício seguinte.",
+    "status": "Comentário conferido com base no art. 177, § 4º, I, b, combinado com o art. 150, III, c, da Constituição Federal. Gabarito definitivo do 46º EOU, Tipo 1: C."
   },
   "46-29": {
     "title": "Fixação do prazo de pagamento de taxa por decreto",
