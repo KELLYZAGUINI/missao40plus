@@ -11460,5 +11460,23 @@
     "vade": "Vade Mecum: Constituição Federal → art. 5º, §§ 2º e 3º. Jurisprudência para revisão: STF, RE 466.343/SP e Súmula Vinculante 25.",
     "example": "O Pacto de São José da Costa Rica foi incorporado pelo rito comum. Por isso, segundo o STF, tem status supralegal. Foi essa hierarquia que levou ao afastamento da legislação infraconstitucional que permitia a prisão civil do depositário infiel, consolidado na Súmula Vinculante 25.",
     "status": "Fundamentação individualizada incluída. Gabarito D conferido no cadastro. Entendimento respaldado pela jurisprudência oficial do STF."
+  },
+  "47-47": {
+    "title": "Questão anulada pela banca — Direito Empresarial",
+    "subject": "Direito Empresarial",
+    "correct": "ANULADA",
+    "summary": "A questão 47 do 47º Exame de Ordem Unificado, caderno Tipo 1, foi anulada no gabarito definitivo divulgado pelo Conselho Federal da OAB. Não existe alternativa correta a ser assinalada.",
+    "basis": "Gabarito definitivo oficial do 47º Exame de Ordem Unificado, prova Tipo 1, publicado em 23/09/2026. A tabela oficial registra a questão 47 como anulada (*). Comunicado da OAB de 23/09/2026 confirma a anulação da questão 47 de Direito Empresarial no caderno Tipo 1.",
+    "correctReason": "A banca anulou a questão. No aplicativo, ela deve ser identificada como ANULADA e não pode ser contabilizada como erro ou acerto de alternativa.",
+    "alternatives": {
+      "A": "Não se aplica: a questão foi anulada pela banca.",
+      "B": "Não se aplica: a questão foi anulada pela banca.",
+      "C": "Não se aplica: a questão foi anulada pela banca.",
+      "D": "Não se aplica: a questão foi anulada pela banca."
+    },
+    "trap": "Atenção ao gabarito definitivo: não memorize uma letra para esta questão. A anulação oficial prevalece sobre o gabarito preliminar.",
+    "vade": "Não há dispositivo legal a indicar como resposta, pois a questão foi anulada pela banca examinadora.",
+    "example": "No simulado, a questão deve ser exibida como anulada e não entrar na contagem de erros.",
+    "status": "ANULADA no gabarito definitivo oficial da OAB. Fonte: Conselho Federal da OAB, comunicado de 23/09/2026 e gabarito definitivo do 47º EOU."
   }
 }
