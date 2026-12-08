@@ -13566,5 +13566,149 @@
     "vade": "Vade Mecum: Código Penal, arts. 181, II, e 183.",
     "example": "Pai subtrai bem do filho maior de idade, sem violência ou grave ameaça. Em regra, incide a isenção de pena do art. 181, II, desde que não haja exceção do art. 183.",
     "status": "Comentário elaborado com base nos arts. 181, II, e 183 do Código Penal. Gabarito definitivo do 47º EOU, Tipo 1: B."
+  },
+  "47-58": {
+    "title": "Arrependimento posterior no crime de peculato",
+    "subject": "Direito Penal",
+    "correct": "B",
+    "summary": "O arrependimento posterior é causa de diminuição da pena aplicável aos crimes cometidos sem violência ou grave ameaça à pessoa quando o agente repara o dano ou restitui a coisa, por ato voluntário, até o recebimento da denúncia ou queixa. No caso, Júlia reparou integralmente o dano antes do recebimento da denúncia.",
+    "basis": "Código Penal, art. 16: nos crimes cometidos sem violência ou grave ameaça à pessoa, reparado o dano ou restituída a coisa, até o recebimento da denúncia ou queixa, por ato voluntário do agente, a pena será reduzida de um a dois terços.",
+    "correctReason": "A alternativa B está correta. Júlia praticou peculato sem violência ou grave ameaça e reparou integralmente o dano após o oferecimento, mas antes do recebimento da denúncia. O marco legal do art. 16 é o recebimento da denúncia, e não o seu oferecimento. Assim, incide o arrependimento posterior, com redução da pena.",
+    "alternatives": {
+      "A": "INCORRETA. A reparação não extingue a punibilidade do peculato. O art. 16 prevê diminuição da pena, não extinção.",
+      "B": "CORRETA. A reparação voluntária ocorreu antes do recebimento da denúncia, preenchendo o requisito temporal do arrependimento posterior.",
+      "C": "INCORRETA. A causa de diminuição não é específica do peculato; decorre da regra geral do art. 16 do Código Penal, aplicável a crimes sem violência ou grave ameaça.",
+      "D": "INCORRETA. Arrependimento eficaz ocorre quando o agente impede a produção do resultado após esgotar os atos executórios. Aqui, o crime já se consumou e houve reparação posterior do dano."
+    },
+    "trap": "O marco temporal do art. 16 é o recebimento da denúncia ou queixa, não o oferecimento. A reparação posterior à consumação gera diminuição de pena, não extinção da punibilidade.",
+    "vade": "Vade Mecum: Código Penal, arts. 16 e 312.",
+    "example": "Funcionária desvia dinheiro público, mas devolve integralmente o valor antes do recebimento da denúncia. Se presentes os demais requisitos, incide arrependimento posterior com redução de pena.",
+    "status": "Comentário elaborado com base no art. 16 do Código Penal. Gabarito definitivo do 47º EOU, Tipo 1: B."
+  },
+  "47-59": {
+    "title": "Coautoria no furto qualificado e incomunicabilidade da reincidência",
+    "subject": "Direito Penal",
+    "correct": "D",
+    "summary": "José e Pierre atuaram em divisão de tarefas, com unidade de desígnios: Pierre executou o rompimento do obstáculo e a subtração, enquanto José planejou a ação, aguardou para garantir a fuga e participou da divisão do produto. Ambos respondem como coautores. A reincidência de José é circunstância pessoal e não se comunica a Pierre.",
+    "basis": "Código Penal, arts. 29 (concurso de pessoas) e 30 (circunstâncias e condições de caráter pessoal não se comunicam, salvo quando elementares do crime); art. 155, § 4º, I (furto qualificado pelo rompimento de obstáculo).",
+    "correctReason": "A alternativa D está correta. A divisão de tarefas demonstra atuação conjunta e unidade de desígnios, configurando coautoria. O rompimento de obstáculo integra a qualificadora objetiva e pode alcançar ambos os agentes que atuaram em concurso. Já a reincidência de José é circunstância pessoal, não comunicável a Pierre.",
+    "alternatives": {
+      "A": "INCORRETA. José não foi mero partícipe: planejou a execução, aguardou para assegurar a fuga e participou da divisão do produto, com atuação conjunta na empreitada.",
+      "B": "INCORRETA. A qualificadora objetiva do rompimento de obstáculo comunica-se aos coautores que atuaram em unidade de desígnios, ainda que não tenham praticado pessoalmente o arrombamento.",
+      "C": "INCORRETA. A reincidência é circunstância pessoal e não se comunica ao corréu, ainda que este saiba que o outro é reincidente.",
+      "D": "CORRETA. Ambos respondem como coautores do furto qualificado, mas a reincidência de José não se comunica a Pierre, por força do art. 30 do Código Penal."
+    },
+    "trap": "Qualificadora objetiva pode comunicar-se aos coautores; reincidência é circunstância pessoal e não se comunica. Separe a natureza de cada circunstância.",
+    "vade": "Vade Mecum: Código Penal, arts. 29, 30 e 155, § 4º, I.",
+    "example": "Um agente arromba a porta e subtrai o bem, enquanto o comparsa planeja a ação e aguarda para garantir a fuga. Ambos podem responder pelo furto qualificado; a reincidência de um não agrava a situação pessoal do outro.",
+    "status": "Comentário elaborado com base nos arts. 29, 30 e 155 do Código Penal. Gabarito definitivo do 47º EOU, Tipo 1: D."
+  },
+  "47-60": {
+    "title": "Substituição da pena privativa de liberdade de até um ano",
+    "subject": "Direito Penal",
+    "correct": "A",
+    "summary": "Quando a pena privativa de liberdade aplicada é igual ou inferior a um ano, a substituição prevista no art. 44, § 2º, do Código Penal deve ocorrer por multa ou por uma pena restritiva de direitos. Duas penas restritivas de direitos são admitidas quando a pena aplicada é superior a um ano, até o limite legal.",
+    "basis": "Código Penal, art. 44, I a III e § 2º: pena não superior a um ano pode ser substituída por multa ou uma pena restritiva de direitos; pena superior a um ano pode ser substituída por uma restritiva e multa ou por duas restritivas, desde que preenchidos os requisitos do caput.",
+    "correctReason": "A alternativa A está correta. Mariana recebeu pena definitiva de exatamente um ano. Nessa hipótese, o art. 44, § 2º, permite substituir a pena por multa ou por uma única restritiva de direitos. A aplicação cumulativa de duas restritivas é ilegal.",
+    "alternatives": {
+      "A": "CORRETA. Para pena igual ou inferior a um ano, a substituição é por multa ou uma restritiva de direitos, conforme art. 44, § 2º.",
+      "B": "INCORRETA. Não é necessário que a pena seja de pelo menos dois anos. O critério legal distingue pena até um ano e pena superior a um ano.",
+      "C": "INCORRETA. A cumulação de duas restritivas não é permitida para pena de exatamente um ano, ainda que as modalidades sejam adequadas.",
+      "D": "INCORRETA. O juiz não pode afastar o limite objetivo do art. 44, § 2º, com fundamento genérico na insuficiência de uma pena restritiva."
+    },
+    "trap": "Atenção à expressão 'igual ou inferior a um ano'. Nesse caso, cabe multa ou uma restritiva. Duas restritivas são possíveis para pena superior a um ano.",
+    "vade": "Vade Mecum: Código Penal, art. 44, especialmente § 2º.",
+    "example": "Pena definitiva de um ano pode ser substituída por prestação de serviços ou multa, mas não por prestação de serviços cumulada com prestação pecuniária.",
+    "status": "Comentário elaborado com base no art. 44, § 2º, do Código Penal. Gabarito definitivo do 47º EOU, Tipo 1: A."
+  },
+  "47-61": {
+    "title": "Limite máximo de duração da medida de segurança",
+    "subject": "Direito Penal",
+    "correct": "A",
+    "summary": "A medida de segurança não pode ultrapassar o limite máximo da pena abstratamente cominada ao delito, conforme orientação consolidada do STJ. No caso, o crime de lesão corporal grave tem pena máxima de cinco anos e a internação já dura seis anos, de modo que deve ser extinta, ainda que não tenha cessado totalmente a patologia.",
+    "basis": "Código Penal, arts. 96 a 99 (medidas de segurança); STJ, Súmula 527: o tempo de duração da medida de segurança não deve ultrapassar o limite máximo da pena abstratamente cominada ao delito praticado.",
+    "correctReason": "A alternativa A está correta. A pena máxima abstrata da lesão corporal grave é de cinco anos. Como Carlos permaneceu internado por seis anos, a medida de segurança ultrapassou o limite fixado pela Súmula 527 do STJ e deve ser extinta.",
+    "alternatives": {
+      "A": "CORRETA. A duração da medida de segurança não pode exceder o máximo da pena abstrata do delito, conforme Súmula 527 do STJ.",
+      "B": "INCORRETA. Medida de segurança não pode ser convertida em pena privativa de liberdade. São consequências jurídicas distintas e a inimputabilidade foi reconhecida.",
+      "C": "INCORRETA. A medida de segurança não pode perdurar por prazo ilimitado. A jurisprudência estabelece limite máximo relacionado à pena abstrata do delito.",
+      "D": "INCORRETA. A regra de restabelecimento da medida após desinternação condicional não cria prazo de dez anos nem afasta o limite máximo da Súmula 527."
+    },
+    "trap": "Não confunda a duração da medida de segurança com a pena aplicada. Segundo a Súmula 527 do STJ, o limite é a pena máxima abstratamente cominada ao delito.",
+    "vade": "Vade Mecum: Código Penal, arts. 26, 96 a 99; Súmula 527 do STJ.",
+    "example": "Pessoa inimputável recebe medida de segurança por delito cuja pena máxima é de cinco anos. A medida não pode ultrapassar esse limite, conforme orientação sumulada do STJ.",
+    "status": "Comentário elaborado com base na Súmula 527 do STJ e nos arts. 96 a 99 do Código Penal. Gabarito definitivo do 47º EOU, Tipo 1: A."
+  },
+  "47-62": {
+    "title": "Calúnia e injúria em manifestações distintas",
+    "subject": "Direito Penal",
+    "correct": "C",
+    "summary": "Atribuir falsamente a alguém fato definido como crime configura calúnia. Já ofender a dignidade ou o decoro da pessoa configura injúria. Paulo imputou falsamente a Roberto desvio criminoso de dinheiro na assembleia e, depois, enviou mensagem privada chamando-o de incapaz e estúpido.",
+    "basis": "Código Penal, art. 138 (calúnia: imputar falsamente fato definido como crime); art. 140 (injúria: ofender dignidade ou decoro); art. 141 (causas de aumento, conforme as circunstâncias).",
+    "correctReason": "A alternativa C está correta. Na assembleia, Paulo atribuiu falsamente a Roberto a prática de desvio criminoso, fato definido como crime, configurando calúnia. Na mensagem privada, utilizou expressões ofensivas à dignidade e ao decoro, configurando injúria.",
+    "alternatives": {
+      "A": "INCORRETA. A primeira conduta não é difamação, pois houve imputação falsa de fato definido como crime, caracterizando calúnia.",
+      "B": "INCORRETA. A exceção da verdade na calúnia tem hipóteses específicas do art. 138, § 3º, e não se limita à condição de funcionário público da vítima. Além disso, Roberto é síndico particular.",
+      "C": "CORRETA. Imputação falsa de crime é calúnia (art. 138); ofensa à dignidade ou ao decoro é injúria (art. 140).",
+      "D": "INCORRETA. Assembleia de condomínio não gera imunidade judiciária. A imunidade prevista no art. 142 do Código Penal tem hipóteses específicas e não abrange a situação descrita."
+    },
+    "trap": "Calúnia = atribuir falsamente fato definido como crime; difamação = atribuir fato ofensivo à reputação; injúria = ofender dignidade ou decoro.",
+    "vade": "Vade Mecum: Código Penal, arts. 138, 139, 140, 141 e 142.",
+    "example": "Dizer falsamente em reunião que alguém desviou dinheiro é calúnia. Enviar mensagem chamando a pessoa de incapaz e estúpida é injúria.",
+    "status": "Comentário elaborado com base nos arts. 138, 140 e 142 do Código Penal. Gabarito definitivo do 47º EOU, Tipo 1: C."
+  },
+  "47-63": {
+    "title": "Quebra da fiança e perda de metade do valor",
+    "subject": "Direito Penal",
+    "correct": "B",
+    "summary": "A quebra da fiança ocorre nas hipóteses do art. 341 do CPP, incluindo praticar deliberadamente ato de obstrução ao andamento do processo. A consequência legal é a perda de metade do valor da fiança, e não sua totalidade.",
+    "basis": "Código de Processo Penal, arts. 341, III (quebra da fiança por ato deliberado de obstrução ao andamento do processo) e 343 (quebrada a fiança, o valor será perdido pela metade). Art. 344 disciplina a perda total em hipótese diversa.",
+    "correctReason": "A alternativa B está correta. Thaís deliberadamente praticou ato para obstruir o andamento do processo, o que caracteriza quebra da fiança nos termos do art. 341, III, do CPP. A consequência prevista no art. 343 é a perda de metade do valor.",
+    "alternatives": {
+      "A": "INCORRETA. A lei prevê expressamente a quebra da fiança por prática deliberada de ato de obstrução ao andamento do processo.",
+      "B": "CORRETA. A quebra da fiança acarreta perda de metade do valor, conforme art. 343 do CPP.",
+      "C": "INCORRETA. A quebra da fiança pode ser reconhecida pelo juiz competente no processo, não sendo matéria exclusiva de Plenário de Tribunal.",
+      "D": "INCORRETA. O valor perdido não é um terço, mas metade da fiança. A hipótese de obstrução está expressamente prevista no art. 341, III."
+    },
+    "trap": "Quebra da fiança = perda de metade (art. 343). Perda total é consequência distinta, prevista no art. 344 do CPP.",
+    "vade": "Vade Mecum: Código de Processo Penal, arts. 341, III, 343 e 344.",
+    "example": "Réu afiançado pratica ato deliberado para obstruir o processo. O juiz reconhece a quebra da fiança e determina a perda de metade do valor prestado.",
+    "status": "Comentário elaborado com base nos arts. 341 e 343 do CPP. Gabarito definitivo do 47º EOU, Tipo 1: B."
+  },
+  "47-64": {
+    "title": "Incompetência da Justiça Federal em crime sem relação com função pública federal",
+    "subject": "Direito Penal",
+    "correct": "D",
+    "summary": "A competência da Justiça Federal exige enquadramento em uma das hipóteses do art. 109 da Constituição. O fato de a acusada ser servidora pública federal não atrai automaticamente a competência federal quando o crime foi praticado em contexto estritamente privado, sem relação com o exercício da função ou interesse direto da União.",
+    "basis": "Constituição Federal, art. 109, IV (crimes em detrimento de bens, serviços ou interesse da União, autarquias ou empresas públicas federais); art. 109, VI (crimes contra a organização do trabalho e, nos casos determinados, contra o sistema financeiro e a ordem econômico-financeira). Súmula 147 do STJ: competência federal para crimes praticados contra funcionário público federal, quando relacionados ao exercício da função.",
+    "correctReason": "A alternativa D está correta. Amanda agrediu a vizinha durante as férias, por desentendimento de garagem em condomínio residencial. O fato não tem relação com o cargo federal nem atingiu bens, serviços ou interesse da União. A competência é da Justiça Estadual.",
+    "alternatives": {
+      "A": "INCORRETA. A incompetência é absoluta, pois a competência constitucional da Justiça Federal é definida em razão da matéria ou interesse federal, não territorialmente relativa.",
+      "B": "INCORRETA. A alegação de que a vítima estacionava em vaga reservada não constitui exceção da verdade nem altera a competência jurisdicional.",
+      "C": "INCORRETA. O fato de a ré ser servidora federal não desloca a competência para o STJ. Não há prerrogativa de foro automática para servidora pública federal.",
+      "D": "CORRETA. Como a agressão ocorreu por motivo particular, sem relação com a função pública, a Justiça Federal é absolutamente incompetente."
+    },
+    "trap": "O cargo federal da pessoa investigada não basta para atrair a Justiça Federal. É necessário que o crime se enquadre no art. 109 da Constituição ou tenha vínculo com interesse federal.",
+    "vade": "Vade Mecum: Constituição Federal, art. 109, especialmente IV; Súmula 147 do STJ.",
+    "example": "Servidora federal agride vizinha em discussão particular de condomínio durante férias. O processo tramita na Justiça Estadual, pois não há relação com o serviço federal.",
+    "status": "Comentário elaborado com base no art. 109 da Constituição Federal e na Súmula 147 do STJ. Gabarito definitivo do 47º EOU, Tipo 1: D."
+  },
+  "47-65": {
+    "title": "Legitimidade para ação penal no crime de roubo",
+    "subject": "Direito Penal",
+    "correct": "D",
+    "summary": "O crime de roubo é de ação penal pública incondicionada. A titularidade para oferecer denúncia é do Ministério Público, não da vítima por meio de queixa-crime. A recuperação do bem não altera a natureza da ação penal nem extingue a punibilidade.",
+    "basis": "Código Penal, art. 157 (roubo); Constituição Federal, art. 129, I (titularidade do Ministério Público para promover ação penal pública); Código de Processo Penal, art. 24 (ação penal pública promovida por denúncia do Ministério Público).",
+    "correctReason": "A alternativa D está correta. Sílvia ofereceu queixa-crime por crime de roubo, mas esse delito é de ação penal pública incondicionada. A vítima não possui legitimidade ativa para propor queixa-crime substitutiva, especialmente porque o Ministério Público ainda não permaneceu inerte no prazo legal.",
+    "alternatives": {
+      "A": "INCORRETA. A devolução do relógio não elimina o interesse de agir nem extingue a punibilidade do roubo.",
+      "B": "INCORRETA. O problema não é impossibilidade jurídica do pedido em abstrato, mas ilegitimidade ativa da vítima, pois a ação penal é pública incondicionada.",
+      "C": "INCORRETA. A restituição do bem não é causa legal ou extralegal de extinção da punibilidade do roubo.",
+      "D": "CORRETA. O roubo é de ação penal pública incondicionada, cabendo ao Ministério Público oferecer denúncia. A vítima não pode iniciar a ação por queixa-crime enquanto não houver inércia ministerial que autorize ação privada subsidiária."
+    },
+    "trap": "Roubo é ação penal pública incondicionada. A vítima pode atuar como assistente de acusação, mas não oferece queixa-crime como regra.",
+    "vade": "Vade Mecum: Constituição Federal, art. 129, I; Código de Processo Penal, arts. 24 e 29; Código Penal, art. 157.",
+    "example": "Relógio roubado é recuperado e devolvido à vítima. Ainda assim, o Ministério Público pode oferecer denúncia por roubo; a devolução não extingue a punibilidade.",
+    "status": "Comentário elaborado com base no art. 157 do CP e arts. 24 e 29 do CPP. Gabarito definitivo do 47º EOU, Tipo 1: D."
   }
 }
