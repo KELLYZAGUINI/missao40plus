@@ -11478,5 +11478,23 @@
     "vade": "Não há dispositivo legal a indicar como resposta, pois a questão foi anulada pela banca examinadora.",
     "example": "No simulado, a questão deve ser exibida como anulada e não entrar na contagem de erros.",
     "status": "ANULADA no gabarito definitivo oficial da OAB. Fonte: Conselho Federal da OAB, comunicado de 23/09/2026 e gabarito definitivo do 47º EOU."
+  },
+  "47-17": {
+    "title": "Tratado de Marraqueche e equivalência às emendas constitucionais",
+    "subject": "Direitos Humanos",
+    "correct": "D",
+    "summary": "O Tratado de Marraqueche foi aprovado pelo Congresso Nacional com o rito qualificado do art. 5º, § 3º, da Constituição: dois turnos em cada Casa e três quintos dos votos. Por isso, possui equivalência às emendas constitucionais.",
+    "basis": "Constituição Federal, art. 5º, § 3º. O Tratado de Marraqueche foi aprovado pelo Decreto Legislativo nº 261/2015 e promulgado pelo Decreto nº 9.522/2018, após aprovação pelo procedimento qualificado previsto no dispositivo constitucional.",
+    "correctReason": "A alternativa D é correta porque o Tratado de Marraqueche para Facilitar o Acesso a Obras Publicadas às Pessoas Cegas, com Deficiência Visual ou com outras dificuldades para acessar texto impresso foi o primeiro tratado de direitos humanos aprovado no Brasil pelo rito do art. 5º, § 3º, da Constituição. A aprovação qualificada confere equivalência às emendas constitucionais.",
+    "alternatives": {
+      "A": "INCORRETA. A Declaração Universal dos Direitos Humanos foi adotada pela Assembleia Geral da ONU em 1948 como declaração, não como tratado incorporado ao direito brasileiro pelo rito do art. 5º, § 3º, da Constituição.",
+      "B": "INCORRETA. A Convenção Americana sobre Direitos Humanos foi incorporada antes da EC 45/2004 sem o procedimento qualificado do § 3º. Segundo o STF (RE 466.343), possui status supralegal, e não equivalência a emenda constitucional.",
+      "C": "INCORRETA. A Convenção de Belém do Pará foi incorporada ao ordenamento brasileiro sem aprovação pelo rito qualificado do art. 5º, § 3º. Não possui, por esse motivo, equivalência formal às emendas constitucionais.",
+      "D": "CORRETA. O Tratado de Marraqueche foi aprovado pelo Decreto Legislativo nº 261/2015, observado o rito do art. 5º, § 3º, da Constituição, e promulgado pelo Decreto nº 9.522/2018."
+    },
+    "trap": "A FGV contrapõe tratados de direitos humanos com status supralegal àqueles aprovados pelo rito qualificado. Memorize o critério: dois turnos em cada Casa do Congresso e três quintos dos votos.",
+    "vade": "Vade Mecum: Constituição Federal, art. 5º, § 3º; Decreto Legislativo nº 261/2015; Decreto nº 9.522/2018 (Tratado de Marraqueche).",
+    "example": "O Tratado de Marraqueche trata da facilitação de acesso a obras publicadas por pessoas cegas ou com deficiência visual e foi aprovado pelo rito constitucional qualificado.",
+    "status": "Fundamentação elaborada com base na Constituição e nos atos oficiais de aprovação e promulgação. Gabarito definitivo Tipo 1: D, conforme PDF oficial do 47º EOU."
   }
 }
