@@ -11152,5 +11152,141 @@
     "trap": "Disputa entre sindicatos sobre representação sindical = Justiça do Trabalho, art. 114, III.",
     "vade": "Vade: Constituição Federal, art. 114, III.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "46-1": {
+    "title": "Direitos da advogada gestante no acesso ao fórum",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "C",
+    "basis": "Lei 8.906/1994, art. 7º-A, I, a e II; Lei 13.363/2016.",
+    "summary": "A advogada gestante tem direito a acesso a vagas reservadas nas garagens dos fóruns e tribunais e a entrar nos prédios sem ser submetida a detectores de metais ou aparelhos de raio X.",
+    "correctReason": "O art. 7º-A do Estatuto assegura à advogada gestante preferência nas vagas de garagem dos fóruns e tribunais e acesso a esses locais sem submissão a detectores de metais ou aparelhos de raio X. Os direitos valem também para fóruns estaduais.",
+    "alternatives": {
+      "A": "INCORRETA. A vaga reservada não se limita a tribunais e fóruns federais.",
+      "B": "INCORRETA. Os direitos não se restringem aos Tribunais Superiores; alcançam fóruns e tribunais em geral.",
+      "C": "CORRETA. A gestante tem direito à vaga reservada e à entrada sem detector de metais ou raio X.",
+      "D": "INCORRETA. A reserva de vagas está expressamente prevista no Estatuto da OAB."
+    },
+    "trap": "Gestante: vaga reservada e entrada sem detector. Não se limita à Justiça Federal.",
+    "vade": "Vade: Estatuto da OAB, art. 7º-A, I, a e II; Lei 13.363/2016.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "46-2": {
+    "title": "Procurador-Geral e exercício exclusivo da advocacia vinculada à função",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "D",
+    "basis": "Lei 8.906/1994, arts. 28, III, e 29.",
+    "summary": "Procuradores-Gerais e dirigentes de órgãos jurídicos da Administração Pública só podem exercer advocacia vinculada à função durante o período de investidura.",
+    "correctReason": "Danilo foi nomeado Procurador-Geral do Estado. O art. 29 do Estatuto determina que procuradores-gerais e dirigentes de órgãos jurídicos da Administração Pública são exclusivamente legitimados para exercer advocacia vinculada à função durante a investidura. Não podem continuar patrocinando causas particulares desvinculadas do cargo.",
+    "alternatives": {
+      "A": "INCORRETA. A restrição não se limita a causas contra a Fazenda Pública que remunera o advogado.",
+      "B": "INCORRETA. O cargo gera restrição específica ao exercício da advocacia desvinculada da função.",
+      "C": "INCORRETA. A restrição não diferencia causas trabalhistas e tributárias; alcança toda advocacia privada desvinculada da função.",
+      "D": "CORRETA. O Procurador-Geral só pode exercer advocacia vinculada às atribuições do cargo durante a investidura."
+    },
+    "trap": "Procurador-Geral: advocacia exclusiva vinculada à função, durante a investidura.",
+    "vade": "Vade: Estatuto da OAB, arts. 28, III, e 29.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "46-3": {
+    "title": "Inscrição como estagiário da OAB após a conclusão do curso de Direito",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "C",
+    "basis": "Lei 8.906/1994, art. 9º, § 4º; Regulamento Geral do Estatuto da Advocacia, arts. 27 e seguintes.",
+    "summary": "O estágio profissional de advocacia pode ser realizado por bacharel em Direito que queira inscrever-se na OAB, desde que cumpridos os requisitos legais e realizado em entidade credenciada.",
+    "correctReason": "O art. 9º, § 4º, do Estatuto permite que o estágio profissional seja realizado por bacharel em Direito que queira inscrever-se na OAB. Alfredo pode realizar o estágio em escritório credenciado pelo Conselho Seccional, mesmo após concluir a graduação.",
+    "alternatives": {
+      "A": "INCORRETA. O estágio não se limita a estudantes que ainda estejam cursando os últimos anos da graduação.",
+      "B": "INCORRETA. O estágio pode ser realizado em escritório credenciado pela OAB, não apenas em instituição de ensino.",
+      "C": "CORRETA. O bacharel pode inscrever-se como estagiário e realizar estágio em escritório credenciado.",
+      "D": "INCORRETA. A conclusão da graduação não impede a inscrição como estagiário nas condições do § 4º."
+    },
+    "trap": "Bacharel pode fazer estágio profissional para inscrição na OAB, mesmo depois de formado.",
+    "vade": "Vade: Estatuto da OAB, art. 9º, § 4º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "46-4": {
+    "title": "Conflito de interesses entre clientes representados por sócios da mesma sociedade",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "A",
+    "basis": "Lei 8.906/1994, art. 15, § 6º; Código de Ética e Disciplina, arts. 19 e 20.",
+    "summary": "Advogados sócios de uma mesma sociedade profissional não podem representar em juízo clientes com interesses opostos.",
+    "correctReason": "Eduardo representa Afonso e Diogo representa Dalila, partes adversas na mesma ação de alimentos. O art. 15, § 6º, do Estatuto veda que advogados sócios da mesma sociedade representem clientes com interesses opostos, ainda que atuem em equipes distintas.",
+    "alternatives": {
+      "A": "CORRETA. Sócios da mesma sociedade não podem representar clientes com interesses opostos em juízo.",
+      "B": "INCORRETA. Compromisso escrito não afasta a vedação legal.",
+      "C": "INCORRETA. Informar o juiz não sana o conflito vedado pelo Estatuto.",
+      "D": "INCORRETA. Equipes e auxiliares separados não afastam a proibição expressa."
+    },
+    "trap": "Mesmo escritório, lados opostos: vedado. Não adianta separar equipes ou avisar o juiz.",
+    "vade": "Vade: Estatuto da OAB, art. 15, § 6º; Código de Ética, arts. 19 e 20.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "46-5": {
+    "title": "Circunstância atenuante no processo disciplinar da OAB",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "D",
+    "basis": "Lei 8.906/1994, arts. 36, parágrafo único, e 40, II, b.",
+    "summary": "O exercício assíduo e proficiente de mandato ou cargo em órgão da OAB é circunstância atenuante a ser considerada na aplicação da sanção disciplinar.",
+    "correctReason": "O art. 40, II, b, do Estatuto prevê como circunstância atenuante o exercício assíduo e proficiente de mandato ou cargo em órgão da OAB. A circunstância deve ser considerada pelo Tribunal na aplicação da sanção.",
+    "alternatives": {
+      "A": "INCORRETA. A censura pode ser convertida em advertência reservada, sem registro, quando presentes circunstâncias atenuantes; a multa não substitui isoladamente a censura.",
+      "B": "INCORRETA. A censura não recebe ampla publicidade; a advertência convertida é reservada e sem registro.",
+      "C": "INCORRETA. A ausência de punição anterior pode ser circunstância atenuante e permitir conversão da censura em advertência.",
+      "D": "CORRETA. O exercício assíduo e proficiente de mandato ou cargo na OAB é circunstância atenuante prevista em lei."
+    },
+    "trap": "Atuação assídua e proficiente em órgão da OAB é atenuante disciplinar.",
+    "vade": "Vade: Estatuto da OAB, arts. 36, parágrafo único, e 40, II, b.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "46-6": {
+    "title": "Liberação de até 20% de bens bloqueados para honorários advocatícios",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "A",
+    "basis": "Lei 8.906/1994, art. 24-A.",
+    "summary": "No bloqueio universal do patrimônio do cliente, o advogado pode requerer liberação de até 20% dos bens para pagamento de honorários e reembolso de gastos com a defesa, observadas as exceções legais.",
+    "correctReason": "O art. 24-A do Estatuto da OAB assegura ao advogado a possibilidade de requerer a liberação de até 20% dos bens bloqueados para pagamento de honorários e reembolso de gastos com a defesa. A hipótese descrita se enquadra na proteção legal.",
+    "alternatives": {
+      "A": "CORRETA. O limite legal é de até 20% dos bens bloqueados para honorários e despesas de defesa.",
+      "B": "INCORRETA. A participação em bens particulares do cliente exige contratação escrita e caráter excepcional; não pode ser imposta sem pactuação.",
+      "C": "INCORRETA. A quota litis não é vedada em absoluto; deve observar o Código de Ética e os limites de moderação, e pode envolver bens em hipóteses excepcionais.",
+      "D": "INCORRETA. A quota litis é admitida, observadas as regras éticas, e não exige arbitramento automático."
+    },
+    "trap": "Bloqueio universal de bens: advogado pode pedir liberação de até 20% para honorários e defesa.",
+    "vade": "Vade: Estatuto da OAB, art. 24-A; Código de Ética, art. 50.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "46-7": {
+    "title": "Vedação de publicidade conjunta da advocacia com construção civil",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "C",
+    "basis": "Lei 8.906/1994, art. 1º, § 3º; Código de Ética e Disciplina, arts. 39 e 40.",
+    "summary": "É vedada a divulgação da advocacia em conjunto com outra atividade, mesmo que exista afinidade entre os ramos e sejam exercidos pela mesma pessoa.",
+    "correctReason": "Frederico pretende divulgar advocacia e incorporação imobiliária em campanha única. O art. 1º, § 3º, do Estatuto proíbe a divulgação conjunta da advocacia com outra atividade, independentemente de afinidade temática ou titularidade comum.",
+    "alternatives": {
+      "A": "INCORRETA. Decoro e dignidade não afastam a vedação expressa de divulgação conjunta.",
+      "B": "INCORRETA. A regulamentação da outra atividade não cria exceção à proibição.",
+      "C": "CORRETA. A publicidade conjunta é vedada mesmo quando as atividades são exercidas pela mesma pessoa e têm afinidade.",
+      "D": "INCORRETA. A afinidade temática não é exceção prevista no Estatuto."
+    },
+    "trap": "Advocacia + atividade empresarial na mesma publicidade: vedado, ainda que haja afinidade.",
+    "vade": "Vade: Estatuto da OAB, art. 1º, § 3º; Código de Ética, arts. 39 e 40.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "46-8": {
+    "title": "Proibição de colaboração premiada contra cliente atual ou antigo",
+    "subject": "Ética e Estatuto da Advocacia",
+    "correct": "D",
+    "basis": "Lei 8.906/1994, art. 7º, § 6º-I, incluído pela Lei 14.365/2022; arts. 34 e 38.",
+    "summary": "É vedado ao advogado celebrar colaboração premiada contra pessoa que seja ou tenha sido seu cliente. A violação pode gerar processo disciplinar e exclusão dos quadros da OAB, sem prejuízo de responsabilidade penal.",
+    "correctReason": "O art. 7º, § 6º-I, do Estatuto proíbe expressamente a colaboração premiada do advogado contra quem seja ou tenha sido seu cliente. O descumprimento pode gerar processo disciplinar e culminar em exclusão dos quadros da OAB, além de eventual responsabilidade penal.",
+    "alternatives": {
+      "A": "INCORRETA. A proibição não depende do benefício penal oferecido; é vedada colaboração contra cliente ou ex-cliente.",
+      "B": "INCORRETA. A vedação alcança também ex-clientes, mesmo após o término formal da relação profissional.",
+      "C": "INCORRETA. Autorização judicial não afasta a proibição ética e estatutária.",
+      "D": "CORRETA. A colaboração premiada contra cliente atual ou antigo é vedada e pode levar à exclusão da OAB."
+    },
+    "trap": "Sigilo e lealdade persistem após o mandato: não pode delatar cliente atual nem antigo.",
+    "vade": "Vade: Estatuto da OAB, art. 7º, § 6º-I; Lei 14.365/2022.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
