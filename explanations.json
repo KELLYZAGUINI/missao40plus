@@ -12360,5 +12360,221 @@
     "vade": "Vade Mecum: Código Penal, arts. 103, 104, 106, II, e 107, IV; Código de Processo Penal, arts. 38 e 48; Súmula 714 do STF.",
     "example": "Duas pessoas são vítimas de injúria no mesmo episódio. Uma oferece queixa dentro do prazo; a outra deixa transcorrer a decadência. A perda do direito da segunda não extingue a ação proposta pela primeira.",
     "status": "Comentário elaborado com base no Código Penal, CPP e jurisprudência sumulada do STF. Gabarito definitivo do 46º EOU, Tipo 1: B."
+  },
+  "46-68": {
+    "title": "Importação de simulacro de arma: contrabando, não tráfico internacional de arma",
+    "subject": "Direito Penal",
+    "correct": "B",
+    "summary": "O art. 18 do Estatuto do Desarmamento trata do tráfico internacional de arma de fogo, acessório ou munição. Um simulacro não é arma de fogo nem munição. A importação de mercadoria cuja entrada é proibida pode, contudo, configurar contrabando, previsto no art. 334-A do Código Penal. A prisão preventiva não é automática e deve observar os requisitos legais.",
+    "basis": "Lei nº 10.826/2003, art. 18 (tráfico internacional de arma de fogo, acessório ou munição); Código Penal, art. 334-A (contrabando: importar ou exportar mercadoria proibida); Código de Processo Penal, arts. 282, 312 e 321 (requisitos da prisão preventiva e liberdade provisória).",
+    "correctReason": "A alternativa B está correta. O objeto importado era simulacro, não arma de fogo, de modo que não se configura o crime do art. 18 do Estatuto do Desarmamento. Sendo produto de importação proibida, a conduta pode ser desclassificada para contrabando. Como a pena mínima do contrabando é de dois anos e não há violência ou grave ameaça, cabe examinar a liberdade provisória, com ou sem cautelares, ausentes requisitos concretos para prisão preventiva.",
+    "alternatives": {
+      "A": "INCORRETA. O simulacro não torna o fato atípico por crime impossível, pois a importação de mercadoria proibida pode configurar contrabando. A competência federal permanece em razão da importação.",
+      "B": "CORRETA. O objeto não é arma de fogo, afastando o art. 18 do Estatuto do Desarmamento; a importação de mercadoria proibida pode configurar contrabando, e a liberdade provisória é cabível se não houver requisitos para preventiva.",
+      "C": "INCORRETA. A condição de mulher e a primariedade, isoladamente, não impõem prisão domiciliar. O art. 318 do CPP exige requisitos próprios e a situação concreta descrita não basta para a substituição automática.",
+      "D": "INCORRETA. A importação já se consumou com a entrada da mercadoria proibida no território nacional. Além disso, a hipótese não é de tentativa, e o ANPP exige análise dos requisitos do art. 28-A do CPP, não sendo a tese descrita a adequada."
+    },
+    "trap": "Atenção à diferença entre arma de fogo e simulacro. O Estatuto do Desarmamento exige arma de fogo, acessório ou munição; a importação de simulacro proibido pode configurar contrabando.",
+    "vade": "Vade Mecum: Lei nº 10.826/2003, art. 18; Código Penal, art. 334-A; Código de Processo Penal, arts. 282, 312, 318, 321 e 28-A.",
+    "example": "Importar um simulacro cuja entrada no País é proibida não equivale a importar arma de fogo. A conduta deve ser analisada à luz do tipo de contrabando, sem prejuízo da verificação dos requisitos para liberdade provisória.",
+    "status": "Comentário elaborado com base no Estatuto do Desarmamento, Código Penal e CPP. Gabarito definitivo do 46º EOU, Tipo 1: B."
+  },
+  "46-70": {
+    "title": "Benefício por incapacidade temporária decorrente de acidente do trabalho sem carência",
+    "subject": "Direito Previdenciário",
+    "correct": "A",
+    "summary": "A incapacidade temporária decorrente de acidente do trabalho dispensa carência. A empregada doméstica é segurada obrigatória do RGPS e está protegida pela legislação acidentária, de modo que pode receber benefício por incapacidade temporária mesmo sem completar 12 contribuições, desde que comprovados os demais requisitos.",
+    "basis": "Lei nº 8.213/1991, arts. 19 (acidente do trabalho, inclusive a serviço de empregador doméstico), 25, I (carência ordinária de 12 contribuições para auxílio por incapacidade temporária) e 26, II (dispensa de carência nos casos de acidente de qualquer natureza ou causa e doença profissional ou do trabalho). Art. 59 (incapacidade por mais de 15 dias consecutivos).",
+    "correctReason": "A alternativa A está correta. Como a incapacidade decorre de acidente do trabalho, não se exige carência de 12 contribuições. A empregada doméstica está incluída na proteção previdenciária acidentária, sendo necessário comprovar a incapacidade temporária e os demais requisitos do benefício.",
+    "alternatives": {
+      "A": "CORRETA. O art. 26, II, da Lei nº 8.213/1991 dispensa carência para benefício por incapacidade temporária decorrente de acidente de qualquer natureza ou causa e de doença do trabalho.",
+      "B": "INCORRETA. A lei não exige incapacidade mínima de seis meses. O benefício é devido quando a incapacidade para a atividade habitual ultrapassa 15 dias consecutivos, observados os requisitos legais.",
+      "C": "INCORRETA. O Nexo Técnico Epidemiológico Previdenciário pode ser utilizado para caracterizar o nexo entre atividade e agravo, nos termos do art. 21-A da Lei nº 8.213/1991.",
+      "D": "INCORRETA. Doenças profissionais e do trabalho podem ser equiparadas a acidente do trabalho, conforme art. 20 da Lei nº 8.213/1991."
+    },
+    "trap": "A regra geral é carência de 12 contribuições, mas acidente do trabalho e doença ocupacional são exceções expressas. Não confunda carência com o requisito de incapacidade por mais de 15 dias.",
+    "vade": "Vade Mecum: Lei nº 8.213/1991, arts. 19, 20, 21-A, 25, I, 26, II, e 59.",
+    "example": "Uma empregada doméstica sofre acidente durante as tarefas da residência e fica temporariamente incapaz por mais de 15 dias. Mesmo que tenha poucas contribuições, a carência é dispensada por se tratar de acidente do trabalho.",
+    "status": "Comentário elaborado com base na Lei nº 8.213/1991. Gabarito definitivo do 46º EOU, Tipo 1: A."
+  },
+  "46-71": {
+    "title": "Equiparação salarial e empregado readaptado",
+    "subject": "Direito do Trabalho",
+    "correct": "D",
+    "summary": "A equiparação salarial exige identidade de função, trabalho de igual valor, mesmo empregador e estabelecimento, além dos limites temporais do art. 461 da CLT. O empregado readaptado em nova função por motivo de deficiência física ou mental atestada não serve de paradigma para equiparação salarial.",
+    "basis": "CLT, art. 461, caput e § 1º (requisitos de equiparação salarial); art. 461, § 4º (trabalhador readaptado não serve de paradigma para equiparação).",
+    "correctReason": "A alternativa D está correta. Luciana e Paulo exercem a mesma função e a diferença de tempo de serviço e de função está dentro dos limites legais, sem quadro de carreira. Assim, Luciana pode exigir equiparação com Paulo. João, por ser trabalhador readaptado, não serve de paradigma, conforme art. 461, § 4º, da CLT.",
+    "alternatives": {
+      "A": "INCORRETA. A diferença salarial em relação a João tem justificativa legal, pois o trabalhador readaptado não serve de paradigma. Já em relação a Paulo, os requisitos de equiparação estão presentes.",
+      "B": "INCORRETA. A diferença salarial não decorre do sexo dos empregados. A CLT proíbe distinção salarial por sexo e estabelece requisitos objetivos para equiparação.",
+      "C": "INCORRETA. A diferença temporal entre Paulo e Luciana não supera os limites do art. 461, § 1º. João não pode ser paradigma por ser readaptado, e não por tempo na função.",
+      "D": "CORRETA. Luciana pode receber o mesmo salário de Paulo, mas João, por ser readaptado, não serve como paradigma para equiparação."
+    },
+    "trap": "O empregado readaptado não serve de paradigma, mesmo que exerça a mesma função. Memorize o art. 461, § 4º, da CLT.",
+    "vade": "Vade Mecum: CLT, art. 461, caput e §§ 1º e 4º.",
+    "example": "Se um empregado foi readaptado pelo INSS e recebe salário superior, outro trabalhador que exerce a mesma função não pode usá-lo como paradigma para equiparação; pode, porém, comparar-se com outro empregado que preencha os requisitos legais.",
+    "status": "Comentário elaborado com base no art. 461 da CLT. Gabarito definitivo do 46º EOU, Tipo 1: D."
+  },
+  "46-72": {
+    "title": "Idade mínima para aprendizagem profissional",
+    "subject": "Direito do Trabalho",
+    "correct": "D",
+    "summary": "A Constituição e a CLT permitem o trabalho a partir dos 16 anos, salvo na condição de aprendiz, em que é permitido a partir dos 14 anos. O contrato de aprendizagem é contrato especial, com formação técnico-profissional metódica e requisitos próprios.",
+    "basis": "Constituição Federal, art. 7º, XXXIII (proibição de trabalho a menores de 16 anos, salvo como aprendiz a partir dos 14); CLT, arts. 428 e seguintes (contrato de aprendizagem).",
+    "correctReason": "A alternativa D está correta. A aprendizagem profissional pode começar aos 14 anos, conforme autorização expressa da Constituição e disciplina do art. 428 da CLT.",
+    "alternatives": {
+      "A": "INCORRETA. O trabalho noturno é proibido a menores de 18 anos, ainda que a atividade seja em bilheteria e não prejudique a frequência escolar.",
+      "B": "INCORRETA. O trabalho como frentista em posto de combustível envolve atividade perigosa e é vedado a menores de 18 anos.",
+      "C": "INCORRETA. O trabalho em ambiente que comercializa bebidas alcoólicas e em condições prejudiciais ao desenvolvimento do adolescente é incompatível com as normas protetivas; a venda de bebidas alcoólicas a menores também é vedada.",
+      "D": "CORRETA. A partir dos 14 anos, é permitido trabalhar na condição de aprendiz, nos termos do art. 7º, XXXIII, da Constituição e do art. 428 da CLT."
+    },
+    "trap": "A regra geral é trabalho a partir dos 16 anos. A exceção é a aprendizagem, permitida desde os 14. Menores de 18 não podem trabalhar à noite, em atividade perigosa ou insalubre.",
+    "vade": "Vade Mecum: Constituição Federal, art. 7º, XXXIII; CLT, arts. 428 a 433; ECA, arts. 60 a 69.",
+    "example": "Um adolescente de 15 anos pode trabalhar formalmente como aprendiz, com contrato especial e formação técnico-profissional, mas não pode ser contratado para atividade comum fora da aprendizagem.",
+    "status": "Comentário elaborado com base no art. 7º, XXXIII, da Constituição e art. 428 da CLT. Gabarito definitivo do 46º EOU, Tipo 1: D."
+  },
+  "46-73": {
+    "title": "Intervalo intrajornada e adicional noturno: limites da negociação coletiva",
+    "subject": "Direito do Trabalho",
+    "correct": "A",
+    "summary": "A CLT permite negociação coletiva do intervalo intrajornada para jornadas superiores a seis horas, mas respeitado o limite mínimo de 30 minutos. A cláusula que fixa 20 minutos é inválida. Também é inválida a cláusula que elimina a remuneração superior do trabalho noturno, assegurada constitucionalmente.",
+    "basis": "Constituição Federal, art. 7º, IX (remuneração do trabalho noturno superior à do diurno); CLT, art. 611-A, III (negociação do intervalo intrajornada, respeitado mínimo de 30 minutos para jornada superior a seis horas); art. 73 (adicional noturno de pelo menos 20%).",
+    "correctReason": "A alternativa A está correta. O intervalo de 20 minutos viola o mínimo de 30 minutos admitido pelo art. 611-A, III, da CLT. A supressão do adicional noturno também contraria a garantia constitucional de remuneração superior do trabalho noturno e o art. 73 da CLT.",
+    "alternatives": {
+      "A": "CORRETA. Ambas as cláusulas são inválidas: o intervalo negociado ficou abaixo de 30 minutos e a supressão da remuneração superior do trabalho noturno viola garantia constitucional e legal.",
+      "B": "INCORRETA. A cláusula sobre o trabalho noturno também é inválida, pois não se pode eliminar a remuneração superior assegurada pelo art. 7º, IX, da Constituição.",
+      "C": "INCORRETA. A cláusula do intervalo é inválida porque fixou 20 minutos, abaixo do mínimo de 30 minutos previsto no art. 611-A, III, da CLT.",
+      "D": "INCORRETA. A negociação coletiva não pode afastar os limites mínimos legais e constitucionais indicados."
+    },
+    "trap": "A Reforma Trabalhista ampliou a negociação coletiva, mas não autorizou intervalo inferior a 30 minutos em jornadas acima de seis horas nem a supressão do adicional noturno.",
+    "vade": "Vade Mecum: Constituição Federal, art. 7º, IX; CLT, arts. 73, 611-A, III, e 611-B.",
+    "example": "Uma convenção coletiva pode reduzir o intervalo de uma jornada de oito horas para 30 minutos, mas não para 20. Também não pode retirar o adicional noturno mínimo.",
+    "status": "Comentário elaborado com base na Constituição e na CLT. Gabarito definitivo do 46º EOU, Tipo 1: A."
+  },
+  "46-74": {
+    "title": "Benefícios utilitários e educacionais que não integram a remuneração",
+    "subject": "Direito do Trabalho",
+    "correct": "A",
+    "summary": "A CLT exclui da remuneração determinadas utilidades fornecidas para o trabalho ou para o desenvolvimento do empregado, como vestuário e equipamentos utilizados no local de trabalho, educação e transporte destinado ao deslocamento residência-trabalho-residência. Os benefícios descritos não integram o salário.",
+    "basis": "CLT, art. 458, § 2º, I, II e III: não são consideradas salário as utilidades relativas a vestuário, equipamentos e outros acessórios fornecidos para o trabalho; educação; e transporte destinado ao deslocamento para o trabalho e retorno.",
+    "correctReason": "A alternativa A está correta. Uniformes, computadores portáteis utilizados no trabalho, transporte fornecido para o deslocamento e incentivo educacional, como mensalidades e livros, enquadram-se nas hipóteses legais que não integram o salário-utilidade, desde que concedidos nas condições do art. 458, § 2º.",
+    "alternatives": {
+      "A": "CORRETA. Todos os benefícios indicados se enquadram nas hipóteses do art. 458, § 2º, da CLT, não integrando a remuneração.",
+      "B": "INCORRETA. A exclusão não se limita aos uniformes; também abrange equipamentos de trabalho, educação e transporte para deslocamento.",
+      "C": "INCORRETA. O incentivo à educação não integra o salário quando fornecido nas condições do art. 458, § 2º, II, da CLT.",
+      "D": "INCORRETA. O transporte fornecido para o deslocamento residência-trabalho-residência não integra o salário e o tempo de trajeto não é computado como tempo à disposição, conforme art. 58, § 2º, da CLT."
+    },
+    "trap": "Não confunda benefício fornecido para viabilizar o trabalho com contraprestação salarial. Educação, equipamentos de trabalho e transporte de ida e volta estão entre as utilidades excluídas da natureza salarial.",
+    "vade": "Vade Mecum: CLT, arts. 458, § 2º, I a III, e 58, § 2º.",
+    "example": "A empresa fornece notebook para execução das tarefas, uniforme, transporte de ida e volta e bolsa para curso educacional. Esses benefícios, nas condições legais, não integram o salário.",
+    "status": "Comentário elaborado com base no art. 458, § 2º, da CLT. Gabarito definitivo do 46º EOU, Tipo 1: A."
+  },
+  "46-75": {
+    "title": "Dispensa discriminatória e opções de reparação do empregado",
+    "subject": "Direito do Trabalho",
+    "correct": "C",
+    "summary": "A dispensa discriminatória por orientação sexual é ilícita. O empregado pode optar entre a reintegração com ressarcimento integral do período de afastamento ou o recebimento em dobro da remuneração desse período, sem prejuízo da reparação por dano moral.",
+    "basis": "Lei nº 9.029/1995, arts. 1º e 4º, especialmente art. 4º, I e II. A vedação de práticas discriminatórias alcança critérios relacionados à orientação sexual, conforme proteção constitucional à igualdade e à dignidade da pessoa humana.",
+    "correctReason": "A alternativa C está correta. Jonas foi discriminado explicitamente por sua orientação sexual e dispensado em seguida. A Lei nº 9.029/1995 faculta ao empregado optar entre reintegração com ressarcimento integral ou percepção em dobro da remuneração do período de afastamento, além de eventual indenização por dano moral.",
+    "alternatives": {
+      "A": "INCORRETA. O poder de dispensar sem justa causa não autoriza discriminação. A dispensa fundada em orientação sexual viola a Lei nº 9.029/1995 e os princípios constitucionais da igualdade e dignidade.",
+      "B": "INCORRETA. A reintegração é uma das opções, mas não é a única. O empregado pode optar pela remuneração em dobro do período de afastamento.",
+      "C": "CORRETA. O art. 4º da Lei nº 9.029/1995 assegura a opção entre reintegração com ressarcimento integral e remuneração em dobro do período de afastamento.",
+      "D": "INCORRETA. A lei não limita a reparação ao pagamento simples do período entre a dispensa e o ajuizamento; prevê as opções específicas do art. 4º."
+    },
+    "trap": "Em dispensa discriminatória, não se trata de simples dispensa imotivada. A Lei nº 9.029/1995 prevê duas opções reparatórias, à escolha do empregado, além do dano moral.",
+    "vade": "Vade Mecum: Lei nº 9.029/1995, arts. 1º e 4º; Constituição Federal, arts. 1º, III, e 5º, caput.",
+    "example": "Empregado dispensado por sua orientação sexual pode optar por retornar ao emprego com salários do período de afastamento ou receber em dobro a remuneração desse período.",
+    "status": "Comentário elaborado com base na Lei nº 9.029/1995 e na Constituição Federal. Gabarito definitivo do 46º EOU, Tipo 1: C."
+  },
+  "46-76": {
+    "title": "Compensação de valor pago indevidamente com crédito trabalhista",
+    "subject": "Direito do Trabalho",
+    "correct": "C",
+    "summary": "A compensação na Justiça do Trabalho é admitida entre dívidas de natureza trabalhista e deve ser arguida na contestação. Como o aviso-prévio foi pago por equívoco no contexto da rescisão do contrato de trabalho e o pedido envolve horas extras, a empresa deve alegar compensação na defesa.",
+    "basis": "CLT, art. 767 (compensação ou retenção somente pode ser arguida como matéria de defesa); Súmula 18 do TST (a compensação, na Justiça do Trabalho, está restrita a dívidas de natureza trabalhista).",
+    "correctReason": "A alternativa C está correta. O pagamento do aviso-prévio, embora indevido diante do pedido de demissão, tem natureza trabalhista. A empresa pode alegar compensação com eventual crédito de horas extras, desde que o faça em contestação e observados os limites jurisprudenciais.",
+    "alternatives": {
+      "A": "INCORRETA. O pagamento equivocado não impede a defesa de alegar compensação, desde que observados os requisitos legais.",
+      "B": "INCORRETA. Dedução é normalmente utilizada para abater valores pagos sob o mesmo título; aqui a empresa pretende compensar créditos de natureza trabalhista distintos.",
+      "C": "CORRETA. A compensação deve ser alegada em contestação, conforme art. 767 da CLT, e é admitida entre dívidas de natureza trabalhista, nos termos da Súmula 18 do TST.",
+      "D": "INCORRETA. Não se trata de quitação das horas extras pelo aviso-prévio, mas de compensação de créditos. A matéria deve ser alegada como defesa, não podendo ser introduzida livremente a qualquer momento."
+    },
+    "trap": "Diferencie compensação e dedução. A dedução abate valores pagos sob o mesmo título; a compensação confronta créditos e débitos de natureza trabalhista e deve ser arguida na defesa.",
+    "vade": "Vade Mecum: CLT, art. 767; Súmula 18 do TST.",
+    "example": "O empregador pagou por erro aviso-prévio a empregado que pediu demissão. Se o empregado ajuizar ação cobrando horas extras, a empresa deve alegar na contestação a compensação do crédito trabalhista, observados os limites legais.",
+    "status": "Comentário elaborado com base no art. 767 da CLT e na Súmula 18 do TST. Gabarito definitivo do 46º EOU, Tipo 1: C."
+  },
+  "46-77": {
+    "title": "Ônus da prova do vale-transporte e dos depósitos do FGTS",
+    "subject": "Direito do Trabalho",
+    "correct": "D",
+    "summary": "O empregador tem o ônus de provar que o empregado não preenchia os requisitos para receber vale-transporte ou que não pretendia utilizá-lo. Também cabe ao empregador comprovar a regularidade dos depósitos do FGTS, por se tratar de fato extintivo do direito do trabalhador.",
+    "basis": "TST, Súmula 460 (vale-transporte: ônus do empregador provar que o empregado não satisfaz os requisitos ou não pretende usar o benefício); Súmula 461 (FGTS: ônus do empregador comprovar a regularidade dos depósitos). Entendimentos reafirmados em julgamentos repetitivos do TST.",
+    "correctReason": "A alternativa D está correta. Tanto o vale-transporte quanto o FGTS são matérias em que o empregador deve demonstrar o fato que afasta ou extingue o direito alegado pelo trabalhador. Assim, cabe à empresa provar que o empregado não tinha direito ao vale-transporte e que os depósitos do FGTS foram corretamente realizados.",
+    "alternatives": {
+      "A": "INCORRETA. O ônus não recai sobre o empregado nos dois pedidos; a jurisprudência atribui ao empregador a prova das circunstâncias indicadas.",
+      "B": "INCORRETA. O empregador suporta o ônus também quanto ao FGTS, conforme Súmula 461 do TST.",
+      "C": "INCORRETA. O empregador suporta o ônus também quanto ao vale-transporte, conforme Súmula 460 do TST.",
+      "D": "CORRETA. Súmulas 460 e 461 do TST atribuem ao empregador o ônus da prova em ambas as matérias."
+    },
+    "trap": "Decore a dupla: Súmula 460 = vale-transporte; Súmula 461 = FGTS. Em ambas, o ônus probatório é do empregador.",
+    "vade": "Vade Mecum: CLT, art. 818; CPC, art. 373, II; Súmulas 460 e 461 do TST.",
+    "example": "Se a empresa afirma que o empregado morava perto e não precisava de vale-transporte, deve provar essa alegação. Se afirma que depositou o FGTS corretamente, também deve apresentar os comprovantes.",
+    "status": "Comentário elaborado com base nas Súmulas 460 e 461 do TST. Gabarito definitivo do 46º EOU, Tipo 1: D."
+  },
+  "46-78": {
+    "title": "Subordinação do recurso adesivo ao recurso principal no processo do trabalho",
+    "subject": "Direito do Trabalho",
+    "correct": "A",
+    "summary": "O recurso adesivo é subordinado ao recurso principal. Se o recurso ordinário principal não é conhecido por intempestividade, o recurso adesivo também não será conhecido, ainda que tenha sido interposto no prazo de resposta.",
+    "basis": "CLT, art. 769 (aplicação subsidiária do processo comum); CPC, art. 997, § 2º, III; Súmula 283 do TST (cabimento e subordinação do recurso adesivo no processo do trabalho).",
+    "correctReason": "A alternativa A está correta. O recurso ordinário da empresa foi interposto no 16º dia, fora do prazo de oito dias do processo do trabalho. Como o recurso adesivo depende do principal, a intempestividade deste impede o conhecimento de ambos.",
+    "alternatives": {
+      "A": "CORRETA. O recurso adesivo é subordinado ao recurso principal; se o ordinário da empresa é intempestivo e não conhecido, o adesivo do reclamante também não será conhecido.",
+      "B": "INCORRETA. O recurso adesivo não subsiste autonomamente quando o principal não é conhecido.",
+      "C": "INCORRETA. O problema não é o preparo do reclamante, mas a inadmissibilidade do recurso principal, da qual depende o adesivo.",
+      "D": "INCORRETA. A interposição de recurso adesivo não dobra o prazo do recurso ordinário principal. O prazo continua sendo de oito dias úteis, conforme CLT."
+    },
+    "trap": "O recurso adesivo é subordinado ao principal. Não confunda o prazo para interpor recurso ordinário (oito dias) com o prazo para resposta ao recurso.",
+    "vade": "Vade Mecum: CLT, arts. 775 e 895, I; CPC, art. 997, § 2º; Súmula 283 do TST.",
+    "example": "A empresa interpõe recurso ordinário fora do prazo e o trabalhador apresenta recurso adesivo tempestivo. Como o principal não será conhecido, o adesivo também não será.",
+    "status": "Comentário elaborado com base na CLT, CPC e Súmula 283 do TST. Gabarito definitivo do 46º EOU, Tipo 1: A."
+  },
+  "46-79": {
+    "title": "Custas processuais em acordo trabalhista sem estipulação sobre o pagamento",
+    "subject": "Direito do Trabalho",
+    "correct": "D",
+    "summary": "Quando as partes celebram acordo na Justiça do Trabalho e não convencionam quem pagará as custas, a CLT determina que sejam divididas igualmente entre os litigantes.",
+    "basis": "CLT, art. 789, § 3º: sempre que houver acordo, se de outra forma não for convencionado, o pagamento das custas caberá em partes iguais aos litigantes.",
+    "correctReason": "A alternativa D está correta. O acordo não estabeleceu responsabilidade específica pelas custas. Aplica-se, portanto, a regra supletiva do art. 789, § 3º, da CLT: divisão igual entre as partes.",
+    "alternatives": {
+      "A": "INCORRETA. As custas não são sempre suportadas pelo réu. Em caso de acordo, há regra específica de divisão igual, salvo convenção diversa.",
+      "B": "INCORRETA. O sindicato assistente não assume automaticamente as custas processuais.",
+      "C": "INCORRETA. A situação financeira da reclamante e o valor do acordo não afastam a regra legal de divisão igual quando não houver estipulação diversa.",
+      "D": "CORRETA. Na ausência de convenção sobre as custas, o art. 789, § 3º, da CLT determina que sejam pagas em partes iguais pelos litigantes."
+    },
+    "trap": "Em acordo trabalhista, procure primeiro o que as partes pactuaram sobre custas. Se o acordo silenciar, aplica-se a divisão igual prevista no art. 789, § 3º, da CLT.",
+    "vade": "Vade Mecum: CLT, art. 789, § 3º.",
+    "example": "Empregado e empregador celebram acordo de R$ 200 mil, sem mencionar as custas. As custas são divididas igualmente entre os dois litigantes.",
+    "status": "Comentário elaborado com base no art. 789, § 3º, da CLT. Gabarito definitivo do 46º EOU, Tipo 1: D."
+  },
+  "46-80": {
+    "title": "Horário para realização de atos processuais e penhora",
+    "subject": "Direito do Trabalho",
+    "correct": "B",
+    "summary": "Os atos processuais devem ser realizados em dias úteis, das 6h às 20h. A penhora pode ocorrer fora desse horário nas hipóteses legais e observadas as garantias constitucionais, mas o mandado do caso não continha autorização excepcional. A diligência às 5h30 foi irregular.",
+    "basis": "CLT, art. 770: atos processuais serão públicos e realizados em dias úteis, das 6h às 20h; o parágrafo único permite penhora em domingo ou feriado mediante autorização expressa do juiz ou presidente. CPC, art. 212, caput e § 2º, aplicado subsidiariamente, também disciplina o horário dos atos e as exceções para penhora.",
+    "correctReason": "A alternativa B está correta. O oficial de justiça compareceu às 5h30, antes do horário legal de início dos atos processuais. Como não havia autorização excepcional no mandado, a diligência deveria começar a partir das 6h, respeitadas as demais garantias legais.",
+    "alternatives": {
+      "A": "INCORRETA. A lei estabelece horário para a prática dos atos processuais, inclusive diligências de penhora.",
+      "B": "CORRETA. O horário ordinário para os atos processuais começa às 6h; a diligência às 5h30, sem autorização excepcional, é irregular.",
+      "C": "INCORRETA. O horário inicial previsto na legislação é 6h, e não 7h.",
+      "D": "INCORRETA. A possibilidade de penhora em domingo ou feriado depende de autorização expressa, e não autoriza automaticamente a realização de diligência às 5h30 em dia útil."
+    },
+    "trap": "Memorize o intervalo ordinário: 6h às 20h. Exceções para penhora em feriados ou fora do horário devem observar os requisitos legais e não são presumidas.",
+    "vade": "Vade Mecum: CLT, art. 770 e parágrafo único; CPC, art. 212, caput e § 2º; Constituição Federal, art. 5º, XI (inviolabilidade domiciliar).",
+    "example": "O oficial de justiça chega às 5h30 para penhora em dia útil, sem autorização excepcional. A diligência deve respeitar o início do horário legal, às 6h.",
+    "status": "Comentário elaborado com base no art. 770 da CLT e art. 212 do CPC. Gabarito definitivo do 46º EOU, Tipo 1: B."
   }
 }
