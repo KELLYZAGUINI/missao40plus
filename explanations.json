@@ -11640,5 +11640,95 @@
     "vade": "Vade Mecum: Lei nº 6.830/1980, art. 40; Código Tributário Nacional, art. 174; STJ, REsp 1.340.553/RS, Temas 566, 567 e 569.",
     "example": "Ciência da Fazenda em abril de 2020: suspensão por um ano até abril de 2021; depois, prazo prescricional de cinco anos. Sem causa interruptiva, a prescrição intercorrente só se completaria em abril de 2026.",
     "status": "Comentário elaborado com base no art. 40 da LEF, art. 174 do CTN e precedentes repetitivos do STJ. Gabarito definitivo do 46º EOU, Tipo 1: D."
+  },
+  "46-27": {
+    "title": "Prazo da ação anulatória contra decisão que nega restituição tributária",
+    "subject": "Direito Tributário",
+    "correct": "B",
+    "summary": "A decisão administrativa de primeira instância que nega restituição de tributo pode ser impugnada judicialmente. O contribuinte não precisa esgotar todas as instâncias administrativas e dispõe do prazo prescricional específico de dois anos para a ação anulatória da decisão denegatória.",
+    "basis": "Código Tributário Nacional, art. 169: prescreve em dois anos a ação anulatória da decisão administrativa que denegar a restituição. Constituição Federal, art. 5º, XXXV (inafastabilidade da jurisdição). Súmula Vinculante 28 do STF: é inconstitucional exigir depósito prévio como requisito de admissibilidade de ação judicial para discutir crédito tributário.",
+    "correctReason": "A alternativa B está correta. O CTN estabelece prazo de dois anos para a ação anulatória da decisão administrativa que denega a restituição. A discussão judicial não depende do esgotamento da via administrativa, e não se pode exigir depósito prévio como condição de acesso ao Judiciário.",
+    "alternatives": {
+      "A": "INCORRETA. A indenização por dano moral não tem natureza salarial apenas por decorrer da relação de emprego. A jurisprudência consolidada afasta a incidência de IR sobre indenização por dano moral (Súmula 498 do STJ).",
+      "B": "CORRETA. O art. 169 do CTN fixa em dois anos o prazo da ação anulatória da decisão administrativa que negar a restituição.",
+      "C": "INCORRETA. Não há exigência geral de esgotamento de todas as instâncias administrativas para ajuizar ação judicial, em razão do art. 5º, XXXV, da Constituição.",
+      "D": "INCORRETA. O depósito prévio como requisito para ação judicial tributária é inconstitucional, conforme Súmula Vinculante 28 do STF."
+    },
+    "trap": "A questão mistura três assuntos: natureza indenizatória do dano moral, prazo da ação anulatória e acesso ao Judiciário. Para o prazo específico, vá direto ao art. 169 do CTN: dois anos.",
+    "vade": "Vade Mecum: CTN, art. 169; Constituição Federal, art. 5º, XXXV; Súmula Vinculante 28 do STF. Para IR sobre dano moral: Súmula 498 do STJ.",
+    "example": "Se a Administração negar definitivamente um pedido de restituição, o contribuinte pode ajuizar ação anulatória dentro do prazo de dois anos previsto no CTN, sem ter de depositar previamente o valor discutido.",
+    "status": "Comentário elaborado com base no CTN, Constituição Federal e enunciados sumulares do STF e STJ. Gabarito definitivo do 46º EOU, Tipo 1: B."
+  },
+  "46-28": {
+    "title": "Redução e restabelecimento da alíquota da CIDE-Combustíveis por decreto",
+    "subject": "Direito Tributário",
+    "correct": "C",
+    "summary": "A Constituição autoriza expressamente que a alíquota da CIDE incidente sobre combustíveis seja reduzida e restabelecida por ato do Poder Executivo. Para essa hipótese específica, afasta-se também a anterioridade anual e a noventena indicadas no texto constitucional.",
+    "basis": "Constituição Federal, art. 177, § 4º, I, alínea b: a alíquota da CIDE-Combustíveis pode ser reduzida e restabelecida por ato do Poder Executivo, não se aplicando o disposto no art. 150, III, b (anterioridade anual). O dispositivo também prevê a exceção à alínea c, relativa à noventena.",
+    "correctReason": "A alternativa C está correta. A autorização constitucional permite tanto a redução quanto o restabelecimento da alíquota por decreto. A exceção está expressa no art. 177, § 4º, I, b, da Constituição, razão pela qual o restabelecimento não viola a legalidade tributária nem a anterioridade anual ou nonagesimal.",
+    "alternatives": {
+      "A": "INCORRETA. A CIDE-Combustíveis está excepcionada da anterioridade anual na hipótese constitucional de redução e restabelecimento da alíquota.",
+      "B": "INCORRETA. A própria Constituição autoriza que a alíquota seja reduzida por ato do Poder Executivo; a redução não é inconstitucional.",
+      "C": "CORRETA. A redução e o restabelecimento da alíquota podem ser realizados por decreto, nos termos do art. 177, § 4º, I, b, da Constituição.",
+      "D": "INCORRETA. Não há violação à legalidade porque a autorização para reduzir e restabelecer por ato do Executivo está prevista diretamente na Constituição."
+    },
+    "trap": "A regra geral é a legalidade tributária, mas a Constituição traz exceção expressa para a CIDE-Combustíveis: a alíquota pode ser reduzida e restabelecida por ato do Executivo.",
+    "vade": "Vade Mecum: Constituição Federal, art. 177, § 4º, I, especialmente alínea b.",
+    "example": "Se a alíquota da CIDE-Combustíveis foi reduzida por decreto, o Executivo pode restabelecê-la ao patamar legal anterior por novo decreto, observada a autorização constitucional.",
+    "status": "Comentário elaborado com base no art. 177, § 4º, I, b, da Constituição Federal. Gabarito definitivo do 46º EOU, Tipo 1: C."
+  },
+  "46-29": {
+    "title": "Fixação do prazo de pagamento de taxa por decreto",
+    "subject": "Direito Tributário",
+    "correct": "D",
+    "summary": "A data ou o prazo para pagamento do tributo não se confunde com a instituição ou majoração do tributo. A fixação do vencimento por ato infralegal é admitida, desde que não altere elementos essenciais reservados à lei.",
+    "basis": "Código Tributário Nacional, arts. 97 e 160. O art. 97 reserva à lei a instituição e majoração de tributos e a definição dos elementos essenciais da obrigação; o art. 160 estabelece regra supletiva de prazo de pagamento quando a legislação tributária não dispuser de modo diverso. A jurisprudência do STF reconhece que a fixação de prazo de recolhimento não se submete à reserva legal estrita.",
+    "correctReason": "A alternativa D está correta. O decreto pode fixar o prazo de pagamento da taxa, ainda que a lei instituidora não contenha delegação expressa específica para esse ponto. O prazo de recolhimento não integra os elementos essenciais do tributo cuja disciplina é reservada à lei.",
+    "alternatives": {
+      "A": "INCORRETA. A data de pagamento não precisa necessariamente estar fixada em lei formal; pode ser disciplinada por ato infralegal.",
+      "B": "INCORRETA. O art. 160 do CTN prevê prazo supletivo de 30 dias apenas se a legislação tributária não dispuser de modo diverso. O decreto pode estabelecer outro prazo.",
+      "C": "INCORRETA. A fiscalização das instalações e atividades das concessionárias é atividade de poder de polícia, que pode fundamentar taxa, desde que observados os requisitos constitucionais e legais.",
+      "D": "CORRETA. O decreto pode fixar a data de pagamento, pois o prazo de recolhimento não está sujeito à reserva legal estrita do art. 97 do CTN."
+    },
+    "trap": "Não confunda prazo para pagar com instituição ou aumento do tributo. O prazo de recolhimento pode ser disciplinado por decreto; já a criação e a majoração dependem de lei.",
+    "vade": "Vade Mecum: CTN, arts. 97 e 160; Constituição Federal, art. 145, II (taxa pelo exercício do poder de polícia).",
+    "example": "A lei cria validamente uma taxa de fiscalização e o decreto fixa que o pagamento deverá ocorrer em 15 dias da notificação. A definição do vencimento pode ser feita por ato infralegal.",
+    "status": "Comentário elaborado com base nos arts. 97 e 160 do CTN e na jurisprudência constitucional sobre prazo de recolhimento. Gabarito definitivo do 46º EOU, Tipo 1: D."
+  },
+  "46-30": {
+    "title": "Recurso contra julgamento das propostas na Lei nº 14.133/2021",
+    "subject": "Direito Administrativo",
+    "correct": "D",
+    "summary": "Na licitação em que o julgamento das propostas antecede a habilitação, o licitante deve manifestar imediatamente a intenção de recorrer. As razões recursais, porém, são apresentadas no prazo legal contado da intimação ou da ata de habilitação ou inabilitação, pois a apreciação ocorre em fase única.",
+    "basis": "Lei nº 14.133/2021, art. 165, I, b e c, e § 1º, I e II: cabe recurso contra o julgamento das propostas; a intenção de recorrer deve ser manifestada imediatamente; o prazo para razões começa com a intimação ou ata de habilitação/inabilitação; a apreciação ocorre em fase única.",
+    "correctReason": "A alternativa D está correta. A Lei nº 14.133/2021 estabelece uma sistemática própria para recursos contra julgamento das propostas e habilitação: manifestação imediata da intenção, sob pena de preclusão, mas apresentação das razões após a fase de habilitação ou inabilitação, com apreciação em fase única.",
+    "alternatives": {
+      "A": "INCORRETA. A lei prevê expressamente recurso contra o julgamento das propostas, no art. 165, I, b.",
+      "B": "INCORRETA. A intenção de recorrer deve ser manifestada imediatamente após o ato, sob pena de preclusão; não se deve aguardar para manifestá-la somente depois da habilitação.",
+      "C": "INCORRETA. O instrumento cabível é recurso administrativo, e não pedido de reconsideração. A lei prevê a manifestação imediata da intenção e a apresentação posterior das razões, em fase única.",
+      "D": "CORRETA. Reproduz a regra do art. 165, § 1º, I e II: intenção imediata, prazo para razões a partir da intimação ou ata de habilitação/inabilitação e apreciação em fase única."
+    },
+    "trap": "A pegadinha está na diferença entre manifestar a intenção e apresentar as razões. A intenção é imediata; as razões são apresentadas depois da habilitação, para julgamento conjunto.",
+    "vade": "Vade Mecum: Lei nº 14.133/2021, art. 165, I, b e c, e § 1º, I e II.",
+    "example": "A empresa perde na fase de julgamento das propostas e manifesta imediatamente que pretende recorrer. Depois da ata de habilitação/inabilitação, apresenta as razões no prazo de três dias úteis.",
+    "status": "Comentário elaborado com base no art. 165 da Lei nº 14.133/2021. Gabarito definitivo do 46º EOU, Tipo 1: D."
+  },
+  "46-31": {
+    "title": "Foro competente na ação de desapropriação por utilidade pública",
+    "subject": "Direito Administrativo",
+    "correct": "A",
+    "summary": "Quando o expropriante não é a União, a ação de desapropriação deve ser proposta no foro da situação do bem. Como o imóvel está localizado no Município Sigma, a ação deve tramitar na comarca correspondente.",
+    "basis": "Decreto-Lei nº 3.365/1941, art. 11: quando a União não for autora, a ação será proposta no foro da situação dos bens. Art. 7º: declarada a utilidade pública, as autoridades administrativas podem ingressar nas áreas abrangidas para inspeções e levantamentos, nos termos legais. Art. 20: a contestação limita-se a vício do processo judicial ou impugnação do preço.",
+    "correctReason": "A alternativa A está correta. O Estado Alfa é o expropriante e, por não se tratar da União como autora, aplica-se a regra do art. 11 do Decreto-Lei nº 3.365/1941: foro da situação do imóvel, no caso, Município Sigma.",
+    "alternatives": {
+      "A": "CORRETA. O art. 11 determina que, sendo outro o autor que não a União, a ação de desapropriação seja proposta no foro da situação dos bens.",
+      "B": "INCORRETA. O art. 7º autoriza o ingresso administrativo nas áreas declaradas de utilidade pública para inspeções e levantamentos. A resistência pode ensejar auxílio de força policial, sem prejuízo de indenização em caso de abuso ou dano; não se exige a autorização judicial específica descrita na alternativa.",
+      "C": "INCORRETA. Para a imissão provisória na posse, exige-se alegação de urgência e depósito na forma legal. Não basta depositar o valor que o expropriado considere justo.",
+      "D": "INCORRETA. O art. 20 limita a contestação a vício do processo judicial ou impugnação do preço. A discussão sobre a utilidade pública não é matéria a ser debatida nessa contestação."
+    },
+    "trap": "Na desapropriação, lembre-se de três regras: foro da situação do bem (art. 11); ingresso para levantamentos após a declaração (art. 7º); contestação limitada a vício processual ou preço (art. 20).",
+    "vade": "Vade Mecum: Decreto-Lei nº 3.365/1941, arts. 7º, 11, 15 e 20.",
+    "example": "Se o Estado desapropria imóvel localizado em comarca diversa da capital estadual, a ação deve ser proposta no foro da situação do imóvel, e não necessariamente na capital.",
+    "status": "Comentário elaborado com base no Decreto-Lei nº 3.365/1941. Gabarito definitivo do 46º EOU, Tipo 1: A."
   }
 }
