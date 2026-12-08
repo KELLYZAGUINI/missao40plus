@@ -13296,5 +13296,131 @@
     "vade": "Vade Mecum: Constituição Federal, art. 5º, X; Código Civil, arts. 11 e 20; Súmula 403 do STJ.",
     "example": "Atriz autoriza campanha por seis meses. Se a marca continua usando sua fotografia após o prazo, pode ser obrigada a retirar o material e indenizar a atriz.",
     "status": "Comentário elaborado com base no art. 20 do Código Civil e na Súmula 403 do STJ. Gabarito definitivo do 47º EOU, Tipo 1: D."
+  },
+  "47-42": {
+    "title": "Multiparentalidade: coexistência de paternidade biológica e socioafetiva",
+    "subject": "Direito Civil",
+    "correct": "A",
+    "summary": "O reconhecimento da paternidade biológica não impede a manutenção da paternidade socioafetiva já consolidada. A Constituição protege a igualdade entre as formas de filiação, e o STF admite a coexistência dos vínculos biológico e socioafetivo, com todos os efeitos jurídicos próprios.",
+    "basis": "Constituição Federal, arts. 1º, III, 226 e 227, § 6º (dignidade, proteção da família e igualdade entre os filhos); Código Civil, arts. 1.593 e 1.596; STF, RE 898.060/SC, Tema 622 da repercussão geral: a paternidade socioafetiva, declarada ou não em registro público, não impede o reconhecimento concomitante do vínculo de filiação biológica, com os efeitos jurídicos próprios.",
+    "correctReason": "A alternativa A está correta. Carolina deseja manter a relação socioafetiva construída por mais de 20 anos e também ver reconhecida sua origem biológica. O Tema 622 do STF admite a multiparentalidade e a coexistência dos dois vínculos, com efeitos pessoais e patrimoniais.",
+    "alternatives": {
+      "A": "CORRETA. O STF admite a coexistência de paternidade biológica e socioafetiva, com todos os efeitos jurídicos próprios, conforme Tema 622.",
+      "B": "INCORRETA. A multiparentalidade não se limita a alimentos e convivência; os vínculos produzem efeitos jurídicos próprios, inclusive sucessórios.",
+      "C": "INCORRETA. O reconhecimento concomitante não depende de concordância de todos os pais. A análise considera os vínculos de filiação e o melhor interesse da pessoa envolvida.",
+      "D": "INCORRETA. O vínculo biológico não prevalece automaticamente sobre o socioafetivo. A Constituição não estabelece hierarquia entre as formas de filiação."
+    },
+    "trap": "Não existe hierarquia automática entre paternidade biológica e socioafetiva. O STF admite multiparentalidade, com efeitos jurídicos próprios.",
+    "vade": "Vade Mecum: Constituição Federal, arts. 226 e 227, § 6º; Código Civil, arts. 1.593 e 1.596; STF, Tema 622 (RE 898.060/SC).",
+    "example": "Pessoa criada por pai socioafetivo pode obter o reconhecimento judicial do pai biológico sem perder o vínculo jurídico com quem exerceu a paternidade.",
+    "status": "Comentário elaborado com base no Tema 622 do STF e na legislação civil e constitucional. Gabarito definitivo do 47º EOU, Tipo 1: A."
+  },
+  "47-43": {
+    "title": "Convivência de criança acolhida com mãe privada de liberdade",
+    "subject": "ECA",
+    "correct": "D",
+    "summary": "A criança ou adolescente em acolhimento institucional tem garantida a convivência com a mãe ou o pai privado de liberdade por meio de visitas periódicas promovidas pela entidade responsável pelo acolhimento, independentemente de autorização judicial.",
+    "basis": "Estatuto da Criança e do Adolescente, art. 19, § 4º: será garantida a convivência da criança e do adolescente com a mãe ou o pai privado de liberdade, por meio de visitas periódicas promovidas pelo responsável ou, nas hipóteses de acolhimento institucional, pela entidade responsável, independentemente de autorização judicial.",
+    "correctReason": "A alternativa D está correta. Gabriel está acolhido institucionalmente e manifestou desejo de visitar a mãe presa. A entidade responsável deve promover visitas periódicas, independentemente de alvará ou autorização judicial, conforme art. 19, § 4º, do ECA.",
+    "alternatives": {
+      "A": "INCORRETA. A gravidade do crime e a prisão preventiva da mãe não afastam automaticamente o direito da criança à convivência familiar.",
+      "B": "INCORRETA. O ECA dispensa autorização judicial para as visitas periódicas previstas no art. 19, § 4º.",
+      "C": "INCORRETA. Não é necessário alvará do Juízo da Infância. A lei atribui à entidade de acolhimento a promoção das visitas, independentemente de autorização judicial.",
+      "D": "CORRETA. A convivência é garantida por visitas periódicas promovidas pela entidade de acolhimento, independentemente de autorização judicial."
+    },
+    "trap": "A regra do art. 19, § 4º, é expressa: visitas periódicas da criança acolhida à mãe ou ao pai privado de liberdade, sem necessidade de autorização judicial.",
+    "vade": "Vade Mecum: ECA, art. 19, especialmente § 4º; Constituição Federal, art. 227.",
+    "example": "Criança acolhida institucionalmente porque a mãe está presa deve ter asseguradas visitas periódicas à genitora, organizadas pela entidade responsável, sem necessidade de alvará judicial.",
+    "status": "Comentário elaborado com base no art. 19, § 4º, do ECA. Gabarito definitivo do 47º EOU, Tipo 1: D."
+  },
+  "47-44": {
+    "title": "Impossibilidade de cumprimento da medida de reparação do dano pelo adolescente",
+    "subject": "ECA",
+    "correct": "B",
+    "summary": "A medida socioeducativa de obrigação de reparar o dano pode ser aplicada quando o ato infracional tiver reflexos patrimoniais. Se houver manifesta impossibilidade de cumprimento, a medida poderá ser substituída por outra adequada, evitando que a incapacidade econômica do adolescente gere medida desproporcional.",
+    "basis": "Estatuto da Criança e do Adolescente, art. 116, caput e parágrafo único: em ato infracional com reflexos patrimoniais, a autoridade pode determinar restituição, ressarcimento ou compensação; havendo manifesta impossibilidade, a medida poderá ser substituída por outra adequada.",
+    "correctReason": "A alternativa B está correta. Ricardo tem 14 anos e não consegue pagar os R$ 500 fixados. O art. 116, parágrafo único, do ECA determina que, diante da manifesta impossibilidade, a obrigação de reparar o dano pode ser substituída por outra medida adequada.",
+    "alternatives": {
+      "A": "INCORRETA. A impossibilidade de pagar não autoriza conversão automática em internação. A internação só pode ser aplicada nas hipóteses taxativas do art. 122 do ECA.",
+      "B": "CORRETA. O art. 116, parágrafo único, permite substituir a medida de reparação do dano por outra adequada quando houver manifesta impossibilidade de cumprimento.",
+      "C": "INCORRETA. A lei não determina extinção automática do processo; prevê substituição da medida por outra adequada.",
+      "D": "INCORRETA. O ECA não prevê suspensão da medida até os 21 anos para aguardar melhora financeira. A solução legal é a substituição por medida adequada."
+    },
+    "trap": "A impossibilidade econômica do adolescente não gera internação nem suspensão até os 21 anos. O art. 116, parágrafo único, prevê substituição por outra medida adequada.",
+    "vade": "Vade Mecum: ECA, arts. 112, 115, 116 e 122.",
+    "example": "Adolescente é condenado a reparar dano de R$ 500, mas sua família comprova que ele não tem condições de pagar. A medida pode ser substituída por outra adequada, conforme o ECA.",
+    "status": "Comentário elaborado com base no art. 116, parágrafo único, do ECA. Gabarito definitivo do 47º EOU, Tipo 1: B."
+  },
+  "47-45": {
+    "title": "Adimplemento substancial e boa-fé objetiva nas relações de consumo",
+    "subject": "Direito do Consumidor",
+    "correct": "A",
+    "summary": "A teoria do adimplemento substancial impede, em situações excepcionais, a resolução contratual quando o devedor cumpriu quase integralmente a obrigação e o inadimplemento restante é mínimo. A boa-fé objetiva e a função social do contrato impedem que a falta de uma parcela residual, após o pagamento de 23 das 24 prestações, seja usada de forma desproporcional para retirar todas as diárias adquiridas.",
+    "basis": "Código Civil, arts. 421 e 422 (função social do contrato e boa-fé objetiva); Código de Defesa do Consumidor, arts. 4º, III, e 51, IV (boa-fé, equilíbrio e vedação de vantagem exagerada). Teoria do adimplemento substancial, desenvolvida pela jurisprudência do STJ.",
+    "correctReason": "A alternativa A está correta. Marina pagou 23 das 24 parcelas, deixando em aberto apenas uma prestação de valor reduzido em comparação com o contrato integral. A resolução com perda de todas as diárias seria desproporcional e contrária à boa-fé objetiva e à teoria do adimplemento substancial, podendo Marina insistir na manutenção do direito, sem prejuízo da cobrança da parcela devida.",
+    "alternatives": {
+      "A": "CORRETA. O cumprimento substancial da obrigação e a boa-fé objetiva impedem a resolução desproporcional do contrato por falta de uma única parcela residual, preservando-se o direito às diárias e a possibilidade de cobrança do saldo.",
+      "B": "INCORRETA. O reembolso integral não é a única solução. A teoria do adimplemento substancial pode preservar o contrato quando o inadimplemento é mínimo.",
+      "C": "INCORRETA. A questão não se resolve apenas com dever de informação. O problema é a resolução desproporcional diante do cumprimento substancial da obrigação.",
+      "D": "INCORRETA. A informação sobre a regra contratual não substitui a análise da boa-fé objetiva e do adimplemento substancial; o consumidor pode exigir a manutenção do contrato."
+    },
+    "trap": "A teoria do adimplemento substancial não apaga a dívida restante; impede que um inadimplemento mínimo seja usado para resolver o contrato de forma desproporcional.",
+    "vade": "Vade Mecum: Código Civil, arts. 421 e 422; CDC, arts. 4º, III, e 51, IV; jurisprudência do STJ sobre adimplemento substancial.",
+    "example": "Consumidor paga 23 de 24 parcelas de um pacote de hospedagem e esquece a última. A empresa não deve, de forma desproporcional, cancelar todas as diárias; pode cobrar a parcela restante.",
+    "status": "Comentário elaborado com base na boa-fé objetiva, função social do contrato e teoria do adimplemento substancial. Gabarito definitivo do 47º EOU, Tipo 1: A."
+  },
+  "47-46": {
+    "title": "Vício de quantidade em produto: opções do consumidor",
+    "subject": "Direito do Consumidor",
+    "correct": "D",
+    "summary": "Quando o produto apresenta vício de quantidade inferior à indicada na embalagem ou oferta, o consumidor pode escolher entre o abatimento proporcional do preço, a complementação do peso ou medida, a substituição do produto por outro da mesma espécie ou a restituição imediata da quantia paga, sem prejuízo de perdas e danos.",
+    "basis": "Código de Defesa do Consumidor, art. 19, caput e incisos I a IV: em caso de vício de quantidade, o consumidor pode exigir abatimento proporcional do preço, complementação do peso ou medida, substituição do produto ou restituição da quantia paga, sem prejuízo de eventuais perdas e danos.",
+    "correctReason": "A alternativa D está correta. Ana contratou dois litros e recebeu pouco mais de um litro. Há vício de quantidade e cabe a ela escolher uma das soluções previstas no art. 19 do CDC. O fornecedor não pode impor unilateralmente o abatimento do preço.",
+    "alternatives": {
+      "A": "INCORRETA. O fornecedor não pode escolher livremente a solução em substituição à opção legal do consumidor.",
+      "B": "INCORRETA. O consumidor não é obrigado a aceitar abatimento de preço. A escolha entre as alternativas do art. 19 pertence ao consumidor.",
+      "C": "INCORRETA. O consumidor não precisa aceitar o produto incompleto sem pagar; pode optar pela complementação, substituição, abatimento ou restituição.",
+      "D": "CORRETA. Reproduz as opções do art. 19 do CDC para vício de quantidade: abatimento, complementação, substituição ou restituição."
+    },
+    "trap": "Em vício de quantidade, a escolha é do consumidor. O fornecedor não pode impor apenas o abatimento do preço quando o consumidor deseja a quantidade contratada.",
+    "vade": "Vade Mecum: Código de Defesa do Consumidor, art. 19, I a IV.",
+    "example": "Cliente compra dois litros de sorvete e recebe pouco mais de um litro. Pode exigir a complementação, outro produto com a quantidade correta, abatimento proporcional ou devolução do valor.",
+    "status": "Comentário elaborado com base no art. 19 do CDC. Gabarito definitivo do 47º EOU, Tipo 1: D."
+  },
+  "47-48": {
+    "title": "Sociedade anônima é sempre empresária, independentemente do objeto",
+    "subject": "Direito Empresarial",
+    "correct": "C",
+    "summary": "A sociedade por ações é considerada empresária por determinação legal, independentemente de seu objeto. Por isso, mesmo que a atividade seja de natureza intelectual e não constitua elemento de empresa, a adoção do tipo sociedade anônima torna a sociedade empresária, com registro na Junta Comercial.",
+    "basis": "Código Civil, art. 982, parágrafo único: independentemente de seu objeto, considera-se empresária a sociedade por ações; simples, a cooperativa. Lei nº 6.404/1976, art. 2º (objeto da companhia) e art. 146 (somente pessoas naturais podem ser eleitas para órgãos de administração).",
+    "correctReason": "A alternativa C está correta. A natureza de sociedade empresária decorre do tipo societário escolhido: a sociedade por ações é sempre empresária, independentemente da atividade intelectual exercida. Seu ato constitutivo deve ser arquivado no Registro Público de Empresas Mercantis (Junta Comercial).",
+    "alternatives": {
+      "A": "INCORRETA. A natureza empresária da sociedade anônima decorre da forma societária, não da escolha do órgão de registro pelos sócios.",
+      "B": "INCORRETA. A sociedade anônima é empresária por determinação legal, ainda que o objeto não seja atividade própria de empresário. O registro é na Junta Comercial.",
+      "C": "CORRETA. O art. 982, parágrafo único, do Código Civil considera empresária toda sociedade por ações, independentemente do objeto, e o registro deve ser feito na Junta Comercial.",
+      "D": "INCORRETA. A sociedade anônima não é sociedade simples. A transformação em limitada não é condição para adquirir natureza empresária."
+    },
+    "trap": "A regra geral depende do objeto, mas há exceção expressa: sociedade por ações é sempre empresária, qualquer que seja a atividade.",
+    "vade": "Vade Mecum: Código Civil, arts. 982, parágrafo único, e 1.150; Lei nº 6.404/1976, arts. 1º, 2º e 146.",
+    "example": "Profissionais intelectuais decidem constituir sociedade anônima para consultoria. Mesmo que a atividade não seja elemento de empresa, a forma S.A. faz com que a sociedade seja empresária e se registre na Junta Comercial.",
+    "status": "Comentário elaborado com base no art. 982, parágrafo único, do Código Civil. Gabarito definitivo do 47º EOU, Tipo 1: C."
+  },
+  "47-49": {
+    "title": "Transformação de sociedade limitada em sociedade anônima: quórum e retirada",
+    "subject": "Direito Empresarial",
+    "correct": "A",
+    "summary": "A transformação societária independe de dissolução ou liquidação. Quando a transformação está prevista no ato constitutivo, aplica-se o quórum legal das deliberações da sociedade limitada para a matéria, atualmente votos correspondentes a mais da metade do capital social. O contrato pode disciplinar o direito de retirada dos dissidentes, observadas as regras legais.",
+    "basis": "Código Civil, arts. 1.071, V (modificação do contrato social), 1.076, II (votos correspondentes a mais da metade do capital social), 1.113 (transformação sem dissolução ou liquidação) e 1.114 (transformação depende do consentimento de todos, salvo previsão no ato constitutivo, caso em que o dissidente poderá retirar-se).",
+    "correctReason": "A alternativa A está correta. Como a transformação está prevista no contrato social, não se exige unanimidade. A deliberação deve observar o quórum de mais da metade do capital social previsto no art. 1.076, II, do Código Civil. O direito de retirada do dissidente pode ser objeto de disciplina contratual nos limites da lei.",
+    "alternatives": {
+      "A": "CORRETA. A transformação prevista no contrato social pode ser aprovada pelo quórum legal de mais da metade do capital social, e o direito de retirada pode ser disciplinado no contrato, respeitados os limites legais.",
+      "B": "INCORRETA. A unanimidade é exigida quando a transformação não está prevista no ato constitutivo. O contrato social do caso já contém previsão pertinente.",
+      "C": "INCORRETA. O quórum não é simplesmente a maioria dos presentes, mas o quórum legal correspondente a mais da metade do capital social para a matéria.",
+      "D": "INCORRETA. O quórum de três quartos foi superado pela alteração legislativa do art. 1.076 do Código Civil; atualmente, exige-se mais da metade do capital social nos casos indicados."
+    },
+    "trap": "Atenção à reforma do quórum das sociedades limitadas pela Lei nº 14.451/2022. Para as matérias do art. 1.071, II a VIII, exige-se mais da metade do capital social, e não três quartos.",
+    "vade": "Vade Mecum: Código Civil, arts. 1.071, V, 1.076, II, 1.113 e 1.114; Lei nº 14.451/2022.",
+    "example": "Contrato social de Ltda. prevê a possibilidade de transformação em S.A. A deliberação pode ser aprovada por votos que representem mais da metade do capital social, observadas as regras sobre retirada dos dissidentes.",
+    "status": "Comentário elaborado com base nos arts. 1.071, 1.076, 1.113 e 1.114 do Código Civil, com redação vigente. Gabarito definitivo do 47º EOU, Tipo 1: A."
   }
 }
