@@ -11288,5 +11288,141 @@
     "trap": "Sigilo e lealdade persistem após o mandato: não pode delatar cliente atual nem antigo.",
     "vade": "Vade: Estatuto da OAB, art. 7º, § 6º-I; Lei 14.365/2022.",
     "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "46-9": {
+    "title": "Enfoque zetético e questionamento do conceito jurídico",
+    "subject": "Filosofia do Direito",
+    "correct": "B",
+    "basis": "Tércio Sampaio Ferraz Jr., Introdução ao Estudo do Direito: técnica, decisão, dominação; distinção entre zetética e dogmática.",
+    "summary": "A zetética enfatiza a dúvida, a investigação e a pergunta sobre o que algo é. A dogmática parte de premissas e busca orientar decisões dentro de um sistema de respostas possíveis.",
+    "correctReason": "Sócrates questiona o que significa chamar alguém de ladrão, colocando em dúvida o conceito utilizado pelo soldado. Essa postura especulativa e ontológica é característica do enfoque zetético.",
+    "alternatives": {
+      "A": "INCORRETA. Questionar o conceito de ladrão não é orientar uma decisão a partir de premissas fixas; é investigação zetética.",
+      "B": "CORRETA. A dúvida e a pergunta sobre o que é o conceito caracterizam o enfoque zetético.",
+      "C": "INCORRETA. Aplicar definições legais de furto e roubo para resolver o caso é enfoque dogmático, pois parte de normas estabelecidas.",
+      "D": "INCORRETA. Zetética e dogmática são enfoques complementares; a necessidade de decisão não elimina a investigação especulativa."
+    },
+    "trap": "Zetética pergunta “o que é?” e mantém a dúvida aberta; dogmática pergunta “como decidir?” a partir de premissas.",
+    "vade": "Revisão: Tércio Sampaio Ferraz Jr., Introdução ao Estudo do Direito, zetética e dogmática.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "46-10": {
+    "title": "Analogia como técnica de integração das lacunas",
+    "subject": "Filosofia do Direito",
+    "correct": "C",
+    "basis": "LINDB, art. 4º; Código de Processo Civil, art. 140; STF, MI 708 e MI 712.",
+    "summary": "A analogia aplica a uma situação não regulada a disciplina prevista para situação semelhante, diante de lacuna normativa.",
+    "correctReason": "O STF utilizou a Lei 7.783/1989, que regulamenta a greve no setor privado, para suprir a omissão legislativa quanto ao direito de greve dos servidores públicos. A aplicação de norma semelhante a caso não regulado é analogia.",
+    "alternatives": {
+      "A": "INCORRETA. Costumes são práticas reiteradas reconhecidas como juridicamente relevantes, não a aplicação de lei semelhante.",
+      "B": "INCORRETA. Equidade é critério de justiça do caso concreto, não a técnica de transposição de regra de situação semelhante.",
+      "C": "CORRETA. Aplicar a lei de greve do setor privado aos servidores públicos diante de lacuna é analogia.",
+      "D": "INCORRETA. Princípios gerais orientam a interpretação e integração, mas a técnica específica utilizada foi a analogia."
+    },
+    "trap": "Analogia = lacuna + regra de caso semelhante. Não confunda com costume ou equidade.",
+    "vade": "Vade: LINDB, art. 4º; CPC, art. 140; STF, MI 708 e MI 712.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "46-11": {
+    "title": "Habeas data para retificação de informações pessoais em banco público",
+    "subject": "Direito Constitucional",
+    "correct": "C",
+    "basis": "Constituição Federal, art. 5º, LXXII; Lei 9.507/1997, arts. 7º, II, 8º e 14.",
+    "summary": "O habeas data serve para conhecer informações pessoais em registros públicos ou de caráter público e para retificá-las, exigindo advogado para a impetração judicial.",
+    "correctReason": "Maria pediu administrativamente a correção de informação errada em cadastro público estadual e não obteve resposta. O habeas data é adequado para retificação de dados pessoais, após resistência administrativa. A impetração judicial exige capacidade postulatória, portanto advogado.",
+    "alternatives": {
+      "A": "INCORRETA. O habeas data é o remédio constitucional específico para conhecer ou retificar dados pessoais em registros públicos.",
+      "B": "INCORRETA. A ação de habeas data tramita com regras próprias, mas não é inadequada ao pedido de retificação.",
+      "C": "CORRETA. O habeas data é cabível, mas a impetração judicial exige advogado.",
+      "D": "INCORRETA. O habeas data não serve apenas para acesso; também permite retificação de dados pessoais."
+    },
+    "trap": "Habeas data: conhecer E retificar dados pessoais. Para impetrar judicialmente, precisa de advogado.",
+    "vade": "Vade: CF, art. 5º, LXXII; Lei 9.507/1997, arts. 7º, II, e 8º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "46-12": {
+    "title": "Participação de Estados e Municípios nos resultados da exploração de petróleo",
+    "subject": "Direito Constitucional",
+    "correct": "B",
+    "basis": "Constituição Federal, art. 20, § 1º; Lei 7.990/1989; Lei 9.478/1997.",
+    "summary": "A União, os Estados, o Distrito Federal e os Municípios têm participação ou compensação financeira pela exploração de petróleo e gás natural, conforme a lei.",
+    "correctReason": "Embora os recursos minerais pertençam à União, o art. 20, § 1º, assegura participação no resultado da exploração ou compensação financeira aos entes federativos e órgãos indicados na Constituição, observada a legislação. O Município onde se localiza a reserva pode receber participação.",
+    "alternatives": {
+      "A": "INCORRETA. O Município não é o único beneficiário; a Constituição prevê participação de outros entes.",
+      "B": "CORRETA. União, Estado e Município podem ser beneficiados, nos termos da lei.",
+      "C": "INCORRETA. A titularidade da União sobre os recursos não exclui a participação financeira dos demais entes.",
+      "D": "INCORRETA. A participação não se limita ao Estado e Município; a União também integra a previsão constitucional."
+    },
+    "trap": "Recurso mineral pertence à União, mas royalties/participações são repartidos conforme art. 20, § 1º.",
+    "vade": "Vade: Constituição Federal, art. 20, § 1º; Leis 7.990/1989 e 9.478/1997.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "46-13": {
+    "title": "Ausência de efeito vinculante sobre a função legislativa típica",
+    "subject": "Direito Constitucional",
+    "correct": "B",
+    "basis": "Constituição Federal, art. 102, § 2º; Lei 9.868/1999, art. 28, parágrafo único; jurisprudência do STF.",
+    "summary": "As decisões definitivas do STF em controle concentrado vinculam órgãos do Judiciário e Administração Pública, mas não impedem o Poder Legislativo de editar nova lei no exercício de sua função típica.",
+    "correctReason": "A decisão em ADI não vincula o Poder Legislativo quando exerce sua função típica de legislar. A Assembleia pode aprovar nova lei com conteúdo semelhante, que poderá ser objeto de nova ADI. A decisão anterior não impede novo controle abstrato.",
+    "alternatives": {
+      "A": "INCORRETA. Reclamação não é a via adequada para impedir o Legislativo de exercer sua função típica, pois não há vinculação legislativa nessa atividade.",
+      "B": "CORRETA. O efeito vinculante não alcança a atividade legislativa típica, sendo possível nova ADI contra a lei posterior.",
+      "C": "INCORRETA. A decisão anterior não impede qualquer legitimado de ajuizar nova ADI contra lei nova.",
+      "D": "INCORRETA. O Legislativo não fica vinculado à decisão do STF quando atua em sua função típica de legislar."
+    },
+    "trap": "Efeito vinculante atinge Judiciário e Administração, não o Legislativo na função típica de legislar.",
+    "vade": "Vade: CF, art. 102, § 2º; Lei 9.868/1999, art. 28, parágrafo único.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "46-14": {
+    "title": "Intervenção estadual por falta de prestação de contas municipais",
+    "subject": "Direito Constitucional",
+    "correct": "D",
+    "basis": "Constituição Federal, art. 35, II; art. 36, § 1º.",
+    "summary": "O Estado pode intervir no Município quando não forem prestadas as contas devidas, na forma da Constituição, mediante decreto do Governador e sem autorização judicial prévia.",
+    "correctReason": "A falta de prestação de contas por três exercícios enquadra-se no art. 35, II, da Constituição. O Governador pode decretar a intervenção para assegurar a prestação de contas, observando o procedimento do art. 36, inclusive submissão do decreto à Assembleia Legislativa em 24 horas, quando aplicável.",
+    "alternatives": {
+      "A": "INCORRETA. A hipótese não exige pedido direto da Câmara Municipal ao STF.",
+      "B": "INCORRETA. Não é necessária decisão judicial prévia para a hipótese do art. 35, II.",
+      "C": "INCORRETA. A intervenção é decretada pelo Governador e submetida posteriormente ao Legislativo estadual, não dependendo de autorização prévia.",
+      "D": "CORRETA. A omissão na prestação de contas é hipótese expressa de intervenção estadual no Município."
+    },
+    "trap": "Art. 35, II: falta de prestação de contas. Decreto do Governador e controle legislativo posterior.",
+    "vade": "Vade: Constituição Federal, arts. 35, II, e 36, § 1º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "46-15": {
+    "title": "Decisão do Tribunal de Contas como título executivo extrajudicial",
+    "subject": "Direito Constitucional",
+    "correct": "C",
+    "basis": "Constituição Federal, art. 71, § 3º; Lei 6.830/1980, arts. 1º e 2º; Lei 4.320/1964, art. 39, § 2º.",
+    "summary": "As decisões dos Tribunais de Contas que imputam débito ou multa têm eficácia de título executivo extrajudicial e podem fundamentar cobrança pela Fazenda Pública.",
+    "correctReason": "O art. 71, § 3º, da Constituição confere eficácia de título executivo às decisões do Tribunal de Contas que resultem em imputação de débito ou multa. Após inscrição em dívida ativa não tributária, o crédito pode ser cobrado por execução fiscal, sem homologação judicial prévia.",
+    "alternatives": {
+      "A": "INCORRETA. Os Tribunais de Contas não são subordinados à Assembleia; exercem controle externo com autonomia constitucional.",
+      "B": "INCORRETA. A decisão definitiva do Tribunal de Contas já possui eficácia de título executivo extrajudicial.",
+      "C": "CORRETA. A decisão tem eficácia executiva e pode ser cobrada por execução fiscal após inscrição regular em dívida ativa.",
+      "D": "INCORRETA. Tribunais de Contas podem imputar débito e multa, assegurados contraditório e ampla defesa."
+    },
+    "trap": "Acórdão do TCE com débito ou multa = título executivo extrajudicial, art. 71, § 3º.",
+    "vade": "Vade: Constituição Federal, art. 71, § 3º; Lei 6.830/1980, arts. 1º e 2º.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
+  },
+  "46-16": {
+    "title": "Iniciativa legislativa para fixação dos subsídios do Prefeito e Vice-Prefeito",
+    "subject": "Direito Constitucional",
+    "correct": "D",
+    "basis": "Constituição Federal, art. 29, V; art. 37, XI; princípio da separação dos Poderes.",
+    "summary": "Os subsídios do Prefeito, Vice-Prefeito e Secretários Municipais são fixados por lei de iniciativa da Câmara Municipal, não do Chefe do Executivo.",
+    "correctReason": "O art. 29, V, da Constituição determina que os subsídios do Prefeito, Vice-Prefeito e Secretários Municipais sejam fixados por lei de iniciativa da Câmara Municipal, observado o teto constitucional. O projeto apresentado pelo próprio Prefeito é formalmente inconstitucional por vício de iniciativa.",
+    "alternatives": {
+      "A": "INCORRETA. A forma de lei municipal é necessária, mas a iniciativa não é do Prefeito.",
+      "B": "INCORRETA. A Lei Orgânica não pode alterar a iniciativa constitucional reservada à Câmara Municipal.",
+      "C": "INCORRETA. O fato de o Prefeito não ser beneficiário direto não sana o vício de iniciativa.",
+      "D": "CORRETA. A iniciativa do projeto deve ser da Câmara Municipal, e não do Chefe do Executivo."
+    },
+    "trap": "Subsídios de Prefeito, Vice e Secretários: lei de iniciativa da Câmara Municipal.",
+    "vade": "Vade: Constituição Federal, art. 29, V, e art. 37, XI.",
+    "status": "Fundamentação individualizada. Gabarito cadastrado e conferido."
   }
 }
