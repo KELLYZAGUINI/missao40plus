@@ -52,7 +52,7 @@ async function handleTts(request, env) {
     const voiceId = String(input.voice_id || "").trim();
     const speed = Math.min(1.2, Math.max(0.7, Number(input.speed) || 1.0));
     const personality = String(input.personality || "brava");
-    const voiceStyle = personality === "calma" ? { stability: 0.62, style: 0.22 } : personality === "debochada" ? { stability: 0.42, style: 0.58 } : { stability: 0.34, style: 0.72 };
+    const voiceStyle = personality === "calma" ? { stability: 0.58, style: 0.35, tag: "[thoughtful]" } : personality === "debochada" ? { stability: 0.32, style: 0.75, tag: "[mischievously]" } : { stability: 0.28, style: 0.82, tag: "[playful]" };
 
     if (!text || !voiceId) return json({ error: "Texto ou voz não informado." }, 400);
     if (text.length > 5000) {
@@ -70,8 +70,8 @@ async function handleTts(request, env) {
           "Accept": "audio/mpeg"
         },
         body: JSON.stringify({
-          text,
-          model_id: "eleven_multilingual_v2",
+          text: voiceStyle.tag + " " + text,
+          model_id: "eleven_v4",
           voice_settings: {
             stability: voiceStyle.stability,
             similarity_boost: 0.78,
