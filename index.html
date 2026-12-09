@@ -442,6 +442,7 @@ async function loadMapLibrary(){
     });
     const refs=document.createElement('div');refs.className='map-sources';
     (map.refs||[]).forEach(ref=>{const span=document.createElement('span');span.className='small';span.textContent=ref;refs.append(span)});
+    (MAP_LIBRARY.sources||[]).forEach(source=>{const link=document.createElement('a');link.href=source.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Fonte: '+source.label;refs.append(link)});
     card.append(refs);host.append(card);
    });
   };
