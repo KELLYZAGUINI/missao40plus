@@ -31,6 +31,7 @@ h2,h3{letter-spacing:-.4px}.sub{color:var(--muted);font-size:13px}.brand{display
 
 
 /* Biblioteca de mapas mentais OAB */
+.map-folder{background:linear-gradient(145deg,#34204d,#211330);border:1px solid #8054a3;border-radius:16px;padding:17px;text-align:left;min-height:112px;display:flex;flex-direction:column;justify-content:center;gap:7px}.map-folder strong{font-size:16px;color:#ffd36b}.map-folder small{color:#d7c5e5}.map-folder .folder-icon{font-size:26px}.map-back{margin:4px 0 12px}.map-breadcrumb{color:#e5d4f0;font-size:14px;margin:12px 0}.map-entry{background:#28183b;border:1px solid #62427d;border-radius:13px;padding:14px;text-align:left;width:100%;margin:7px 0}.map-entry strong{display:block;color:#ffd36b}.map-entry small{display:block;color:#c7b8d7;margin-top:5px}.map-detail{grid-column:1/-1}.map-library-tools input{min-width:min(100%,360px)}@media(max-width:700px){.map-detail{grid-column:auto}.map-folder{min-height:95px}}
 .map-library{margin-top:16px}
 .map-library-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
 .map-library-tools{display:flex;gap:9px;flex-wrap:wrap;margin:14px 0}
@@ -76,8 +77,9 @@ h2,h3{letter-spacing:-.4px}.sub{color:var(--muted);font-size:13px}.brand{display
 
 <section class="card map-library" id="mapLibrary">
  <div class="map-library-head"><div><div class="subject">CONTEÚDO JURÍDICO PESQUISADO</div><h2>🧠 Biblioteca de Mapas Mentais OAB 48</h2><p class="small">Mapas por assunto, com legislação, requisitos, exceções, pegadinhas e fontes para conferência.</p></div><span class="pill">1ª FASE · OAB 48</span></div>
- <div class="map-library-tools"><input id="mapSearch" type="search" placeholder="Buscar assunto ou palavra-chave..." aria-label="Buscar mapa mental"><select id="mapSubject" aria-label="Matéria"><option value="all">Todas as matérias</option></select></div>
+ <div class="map-library-tools"><input id="mapSearch" type="search" placeholder="Buscar disciplina ou mapa mental..." aria-label="Buscar disciplina ou mapa mental"></div>
  <div id="mapLibraryStatus" class="map-status">Carregando biblioteca de mapas...</div>
+ <div id="mapBreadcrumb" class="map-breadcrumb">📁 Escolha uma disciplina para abrir sua pasta.</div>
  <div id="mapCards" class="map-cards"></div>
 </section>
 
@@ -415,38 +417,63 @@ function createCustomQuiz(){
 $('createCustomQuiz').onclick=createCustomQuiz;
 
 
-let MAP_LIBRARY=null;
+let MAP_LIBRARY=null,MAP_OPEN_SUBJECT=null,MAP_OPEN_ID=null;
 async function loadMapLibrary(){
- const status=$('mapLibraryStatus'),host=$('mapCards');
+ const status=$('mapLibraryStatus'),host=$('mapCards'),search=$('mapSearch'),crumb=$('mapBreadcrumb');
  try{
   const response=await fetch('mapas-mentais-oab48.json?v=20261209',{cache:'no-store'});
   if(!response.ok)throw new Error('HTTP '+response.status);
   MAP_LIBRARY=await response.json();
-  const subject=$('mapSubject');subject.innerHTML='';
-  const all=document.createElement('option');all.value='all';all.textContent='Todas as matérias';subject.append(all);
-  const option=document.createElement('option');option.value=MAP_LIBRARY.subject;option.textContent=MAP_LIBRARY.subject;subject.append(option);
-  status.textContent=MAP_LIBRARY.maps.length+' mapas disponíveis em '+MAP_LIBRARY.subject+'. As demais disciplinas serão incorporadas após pesquisa e revisão.';
-  const render=()=>{
+  const subjects=[...new Set(MAP_LIBRARY.maps.map(m=>m.subject).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'pt-BR'));
+  status.textContent=MAP_LIBRARY.maps.length+' mapas organizados em '+subjects.length+' disciplinas. Abra uma pasta para escolher o assunto.';
+  function render(){
    host.innerHTML='';
-   const term=($('mapSearch').value||'').trim().toLocaleLowerCase('pt-BR');
-   const filtered=MAP_LIBRARY.maps.filter(m=>subject.value==='all'||subject.value===MAP_LIBRARY.subject).filter(m=>(m.title+' '+m.central+' '+m.branches.map(b=>b.name+' '+b.details.join(' ')).join(' ')).toLocaleLowerCase('pt-BR').includes(term));
-   if(!filtered.length){host.textContent='Nenhum mapa encontrado para essa busca.';return}
-   filtered.forEach(map=>{
-    const card=document.createElement('article');card.className='map-card';
+   const term=(search.value||'').trim().toLocaleLowerCase('pt-BR');
+   if(MAP_OPEN_ID){
+    const map=MAP_LIBRARY.maps.find(m=>m.id===MAP_OPEN_ID);
+    if(!map){MAP_OPEN_ID=null;render();return}
+    crumb.textContent='📁 '+map.subject+'  ›  🧠 '+map.title;
+    const back=document.createElement('button');back.className='map-back';back.textContent='← Voltar para '+map.subject;back.onclick=()=>{MAP_OPEN_ID=null;render()};host.append(back);
+    const card=document.createElement('article');card.className='map-card map-detail';
     const title=document.createElement('h3');title.textContent=map.title;card.append(title);
     const central=document.createElement('div');central.className='map-central';central.textContent=map.central;card.append(central);
-    map.branches.forEach((branch,index)=>{
+    (map.branches||[]).forEach((branch,index)=>{
      const details=document.createElement('details');details.className='map-branch';if(index===0)details.open=true;
      const summary=document.createElement('summary');summary.textContent=branch.name;details.append(summary);
-     const list=document.createElement('ul');branch.details.forEach(point=>{const li=document.createElement('li');li.textContent=point;list.append(li)});details.append(list);card.append(details);
+     const list=document.createElement('ul');(branch.details||[]).forEach(point=>{const li=document.createElement('li');li.textContent=point;list.append(li)});details.append(list);card.append(details);
     });
     const refs=document.createElement('div');refs.className='map-sources';
     (map.refs||[]).forEach(ref=>{const span=document.createElement('span');span.className='small';span.textContent=ref;refs.append(span)});
     (MAP_LIBRARY.sources||[]).forEach(source=>{const link=document.createElement('a');link.href=source.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Fonte: '+source.label;refs.append(link)});
-    card.append(refs);host.append(card);
+    card.append(refs);host.append(card);return;
+   }
+   if(MAP_OPEN_SUBJECT){
+    const maps=MAP_LIBRARY.maps.filter(m=>m.subject===MAP_OPEN_SUBJECT);
+    crumb.textContent='📁 '+MAP_OPEN_SUBJECT+'  ›  Escolha um mapa mental';
+    const back=document.createElement('button');back.className='map-back';back.textContent='← Todas as disciplinas';back.onclick=()=>{MAP_OPEN_SUBJECT=null;render()};host.append(back);
+    const filtered=maps.filter(m=>(m.title+' '+m.central+' '+m.branches.map(b=>b.name+' '+b.details.join(' ')).join(' ')).toLocaleLowerCase('pt-BR').includes(term));
+    if(!filtered.length){const empty=document.createElement('p');empty.className='small';empty.textContent='Nenhum mapa encontrado nesta disciplina.';host.append(empty);return}
+    filtered.forEach(map=>{
+     const button=document.createElement('button');button.className='map-entry';button.onclick=()=>{MAP_OPEN_ID=map.id;render()};
+     const title=document.createElement('strong');title.textContent='🧠 '+map.title;button.append(title);
+     const desc=document.createElement('small');desc.textContent=map.central;button.append(desc);host.append(button);
+    });return;
+   }
+   crumb.textContent='📁 Escolha uma disciplina para abrir sua pasta.';
+   const matches=subjects.filter(subject=>{
+    if(!term)return true;
+    return subject.toLocaleLowerCase('pt-BR').includes(term)||MAP_LIBRARY.maps.some(m=>m.subject===subject&&(m.title+' '+m.central).toLocaleLowerCase('pt-BR').includes(term));
    });
-  };
-  $('mapSearch').oninput=render;subject.onchange=render;render();
+   if(!matches.length){host.textContent='Nenhuma disciplina ou mapa encontrado.';return}
+   matches.forEach(subject=>{
+    const count=MAP_LIBRARY.maps.filter(m=>m.subject===subject).length;
+    const button=document.createElement('button');button.className='map-folder';button.onclick=()=>{MAP_OPEN_SUBJECT=subject;render()};
+    const icon=document.createElement('span');icon.className='folder-icon';icon.textContent='📁';button.append(icon);
+    const name=document.createElement('strong');name.textContent=subject;button.append(name);
+    const total=document.createElement('small');total.textContent=count+' mapa(s) mental(is) · abrir pasta';button.append(total);host.append(button);
+   });
+  }
+  search.oninput=render;render();
  }catch(error){status.textContent='Não foi possível carregar os mapas agora. Tente atualizar a página.';console.error(error)}
 }
 
