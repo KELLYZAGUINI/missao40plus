@@ -121,11 +121,10 @@ async function speak(text){
   remoteAudio=new Audio(url);
   remoteAudio.onplay=()=>$('status').textContent='🔊 Raposa falando…';
   remoteAudio.onended=()=>{$('status').textContent='Áudio concluído.';URL.revokeObjectURL(url);remoteAudio=null};
-  remoteAudio.onerror=()=>{$('status').textContent='Erro ao reproduzir a voz IA. Alternando para a voz do aparelho.';URL.revokeObjectURL(url);remoteAudio=null;$('voice').value='__brava__';speakLocal(text)};
+  remoteAudio.onerror=()=>{$('status').textContent='A voz personalizada falhou. Usando a voz do aparelho nesta fala.';URL.revokeObjectURL(url);remoteAudio=null;speakLocal(text)};
   await remoteAudio.play();
  }catch(e){
   $('status').textContent=(e.message||'Falha na voz de IA')+' Alternando para a voz do aparelho.';
-  $('voice').value='__brava__';
   speakLocal(text);
  }
 }
@@ -162,6 +161,8 @@ async function loadVoices(){
    }
   });
  };
+ // Mantém as duas vozes personalizadas visíveis mesmo se a consulta à API falhar.
+ addCustomVoices();
  try{
   const r=await fetch('/api/tts');
   if(!r.ok)throw new Error('Não foi possível consultar as vozes.');
@@ -173,15 +174,16 @@ async function loadVoices(){
    const o=document.createElement('option');o.value='eleven:'+v.voice_id;o.textContent='IA · '+v.name;s.append(o);
   });
   addCustomVoices();
-  if(previous&&[...s.options].some(o=>o.value===previous))s.value=previous;
-  else s.value='eleven:AKYWXdRzmMRES33xCPfP';
+  if(previous&&previous.startsWith('eleven:')&&[...s.options].some(o=>o.value===previous))s.value=previous;
+  else if(previous==='__brava__'||!previous)s.value='eleven:AKYWXdRzmMRES33xCPfP';
+  else s.value=previous;
   if(!$('status').dataset.speaking)$('status').textContent='Vozes adicionadas ao seletor. Clique em “Testar voz” para confirmar o áudio.';
  }catch(e){
-  // Sem confirmação do endpoint/API, não selecionar uma voz remota que não pode gerar áudio.
-  // A voz local é imediata e não depende da chave da ElevenLabs.
-  [...s.querySelectorAll('option')].filter(o=>o.value.startsWith('eleven:')).forEach(o=>o.remove());
-  s.value='__brava__';
-  if(!$('status').dataset.speaking)$('status').textContent='Voz IA indisponível no momento. Raposa usando a voz do aparelho; clique em “Testar voz”.';
+  // Preserva Cartoon e Esquilo no seletor; se a API falhar, speak() usa a voz local como fallback.
+  addCustomVoices();
+  if(previous==='__brava__'||!previous)s.value='eleven:AKYWXdRzmMRES33xCPfP';
+  else s.value=previous;
+  if(!$('status').dataset.speaking)$('status').textContent='Vozes Cartoon e Esquilo disponíveis para teste. Se a IA falhar, a Raposa usa a voz do aparelho sem interromper a correção.';
  }
 }
 function classifySubject(q,edition=exam?.edition){
@@ -299,7 +301,7 @@ function answer(letter){
   const clean=String(reason||'').replace(/\s+/g,' ').trim();
   const first=clean.split(/(?<=[.!?])\s+/)[0];
   const shortReason=clean.length<=125?clean:(first&&first.length<=125?first:clean.slice(0,122).replace(/\s+\S*$/,'')+'...');
-  msg=raposaBroncaVariada(letter,q.answer)+' Você marcou '+letter+', mas a correta é '+q.answer+'. '+shortReason;
+  msg='Resposta errada! Você marcou '+letter+'. A alternativa correta é '+q.answer+'. '+(shortReason||'Atenção à pegadinha da questão!');
  }
  // Primeiro atualiza a resposta na tela; depois tenta reproduzir o áudio.
  // Falha no áudio nunca pode impedir a correção visual nem travar as alternativas.
@@ -506,7 +508,7 @@ $('createCustomQuiz').onclick=createCustomQuiz;
 
 
 let MAP_LIBRARY=null,MAP_OPEN_SUBJECT=null,MAP_OPEN_ID=null;
-async async function loadMapLibrary(){
+async function loadMapLibrary(){
  const status=$('mapLibraryStatus'),host=$('mapCards'),search=$('mapSearch'),crumb=$('mapBreadcrumb');
  try{
   const response=await fetch('mapas-mentais-oab48.json?v=20261209',{cache:'no-store'});
