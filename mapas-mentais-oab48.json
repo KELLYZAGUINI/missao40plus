@@ -1,0 +1,406 @@
+{
+  "exam": "48º Exame de Ordem — 1ª fase",
+  "subject": "Ética Profissional",
+  "version": "2026-12-09",
+  "cutoff": "Legislação vigente na data de publicação do edital: 21/09/2026. Conferir alterações publicadas nessa data e o texto oficial consolidado.",
+  "sources": [
+    {
+      "label": "Estatuto da Advocacia e da OAB — OAB",
+      "url": "https://www.oab.org.br/leisnormas/estatuto"
+    },
+    {
+      "label": "Lei 8.906/1994 — Câmara dos Deputados, texto atualizado",
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1994/lei-8906-4-julho-1994-349751-norma-pl.html"
+    },
+    {
+      "label": "Regulamento Geral — OAB",
+      "url": "https://www.oab.org.br/Content/pdf/LegislacaoOab/RegulamentoGeral.pdf"
+    },
+    {
+      "label": "Código de Ética e Disciplina — Resolução CFOAB 02/2015",
+      "url": "https://www.oab.org.br/leisnormas/legislacao/resolucoes/02-2015"
+    },
+    {
+      "label": "Calendário oficial do 48º EOU",
+      "url": "https://examedeordem.oab.org.br/Calendario"
+    }
+  ],
+  "maps": [
+    {
+      "id": "etica-atividade",
+      "title": "Atividade da advocacia, inscrição e estagiário",
+      "central": "Exercício profissional da advocacia: atividades privativas, inscrição na OAB e atuação do estagiário.",
+      "branches": [
+        {
+          "name": "Atividades privativas — EAOAB, art. 1º",
+          "details": [
+            "Postulação perante órgãos do Poder Judiciário e juizados especiais, observadas as exceções legais e constitucionais.",
+            "Consultoria, assessoria e direção jurídicas.",
+            "Habeas corpus pode ser impetrado por qualquer pessoa: não é atividade privativa de advogado.",
+            "Visto em atos e contratos constitutivos de pessoas jurídicas, nos termos do § 2º; há exceções legais e jurisprudenciais.",
+            "É vedada a divulgação da advocacia em conjunto com outra atividade."
+          ]
+        },
+        {
+          "name": "Inscrição — arts. 8º a 14",
+          "details": [
+            "Requisitos: capacidade civil; diploma ou certidão de graduação em Direito; título de eleitor e quitação militar, quando exigíveis; aprovação no Exame de Ordem; não exercer atividade incompatível; idoneidade moral; prestar compromisso.",
+            "Inscrição principal: Conselho Seccional do território do domicílio profissional.",
+            "Inscrição suplementar: habitualidade em outra Seccional, caracterizada por intervenção judicial que exceda cinco causas por ano.",
+            "Cancelamento e licenciamento não se confundem: cancelamento extingue a inscrição; licenciamento suspende temporariamente o exercício nas hipóteses legais."
+          ]
+        },
+        {
+          "name": "Estagiário — art. 9º e Regulamento Geral",
+          "details": [
+            "Inscrição própria como estagiário, observados os requisitos legais.",
+            "Pode praticar atos previstos no Regulamento em conjunto com advogado e sob responsabilidade deste.",
+            "Atos isolados admitidos pelo Regulamento: retirada e devolução de autos, obtenção de certidões e assinatura de petições de juntada, nos limites normativos.",
+            "Estágio profissional pode ser realizado nos locais e condições previstos pela OAB e instituições conveniadas."
+          ]
+        },
+        {
+          "name": "Pegadinhas FGV",
+          "details": [
+            "Habeas corpus é a exceção clássica à privatividade.",
+            "A aprovação no Exame é requisito de inscrição como advogado, não de inscrição como estagiário.",
+            "Habitualidade para inscrição suplementar: mais de cinco causas por ano em outra Seccional.",
+            "Distinguir inscrição principal, suplementar, licenciamento e cancelamento."
+          ]
+        }
+      ],
+      "refs": [
+        "EAOAB, arts. 1º a 14",
+        "Regulamento Geral, arts. 27 a 31 e 33 a 36"
+      ]
+    },
+    {
+      "id": "etica-prerrogativas",
+      "title": "Direitos e prerrogativas da advocacia",
+      "central": "Garantias legais que asseguram o exercício independente da advocacia e a defesa técnica.",
+      "branches": [
+        {
+          "name": "Direitos do advogado — art. 7º",
+          "details": [
+            "Exercer a profissão em todo o território nacional, respeitadas as regras de inscrição suplementar.",
+            "Inviolabilidade do escritório ou local de trabalho, instrumentos, correspondência e comunicações, nos limites legais e mediante decisão judicial fundamentada e mandado específico.",
+            "Comunicar-se pessoal e reservadamente com clientes presos, mesmo sem procuração, ainda que considerados incomunicáveis.",
+            "Ter presença de representante da OAB em hipóteses legais de prisão em flagrante por motivo ligado ao exercício profissional e nos demais casos previstos no Estatuto.",
+            "Ingressar livremente em salas e dependências judiciais e outros locais previstos no inciso VI, observadas as condições legais.",
+            "Examinar autos e obter cópias, inclusive em investigações, conforme as regras do Estatuto e da legislação processual."
+          ]
+        },
+        {
+          "name": "Limites e proteção",
+          "details": [
+            "Prerrogativas não são privilégios pessoais: protegem a defesa e a administração da Justiça.",
+            "A inviolabilidade profissional não é absoluta: exige observância das hipóteses legais, decisão judicial fundamentada e delimitação do objeto da diligência.",
+            "O desagravo público é instrumento institucional de defesa das prerrogativas, disciplinado pelo Regulamento Geral."
+          ]
+        },
+        {
+          "name": "Direitos específicos e honorários",
+          "details": [
+            "Direito aos honorários convencionados, aos fixados por arbitramento judicial e aos de sucumbência, conforme art. 22 e legislação aplicável.",
+            "Direito de sustentar oralmente e de usar da palavra nas hipóteses legais, respeitadas as regras processuais e regimentais.",
+            "A relação com o cliente exige informação, lealdade, sigilo e prestação de contas."
+          ]
+        },
+        {
+          "name": "Pegadinhas FGV",
+          "details": [
+            "A inviolabilidade do escritório depende de requisitos legais; não é imunidade irrestrita.",
+            "O advogado pode comunicar-se reservadamente com cliente preso mesmo sem procuração.",
+            "Prerrogativa pertence à função e tutela a defesa, não autoriza abuso ou ilícito."
+          ]
+        }
+      ],
+      "refs": [
+        "EAOAB, arts. 6º e 7º",
+        "Regulamento Geral, arts. 18 a 20"
+      ]
+    },
+    {
+      "id": "etica-incompatibilidade",
+      "title": "Incompatibilidade, impedimento e atividade incompatível",
+      "central": "Restrições legais ao exercício da advocacia: incompatibilidade proíbe totalmente; impedimento restringe parcialmente.",
+      "branches": [
+        {
+          "name": "Incompatibilidade — arts. 27 a 29",
+          "details": [
+            "Proibição total do exercício da advocacia, inclusive em causa própria, salvo exceções expressas em lei.",
+            "Abrange funções como chefe do Poder Executivo e membros da Mesa do Poder Legislativo, magistratura, Ministério Público, tribunais e conselhos de contas, cargos vinculados à atividade policial e outras hipóteses legais.",
+            "A incompatibilidade pode ser temporária ou definitiva, conforme a função exercida."
+          ]
+        },
+        {
+          "name": "Impedimento — art. 30",
+          "details": [
+            "Proibição parcial: o advogado pode advogar, mas não contra ou em determinadas situações envolvendo a Fazenda Pública ou entidades indicadas na lei.",
+            "Servidores da administração direta, indireta e fundacional são impedidos de advogar contra a Fazenda Pública que os remunera ou à qual esteja vinculada a entidade empregadora.",
+            "Docentes de cursos jurídicos não se incluem nessa hipótese específica de impedimento do inciso I.",
+            "Membros do Poder Legislativo têm impedimentos definidos no inciso II, com alcance próprio."
+          ]
+        },
+        {
+          "name": "Exceções e situações especiais",
+          "details": [
+            "Procuradores-Gerais, Advogados-Gerais, Defensores-Gerais e dirigentes de órgãos jurídicos da Administração têm regime específico no art. 29: advocacia vinculada à função durante a investidura.",
+            "O art. 28, § 2º, prevê tratamento específico para determinados membros da Administração e da Justiça Eleitoral, nos limites legais.",
+            "Sempre identificar o cargo concreto, a entidade e a relação entre a função e a causa."
+          ]
+        },
+        {
+          "name": "Pegadinhas FGV",
+          "details": [
+            "Incompatibilidade = proibição total; impedimento = proibição parcial.",
+            "Servidor público não fica automaticamente impedido de toda e qualquer advocacia.",
+            "Professor de Direito não se enquadra no impedimento do art. 30, I, apenas por lecionar.",
+            "Não confundir impedimento do advogado com suspeição ou impedimento do juiz."
+          ]
+        }
+      ],
+      "refs": [
+        "EAOAB, arts. 27 a 30"
+      ]
+    },
+    {
+      "id": "etica-sociedades",
+      "title": "Sociedade de advogados e sociedade unipessoal",
+      "central": "Organização coletiva ou individual do exercício profissional, sujeita ao registro e fiscalização da OAB.",
+      "branches": [
+        {
+          "name": "Constituição e registro — arts. 15 e 16",
+          "details": [
+            "Advogados podem reunir-se em sociedade simples de prestação de serviços de advocacia ou constituir sociedade unipessoal de advocacia.",
+            "Aquisição de personalidade jurídica com registro aprovado dos atos constitutivos no Conselho Seccional da OAB da sede.",
+            "A sociedade não pode apresentar forma ou características de sociedade empresária nem realizar atividades estranhas à advocacia.",
+            "Denominação da sociedade unipessoal deve observar o nome do titular e a expressão legal correspondente."
+          ]
+        },
+        {
+          "name": "Sócios e responsabilidade — arts. 15 a 17",
+          "details": [
+            "Não se admite sócio não advogado na sociedade de advocacia.",
+            "Advogado não pode integrar mais de uma sociedade de advogados, constituir mais de uma sociedade unipessoal ou integrar simultaneamente sociedade e unipessoal na mesma área territorial do Conselho Seccional, conforme art. 15.",
+            "Além da sociedade, o sócio e o titular respondem subsidiária e ilimitadamente pelos danos causados aos clientes por ação ou omissão no exercício profissional, sem prejuízo da responsabilidade disciplinar.",
+            "Filial exige averbação do ato constitutivo e arquivamento na Seccional onde se instalar, com inscrição suplementar dos sócios, conforme a lei."
+          ]
+        },
+        {
+          "name": "Advogado associado",
+          "details": [
+            "A associação com sociedade de advocacia deve ser formalizada nos termos do Estatuto, Regulamento Geral e provimentos aplicáveis.",
+            "A associação não pode servir para disfarçar vínculo empregatício nem afastar deveres éticos.",
+            "Verificar contrato, autonomia, partilha de resultados e registro quando exigido pela regulamentação."
+          ]
+        },
+        {
+          "name": "Pegadinhas FGV",
+          "details": [
+            "Registro é feito no Conselho Seccional da OAB, não na Junta Comercial como sociedade empresária.",
+            "Sociedade de advocacia não pode ter sócio não advogado.",
+            "Responsabilidade profissional pessoal pode coexistir com a responsabilidade da sociedade."
+          ]
+        }
+      ],
+      "refs": [
+        "EAOAB, arts. 15 a 17-B",
+        "Regulamento Geral, arts. 37 a 43",
+        "Provimento CFOAB 169/2015 e normas posteriores aplicáveis"
+      ]
+    },
+    {
+      "id": "etica-honorarios",
+      "title": "Honorários advocatícios",
+      "central": "Remuneração profissional devida ao advogado, com espécies, critérios de fixação e garantias legais.",
+      "branches": [
+        {
+          "name": "Espécies — art. 22",
+          "details": [
+            "Convencionados: ajustados entre advogado e cliente.",
+            "Arbitrados judicialmente: fixados pelo juiz na falta de estipulação ou acordo, observada a tabela da OAB e o trabalho realizado.",
+            "Sucumbenciais: pertencem ao advogado, que possui direito autônomo para executar a decisão nessa parte.",
+            "Honorários assistenciais e outras hipóteses legais devem ser estudados conforme a legislação específica."
+          ]
+        },
+        {
+          "name": "Contrato e cobrança",
+          "details": [
+            "Contrato escrito é recomendável para definir objeto, extensão, forma de pagamento, despesas e hipóteses de encerramento.",
+            "Na ausência de ajuste diverso, o Estatuto disciplina o momento de pagamento em parcelas, conforme art. 22, § 3º.",
+            "Prescrição da pretensão de cobrança e demais hipóteses: art. 25 e art. 25-A, conforme o caso.",
+            "A compensação ou retenção de valores do cliente exige autorização ou previsão contratual e prestação de contas, observadas as regras éticas."
+          ]
+        },
+        {
+          "name": "Sucumbência e execução",
+          "details": [
+            "Honorários incluídos na condenação pertencem ao advogado, com direito autônomo para executar a sentença nessa parte.",
+            "Acordo entre cliente e parte contrária não prejudica honorários do advogado sem sua aquiescência, nos termos legais.",
+            "Honorários podem ser executados nos próprios autos ou em ação autônoma, conforme o caso."
+          ]
+        },
+        {
+          "name": "Pegadinhas FGV",
+          "details": [
+            "Honorários sucumbenciais pertencem ao advogado, não à parte.",
+            "Não confundir honorários contratuais com sucumbenciais.",
+            "Acordo do cliente não elimina automaticamente os honorários do patrono.",
+            "Conferir alterações legais de 2026 nos arts. 22 e 24 antes de fechar a revisão."
+          ]
+        }
+      ],
+      "refs": [
+        "EAOAB, arts. 22 a 26",
+        "Código de Ética, arts. 48 a 54",
+        "CPC, art. 85, quando aplicável"
+      ]
+    },
+    {
+      "id": "etica-publicidade-sigilo",
+      "title": "Ética profissional, sigilo e publicidade",
+      "central": "Deveres éticos que orientam a relação com cliente, colegas, Justiça e sociedade.",
+      "branches": [
+        {
+          "name": "Princípios fundamentais — CED, arts. 1º a 7º",
+          "details": [
+            "Atuação independente, honesta, leal, de boa-fé e compatível com a função social da advocacia.",
+            "Defesa técnica não autoriza emprego de meios ilícitos nem alteração consciente da verdade.",
+            "Dever de estimular conciliação e prevenir litígios quando adequado, sem abandonar a defesa dos interesses legítimos do cliente.",
+            "O advogado deve preservar sua independência em face de pressões externas e interesses pessoais."
+          ]
+        },
+        {
+          "name": "Relação com o cliente — CED, arts. 9º a 26",
+          "details": [
+            "Informar riscos, consequências e evolução relevante da causa.",
+            "Não abandonar causa sem justo motivo e observância das regras de comunicação e continuidade da representação.",
+            "Conflito de interesses: não patrocinar interesses opostos e resguardar sigilo das informações recebidas.",
+            "Renúncia ao mandato: comunicar o cliente e observar a continuidade da representação pelo prazo legal, salvo substituição anterior."
+          ]
+        },
+        {
+          "name": "Sigilo profissional — CED, arts. 35 a 38",
+          "details": [
+            "É dever de ordem pública e presume-se confidencial a comunicação entre advogado e cliente.",
+            "O sigilo abrange fatos conhecidos no exercício profissional, inclusive em consultas e tratativas.",
+            "Exceções são restritas e justificadas, como grave ameaça à vida ou à honra, ou defesa própria, nos termos do Código.",
+            "O advogado não deve divulgar informações confidenciais sem justa causa ou autorização válida."
+          ]
+        },
+        {
+          "name": "Publicidade — CED, arts. 39 a 47 e Provimento 205/2021",
+          "details": [
+            "Publicidade deve ser informativa, discreta e sóbria, sem captação indevida de clientela ou mercantilização.",
+            "É vedada promessa de resultados, divulgação de casos concretos para oferta de atuação e comparação depreciativa.",
+            "Marketing jurídico e presença digital são admitidos dentro dos limites éticos; conteúdo deve ser informativo e verdadeiro.",
+            "Anúncios pagos e impulsionamento exigem observância dos limites do Provimento 205/2021."
+          ]
+        },
+        {
+          "name": "Pegadinhas FGV",
+          "details": [
+            "Publicidade informativa não se confunde com mercantilização ou captação.",
+            "Sigilo não é afastado simplesmente porque o cliente autorizou genericamente a divulgação; avaliar validade e limites da autorização.",
+            "A independência profissional não afasta o dever de lealdade, informação e prestação de contas."
+          ]
+        }
+      ],
+      "refs": [
+        "Código de Ética e Disciplina, arts. 1º a 7º, 9º a 26, 35 a 47",
+        "Provimento CFOAB 205/2021"
+      ]
+    },
+    {
+      "id": "etica-infracoes",
+      "title": "Infrações disciplinares e sanções",
+      "central": "Regime disciplinar da OAB para proteger a dignidade, a confiança e o regular exercício da advocacia.",
+      "branches": [
+        {
+          "name": "Infrações — art. 34",
+          "details": [
+            "O art. 34 enumera condutas disciplinares, incluindo captação de causas, locupletamento, recusa injustificada de prestação de contas, abandono de causa e violação de sigilo.",
+            "Também são infrações: manter conduta incompatível com a advocacia, falsear prova, prejudicar interesse confiado por culpa grave e outras hipóteses expressas.",
+            "A tipificação exige correspondência com a conduta legal; não ampliar infrações por analogia prejudicial."
+          ]
+        },
+        {
+          "name": "Sanções — arts. 35 a 39",
+          "details": [
+            "Censura: infrações previstas nos incisos I a XVI e XXIX do art. 34 e violações do Código de Ética, quando não houver sanção mais grave.",
+            "Suspensão: hipóteses dos incisos XVII a XXV e XXX do art. 34, além de reincidência, nos termos legais.",
+            "Exclusão: hipóteses dos incisos XXVI a XXVIII do art. 34, mediante quórum legal, e aplicação nos casos previstos.",
+            "Multa: sanção cumulável com censura ou suspensão, quando presentes circunstâncias agravantes."
+          ]
+        },
+        {
+          "name": "Atenuação e reabilitação",
+          "details": [
+            "A censura pode ser convertida em advertência reservada, sem registro nos assentamentos, diante de circunstância atenuante, conforme art. 36, parágrafo único.",
+            "Atenuantes são consideradas na aplicação da sanção, nos termos do art. 40.",
+            "Reabilitação disciplinar pode ser requerida após um ano do cumprimento da sanção, observados os requisitos do art. 41.",
+            "Reabilitação por condenação criminal depende também da reabilitação criminal."
+          ]
+        },
+        {
+          "name": "Pegadinhas FGV",
+          "details": [
+            "Censura, suspensão e exclusão têm hipóteses legais diferentes; não decorar apenas por gravidade intuitiva.",
+            "Multa não é, em regra, sanção autônoma: pode ser aplicada cumulativamente nas condições legais.",
+            "Advertência reservada não é uma quarta sanção disciplinar; é conversão da censura quando cabível."
+          ]
+        }
+      ],
+      "refs": [
+        "EAOAB, arts. 34 a 43"
+      ]
+    },
+    {
+      "id": "etica-processo",
+      "title": "Processo ético-disciplinar da OAB",
+      "central": "Procedimento administrativo disciplinar para apurar infração ética, assegurar defesa e aplicar sanção quando comprovada.",
+      "branches": [
+        {
+          "name": "Competência e instauração — arts. 70 e 72",
+          "details": [
+            "Poder de punir disciplinarmente compete ao Conselho Seccional em cuja base territorial ocorreu a infração, salvo regra legal específica.",
+            "Processo pode ser instaurado de ofício ou mediante representação de qualquer autoridade ou pessoa interessada, nos termos do Estatuto.",
+            "Representação deve observar requisitos formais e não pode ser anônima como único fundamento para punição; notícia pode ensejar apuração preliminar conforme normas aplicáveis."
+          ]
+        },
+        {
+          "name": "Garantias e tramitação",
+          "details": [
+            "Contraditório, ampla defesa, devido processo legal e presunção de não culpabilidade administrativa.",
+            "Instrução, defesa prévia, produção de provas, razões finais e julgamento conforme Estatuto, Regulamento Geral e Código de Ética.",
+            "O Tribunal de Ética e Disciplina exerce as atribuições definidas nas normas da OAB.",
+            "Decisão deve ser fundamentada e individualizar a conduta, o enquadramento e a sanção."
+          ]
+        },
+        {
+          "name": "Prazos e recursos",
+          "details": [
+            "Prescrição da pretensão punitiva: cinco anos, contados da constatação oficial do fato, conforme art. 43.",
+            "Processo disciplinar paralisado por mais de três anos pendente de despacho ou julgamento pode ser arquivado de ofício ou a requerimento, nos termos do art. 43, § 1º.",
+            "Interrupção da prescrição ocorre nas hipóteses do art. 43, § 2º.",
+            "Cabe recurso nas hipóteses dos arts. 75 e 76, observados competência, prazo e efeito previstos na legislação da OAB."
+          ]
+        },
+        {
+          "name": "Pegadinhas FGV",
+          "details": [
+            "Prescrição quinquenal conta-se da constatação oficial do fato, não necessariamente da data da conduta.",
+            "Paralisação por mais de três anos exige processo pendente de despacho ou julgamento, conforme texto legal.",
+            "Identificar o Conselho competente pelo local da infração e verificar exceções legais."
+          ]
+        }
+      ],
+      "refs": [
+        "EAOAB, arts. 68 a 77",
+        "Regulamento Geral, arts. 49 a 66",
+        "Código de Ética, arts. 55 a 72"
+      ]
+    }
+  ]
+}
