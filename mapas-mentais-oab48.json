@@ -401,6 +401,708 @@
         "Regulamento Geral, arts. 49 a 66",
         "Código de Ética, arts. 55 a 72"
       ]
+    },
+    {
+      "id": "constitucional-fundamentos",
+      "title": "Constituição: princípios fundamentais e eficácia das normas",
+      "central": "Estrutura constitucional, fundamentos da República, objetivos, princípios internacionais e aplicabilidade das normas.",
+      "branches": [
+        {
+          "name": "Fundamentos — CF, art. 1º",
+          "details": [
+            "República Federativa do Brasil: Estado Democrático de Direito, formado pela união indissolúvel dos Estados, Municípios e Distrito Federal.",
+            "Fundamentos: soberania; cidadania; dignidade da pessoa humana; valores sociais do trabalho e da livre iniciativa; pluralismo político.",
+            "Todo poder emana do povo, exercido por representantes eleitos ou diretamente, nos termos da Constituição."
+          ]
+        },
+        {
+          "name": "Objetivos — art. 3º",
+          "details": [
+            "Construir sociedade livre, justa e solidária; garantir desenvolvimento nacional; erradicar pobreza e marginalização e reduzir desigualdades; promover o bem de todos sem preconceitos.",
+            "Não confundir fundamentos do art. 1º com objetivos fundamentais do art. 3º."
+          ]
+        },
+        {
+          "name": "Relações internacionais — art. 4º",
+          "details": [
+            "Princípios: independência nacional; prevalência dos direitos humanos; autodeterminação dos povos; não intervenção; igualdade entre Estados; defesa da paz; solução pacífica; repúdio ao terrorismo e racismo; cooperação; concessão de asilo político.",
+            "A República buscará integração econômica, política, social e cultural dos povos da América Latina."
+          ]
+        },
+        {
+          "name": "Eficácia das normas",
+          "details": [
+            "Eficácia plena: aplicabilidade direta, imediata e integral.",
+            "Eficácia contida: aplicação imediata, mas pode sofrer restrição constitucionalmente autorizada.",
+            "Eficácia limitada: depende de integração normativa para produzir plenamente os efeitos pretendidos; possui eficácia jurídica mínima.",
+            "Norma programática é espécie de norma de eficácia limitada, não ausência de força normativa."
+          ]
+        },
+        {
+          "name": "Pegadinhas FGV",
+          "details": [
+            "Dignidade da pessoa humana é fundamento, não objetivo fundamental.",
+            "Reduzir desigualdades é objetivo do art. 3º.",
+            "Prevalência dos direitos humanos é princípio das relações internacionais.",
+            "Norma de eficácia contida já é aplicável desde a promulgação."
+          ]
+        }
+      ],
+      "refs": [
+        "Constituição Federal, arts. 1º a 4º e 5º, § 1º",
+        "STF, jurisprudência sobre eficácia e aplicabilidade das normas constitucionais"
+      ],
+      "subject": "Direito Constitucional"
+    },
+    {
+      "id": "constitucional-direitos-fundamentais",
+      "title": "Direitos e garantias fundamentais e remédios constitucionais",
+      "central": "Direitos individuais e coletivos, direitos sociais, nacionalidade, direitos políticos e instrumentos de tutela constitucional.",
+      "branches": [
+        {
+          "name": "Direitos individuais e coletivos — art. 5º",
+          "details": [
+            "Direitos à vida, liberdade, igualdade, segurança e propriedade; aplicação imediata das normas definidoras de direitos e garantias fundamentais.",
+            "Legalidade: ninguém será obrigado a fazer ou deixar de fazer algo senão em virtude de lei.",
+            "Liberdade de expressão é protegida, vedado o anonimato; direito de resposta e indenização podem ser cabíveis.",
+            "Inviolabilidade domiciliar: ingresso sem consentimento em flagrante delito, desastre, para prestar socorro ou, durante o dia, por determinação judicial.",
+            "Sigilo de comunicações: interceptação telefônica depende de ordem judicial, nas hipóteses e forma legais, para investigação criminal ou instrução penal."
+          ]
+        },
+        {
+          "name": "Remédios constitucionais",
+          "details": [
+            "Habeas corpus: protege liberdade de locomoção contra ilegalidade ou abuso de poder; gratuito; qualquer pessoa pode impetrar.",
+            "Mandado de segurança: protege direito líquido e certo não amparado por HC ou HD; prazo decadencial de 120 dias da ciência do ato impugnado.",
+            "Mandado de injunção: falta de norma regulamentadora que inviabilize exercício de direito ou prerrogativa constitucional.",
+            "Habeas data: conhecimento ou retificação de informações pessoais em registros ou bancos de dados governamentais ou de caráter público; exige prévia resistência administrativa conforme jurisprudência.",
+            "Ação popular: cidadão busca anular ato lesivo ao patrimônio público, moralidade administrativa, meio ambiente ou patrimônio histórico-cultural; autor, salvo má-fé, isento de custas e sucumbência."
+          ]
+        },
+        {
+          "name": "Direitos sociais, nacionalidade e política",
+          "details": [
+            "Direitos sociais do art. 6º e direitos dos trabalhadores dos arts. 7º a 11.",
+            "Nacionalidade originária e derivada: observar hipóteses do art. 12 e alterações constitucionais.",
+            "Direitos políticos: sufrágio universal, voto direto e secreto, plebiscito, referendo e iniciativa popular; condições de elegibilidade e inelegibilidades.",
+            "Perda e suspensão dos direitos políticos somente nas hipóteses constitucionais do art. 15."
+          ]
+        },
+        {
+          "name": "Pegadinhas FGV",
+          "details": [
+            "MS exige direito líquido e certo demonstrável documentalmente; não substitui ação de cobrança.",
+            "HC não exige advogado e pode ser impetrado por qualquer pessoa.",
+            "HD tutela dados relativos à própria pessoa, não dados de terceiros.",
+            "Ação popular é legitimada pelo cidadão, com prova da cidadania."
+          ]
+        }
+      ],
+      "refs": [
+        "Constituição Federal, arts. 5º a 17",
+        "Lei 12.016/2009",
+        "Lei 9.507/1997",
+        "Lei 4.717/1965",
+        "Lei 13.300/2016"
+      ],
+      "subject": "Direito Constitucional"
+    },
+    {
+      "id": "constitucional-controle",
+      "title": "Controle de constitucionalidade",
+      "central": "Modelos de controle, legitimidade, ações do controle concentrado, efeitos das decisões e controle incidental.",
+      "branches": [
+        {
+          "name": "Controle difuso",
+          "details": [
+            "Pode ser exercido por qualquer juiz ou tribunal em caso concreto, como questão prejudicial.",
+            "Em tribunal, aplica-se a reserva de plenário: declaração de inconstitucionalidade pelo voto da maioria absoluta dos membros ou órgão especial.",
+            "Súmula vinculante 10: viola a reserva de plenário órgão fracionário que afasta incidência de lei por fundamento constitucional sem declarar expressamente sua inconstitucionalidade.",
+            "Efeitos tradicionalmente inter partes; STF pode modular efeitos nos termos legais e constitucionais."
+          ]
+        },
+        {
+          "name": "Controle concentrado no STF",
+          "details": [
+            "ADI: lei ou ato normativo federal ou estadual em face da Constituição Federal.",
+            "ADC: lei ou ato normativo federal; exige controvérsia judicial relevante.",
+            "ADO: omissão inconstitucional total ou parcial de medida necessária à efetividade constitucional.",
+            "ADPF: evita ou repara lesão a preceito fundamental resultante de ato do Poder Público; subsidiária.",
+            "ADI interventiva: representação do PGR nas hipóteses constitucionais para fins de intervenção federal."
+          ]
+        },
+        {
+          "name": "Legitimados — art. 103",
+          "details": [
+            "Legitimados universais: Presidente da República; Mesas do Senado e da Câmara; PGR; Conselho Federal da OAB; partido político com representação no Congresso; confederação sindical ou entidade de classe de âmbito nacional, conforme requisitos.",
+            "Legitimados especiais: Governador de Estado/DF e Mesa de Assembleia Legislativa/Câmara Legislativa do DF; devem demonstrar pertinência temática.",
+            "Entidade de classe de âmbito nacional e confederação sindical precisam observar os requisitos jurisprudenciais de representatividade."
+          ]
+        },
+        {
+          "name": "Efeitos e decisões",
+          "details": [
+            "Decisões definitivas de mérito em ADI e ADC produzem eficácia contra todos e efeito vinculante em relação aos órgãos do Judiciário e à Administração Pública, nos termos constitucionais.",
+            "Modulação temporal: por razões de segurança jurídica ou excepcional interesse social, quórum de dois terços dos membros do STF, conforme Lei 9.868/1999.",
+            "Interpretação conforme e declaração parcial de inconstitucionalidade sem redução de texto são técnicas decisórias distintas.",
+            "No controle abstrato, não se admite desistência da ação."
+          ]
+        },
+        {
+          "name": "Pegadinhas FGV",
+          "details": [
+            "ADC não tem por objeto lei estadual.",
+            "ADPF é subsidiária: não cabe quando houver outro meio eficaz de sanar a lesividade.",
+            "Conselho Federal da OAB é legitimado universal; não precisa demonstrar pertinência temática.",
+            "Reserva de plenário se aplica a tribunais, não ao juiz singular."
+          ]
+        }
+      ],
+      "refs": [
+        "Constituição Federal, arts. 52, X, 97, 102 e 103",
+        "Lei 9.868/1999",
+        "Lei 9.882/1999",
+        "Lei 13.300/2016",
+        "STF, Súmula Vinculante 10"
+      ],
+      "subject": "Direito Constitucional"
+    },
+    {
+      "id": "constitucional-organizacao",
+      "title": "Organização do Estado, competências e Poderes",
+      "central": "Federação, repartição de competências, Administração Pública constitucional e estrutura dos Poderes.",
+      "branches": [
+        {
+          "name": "Organização federativa",
+          "details": [
+            "Entes federativos: União, Estados, Distrito Federal e Municípios; todos autônomos, nos termos da Constituição.",
+            "Não há hierarquia entre entes; autonomia compreende auto-organização, autogoverno, autolegislação e autoadministração.",
+            "Territórios federais integram a União e não são entes federativos.",
+            "Competências administrativas comuns do art. 23 e legislativas concorrentes do art. 24 não se confundem."
+          ]
+        },
+        {
+          "name": "Competências legislativas",
+          "details": [
+            "Privativa da União — art. 22: admite delegação aos Estados por lei complementar, para questões específicas das matérias enumeradas.",
+            "Concorrente — art. 24: União edita normas gerais; Estados e DF suplementam; inexistindo norma geral federal, exercem competência legislativa plena; superveniência de norma geral suspende eficácia da lei estadual no que lhe for contrário.",
+            "Municípios legislam sobre interesse local e suplementam legislação federal e estadual no que couber.",
+            "Competência comum do art. 23 é material/administrativa."
+          ]
+        },
+        {
+          "name": "Poder Legislativo e processo legislativo",
+          "details": [
+            "Congresso Nacional é bicameral: Câmara dos Deputados e Senado Federal.",
+            "Espécies normativas do art. 59: emendas constitucionais, leis complementares, ordinárias, delegadas, medidas provisórias, decretos legislativos e resoluções.",
+            "Medida provisória: relevância e urgência; prazo inicial de 60 dias, prorrogável uma vez por igual período; regras de trancamento e matérias vedadas devem ser observadas.",
+            "Comissões parlamentares de inquérito têm poderes de investigação próprios das autoridades judiciais, além dos previstos nos regimentos; não podem praticar atos reservados à jurisdição."
+          ]
+        },
+        {
+          "name": "Poder Executivo e Judiciário",
+          "details": [
+            "Presidente da República exerce chefia de Estado e de Governo no sistema brasileiro; competências do art. 84.",
+            "Judiciário: órgãos enumerados no art. 92; autonomia administrativa e financeira nos termos constitucionais.",
+            "Quinto constitucional e composição dos tribunais seguem regras próprias; STF é composto por 11 Ministros.",
+            "Controle judicial de políticas públicas admite atuação nos limites constitucionais, sem substituição arbitrária do administrador."
+          ]
+        },
+        {
+          "name": "Pegadinhas FGV",
+          "details": [
+            "Competência comum é administrativa; concorrente é legislativa.",
+            "Lei complementar pode autorizar Estados a legislar sobre questões específicas de competência privativa da União.",
+            "Município não integra o rol do art. 24, mas possui competência suplementar.",
+            "Território não é ente federativo."
+          ]
+        }
+      ],
+      "refs": [
+        "Constituição Federal, arts. 18 a 36, 44 a 75, 76 a 91 e 92 a 126"
+      ],
+      "subject": "Direito Constitucional"
+    },
+    {
+      "id": "administrativo-principios-organizacao",
+      "title": "Princípios e organização da Administração Pública",
+      "central": "Regime jurídico-administrativo, princípios expressos e implícitos, órgãos e entidades administrativas.",
+      "branches": [
+        {
+          "name": "Princípios do art. 37, caput",
+          "details": [
+            "Legalidade: Administração atua conforme autorização e limites do ordenamento jurídico.",
+            "Impessoalidade: finalidade pública, igualdade de tratamento e vedação de promoção pessoal.",
+            "Moralidade: atuação ética, leal e proba; sua violação pode gerar invalidação e responsabilização.",
+            "Publicidade: transparência como regra, ressalvadas hipóteses constitucionais de sigilo.",
+            "Eficiência: atuação orientada a resultados, qualidade e adequada utilização de recursos."
+          ]
+        },
+        {
+          "name": "Princípios reconhecidos",
+          "details": [
+            "Supremacia do interesse público e indisponibilidade do interesse público, nos limites constitucionais.",
+            "Autotutela: Administração anula atos ilegais e pode revogar atos válidos por conveniência e oportunidade, respeitados direitos e limites.",
+            "Razoabilidade e proporcionalidade: adequação, necessidade e proporcionalidade em sentido estrito.",
+            "Continuidade do serviço público, segurança jurídica, motivação e proteção da confiança."
+          ]
+        },
+        {
+          "name": "Descentralização e desconcentração",
+          "details": [
+            "Descentralização: transferência da execução ou titularidade de atividade a outra pessoa; pode ocorrer por outorga ou delegação.",
+            "Outorga legal cria/atribui atividade a entidade da Administração indireta; delegação transfere execução a particular ou entidade, conforme regime jurídico.",
+            "Desconcentração: distribuição interna de competências dentro da mesma pessoa jurídica, com criação de órgãos.",
+            "Órgãos não possuem personalidade jurídica própria; entidades possuem personalidade."
+          ]
+        },
+        {
+          "name": "Administração indireta",
+          "details": [
+            "Autarquia: pessoa jurídica de direito público, criada diretamente por lei específica; exerce atividade típica de Estado.",
+            "Fundação pública: regime de direito público ou privado, conforme lei autorizadora e natureza; observar art. 37, XIX.",
+            "Empresa pública: direito privado, capital integralmente público; pode assumir qualquer forma societária admitida.",
+            "Sociedade de economia mista: direito privado, sociedade anônima, maioria das ações com direito a voto sob controle estatal.",
+            "Entidades da indireta submetem-se à finalidade legal, controle e regras constitucionais aplicáveis."
+          ]
+        },
+        {
+          "name": "Pegadinhas FGV",
+          "details": [
+            "Autarquia é criada por lei; empresa pública e sociedade de economia mista têm criação autorizada por lei.",
+            "Desconcentração ocorre dentro da mesma pessoa jurídica; descentralização envolve outra pessoa.",
+            "Publicidade não é absoluta: há sigilos constitucionalmente protegidos.",
+            "Revogação recai sobre ato válido; anulação, sobre ato ilegal."
+          ]
+        }
+      ],
+      "refs": [
+        "Constituição Federal, art. 37, caput e XIX",
+        "Decreto-Lei 200/1967",
+        "Lei 13.303/2016",
+        "Lei 9.784/1999"
+      ],
+      "subject": "Direito Administrativo"
+    },
+    {
+      "id": "administrativo-atos",
+      "title": "Atos administrativos: elementos, atributos e extinção",
+      "central": "Formação, validade, atributos, espécies, invalidação e formas de extinção dos atos administrativos.",
+      "branches": [
+        {
+          "name": "Elementos ou requisitos",
+          "details": [
+            "Competência: atribuída por norma; em regra irrenunciável, admite delegação e avocação nos limites legais.",
+            "Finalidade: interesse público e finalidade específica prevista em lei; desvio de finalidade gera vício.",
+            "Forma: modo de exteriorização; regra é forma legal, com formalismo moderado quando admitido.",
+            "Motivo: pressuposto de fato e de direito; motivo inexistente ou falso pode invalidar o ato.",
+            "Objeto: efeito jurídico imediato; deve ser lícito, possível, certo e moral."
+          ]
+        },
+        {
+          "name": "Atributos",
+          "details": [
+            "Presunção de legitimidade e veracidade: relativa, admite prova em contrário.",
+            "Imperatividade: imposição unilateral de obrigações, quando presente; não existe em todos os atos.",
+            "Autoexecutoriedade: execução direta pela Administração quando prevista em lei ou em situação urgente, sem prévia ordem judicial.",
+            "Tipicidade: ato deve corresponder a figura previamente prevista no ordenamento."
+          ]
+        },
+        {
+          "name": "Anulação, revogação e convalidação",
+          "details": [
+            "Anulação: decorre de ilegalidade; Administração e Judiciário podem fazê-la, respeitada a competência judicial.",
+            "Revogação: juízo de conveniência e oportunidade pela Administração; não cabe ao Judiciário revogar ato administrativo de outro Poder.",
+            "Convalidação: correção de vício sanável, em regra competência não exclusiva e forma não essencial, sem lesão ao interesse público ou a terceiros.",
+            "Lei 9.784/1999: prazo decadencial de cinco anos para anular atos favoráveis, salvo comprovada má-fé, observadas regras legais."
+          ]
+        },
+        {
+          "name": "Extinção e espécies",
+          "details": [
+            "Cassação: beneficiário descumpre condições para manutenção do ato.",
+            "Caducidade: lei nova torna incompatível a manutenção do ato.",
+            "Contraposição: novo ato produz efeitos opostos ao anterior.",
+            "Licença é ato vinculado; autorização é, em regra, discricionária e precária.",
+            "Atos negociais, ordinatórios, normativos, enunciativos e punitivos: distinguir conforme conteúdo e finalidade."
+          ]
+        },
+        {
+          "name": "Pegadinhas FGV",
+          "details": [
+            "Presunção de legitimidade é relativa.",
+            "Imperatividade não está presente em todos os atos.",
+            "Revogação não atinge ato vinculado, consumado ou que gerou direito adquirido, nos limites legais.",
+            "Motivação e motivo não são sinônimos: motivação é exposição dos motivos."
+          ]
+        }
+      ],
+      "refs": [
+        "Lei 9.784/1999, arts. 2º, 11 a 17, 50 e 53 a 55",
+        "Súmulas 346 e 473 do STF"
+      ],
+      "subject": "Direito Administrativo"
+    },
+    {
+      "id": "administrativo-poderes",
+      "title": "Poderes administrativos e abuso de poder",
+      "central": "Poderes instrumentais da Administração, limites, deveres e formas de abuso.",
+      "branches": [
+        {
+          "name": "Poder vinculado e discricionário",
+          "details": [
+            "Vinculado: lei define os elementos e a solução administrativa, sem margem legítima de escolha.",
+            "Discricionário: margem legal de conveniência e oportunidade quanto ao motivo e/ou objeto, sujeita a controle de legalidade.",
+            "Mérito administrativo não autoriza arbitrariedade; razoabilidade e proporcionalidade são controláveis judicialmente."
+          ]
+        },
+        {
+          "name": "Poder hierárquico",
+          "details": [
+            "Organiza a estrutura interna, distribui e escalona funções, fiscaliza, revisa e delega competências.",
+            "Avocação é excepcional, temporária, justificada e admitida nos limites legais.",
+            "Não existe hierarquia entre Administração direta e entidade da indireta; há vinculação/tutela finalística."
+          ]
+        },
+        {
+          "name": "Poder disciplinar",
+          "details": [
+            "Permite apurar infrações e aplicar sanções a servidores e particulares sujeitos a vínculo especial com a Administração.",
+            "Exige devido processo legal, contraditório e ampla defesa, conforme a natureza da sanção.",
+            "Sanção disciplinar deve observar tipicidade administrativa, proporcionalidade e motivação."
+          ]
+        },
+        {
+          "name": "Poder regulamentar e de polícia",
+          "details": [
+            "Regulamentar: edição de atos normativos para fiel execução da lei; decreto autônomo somente nas hipóteses constitucionais do art. 84, VI.",
+            "Polícia administrativa condiciona ou restringe direitos e atividades em benefício do interesse público, nos limites legais.",
+            "Ciclo clássico: ordem, consentimento, fiscalização e sanção; nem todas as etapas precisam estar presentes em toda atuação.",
+            "Atributos frequentemente apontados: discricionariedade, autoexecutoriedade e coercibilidade, sem caráter absoluto."
+          ]
+        },
+        {
+          "name": "Abuso de poder",
+          "details": [
+            "Excesso de poder: agente ultrapassa limites de sua competência.",
+            "Desvio de finalidade: agente atua dentro da competência formal, mas busca finalidade diversa da prevista em lei ou do interesse público.",
+            "Abuso de poder é ilegalidade e pode gerar anulação e responsabilização.",
+            "Omissão administrativa também pode ser abusiva quando viola dever jurídico de agir."
+          ]
+        },
+        {
+          "name": "Pegadinhas FGV",
+          "details": [
+            "Hierarquia não existe entre pessoas jurídicas distintas da Administração indireta e direta.",
+            "Poder de polícia não autoriza restrições sem base legal.",
+            "Discricionariedade não afasta controle judicial de legalidade.",
+            "Excesso de poder e desvio de finalidade são espécies de abuso."
+          ]
+        }
+      ],
+      "refs": [
+        "Constituição Federal, art. 84, IV e VI",
+        "Lei 9.784/1999, arts. 11 a 17",
+        "CTN, arts. 77 a 80",
+        "STF, Súmula 473"
+      ],
+      "subject": "Direito Administrativo"
+    },
+    {
+      "id": "administrativo-licitacoes",
+      "title": "Licitações e contratos administrativos — Lei 14.133/2021",
+      "central": "Princípios, modalidades, fases, contratação direta, critérios de julgamento e execução contratual.",
+      "branches": [
+        {
+          "name": "Princípios e âmbito",
+          "details": [
+            "Lei 14.133/2021 estabelece normas gerais de licitação e contratação para Administração direta, autárquica e fundacional dos entes federativos.",
+            "Princípios: legalidade, impessoalidade, moralidade, publicidade, eficiência, interesse público, planejamento, transparência, eficácia, segregação de funções, motivação, vinculação ao edital, julgamento objetivo, segurança jurídica e outros do art. 5º.",
+            "Empresas públicas e sociedades de economia mista seguem, em regra, Lei 13.303/2016, não o regime geral da Lei 14.133/2021."
+          ]
+        },
+        {
+          "name": "Modalidades e critérios",
+          "details": [
+            "Modalidades: pregão, concorrência, concurso, leilão e diálogo competitivo.",
+            "Tomada de preços e convite não são modalidades da Lei 14.133/2021.",
+            "Critérios: menor preço; maior desconto; melhor técnica ou conteúdo artístico; técnica e preço; maior lance, no leilão; maior retorno econômico.",
+            "Pregão é obrigatório para bens e serviços comuns, com julgamento por menor preço ou maior desconto."
+          ]
+        },
+        {
+          "name": "Fases e procedimento",
+          "details": [
+            "Fases: preparatória; divulgação do edital; apresentação de propostas e lances; julgamento; habilitação; recursal; homologação.",
+            "Inversão de fases pode ocorrer nos termos legais, com motivação e previsão no edital.",
+            "Habilitação: jurídica, técnica, fiscal/social/trabalhista e econômico-financeira.",
+            "Edital vincula Administração e licitantes; critérios de julgamento devem ser objetivos."
+          ]
+        },
+        {
+          "name": "Contratação direta",
+          "details": [
+            "Inexigibilidade: inviabilidade de competição, nas hipóteses do art. 74; rol legal exemplificativo.",
+            "Dispensa: competição é possível, mas a lei autoriza contratação direta nas hipóteses taxativas do art. 75.",
+            "Contratação direta exige processo instruído, justificativas, estimativa de despesa, razão da escolha, justificativa de preço e autorização competente, conforme art. 72.",
+            "Emergência não dispensa motivação, delimitação do objeto e observância dos limites legais."
+          ]
+        },
+        {
+          "name": "Contratos e sanções",
+          "details": [
+            "Cláusulas exorbitantes: prerrogativas públicas nos limites legais, como alteração e extinção unilateral em hipóteses previstas.",
+            "Garantias, duração, alteração, execução e extinção seguem os arts. 89 e seguintes.",
+            "Sanções: advertência, multa, impedimento de licitar e contratar e declaração de inidoneidade.",
+            "Processo sancionador exige defesa e observância de competência, dosimetria e prazos legais."
+          ]
+        },
+        {
+          "name": "Pegadinhas FGV",
+          "details": [
+            "Inexigibilidade = inviabilidade de competição; dispensa = competição possível, mas legalmente dispensada.",
+            "Diálogo competitivo é modalidade expressa; tomada de preços e convite foram extintos no novo regime.",
+            "Pregão destina-se a bens e serviços comuns.",
+            "Contratação direta continua exigindo processo formal e justificativa."
+          ]
+        }
+      ],
+      "refs": [
+        "Lei 14.133/2021, arts. 5º, 6º, 17, 28, 33, 72, 74, 75 e 89 a 154",
+        "Lei 13.303/2016"
+      ],
+      "subject": "Direito Administrativo"
+    },
+    {
+      "id": "civil-pessoas-bens",
+      "title": "Pessoas naturais, pessoas jurídicas e domicílio",
+      "central": "Personalidade, capacidade, direitos da personalidade, ausência, pessoas jurídicas e domicílio civil.",
+      "branches": [
+        {
+          "name": "Pessoa natural e personalidade",
+          "details": [
+            "Personalidade civil começa com o nascimento com vida; a lei põe a salvo, desde a concepção, direitos do nascituro.",
+            "Capacidade de direito é geral; capacidade de exercício pode sofrer limitações legais.",
+            "Absolutamente incapazes: menores de 16 anos; relativamente incapazes: hipóteses do art. 4º do Código Civil.",
+            "Emancipação pode ser voluntária, judicial ou legal, conforme art. 5º, parágrafo único."
+          ]
+        },
+        {
+          "name": "Direitos da personalidade",
+          "details": [
+            "Intransmissíveis e irrenunciáveis, salvo limites legais; proteção à integridade física, honra, imagem, nome, intimidade e vida privada.",
+            "Pessoa pode exigir cessação de ameaça ou lesão e reclamar perdas e danos, conforme arts. 12 e seguintes.",
+            "Disposição do próprio corpo é limitada; transplante e disposição post mortem observam legislação específica.",
+            "Pessoa jurídica também tem proteção aos direitos da personalidade compatíveis, como honra objetiva."
+          ]
+        },
+        {
+          "name": "Ausência",
+          "details": [
+            "Curadoria dos bens do ausente: primeira fase, quando desaparece sem deixar representante ou procurador adequado.",
+            "Sucessão provisória: após prazos legais e arrecadação; legitimados e garantias seguem arts. 26 a 36.",
+            "Sucessão definitiva: em regra, após dez anos do trânsito em julgado da sentença que concede a abertura da sucessão provisória, ou hipóteses etárias do art. 38.",
+            "Retorno do ausente e efeitos patrimoniais seguem regras específicas do Código Civil."
+          ]
+        },
+        {
+          "name": "Pessoa jurídica e domicílio",
+          "details": [
+            "Pessoa jurídica de direito público interno/externo e de direito privado; existência legal da pessoa jurídica privada começa com registro do ato constitutivo.",
+            "Desconsideração exige abuso da personalidade, caracterizado por desvio de finalidade ou confusão patrimonial, observados requisitos legais.",
+            "Domicílio da pessoa natural: lugar onde estabelece residência com ânimo definitivo; pluralidade de residências pode gerar domicílios múltiplos.",
+            "Domicílio da pessoa jurídica segue art. 75; domicílio necessário existe para incapaz, servidor público, militar, marítimo e preso."
+          ]
+        },
+        {
+          "name": "Pegadinhas FGV",
+          "details": [
+            "Nascituro tem direitos resguardados, mas personalidade civil começa com nascimento com vida.",
+            "Menor de 16 anos é absolutamente incapaz; entre 16 e 18, relativamente incapaz, salvo emancipação.",
+            "Pessoa jurídica de direito privado adquire personalidade com registro, não com mera assinatura do contrato.",
+            "Desconsideração não decorre automaticamente de inadimplemento."
+          ]
+        }
+      ],
+      "refs": [
+        "Código Civil, arts. 1º a 21, 40 a 78 e 22 a 39",
+        "Lei 13.874/2019",
+        "CPC, arts. 133 a 137"
+      ],
+      "subject": "Direito Civil"
+    },
+    {
+      "id": "civil-negocio-juridico",
+      "title": "Negócio jurídico: validade, defeitos e invalidade",
+      "central": "Planos da existência, validade e eficácia, elementos, vícios de vontade e consequências jurídicas.",
+      "branches": [
+        {
+          "name": "Requisitos de validade — art. 104",
+          "details": [
+            "Agente capaz; objeto lícito, possível, determinado ou determinável; forma prescrita ou não defesa em lei.",
+            "Forma é livre como regra; escritura pública é essencial nas hipóteses do art. 108, ressalvadas exceções legais.",
+            "Agente relativamente incapaz pratica ato assistido; absolutamente incapaz deve ser representado."
+          ]
+        },
+        {
+          "name": "Defeitos do negócio jurídico",
+          "details": [
+            "Erro substancial: percepção equivocada essencial que, se conhecida, impediria o negócio; deve ser escusável nos termos legais e jurisprudenciais.",
+            "Dolo: artifício malicioso determinante; dolo acidental gera perdas e danos, não anulação.",
+            "Coação: temor fundado de dano iminente e considerável; avaliar circunstâncias pessoais e concretas.",
+            "Estado de perigo: obrigação excessivamente onerosa assumida para salvar pessoa de grave dano conhecido pela outra parte.",
+            "Lesão: premente necessidade ou inexperiência, somada a prestação manifestamente desproporcional.",
+            "Fraude contra credores: negócio que reduz devedor à insolvência, com requisitos e ação pauliana."
+          ]
+        },
+        {
+          "name": "Invalidade",
+          "details": [
+            "Nulidade: hipóteses do art. 166; pode ser alegada por interessado ou MP quando couber; não convalesce pelo tempo e pode ser reconhecida de ofício.",
+            "Anulabilidade: incapacidade relativa e vícios previstos em lei; depende de iniciativa do interessado e admite confirmação, nos termos legais.",
+            "Prazos decadenciais para anulação variam conforme o defeito; observar arts. 178 e 179.",
+            "Nulo não se confirma; anulável pode ser confirmado expressa ou tacitamente, respeitados direitos de terceiros."
+          ]
+        },
+        {
+          "name": "Condição, termo e encargo",
+          "details": [
+            "Condição: evento futuro e incerto; suspensiva impede aquisição do direito até implemento; resolutiva extingue direito já exercido quando ocorre.",
+            "Termo: evento futuro e certo; inicial suspende exercício, não aquisição, salvo disposição legal.",
+            "Encargo: ônus imposto ao beneficiário de liberalidade; em regra não suspende aquisição nem exercício, salvo quando expressamente imposto como condição suspensiva.",
+            "Condições ilícitas, impossíveis ou puramente potestativas podem invalidar o negócio, conforme regras dos arts. 121 a 137."
+          ]
+        },
+        {
+          "name": "Pegadinhas FGV",
+          "details": [
+            "Erro, dolo, coação, estado de perigo, lesão e fraude contra credores geram, em regra, anulabilidade.",
+            "Simulação gera nulidade, com preservação do negócio dissimulado se válido na substância e na forma.",
+            "Condição suspensiva impede aquisição do direito; termo inicial suspende apenas exercício.",
+            "Nulidade absoluta não se confirma pelo decurso do tempo."
+          ]
+        }
+      ],
+      "refs": [
+        "Código Civil, arts. 104 a 184"
+      ],
+      "subject": "Direito Civil"
+    },
+    {
+      "id": "civil-obrigacoes",
+      "title": "Direito das obrigações: modalidades, adimplemento e inadimplemento",
+      "central": "Estrutura obrigacional, transmissão, pagamento, mora, perdas e danos e extinção das obrigações.",
+      "branches": [
+        {
+          "name": "Modalidades",
+          "details": [
+            "Obrigação de dar coisa certa: credor não é obrigado a receber prestação diversa, ainda que mais valiosa; observar arts. 233 a 242.",
+            "Obrigação de dar coisa incerta: indicada ao menos pelo gênero e quantidade; escolha segue regras legais e contratuais.",
+            "Obrigação de fazer: fungível ou infungível; impossibilidade sem culpa extingue, com culpa pode gerar perdas e danos.",
+            "Obrigação de não fazer: descumprimento permite desfazimento do ato, às custas do devedor, e perdas e danos quando cabíveis.",
+            "Solidariedade não se presume: resulta da lei ou da vontade das partes."
+          ]
+        },
+        {
+          "name": "Transmissão",
+          "details": [
+            "Cessão de crédito: em regra independe do consentimento do devedor, mas produz efeitos perante ele após notificação ou ciência; observar exceções.",
+            "Assunção de dívida exige consentimento expresso do credor, salvo hipóteses legais.",
+            "Sub-rogação transfere ao novo credor os direitos e garantias nos limites legais."
+          ]
+        },
+        {
+          "name": "Pagamento e extinção",
+          "details": [
+            "Pagamento deve ser feito ao credor ou representante legitimado; pagamento a terceiro não autorizado pode ser válido se ratificado ou revertido em proveito do credor.",
+            "Pagamento em consignação: hipóteses dos arts. 334 a 345; depósito pode liberar o devedor se observados requisitos.",
+            "Imputação do pagamento: quando há várias dívidas da mesma natureza, observar indicação e regras legais.",
+            "Novação exige obrigação nova com intenção inequívoca de novar; não se presume.",
+            "Compensação: dívidas recíprocas, líquidas, vencidas e fungíveis, salvo impedimentos legais."
+          ]
+        },
+        {
+          "name": "Inadimplemento e mora",
+          "details": [
+            "Inadimplemento absoluto: prestação torna-se inútil ao credor ou impossível; perdas e danos substituem a prestação, conforme caso.",
+            "Mora do devedor: atraso imputável; em obrigação positiva, líquida e com termo, mora ex re; sem termo, em regra depende de interpelação.",
+            "Mora do credor: recusa injustificada de receber prestação no tempo, lugar e forma devidos.",
+            "Perdas e danos abrangem dano emergente e lucro cessante direto e imediato; juros, atualização e honorários nos termos legais.",
+            "Caso fortuito e força maior podem excluir responsabilidade se não houver assunção do risco e observadas exceções."
+          ]
+        },
+        {
+          "name": "Pegadinhas FGV",
+          "details": [
+            "Solidariedade não se presume.",
+            "Assunção de dívida depende de consentimento expresso do credor.",
+            "Novação não se presume: exige intenção de novar.",
+            "Mora ex re decorre do vencimento em obrigação positiva, líquida e com termo."
+          ]
+        }
+      ],
+      "refs": [
+        "Código Civil, arts. 233 a 420"
+      ],
+      "subject": "Direito Civil"
+    },
+    {
+      "id": "civil-contratos",
+      "title": "Teoria geral dos contratos e contratos em espécie",
+      "central": "Princípios contratuais, formação, revisão, extinção e contratos típicos cobrados na primeira fase.",
+      "branches": [
+        {
+          "name": "Princípios e formação",
+          "details": [
+            "Autonomia privada limitada pela função social, boa-fé objetiva e normas cogentes.",
+            "Boa-fé objetiva cria deveres anexos de informação, lealdade, cooperação e proteção.",
+            "Proposta obriga o proponente, salvo exceções legais; aceitação fora do prazo ou com modificações pode constituir nova proposta.",
+            "Contrato entre ausentes aperfeiçoa-se, em regra, com a expedição da aceitação, observadas exceções do art. 434."
+          ]
+        },
+        {
+          "name": "Revisão e extinção",
+          "details": [
+            "Exceção de contrato não cumprido: em contratos bilaterais, parte não pode exigir prestação sem cumprir a sua, salvo regras legais.",
+            "Resolução por onerosidade excessiva exige requisitos dos arts. 478 a 480, incluindo acontecimento extraordinário e imprevisível, conforme regime legal.",
+            "Resilição unilateral depende de autorização legal ou contratual e notificação; denúncia abusiva pode gerar perdas e danos.",
+            "Distrato deve observar a mesma forma exigida para o contrato, nos termos do art. 472."
+          ]
+        },
+        {
+          "name": "Compra e venda e doação",
+          "details": [
+            "Compra e venda: obrigação de transferir domínio mediante preço em dinheiro; propriedade de imóvel transfere-se com registro, móvel com tradição.",
+            "Vícios redibitórios: defeito oculto que torna coisa imprópria ou diminui seu valor; prazos decadenciais dos arts. 445 e seguintes.",
+            "Evicção: perda total ou parcial da coisa por decisão fundada em direito anterior de terceiro; garantia legal com limites e cláusulas próprias.",
+            "Doação: liberalidade; pode ser revogada por ingratidão ou inexecução do encargo nas hipóteses legais."
+          ]
+        },
+        {
+          "name": "Locação, mandato e fiança",
+          "details": [
+            "Locação de coisas: cessão temporária do uso e gozo mediante retribuição; imóvel urbano segue Lei 8.245/1991.",
+            "Mandato: alguém recebe poderes para, em nome de outrem, praticar atos ou administrar interesses; procuração é instrumento do mandato.",
+            "Fiança deve ser escrita e não admite interpretação extensiva; benefício de ordem pode ser renunciado ou afastado nas hipóteses legais.",
+            "Outorga conjugal para fiança e aval deve ser examinada conforme regime de bens e jurisprudência aplicável."
+          ]
+        },
+        {
+          "name": "Pegadinhas FGV",
+          "details": [
+            "Propriedade imobiliária transfere-se pelo registro do título.",
+            "Boa-fé objetiva é padrão de conduta e fonte de deveres anexos.",
+            "Fiança não admite interpretação extensiva.",
+            "Evicção decorre de direito anterior de terceiro, não de simples defeito físico."
+          ]
+        }
+      ],
+      "refs": [
+        "Código Civil, arts. 421 a 853",
+        "Lei 8.245/1991",
+        "STJ, Súmula 332"
+      ],
+      "subject": "Direito Civil"
     }
   ]
 }
