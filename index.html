@@ -102,8 +102,9 @@ function speakLocal(text){
  }else{
   const v=speechSynthesis.getVoices().find(v=>v.name===chosen);if(v)u.voice=v;
  }
- u.onstart=()=>$('status').textContent='🔊 Raposa falando…';
- u.onend=()=>$('status').textContent='Áudio concluído.';
+ u.onstart=()=>{$('status').dataset.speaking='1';$('status').textContent='🔊 Raposa falando…'};
+ u.onend=()=>{$('status').dataset.speaking='';$('status').textContent='Áudio concluído.'};
+ u.onerror=()=>{$('status').dataset.speaking='';$('status').textContent='Não consegui reproduzir a fala. Clique em “Testar voz” para verificar o áudio.'};
  speechSynthesis.speak(u);
 }
 async function speak(text){
@@ -171,12 +172,12 @@ async function loadVoices(){
   addCustomVoices();
   if(previous&&[...s.options].some(o=>o.value===previous))s.value=previous;
   else s.value='eleven:AKYWXdRzmMRES33xCPfP';
-  $('status').textContent='As duas vozes da Raposa estão disponíveis no seletor.';
+  if(!$('status').dataset.speaking)$('status').textContent='As duas vozes da Raposa estão disponíveis no seletor.';
  }catch(e){
   addCustomVoices();
   if(previous&&[...s.options].some(o=>o.value===previous))s.value=previous;
   else s.value='eleven:AKYWXdRzmMRES33xCPfP';
-  $('status').textContent='Vozes da Raposa adicionadas ao seletor. Se a conexão com a IA falhar, confira a integração de áudio.';
+  if(!$('status').dataset.speaking)$('status').textContent='Vozes da Raposa adicionadas ao seletor. Se a conexão com a IA falhar, confira a integração de áudio.';
  }
 }
 function classifySubject(q,edition=exam?.edition){
