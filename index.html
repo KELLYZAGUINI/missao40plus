@@ -29,6 +29,25 @@ h2,h3{letter-spacing:-.4px}.sub{color:var(--muted);font-size:13px}.brand{display
 .flashcard-face{background:#321d48;border:1px solid #8054a3;border-radius:14px;padding:18px;margin:10px 0;min-height:90px;white-space:pre-wrap}
 @media(max-width:700px){.study-tools{grid-template-columns:1fr}}
 
+
+/* Biblioteca de mapas mentais OAB */
+.map-library{margin-top:16px}
+.map-library-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.map-library-tools{display:flex;gap:9px;flex-wrap:wrap;margin:14px 0}
+.map-library-tools input,.map-library-tools select{background:#180f26;border:1px solid #604477;border-radius:10px;padding:11px;color:#fff;font:inherit}
+.map-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.map-card{background:linear-gradient(145deg,#28183b,#1a1129);border:1px solid #62427d;border-radius:16px;padding:15px;min-width:0}
+.map-card h3{margin:0 0 8px;color:#ffd36b}
+.map-central{border-left:3px solid #ff3f9b;padding:9px 12px;background:#321d45;border-radius:8px;line-height:1.5;margin:10px 0}
+.map-branch{border:1px solid #49305f;border-radius:11px;margin:9px 0;overflow:hidden;background:#211531}
+.map-branch summary{cursor:pointer;padding:11px 13px;font-weight:800;color:#ffb6d7}
+.map-branch ul{margin:0;padding:0 18px 13px 34px;color:#f4eaf8;line-height:1.55}
+.map-branch li{margin:7px 0}
+.map-sources{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.map-sources a{color:#ffd36b;font-size:12px}
+.map-status{color:#c7b8d7;font-size:13px;margin:8px 0}
+@media(max-width:700px){.map-cards{grid-template-columns:1fr}.map-library-tools input{width:100%}}
+
 </style></head><body><main>
 <div class="top"><div class="brand"><svg class="fox-mark" viewBox="0 0 120 120" role="img" aria-label="Raposa"><path d="M12 26 39 37 60 24 81 37 108 26 101 73Q91 106 60 111Q29 106 19 73Z" fill="#f47722" stroke="#ffc857" stroke-width="3"/><path d="m17 31 25 13-12 31Z" fill="#ffb04c"/><path d="m103 31-25 13 12 31Z" fill="#ffb04c"/><path d="M31 70Q43 52 60 69Q77 52 89 70Q83 96 60 98Q37 96 31 70Z" fill="#fff0df"/><path d="M42 65q8-8 15 0M63 65q8-8 15 0" fill="none" stroke="#301b35" stroke-width="5" stroke-linecap="round"/><path d="M55 79q5-7 10 0l-5 5Z" fill="#301b35"/><path d="M60 84q-7 10-15 2M60 84q7 10 15 2" fill="none" stroke="#301b35" stroke-width="2.5" stroke-linecap="round"/><rect x="35" y="55" width="20" height="15" rx="6" fill="none" stroke="#2b1738" stroke-width="3"/><rect x="65" y="55" width="20" height="15" rx="6" fill="none" stroke="#2b1738" stroke-width="3"/><path d="M55 61h10" stroke="#2b1738" stroke-width="3"/><path d="M44 18h32l-5-12H49Z" fill="#6c35b8" stroke="#ffc857" stroke-width="2"/><path d="M60 6v-5m-5 5h10" stroke="#ffc857" stroke-width="2"/></svg><div class="brand-copy"><h1>Missão 40+</h1><div class="sub">TREINAMENTO OAB · SUA APROVAÇÃO É A MISSÃO</div><div class="sub" style="font-size:12px;margin-top:4px">Treinamento completo para a 1ª fase da OAB</div><div class="sub" style="font-size:11px;margin-top:5px;color:#ffc857">Desenvolvido por Kelly Zaguini</div></div></div><span class="pill">🦊 PERSONAGEM NA ÁREA</span></div>
 <section class="hero"><div class="hero-copy"><div class="eyebrow">Sua jornada começa aqui</div><h2>Não é sorte.<br><em>É treino até passar!</em></h2><p>Questões reais, correção inteligente e uma Raposa que não deixa você fugir da FGV.</p><button class="primary" onclick="document.getElementById('studyView').scrollIntoView({behavior:'smooth'})">🚀 COMEÇAR A ESTUDAR</button></div><div class="hero-art"><svg viewBox="0 0 300 220" role="img" aria-label="Raposa"><path d="M38 63 88 78 151 43 212 78 263 63 246 154Q215 204 151 207Q87 204 56 154Z" fill="#ef7424" stroke="#ffc857" stroke-width="4"/><path d="m46 70 45 18-27 65Z" fill="#ffb54c"/><path d="m255 70-45 18 27 65Z" fill="#ffb54c"/><path d="M85 137Q110 95 151 135Q192 95 217 137Q207 188 151 190Q95 188 85 137Z" fill="#fff0df"/><path d="M105 125q13-14 28 0M169 125q13-14 28 0" fill="none" stroke="#2c1736" stroke-width="7" stroke-linecap="round"/><path d="M142 148q9-13 18 0l-9 9Z" fill="#2c1736"/><path d="M151 157q-12 16-26 4m26-4q12 16 26 4" fill="none" stroke="#2c1736" stroke-width="3" stroke-linecap="round"/><rect x="96" y="111" width="42" height="28" rx="10" fill="none" stroke="#2c1736" stroke-width="5"/><rect x="164" y="111" width="42" height="28" rx="10" fill="none" stroke="#2c1736" stroke-width="5"/><path d="M138 120h26" stroke="#2c1736" stroke-width="5"/><path d="M112 42h78l-10-25h-58Z" fill="#7937bd" stroke="#ffc857" stroke-width="4"/><path d="M151 17V5m-9 10h18" stroke="#ffc857" stroke-width="4"/><path d="M25 185h74v23H25z" fill="#ff3f9b" stroke="#ffc857" stroke-width="3"/><path d="M32 178h74v23H32z" fill="#4c2780" stroke="#ffc857" stroke-width="3"/><path d="M202 180h70v28h-70z" fill="#d47b22" stroke="#ffc857" stroke-width="3"/><path d="M210 173h70v28h-70z" fill="#fff0df" stroke="#ffc857" stroke-width="3"/><text x="245" y="193" text-anchor="middle" font-size="13" font-weight="bold" fill="#5a2c23">OAB</text></svg></div></section>
@@ -45,7 +64,7 @@ h2,h3{letter-spacing:-.4px}.sub{color:var(--muted);font-size:13px}.brand{display
  <div class="study-tools">
   <div class="tool-panel"><h3>🗓️ Plano de estudos inteligente</h3><p class="small">Monte uma rotina com dias de estudo, tempo disponível e tarefas de cada sessão. Marque o que concluir para acompanhar seu ritmo.</p><label for="planDays" class="small">Duração do plano</label><select id="planDays"><option value="7">7 dias</option><option value="15">15 dias</option><option value="30" selected>30 dias</option><option value="60">60 dias</option><option value="90">90 dias</option></select><label for="planFrequency" class="small">Dias de estudo por semana</label><select id="planFrequency"><option value="3">3 dias</option><option value="4">4 dias</option><option value="5">5 dias</option><option value="6" selected>6 dias</option><option value="7">Todos os dias</option></select><label for="planMinutes" class="small">Tempo disponível por dia</label><select id="planMinutes"><option value="60">1 hora</option><option value="90">1h30</option><option value="120" selected>2 horas</option><option value="180">3 horas</option><option value="240">4 horas</option></select><button class="primary" id="makePlan">Montar meu cronograma</button><div id="planOutput" class="tool-list small"></div></div>
   <div class="tool-panel"><h3>🎯 Minhas metas</h3><input id="goalInput" placeholder="Ex.: Resolver 40 questões por dia"><div class="tool-actions"><button class="primary" id="addGoal">Salvar meta</button></div><div id="goalList" class="tool-list"></div></div>
-  <div class="tool-panel"><h3>📚 Resumos e mapas mentais</h3><input id="materialTitle" placeholder="Título ou matéria"><textarea id="materialBody" placeholder="- Primeiro ramo\n  > detalhe ou artigo\n- Segundo ramo\n  > exemplo ou exceção"></textarea><p class="small">Dica: use “-” para criar ramos principais e “&gt;” ou espaços no início da linha para acrescentar detalhes.</p><button class="primary" id="saveMaterial">Guardar material</button><div id="materialList" class="tool-list"></div><div id="materialMapPreview" class="tool-list" aria-live="polite"></div></div>
+  <div class="tool-panel"><h3>📚 Meus resumos e esquemas</h3><input id="materialTitle" placeholder="Título ou matéria"><textarea id="materialBody" placeholder="- Primeiro ramo\n  > detalhe ou artigo\n- Segundo ramo\n  > exemplo ou exceção"></textarea><p class="small">Dica: use “-” para criar ramos principais e “&gt;” ou espaços no início da linha para acrescentar detalhes.</p><button class="primary" id="saveMaterial">Guardar material</button><div id="materialList" class="tool-list"></div><div id="materialMapPreview" class="tool-list" aria-live="polite"></div></div>
   <div class="tool-panel"><h3>🃏 Flashcards</h3><input id="cardFront" placeholder="Frente: pergunta ou conceito"><textarea id="cardBack" placeholder="Verso: resposta ou explicação"></textarea><button class="primary" id="saveFlashcard">Criar flashcard</button><label for="flashcardFilter" class="small">Exibir cartões</label><select id="flashcardFilter"><option value="all">Todos os cartões</option><option value="review">Somente para revisar</option><option value="mastered">Já dominados</option><option value="new">Ainda não classificados</option></select><div id="flashcardList" class="tool-list"></div></div>
   <div class="tool-panel"><h3>✍️ Anotações de revisão</h3><textarea id="reviewNotes" placeholder="Registre dúvidas, artigos para revisar, pegadinhas e observações..."></textarea><button class="primary" id="saveReviewNotes">Salvar anotações</button><p class="small" id="notesStatus">Anotações pessoais salvas apenas neste navegador.</p></div>
   <div class="tool-panel"><h3>📒 Revisão dos erros</h3><p class="small">Use este espaço para transformar seus erros em tarefas concretas: anote o assunto que mais precisa revisar e volte ao caderno de erros para consultar as questões.</p><button id="openErrors" class="primary">Abrir meu caderno de erros</button><div id="errorStudyHint" class="tool-list small"></div></div>
@@ -54,6 +73,14 @@ h2,h3{letter-spacing:-.4px}.sub{color:var(--muted);font-size:13px}.brand{display
 </section>
 
 <p class="small"><b>Estudo por matéria:</b> classificação automática preliminar pelo texto das questões. É uma organização inicial, não uma conferência jurídica individual. Questões sem identificação ficam em “Todas as matérias”.</p><p class="small">As vozes dos personagens usam a melhor opção em português disponível no aparelho e ajustam ritmo e entonação. Ela não baixa uma nova voz de IA; vozes neurais personalizadas exigem integração com um serviço externo.</p><p class="small">Os gabaritos são identificados como preliminares ou definitivos conforme o material de origem. As fundamentações jurídicas são inseridas após conferência individual; quando um comentário ainda não estiver validado, isso será informado claramente, sem inventar artigos ou justificativas. O histórico de estudo fica salvo neste navegador e não sincroniza automaticamente entre dispositivos.</p>
+
+<section class="card map-library" id="mapLibrary">
+ <div class="map-library-head"><div><div class="subject">CONTEÚDO JURÍDICO PESQUISADO</div><h2>🧠 Biblioteca de Mapas Mentais OAB 48</h2><p class="small">Mapas por assunto, com legislação, requisitos, exceções, pegadinhas e fontes para conferência.</p></div><span class="pill">1ª FASE · OAB 48</span></div>
+ <div class="map-library-tools"><input id="mapSearch" type="search" placeholder="Buscar assunto ou palavra-chave..." aria-label="Buscar mapa mental"><select id="mapSubject" aria-label="Matéria"><option value="all">Todas as matérias</option></select></div>
+ <div id="mapLibraryStatus" class="map-status">Carregando biblioteca de mapas...</div>
+ <div id="mapCards" class="map-cards"></div>
+</section>
+
 </main><script>
 const DB_URL='database.json';const EXPLANATIONS_URL='explanations.json';let EXPLANATIONS={};let RAPOSA_FALAS={};let DB=[],exam=null,idx=0,answered={},audioOn=true,history=JSON.parse(localStorage.getItem('missao40_history')||'[]'),recognition=null,remoteAudio=null;
 const $=id=>document.getElementById(id);const examNames={};let AI_VOICES=[];
@@ -387,6 +414,42 @@ function createCustomQuiz(){
 }
 $('createCustomQuiz').onclick=createCustomQuiz;
 
+
+let MAP_LIBRARY=null;
+async function loadMapLibrary(){
+ const status=$('mapLibraryStatus'),host=$('mapCards');
+ try{
+  const response=await fetch('mapas-mentais-oab48.json?v=20261209',{cache:'no-store'});
+  if(!response.ok)throw new Error('HTTP '+response.status);
+  MAP_LIBRARY=await response.json();
+  const subject=$('mapSubject');subject.innerHTML='';
+  const all=document.createElement('option');all.value='all';all.textContent='Todas as matérias';subject.append(all);
+  const option=document.createElement('option');option.value=MAP_LIBRARY.subject;option.textContent=MAP_LIBRARY.subject;subject.append(option);
+  status.textContent=MAP_LIBRARY.maps.length+' mapas disponíveis em '+MAP_LIBRARY.subject+'. As demais disciplinas serão incorporadas após pesquisa e revisão.';
+  const render=()=>{
+   host.innerHTML='';
+   const term=($('mapSearch').value||'').trim().toLocaleLowerCase('pt-BR');
+   const filtered=MAP_LIBRARY.maps.filter(m=>subject.value==='all'||subject.value===MAP_LIBRARY.subject).filter(m=>(m.title+' '+m.central+' '+m.branches.map(b=>b.name+' '+b.details.join(' ')).join(' ')).toLocaleLowerCase('pt-BR').includes(term));
+   if(!filtered.length){host.textContent='Nenhum mapa encontrado para essa busca.';return}
+   filtered.forEach(map=>{
+    const card=document.createElement('article');card.className='map-card';
+    const title=document.createElement('h3');title.textContent=map.title;card.append(title);
+    const central=document.createElement('div');central.className='map-central';central.textContent=map.central;card.append(central);
+    map.branches.forEach((branch,index)=>{
+     const details=document.createElement('details');details.className='map-branch';if(index===0)details.open=true;
+     const summary=document.createElement('summary');summary.textContent=branch.name;details.append(summary);
+     const list=document.createElement('ul');branch.details.forEach(point=>{const li=document.createElement('li');li.textContent=point;list.append(li)});details.append(list);card.append(details);
+    });
+    const refs=document.createElement('div');refs.className='map-sources';
+    (map.refs||[]).forEach(ref=>{const span=document.createElement('span');span.className='small';span.textContent=ref;refs.append(span)});
+    card.append(refs);host.append(card);
+   });
+  };
+  $('mapSearch').oninput=render;subject.onchange=render;render();
+ }catch(error){status.textContent='Não foi possível carregar os mapas agora. Tente atualizar a página.';console.error(error)}
+}
+
+loadMapLibrary();
 renderSavedPlan();renderTools();
 if('speechSynthesis'in window)speechSynthesis.onvoiceschanged=loadVoices;init();
 </script><footer style="margin:28px auto 18px;padding:18px 12px;text-align:center;color:#c7b8d7;font-size:13px;border-top:1px solid rgba(255,255,255,.14);max-width:1100px">Missão 40+ · Desenvolvido por <strong style="color:#ffc857">Kelly Zaguini</strong></footer></body></html>
