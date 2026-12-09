@@ -3039,7 +3039,7 @@
         }
       ],
       "refs": [
-        "CF, arts.  nos 70 a 75 e 37",
+        "CF, arts. 37 e 70 a 75",
         "Lei 8.429/1992, com alterações da Lei 14.230/2021",
         "Lei 9.784/1999"
       ]
@@ -3658,6 +3658,443 @@
         "Código Civil, arts. 1.142 a 1.149",
         "Lei 9.279/1996",
         "Lei 8.934/1994"
+      ]
+    },
+    {
+      "id": "constitucional-processo-legislativo",
+      "subject": "Direito Constitucional",
+      "title": "Processo legislativo, espécies normativas e fiscalização",
+      "central": "Revisar iniciativa, votação, sanção, veto e espécies normativas previstas na Constituição.",
+      "branches": [
+        {
+          "name": "Espécies normativas",
+          "details": [
+            "Emendas constitucionais, leis complementares, leis ordinárias, leis delegadas, medidas provisórias, decretos legislativos e resoluções integram o processo legislativo constitucional.",
+            "Lei complementar exige maioria absoluta; lei ordinária, em regra, maioria simples, observados quórum de instalação e votação.",
+            "Emenda constitucional segue rito qualificado e limites materiais, circunstanciais e formais."
+          ]
+        },
+        {
+          "name": "Iniciativa e tramitação",
+          "details": [
+            "A iniciativa legislativa pode ser geral ou reservada, conforme a Constituição.",
+            "Projeto aprovado por uma Casa segue à outra; emendas retornam à Casa iniciadora nos termos constitucionais.",
+            "Sanção e veto são etapas próprias do processo legislativo de leis, não se aplicando indistintamente a todas as espécies."
+          ]
+        },
+        {
+          "name": "Medida provisória",
+          "details": [
+            "Exige relevância e urgência e produz efeitos imediatos, submetida ao Congresso Nacional.",
+            "Possui prazo constitucional de vigência e regime de prorrogação, além de limitações materiais.",
+            "A rejeição ou perda de eficácia exige disciplina das relações jurídicas constituídas durante sua vigência."
+          ]
+        },
+        {
+          "name": "Pegadinhas",
+          "details": [
+            "Lei complementar não é hierarquicamente superior à lei ordinária em qualquer matéria; a diferença central é a reserva constitucional e o quórum.",
+            "Veto pode ser jurídico ou político e é apreciado pelo Congresso.",
+            "Emenda constitucional não pode abolir cláusulas pétreas."
+          ]
+        }
+      ],
+      "refs": [
+        "CF, arts. 59 a 69",
+        "CF, art. 60"
+      ]
+    },
+    {
+      "id": "tributario-competencia-impostos",
+      "subject": "Direito Tributário",
+      "title": "Competência tributária e impostos em espécie",
+      "central": "Distinguir competência tributária dos entes e reconhecer os principais impostos previstos na Constituição.",
+      "branches": [
+        {
+          "name": "Competência",
+          "details": [
+            "Competência tributária é atribuída pela Constituição e não se confunde com capacidade tributária ativa.",
+            "É indelegável, ressalvada a atribuição de funções de arrecadação, fiscalização ou execução de leis a outra pessoa jurídica de direito público, nos termos do CTN.",
+            "Competência residual da União exige lei complementar, não cumulatividade e respeito às limitações constitucionais."
+          ]
+        },
+        {
+          "name": "Impostos federais, estaduais e municipais",
+          "details": [
+            "A União possui competência para impostos como II, IE, IR, IPI, IOF, ITR e outros previstos constitucionalmente.",
+            "Estados e Distrito Federal instituem, entre outros, ICMS, IPVA e ITCMD.",
+            "Municípios instituem IPTU, ITBI e ISS, observadas as regras constitucionais e a reforma tributária."
+          ]
+        },
+        {
+          "name": "Limitações",
+          "details": [
+            "Legalidade, anterioridade, irretroatividade, isonomia, capacidade contributiva e vedação ao confisco limitam o poder de tributar.",
+            "Anterioridade anual e nonagesimal possuem exceções constitucionais específicas.",
+            "Imunidades afastam competência tributária em situações constitucionalmente protegidas."
+          ]
+        },
+        {
+          "name": "Pegadinhas",
+          "details": [
+            "Taxa decorre do poder de polícia ou serviço público específico e divisível; imposto independe de atividade estatal específica relativa ao contribuinte.",
+            "Empréstimo compulsório é competência da União e depende de lei complementar.",
+            "Contribuição de melhoria exige valorização imobiliária decorrente de obra pública."
+          ]
+        }
+      ],
+      "refs": [
+        "CF, arts. 145 a 156 e 153 a 156-A",
+        "CTN, arts. 6º a 8º"
+      ]
+    },
+    {
+      "id": "processo-civil-sujeitos-litisconsorcio",
+      "subject": "Processo Civil",
+      "title": "Partes, procuradores, litisconsórcio e intervenção de terceiros",
+      "central": "Organizar capacidade processual, representação, pluralidade de partes e ingresso de terceiros no processo.",
+      "branches": [
+        {
+          "name": "Capacidade e representação",
+          "details": [
+            "Capacidade de ser parte, capacidade processual e capacidade postulatória são conceitos diferentes.",
+            "Incapaz é representado ou assistido conforme a lei; irregularidade de representação deve ser oportunizada para correção nos termos do CPC.",
+            "Advocacia é atividade postulatória, ressalvadas hipóteses legais de jus postulandi."
+          ]
+        },
+        {
+          "name": "Litisconsórcio",
+          "details": [
+            "Litisconsórcio pode ser ativo, passivo ou misto; necessário ou facultativo; unitário ou simples.",
+            "É necessário quando a lei determina ou quando a eficácia da sentença exige a presença de todos os interessados.",
+            "No litisconsórcio unitário, a decisão deve ser uniforme para todos os litisconsortes, observadas regras de autonomia dos atos."
+          ]
+        },
+        {
+          "name": "Intervenção de terceiros",
+          "details": [
+            "Assistência, denunciação da lide, chamamento ao processo, incidente de desconsideração e amicus curiae possuem pressupostos próprios.",
+            "Amicus curiae contribui com subsídios técnicos ou institucionais, sem se tornar necessariamente parte.",
+            "Desconsideração exige observância do incidente e contraditório, salvo hipóteses legais."
+          ]
+        },
+        {
+          "name": "Pegadinhas",
+          "details": [
+            "Litisconsórcio necessário não é sempre unitário.",
+            "Assistente simples atua como auxiliar da parte, nos limites legais.",
+            "Amicus curiae não equivale a assistente nem a representante de interesse individual."
+          ]
+        }
+      ],
+      "refs": [
+        "CPC, arts. 70 a 138"
+      ]
+    },
+    {
+      "id": "penal-crimes-administracao-fe-publica",
+      "subject": "Direito Penal",
+      "title": "Crimes contra a Administração Pública e fé pública",
+      "central": "Identificar sujeitos, condutas e diferenças entre crimes funcionais, crimes praticados por particulares e falsidades.",
+      "branches": [
+        {
+          "name": "Crimes funcionais",
+          "details": [
+            "Peculato exige qualidade de funcionário público para fins penais e apropriação, desvio ou outras condutas tipificadas.",
+            "Concussão envolve exigir vantagem indevida; corrupção passiva envolve solicitar, receber ou aceitar promessa de vantagem.",
+            "Prevaricação exige retardar, deixar de praticar ou praticar ato de ofício contra disposição expressa de lei para satisfazer interesse ou sentimento pessoal."
+          ]
+        },
+        {
+          "name": "Crimes de particulares",
+          "details": [
+            "Corrupção ativa consiste em oferecer ou prometer vantagem indevida a funcionário público para determiná-lo a praticar, omitir ou retardar ato de ofício.",
+            "Resistência, desobediência e desacato possuem elementos típicos distintos.",
+            "Usurpação de função pública e tráfico de influência protegem a regularidade da Administração."
+          ]
+        },
+        {
+          "name": "Fé pública",
+          "details": [
+            "Falsidade documental, falsidade ideológica e uso de documento falso possuem elementos próprios.",
+            "Falsidade ideológica altera a verdade sobre fato juridicamente relevante em documento formalmente verdadeiro.",
+            "Uso de documento falso exige análise da potencialidade lesiva e da aptidão do documento."
+          ]
+        },
+        {
+          "name": "Pegadinhas",
+          "details": [
+            "Concussão é exigir; corrupção passiva é solicitar, receber ou aceitar promessa.",
+            "Peculato pode ocorrer por apropriação, desvio ou modalidades previstas no Código Penal.",
+            "Funcionário público para fins penais tem conceito mais amplo que o conceito administrativo estrito."
+          ]
+        }
+      ],
+      "refs": [
+        "Código Penal, arts. 289 a 311-A e 312 a 337-A"
+      ]
+    },
+    {
+      "id": "processo-penal-competencia-provas-ilicitas",
+      "subject": "Processo Penal",
+      "title": "Competência penal, provas ilícitas e cadeia de custódia",
+      "central": "Aprofundar regras de competência e controle da prova penal, especialmente admissibilidade e documentação dos vestígios.",
+      "branches": [
+        {
+          "name": "Competência",
+          "details": [
+            "Competência é definida por matéria, pessoa, lugar, distribuição e conexão ou continência, conforme regras constitucionais e processuais.",
+            "Competência absoluta e relativa possuem consequências distintas e regras próprias de reconhecimento.",
+            "Conexão e continência podem modificar a reunião de processos, respeitadas exceções legais."
+          ]
+        },
+        {
+          "name": "Prova ilícita",
+          "details": [
+            "Provas obtidas com violação de normas constitucionais ou legais são inadmissíveis e devem ser desentranhadas.",
+            "Provas derivadas também são inadmissíveis, salvo ausência de nexo causal ou fonte independente, nos termos do CPP.",
+            "A teoria da descoberta inevitável e a fonte independente exigem análise dos requisitos legais e jurisprudenciais."
+          ]
+        },
+        {
+          "name": "Cadeia de custódia",
+          "details": [
+            "Cadeia de custódia registra a história cronológica do vestígio, desde reconhecimento até descarte.",
+            "Etapas incluem isolamento, fixação, coleta, acondicionamento, transporte, recebimento, processamento, armazenamento e descarte.",
+            "Quebra da cadeia exige avaliação da confiabilidade e admissibilidade da prova, sem automatismo desvinculado do caso concreto."
+          ]
+        },
+        {
+          "name": "Pegadinhas",
+          "details": [
+            "Prova ilícita não se confunde com prova ilegítima na classificação doutrinária tradicional.",
+            "Fonte independente pode afastar a contaminação da prova derivada quando presentes seus requisitos.",
+            "Competência territorial é, em regra, relativa; competência em razão da matéria ou pessoa tende a ser absoluta."
+          ]
+        }
+      ],
+      "refs": [
+        "CPP, arts. 69 a 91, 157 e 158-A a 158-F"
+      ]
+    },
+    {
+      "id": "trabalho-remuneracao-ferias-rescisao",
+      "subject": "Direito do Trabalho",
+      "title": "Remuneração, férias, aviso-prévio e verbas rescisórias",
+      "central": "Consolidar parcelas salariais, férias e efeitos das modalidades de extinção do contrato de trabalho.",
+      "branches": [
+        {
+          "name": "Salário e remuneração",
+          "details": [
+            "Salário é pago pelo empregador; remuneração compreende salário e gorjetas, nos termos legais.",
+            "Comissões, gratificações e adicionais integram remuneração conforme sua natureza e disciplina legal.",
+            "Ajuda de custo, diárias e outras parcelas podem não integrar salário quando atendidos os requisitos legais."
+          ]
+        },
+        {
+          "name": "Férias",
+          "details": [
+            "Período aquisitivo e concessivo são, em regra, de doze meses cada.",
+            "Férias podem ser fracionadas nos limites legais, com concordância do empregado e períodos mínimos previstos na CLT.",
+            "Pagamento deve ocorrer no prazo legal antes do início do gozo; atraso possui consequências conforme legislação e jurisprudência vigente."
+          ]
+        },
+        {
+          "name": "Aviso e rescisão",
+          "details": [
+            "Aviso-prévio pode ser trabalhado ou indenizado e é proporcional ao tempo de serviço, observada a Lei 12.506/2011.",
+            "Dispensa sem justa causa, pedido de demissão, justa causa, rescisão indireta e acordo do art. 484-A produzem verbas diferentes.",
+            "Prazo de pagamento das verbas rescisórias segue art. 477 da CLT."
+          ]
+        },
+        {
+          "name": "Pegadinhas",
+          "details": [
+            "Férias proporcionais são devidas conforme modalidade de extinção e entendimento aplicável, inclusive em hipóteses de justa causa conforme regime jurisprudencial.",
+            "Aviso-prévio proporcional é devido pelo empregador na dispensa, com regras próprias.",
+            "Acordo do art. 484-A reduz determinadas parcelas e limita movimentação do FGTS."
+          ]
+        }
+      ],
+      "refs": [
+        "CLT, arts. 457 a 477 e 484-A",
+        "CF, art. 7º",
+        "Lei 12.506/2011"
+      ]
+    },
+    {
+      "id": "processo-trabalho-recursos-prazos",
+      "subject": "Processo do Trabalho",
+      "title": "Recursos trabalhistas, prazos e pressupostos de admissibilidade",
+      "central": "Distinguir os principais recursos trabalhistas, seus prazos e requisitos de processamento.",
+      "branches": [
+        {
+          "name": "Recursos principais",
+          "details": [
+            "Recurso ordinário é cabível nas hipóteses legais contra decisões definitivas ou terminativas das Varas e decisões originárias dos TRTs.",
+            "Recurso de revista possui cabimento restrito e pressupostos específicos, inclusive transcendência nos termos da CLT.",
+            "Agravo de instrumento busca destrancar recurso cujo seguimento foi denegado, observados pressupostos legais."
+          ]
+        },
+        {
+          "name": "Prazos e preparo",
+          "details": [
+            "Regra geral dos recursos trabalhistas é prazo de oito dias, ressalvados embargos de declaração e hipóteses específicas.",
+            "Embargos de declaração têm prazo de cinco dias e interrompem o prazo recursal, conforme a CLT.",
+            "Custas e depósito recursal devem ser analisados conforme natureza da decisão, parte recorrente e hipóteses de dispensa ou redução."
+          ]
+        },
+        {
+          "name": "Efeitos e admissibilidade",
+          "details": [
+            "Recursos trabalhistas possuem, em regra, efeito devolutivo, sem prejuízo de tutela provisória ou hipóteses específicas.",
+            "Preparo, tempestividade, representação, cabimento e interesse recursal são pressupostos de admissibilidade.",
+            "Recurso de revista não permite, em regra, reexame de fatos e provas."
+          ]
+        },
+        {
+          "name": "Pegadinhas",
+          "details": [
+            "Não confundir prazo de embargos de declaração com prazo geral de oito dias.",
+            "Depósito recursal não é exigido indistintamente de todos os recorrentes.",
+            "Súmula 126 do TST impede reexame de fatos e provas em recurso de revista."
+          ]
+        }
+      ],
+      "refs": [
+        "CLT, arts. 893 a 899",
+        "Súmula 126 do TST"
+      ]
+    },
+    {
+      "id": "empresarial-sociedades-responsabilidade",
+      "subject": "Direito Empresarial",
+      "title": "Sociedades empresárias, administração e responsabilidade dos sócios",
+      "central": "Diferenciar tipos societários, responsabilidade patrimonial e regras de administração e dissolução.",
+      "branches": [
+        {
+          "name": "Tipos societários",
+          "details": [
+            "Sociedade limitada possui capital dividido em quotas e responsabilidade de cada sócio restrita ao valor das quotas, com solidariedade pela integralização do capital.",
+            "Sociedade anônima tem capital dividido em ações e disciplina própria na Lei 6.404/1976.",
+            "Sociedade simples e empresária se distinguem pela atividade e organização, conforme Código Civil."
+          ]
+        },
+        {
+          "name": "Administração e deliberações",
+          "details": [
+            "A administração deve observar contrato ou estatuto e limites legais de representação.",
+            "Deliberações seguem quóruns legais e contratuais, respeitados direitos essenciais dos sócios ou acionistas.",
+            "Conflito de interesses e abuso de voto podem gerar responsabilidade."
+          ]
+        },
+        {
+          "name": "Responsabilidade e desconsideração",
+          "details": [
+            "Patrimônio da sociedade não se confunde com patrimônio dos sócios, ressalvadas hipóteses legais.",
+            "Desconsideração exige pressupostos legais, como abuso da personalidade jurídica por desvio de finalidade ou confusão patrimonial no regime geral do Código Civil.",
+            "Responsabilidade de administrador depende de conduta, dever violado e regime legal aplicável."
+          ]
+        },
+        {
+          "name": "Pegadinhas",
+          "details": [
+            "Na limitada, a responsabilidade é restrita, mas os sócios respondem solidariamente pela integralização do capital social.",
+            "Desconsideração não extingue a pessoa jurídica; afasta pontualmente a autonomia patrimonial.",
+            "Sociedade anônima tem regime próprio e não se confunde com sociedade limitada."
+          ]
+        }
+      ],
+      "refs": [
+        "Código Civil, arts. 981 a 1.195",
+        "Lei 6.404/1976"
+      ]
+    },
+    {
+      "id": "eca-adocao-familia-acolhimento",
+      "subject": "ECA",
+      "title": "Adoção, família substituta e medidas de proteção",
+      "central": "Revisar colocação em família substituta, adoção, acolhimento e garantias da criança e do adolescente.",
+      "branches": [
+        {
+          "name": "Família substituta",
+          "details": [
+            "A colocação ocorre por guarda, tutela ou adoção, observados os requisitos e a prioridade do interesse da criança e do adolescente.",
+            "Sempre que possível, a criança ou adolescente deve ser ouvido e sua opinião considerada conforme idade e desenvolvimento.",
+            "A manutenção ou reintegração na família natural ou extensa deve ser priorizada quando compatível com sua proteção."
+          ]
+        },
+        {
+          "name": "Adoção",
+          "details": [
+            "A adoção é medida excepcional e irrevogável, nos termos do ECA.",
+            "Exige requisitos de idade, diferença etária, consentimentos e procedimento judicial, ressalvadas hipóteses legais.",
+            "A adoção atribui condição de filho, com direitos e deveres, inclusive sucessórios, desligando vínculos anteriores salvo impedimentos matrimoniais."
+          ]
+        },
+        {
+          "name": "Acolhimento e proteção",
+          "details": [
+            "Acolhimento institucional ou familiar é medida provisória e excepcional, não implicando privação de liberdade.",
+            "A situação deve ser reavaliada periodicamente e o tempo de acolhimento deve observar os limites legais, salvo necessidade fundamentada.",
+            "Medidas protetivas devem considerar fortalecimento dos vínculos familiares e comunitários."
+          ]
+        },
+        {
+          "name": "Pegadinhas",
+          "details": [
+            "Adoção não é contrato privado nem pode ser feita apenas por escritura.",
+            "Acolhimento não equivale a adoção ou destituição automática do poder familiar.",
+            "O melhor interesse orienta a decisão, mas deve ser aplicado com garantias processuais e participação da criança."
+          ]
+        }
+      ],
+      "refs": [
+        "ECA, arts. 19 a 52-D e 98 a 102"
+      ]
+    },
+    {
+      "id": "consumidor-contratos-protecao",
+      "subject": "Direito do Consumidor",
+      "title": "Contratos de consumo, cláusulas abusivas e superendividamento",
+      "central": "Identificar proteção contratual do consumidor, interpretação favorável e mecanismos de prevenção e tratamento do superendividamento.",
+      "branches": [
+        {
+          "name": "Formação e interpretação",
+          "details": [
+            "Informação clara e adequada é direito básico do consumidor.",
+            "Oferta suficientemente precisa vincula o fornecedor e integra o contrato.",
+            "Cláusulas contratuais devem ser interpretadas de maneira mais favorável ao consumidor quando houver dúvida."
+          ]
+        },
+        {
+          "name": "Cláusulas abusivas",
+          "details": [
+            "São nulas de pleno direito as cláusulas que estabeleçam obrigações abusivas ou coloquem o consumidor em desvantagem exagerada, conforme CDC.",
+            "A nulidade de cláusula abusiva não invalida necessariamente todo o contrato, se houver possibilidade de integração e preservação.",
+            "Contratos de adesão devem observar destaque e legibilidade das cláusulas limitativas de direitos."
+          ]
+        },
+        {
+          "name": "Superendividamento",
+          "details": [
+            "Superendividamento é impossibilidade manifesta de o consumidor pessoa natural, de boa-fé, pagar a totalidade de suas dívidas de consumo sem comprometer o mínimo existencial.",
+            "O CDC prevê mecanismos de conciliação e plano de pagamento, observadas exclusões legais.",
+            "Crédito responsável exige informação, avaliação adequada e prevenção de práticas abusivas."
+          ]
+        },
+        {
+          "name": "Pegadinhas",
+          "details": [
+            "Pessoa jurídica pode ser consumidora conforme destinação final e vulnerabilidade reconhecida na situação concreta.",
+            "Nem toda dívida entra no procedimento de superendividamento; há exclusões legais.",
+            "A inversão do ônus da prova não é automática em toda relação de consumo."
+          ]
+        }
+      ],
+      "refs": [
+        "CDC, arts. 6º, 30, 46, 47, 51, 52 e 54-A a 54-G",
+        "Lei 14.181/2021"
       ]
     }
   ],
