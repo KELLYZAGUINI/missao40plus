@@ -176,10 +176,11 @@ async function loadVoices(){
   else s.value='eleven:AKYWXdRzmMRES33xCPfP';
   if(!$('status').dataset.speaking)$('status').textContent='Vozes adicionadas ao seletor. Clique em “Testar voz” para confirmar o áudio.';
  }catch(e){
-  addCustomVoices();
-  if(previous&&[...s.options].some(o=>o.value===previous))s.value=previous;
-  else s.value='eleven:AKYWXdRzmMRES33xCPfP';
-  if(!$('status').dataset.speaking)$('status').textContent='Vozes adicionadas ao seletor. Teste o áudio antes de começar.';
+  // Sem confirmação do endpoint/API, não selecionar uma voz remota que não pode gerar áudio.
+  // A voz local é imediata e não depende da chave da ElevenLabs.
+  [...s.querySelectorAll('option')].filter(o=>o.value.startsWith('eleven:')).forEach(o=>o.remove());
+  s.value='__brava__';
+  if(!$('status').dataset.speaking)$('status').textContent='Voz IA indisponível no momento. Raposa usando a voz do aparelho; clique em “Testar voz”.';
  }
 }
 function classifySubject(q,edition=exam?.edition){
