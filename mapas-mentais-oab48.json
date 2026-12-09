@@ -2314,6 +2314,285 @@
         "CF, art. 5º, LXI a LXVIII",
         "STF, ADPF 347 e jurisprudência sobre audiência de custódia"
       ]
+    },
+    {
+      "id": "trabalho-relacao-contrato",
+      "subject": "Direito do Trabalho",
+      "title": "Relação de emprego, contrato e sujeitos",
+      "central": "Diferenciar relação de trabalho e emprego e identificar elementos do vínculo.",
+      "branches": [
+        {
+          "name": "Relação de emprego",
+          "details": [
+            "Requisitos cumulativos: pessoa física, pessoalidade, não eventualidade, onerosidade e subordinação.",
+            "Alteridade: riscos da atividade econômica são assumidos pelo empregador; não se transfere ao empregado o risco do negócio.",
+            "Primazia da realidade: fatos efetivos prevalecem sobre rótulos contratuais quando demonstrada divergência."
+          ]
+        },
+        {
+          "name": "Empregado e empregador",
+          "details": [
+            "Empregado presta serviços não eventuais, sob dependência e mediante salário; empregador assume riscos, admite, assalaria e dirige a prestação.",
+            "Grupo econômico pode gerar responsabilidade solidária quando presentes requisitos legais; mera identidade de sócios não basta.",
+            "Sucessão trabalhista: alterações na estrutura jurídica não afetam contratos e direitos, observados arts. 10, 448 e 448-A da CLT."
+          ]
+        },
+        {
+          "name": "Contrato de trabalho",
+          "details": [
+            "Regra de indeterminação; contratos a termo somente nas hipóteses legais e com limites de duração.",
+            "Experiência é contrato por prazo determinado, limitado a 90 dias, admitida uma prorrogação dentro do limite.",
+            "Teletrabalho exige observância dos arts. 75-A e seguintes da CLT; regime híbrido e controle de jornada dependem da disciplina legal e contratual."
+          ]
+        },
+        {
+          "name": "Alteração e suspensão",
+          "details": [
+            "Alteração contratual exige mútuo consentimento e ausência de prejuízo direto ou indireto (art. 468).",
+            "Interrupção: não há trabalho, mas há salário e contagem do tempo em hipóteses legais; suspensão: efeitos contratuais principais ficam paralisados.",
+            "Transferência que implique mudança de domicílio exige requisitos legais; adicional de transferência é devido em transferência provisória."
+          ]
+        }
+      ],
+      "refs": [
+        "CLT, arts. 2º, 3º, 9º, 10, 10-A, 29, 443 a 451, 468 e 469",
+        "CF, art. 7º",
+        "Lei 13.467/2017 (Reforma Trabalhista)"
+      ]
+    },
+    {
+      "id": "trabalho-jornada-remuneracao-extincao",
+      "subject": "Direito do Trabalho",
+      "title": "Jornada, remuneração, férias e extinção do contrato",
+      "central": "Revisar duração do trabalho, parcelas salariais e verbas rescisórias.",
+      "branches": [
+        {
+          "name": "Jornada",
+          "details": [
+            "Regra constitucional: até 8 horas diárias e 44 semanais, com compensação e redução por negociação nos limites constitucionais e legais.",
+            "Hora extra: adicional mínimo de 50%; banco de horas depende dos requisitos e prazos do art. 59 da CLT.",
+            "Intervalo intrajornada: regras variam conforme jornada; supressão gera pagamento indenizatório do período suprimido com acréscimo legal.",
+            "Adicional noturno urbano: período das 22h às 5h, com hora noturna reduzida e adicional mínimo de 20%."
+          ]
+        },
+        {
+          "name": "Remuneração",
+          "details": [
+            "Salário é contraprestação paga pelo empregador; remuneração abrange salário e gorjetas, nos termos do art. 457.",
+            "Parcelas indenizatórias e utilidades excluídas por lei não integram salário; analisar natureza e requisitos concretos.",
+            "Equiparação salarial exige trabalho de igual valor, mesmo empregador e estabelecimento, observados requisitos e exceções do art. 461."
+          ]
+        },
+        {
+          "name": "Férias e garantias",
+          "details": [
+            "Férias anuais remuneradas com adicional de pelo menos um terço; período aquisitivo e concessivo de 12 meses cada.",
+            "Abono pecuniário: conversão de um terço das férias em dinheiro, mediante requerimento no prazo legal.",
+            "Estabilidades e garantias provisórias incluem gestante, acidentado e dirigente sindical, cada qual com pressupostos próprios."
+          ]
+        },
+        {
+          "name": "Extinção do contrato",
+          "details": [
+            "Dispensa sem justa causa: saldo salarial, aviso-prévio, 13º proporcional, férias vencidas/proporcionais + 1/3 e FGTS/multa, conforme situação.",
+            "Justa causa exige enquadramento no art. 482, gravidade, proporcionalidade e observância da imediatidade, sem dupla punição.",
+            "Rescisão indireta (art. 483) decorre de falta grave patronal; pedido de demissão e acordo do art. 484-A têm efeitos distintos."
+          ]
+        }
+      ],
+      "refs": [
+        "CF, art. 7º, XIII, XVI, XVII, XXI e XXIX",
+        "CLT, arts. 58 a 75, 129 a 153, 457 a 467, 477 a 484-A",
+        "Lei 8.036/1990 (FGTS)"
+      ]
+    },
+    {
+      "id": "processo-trabalho-competencia-atos",
+      "subject": "Processo do Trabalho",
+      "title": "Competência, partes, atos e procedimento trabalhista",
+      "central": "Entender estrutura da Justiça do Trabalho, competência e marcha processual.",
+      "branches": [
+        {
+          "name": "Justiça do Trabalho",
+          "details": [
+            "Compete processar e julgar ações oriundas da relação de trabalho e demais controvérsias previstas no art. 114 da CF.",
+            "Competência territorial é, em regra, definida pelo local da prestação de serviços, com exceções legais.",
+            "Execução de contribuições previdenciárias limita-se às hipóteses constitucionais e jurisprudenciais relativas às decisões trabalhistas."
+          ]
+        },
+        {
+          "name": "Partes e representação",
+          "details": [
+            "Capacidade postulatória das partes (jus postulandi) é limitada às Varas e Tribunais Regionais do Trabalho, não abrangendo ação rescisória, mandado de segurança e recursos de competência do TST.",
+            "Honorários sucumbenciais são devidos conforme art. 791-A da CLT, observada decisão do STF sobre justiça gratuita.",
+            "Responsabilidade por honorários periciais e sucumbenciais deve considerar legislação e controle de constitucionalidade."
+          ]
+        },
+        {
+          "name": "Atos e prazos",
+          "details": [
+            "Prazos processuais trabalhistas contam-se em dias úteis, excluindo o dia do começo e incluindo o vencimento.",
+            "Notificação é regra de comunicação processual; revelia e confissão ficta têm efeitos e exceções legais.",
+            "Audiência concentra atos processuais; ausência do reclamante e do reclamado produzem consequências distintas."
+          ]
+        },
+        {
+          "name": "Procedimentos",
+          "details": [
+            "Rito sumaríssimo para dissídios individuais dentro do limite legal de até 40 salários mínimos, com requisitos próprios.",
+            "Pedido deve ser certo, determinado e com indicação de valor; observar exceções e disciplina legal.",
+            "Comissão de Conciliação Prévia é meio de solução extrajudicial; submissão não constitui condição obrigatória de ação, conforme STF."
+          ]
+        }
+      ],
+      "refs": [
+        "CF, art. 114",
+        "CLT, arts. 643 a 910, especialmente 651, 765, 791-A, 840, 852-A a 852-I",
+        "Súmula 214 do TST",
+        "STF, ADIs 2.139 e 2.160"
+      ]
+    },
+    {
+      "id": "processo-trabalho-recursos-execucao",
+      "subject": "Processo do Trabalho",
+      "title": "Provas, recursos e execução trabalhista",
+      "central": "Identificar ônus da prova, recursos cabíveis e fases da execução.",
+      "branches": [
+        {
+          "name": "Provas",
+          "details": [
+            "Ônus da prova segue art. 818 da CLT e art. 373 do CPC, com distribuição dinâmica fundamentada quando cabível.",
+            "Depoimento pessoal, testemunhas, documentos e perícia seguem regras próprias; número de testemunhas varia conforme procedimento.",
+            "Confissão pode ser real ou ficta; seus efeitos devem ser avaliados com o conjunto probatório."
+          ]
+        },
+        {
+          "name": "Sentença e recursos",
+          "details": [
+            "Embargos de declaração: prazo de cinco dias, para omissão, contradição, obscuridade ou erro material, conforme CLT.",
+            "Recurso ordinário: em regra, oito dias contra decisões definitivas/terminativas das Varas e decisões originárias dos TRTs, nas hipóteses legais.",
+            "Recurso de revista tem pressupostos específicos e não se presta, em regra, ao reexame de fatos e provas.",
+            "Depósito recursal é garantia do juízo e possui hipóteses de dispensa/redução legal; custas têm disciplina própria."
+          ]
+        },
+        {
+          "name": "Execução",
+          "details": [
+            "Execução trabalhista pode ocorrer de ofício nos limites legais; título executivo e liquidação delimitam o crédito.",
+            "Citação para pagamento/garantia segue art. 880 da CLT; embargos à execução dependem de garantia do juízo, ressalvadas exceções legais.",
+            "Agravo de petição é recurso típico contra decisões na execução, com delimitação justificada das matérias e valores impugnados."
+          ]
+        },
+        {
+          "name": "Prescrição e desconsideração",
+          "details": [
+            "Prescrição trabalhista: cinco anos, observado limite de dois anos após extinção do contrato (CF, art. 7º, XXIX).",
+            "Prescrição intercorrente na execução trabalhista é de dois anos, conforme art. 11-A da CLT, observados termo inicial e intimação.",
+            "Incidente de desconsideração da personalidade jurídica aplica-se ao processo do trabalho com disciplina do CPC e CLT."
+          ]
+        }
+      ],
+      "refs": [
+        "CLT, arts. 11, 11-A, 818, 893 a 899, 876 a 892",
+        "CF, art. 7º, XXIX",
+        "CPC, arts. 133 a 137",
+        "Súmulas do TST sobre recursos e execução"
+      ]
+    },
+    {
+      "id": "previdenciario-segurados-beneficios",
+      "subject": "Direito Previdenciário",
+      "title": "Seguridade social, segurados e dependentes",
+      "central": "Distinguir saúde, assistência e previdência e identificar filiação e dependência.",
+      "branches": [
+        {
+          "name": "Seguridade social",
+          "details": [
+            "Conjunto integrado de ações dos Poderes Públicos e da sociedade destinado a assegurar direitos relativos à saúde, previdência e assistência social.",
+            "Princípios: universalidade da cobertura e atendimento, uniformidade e equivalência urbano-rural, seletividade e distributividade, irredutibilidade e equidade no custeio.",
+            "Saúde é direito de todos e dever do Estado; assistência é prestada a quem dela necessitar; previdência tem caráter contributivo e filiação obrigatória no RGPS."
+          ]
+        },
+        {
+          "name": "Segurados obrigatórios",
+          "details": [
+            "Empregado, empregado doméstico, contribuinte individual, trabalhador avulso e segurado especial.",
+            "Filiação decorre do exercício de atividade remunerada abrangida pelo RGPS; inscrição é ato formal cadastral.",
+            "Segurado especial exerce atividade rural/pesca artesanal em regime de economia familiar, nos termos legais."
+          ]
+        },
+        {
+          "name": "Segurado facultativo e dependentes",
+          "details": [
+            "Facultativo filia-se mediante contribuição, desde que não exerça atividade que determine filiação obrigatória a regime previdenciário.",
+            "Dependentes organizam-se em classes; dependência econômica é presumida para dependentes da primeira classe e comprovada para as demais, conforme lei.",
+            "Cônjuge/companheiro e filhos nas condições legais integram primeira classe; pais e irmãos, classes seguintes."
+          ]
+        },
+        {
+          "name": "Qualidade de segurado",
+          "details": [
+            "Período de graça mantém proteção previdenciária mesmo sem contribuições, com prazos e prorrogações legais.",
+            "Perda da qualidade afeta acesso a benefícios conforme regras de carência e recuperação; não elimina automaticamente todo tempo contributivo.",
+            "Carência é número mínimo de contribuições mensais indispensáveis para benefício, distinta de tempo de contribuição."
+          ]
+        }
+      ],
+      "refs": [
+        "CF, arts. 194 a 204",
+        "Lei 8.212/1991",
+        "Lei 8.213/1991, arts. 11 a 15 e 24 a 27-A",
+        "Decreto 3.048/1999"
+      ]
+    },
+    {
+      "id": "previdenciario-beneficios-custeio",
+      "subject": "Direito Previdenciário",
+      "title": "Benefícios do RGPS, carência e custeio",
+      "central": "Relacionar requisitos dos benefícios, cálculo e fontes de financiamento.",
+      "branches": [
+        {
+          "name": "Benefícios programáveis",
+          "details": [
+            "Aposentadorias do RGPS seguem requisitos de idade, tempo, carência e regras de transição da EC 103/2019.",
+            "Aposentadoria especial depende de exposição efetiva a agentes nocivos e requisitos legais; PPP é documento relevante.",
+            "Aposentadoria por incapacidade permanente exige incapacidade e insuscetibilidade de reabilitação para atividade que garanta subsistência."
+          ]
+        },
+        {
+          "name": "Benefícios por incapacidade e salário",
+          "details": [
+            "Auxílio por incapacidade temporária exige incapacidade para trabalho/atividade habitual por mais de 15 dias, observados requisitos legais.",
+            "Auxílio-acidente tem natureza indenizatória e é devido nas hipóteses legais após consolidação de lesões com sequela redutora da capacidade.",
+            "Salário-maternidade, salário-família e pensão por morte possuem requisitos próprios; pensão por morte depende de qualidade de segurado ou direito adquirido e regras de dependência."
+          ]
+        },
+        {
+          "name": "Carência e cálculo",
+          "details": [
+            "Carência varia conforme benefício; há hipóteses de dispensa previstas em lei.",
+            "EC 103/2019 alterou cálculo e requisitos; identificar data de filiação, fato gerador e regra de transição aplicável.",
+            "Acumulação de benefícios pode ser limitada por regras constitucionais, com faixas de percepção do benefício menos vantajoso."
+          ]
+        },
+        {
+          "name": "Custeio e processo",
+          "details": [
+            "Financiamento é solidário, por toda a sociedade, mediante recursos orçamentários e contribuições sociais.",
+            "Contribuições incidem sobre folha, receita/faturamento, lucro e demais bases constitucionais; observar imunidades e regras próprias.",
+            "Benefício previdenciário exige prévio requerimento administrativo em regra, conforme tese do STF, sem confundir com exaurimento da via administrativa.",
+            "Prescrição quinquenal alcança parcelas vencidas; decadência decenal rege revisão do ato de concessão, observadas exceções e jurisprudência."
+          ]
+        }
+      ],
+      "refs": [
+        "CF, arts. 194 a 201",
+        "EC 103/2019",
+        "Lei 8.213/1991",
+        "Lei 8.212/1991",
+        "STF, RE 631.240 (Tema 350)",
+        "STF, RE 626.489 (Tema 313)"
+      ]
     }
   ]
 }
