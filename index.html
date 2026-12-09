@@ -108,14 +108,14 @@ async function loadVoices(){
   const r=await fetch('/api/tts');
   if(!r.ok)throw new Error('Não foi possível consultar as vozes.');
   const data=await r.json();
-  const s=$('voice'),previous=s.value,defaultFoxVoice='eleven:Xb7hH8MSUJpSbSDYk0k2';AI_VOICES=data.voices||[];
+  const s=$('voice'),previous=s.value,defaultFoxVoice='eleven:AKYWXdRzmMRES33xCPfP';AI_VOICES=data.voices||[];
   [...s.querySelectorAll('option')].filter(o=>o.value.startsWith('eleven:')).forEach(o=>o.remove());
   (data.voices||[]).forEach(v=>{
    if(!v.voice_id)return;
    let o=document.createElement('option');o.value='eleven:'+v.voice_id;o.textContent='IA · '+v.name;s.append(o);
   });
   
-  if((data.voices||[]).some(v=>v.voice_id==='Xb7hH8MSUJpSbSDYk0k2')){if(!previous||previous==='__brava__')s.value=defaultFoxVoice;else if([...s.options].some(o=>o.value===previous))s.value=previous}
+  if((data.voices||[]).some(v=>v.voice_id==='AKYWXdRzmMRES33xCPfP')){if(!previous||previous==='__brava__')s.value=defaultFoxVoice;else if([...s.options].some(o=>o.value===previous))s.value=previous}
   
   
   if((data.voices||[]).length)$('status').textContent='Voz da Raposa carregada.'; você também pode escolher outra voz de IA no seletor.';
