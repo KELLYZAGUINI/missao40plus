@@ -118,7 +118,7 @@ async function loadVoices(){
   if((data.voices||[]).some(v=>v.voice_id==='AKYWXdRzmMRES33xCPfP')){if(!previous||previous==='__brava__')s.value=defaultFoxVoice;else if([...s.options].some(o=>o.value===previous))s.value=previous}
   
   
-  if((data.voices||[]).length)$('status').textContent='Voz da Raposa carregada.'; você também pode escolher outra voz de IA no seletor.';
+  if((data.voices||[]).length)$('status').textContent='Voz da Raposa carregada. Você também pode escolher outra voz de IA no seletor.';
  }catch(e){
   $('status').textContent='Vozes de IA indisponíveis no momento. As vozes do aparelho continuam disponíveis.';
  }
