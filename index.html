@@ -68,8 +68,8 @@ function speakLocal(text){
   const voices=speechSynthesis.getVoices().filter(v=>v.lang.toLowerCase().startsWith('pt'));
   
   const femaleHints=/female|femin|luciana|fernanda|maria|camila|vitoria|vitória|brasil|brasileira|alice/i;
-  const v=voices.find(x=>(male?maleHints:femaleHints).test(x.name))||voices.find(x=>x.lang.toLowerCase()==='pt-br')||voices[0];
-  if(v)u.voice=v;u.pitch=male?0.72:0.92;u.rate=Math.min(male?0.98:1.02,Math.max(0.86,u.rate));
+   const v=voices.find(x=>femaleHints.test(x.name))||voices.find(x=>x.lang.toLowerCase()==='pt-br')||voices[0];
+   if(v)u.voice=v;u.pitch=1.18;u.rate=Math.min(1.12,Math.max(0.88,u.rate));
  }else{
   const v=speechSynthesis.getVoices().find(v=>v.name===chosen);if(v)u.voice=v;
  }
