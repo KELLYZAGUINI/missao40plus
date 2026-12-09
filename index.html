@@ -104,23 +104,40 @@ function loadLocalVoices(){
 }
 async function loadVoices(){
  loadLocalVoices();
+ const s=$('voice'),previous=s.value;
+ const customVoices=[
+  {voice_id:'AKYWXdRzmMRES33xCPfP',name:'Raposa · Cartoon (grave e debochada)'},
+  {voice_id:'SVMECY2WOEIGWLh0mtQ0',name:'Raposa · Esquilo (feminina e aguda)'}
+ ];
+ const addCustomVoices=()=>{
+  customVoices.forEach(v=>{
+   const value='eleven:'+v.voice_id;
+   if(![...s.options].some(o=>o.value===value)){
+    const o=document.createElement('option');o.value=value;o.textContent=v.name;s.append(o);
+   }else{
+    const o=[...s.options].find(x=>x.value===value);if(o)o.textContent=v.name;
+   }
+  });
+ };
  try{
   const r=await fetch('/api/tts');
   if(!r.ok)throw new Error('Não foi possível consultar as vozes.');
   const data=await r.json();
-  const s=$('voice'),previous=s.value,defaultFoxVoice='eleven:AKYWXdRzmMRES33xCPfP';AI_VOICES=data.voices||[];
+  AI_VOICES=data.voices||[];
   [...s.querySelectorAll('option')].filter(o=>o.value.startsWith('eleven:')).forEach(o=>o.remove());
   (data.voices||[]).forEach(v=>{
-   if(!v.voice_id)return;
-   let o=document.createElement('option');o.value='eleven:'+v.voice_id;o.textContent='IA · '+v.name;s.append(o);
+   if(!v.voice_id||customVoices.some(c=>c.voice_id===v.voice_id))return;
+   const o=document.createElement('option');o.value='eleven:'+v.voice_id;o.textContent='IA · '+v.name;s.append(o);
   });
-  
-  if((data.voices||[]).some(v=>v.voice_id==='AKYWXdRzmMRES33xCPfP')){if(!previous||previous==='__brava__')s.value=defaultFoxVoice;else if([...s.options].some(o=>o.value===previous))s.value=previous}
-  
-  
-  if((data.voices||[]).length)$('status').textContent='Voz da Raposa carregada. Você também pode escolher outra voz de IA no seletor.';
+  addCustomVoices();
+  if(previous&&[...s.options].some(o=>o.value===previous))s.value=previous;
+  else s.value='eleven:AKYWXdRzmMRES33xCPfP';
+  $('status').textContent='As duas vozes da Raposa estão disponíveis no seletor.';
  }catch(e){
-  $('status').textContent='Vozes de IA indisponíveis no momento. As vozes do aparelho continuam disponíveis.';
+  addCustomVoices();
+  if(previous&&[...s.options].some(o=>o.value===previous))s.value=previous;
+  else s.value='eleven:AKYWXdRzmMRES33xCPfP';
+  $('status').textContent='Vozes da Raposa adicionadas ao seletor. Se a conexão com a IA falhar, confira a integração de áudio.';
  }
 }
 function classifySubject(q){
