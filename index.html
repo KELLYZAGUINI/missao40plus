@@ -272,26 +272,49 @@ function raposaBroncaVariada(letter,correct){
  return RAPOSA_BRONCAS_ERRO[chosen].replaceAll('{letter}',letter).replaceAll('{correct}',correct);
 }
 function answer(letter){
- const entry=currentEntry();if(!entry)return;exam=entry.exam;const q=entry.q,key=entry.edition+'-'+entry.i;
+ const entry=currentEntry();
+ if(!entry)return;
+ exam=entry.exam;
+ const q=entry.q;
+ const key=entry.edition+'-'+entry.i;
  if(answered[key])return;
  const rec={edition:entry.edition,index:entry.i,number:q.number,chosen:letter,correct:q.answer,annulled:q.answer==='ANULADA',date:new Date().toISOString()};
- answered[key]=rec;history.push(rec);
+ answered[key]=rec;
+ history.push(rec);
  let msg='';
  if(q.answer==='ANULADA'){
   msg='Questão anulada no gabarito oficial! Essa não entra na conta. '+raposaLine('incentivo');
  }else if(letter===q.answer){
   let streak=0;
-  for(let i=history.length-1;i>=0;i--){const item=history[i];if(item.annulled)break;if(item.chosen!==item.correct)break;streak++}
+  for(let i=history.length-1;i>=0;i--){
+   const item=history[i];
+   if(item.annulled)break;
+   if(item.chosen!==item.correct)break;
+   streak++;
+  }
   msg=streak>=3?raposaLine('sequencia'):raposaLine('acerto');
  }else{
   const e=EXPLANATIONS[entry.edition+'-'+q.number];
   const reason=e&&e.correctReason?e.correctReason:(e&&e.summary?e.summary:'A alternativa correta consta no gabarito. Consulte a explicação se quiser aprofundar.');
-  const resumirFala=(value,max=125)=>{const clean=String(value||'').replace(/\\s+/g,' ').trim();if(clean.length<=max)return clean;const first=clean.split(/(?<=[.!?])\\s+/)[0];if(first&&first.length<=max)return first;const cut=clean.slice(0,max);const end=cut.lastIndexOf(' ');return cut.slice(0,end>70?end:max).replace(/[,:;.!?]+$/,'')+'...'};
-  msg=raposaBroncaVariada(letter,q.answer)+' Você marcou '+letter+', mas a correta é '+q.answer+'. '+resumirFala(reason,125);
+  const clean=String(reason||'').replace(/\s+/g,' ').trim();
+  const first=clean.split(/(?<=[.!?])\s+/)[0];
+  const shortReason=clean.length<=125?clean:(first&&first.length<=125?first:clean.slice(0,122).replace(/\s+\S*$/,'')+'...');
+  msg=raposaBroncaVariada(letter,q.answer)+' Você marcou '+letter+', mas a correta é '+q.answer+'. '+shortReason;
  }
- // Dispara a fala imediatamente, antes de redesenhar a correção na tela.
- // Assim, um problema na renderização do resultado não impede a Raposa de corrigir o erro.
- try{speakFeedback(msg)}finally{render()}
+ // Primeiro atualiza a resposta na tela; depois tenta reproduzir o áudio.
+ // Falha no áudio nunca pode impedir a correção visual nem travar as alternativas.
+ try{
+  render();
+ }catch(err){
+  console.error('Erro ao atualizar a correção:',err);
+  $('status').textContent='Resposta registrada, mas houve uma falha ao atualizar a correção. Recarregue a página.';
+ }
+ try{
+  speakFeedback(msg);
+ }catch(err){
+  console.error('Erro ao reproduzir a correção:',err);
+  $('status').textContent='Correção exibida. Não foi possível reproduzir o áudio.';
+ }
 }
 $('edition').onchange=()=>{};$('subjectFilter').onchange=()=>{idx=0;render()};$('readQuestion').onclick=()=>{const q=current();if(!q)return;speak('Questão '+q.number+'. '+q.prompt+' '+q.options.map(o=>o.letter+'. '+o.text).join('. '))};$('mic').onclick=()=>{const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){$('status').textContent='Reconhecimento de voz indisponível neste navegador. Toque numa alternativa.';return}recognition=new SR();recognition.lang='pt-BR';recognition.interimResults=false;recognition.maxAlternatives=3;$('status').textContent='🎙️ Diga: alternativa A, B, C ou D.';recognition.onresult=e=>{let t=e.results[0][0].transcript.toLowerCase();let m=t.match(/(?:alternativa|letra|opção)?\s*([abcd])\b/);if(m)answer(m[1].toUpperCase());else $('status').textContent='Não identifiquei a letra. Diga, por exemplo, “letra C”.'};recognition.onerror=()=>$('status').textContent='Microfone não captou. Verifique a permissão ou toque na alternativa.';try{recognition.start()}catch(e){$('status').textContent='Não foi possível iniciar o microfone.'}};$('audioToggle').onclick=()=>{audioOn=!audioOn;$('audioToggle').textContent=audioOn?'🔊 Áudio ligado':'🔇 Áudio desligado';if(!audioOn){if(window.speechSynthesis)speechSynthesis.cancel();if(remoteAudio){remoteAudio.pause();remoteAudio=null}}};$('testAudio').onclick=()=>speak('Olá! Eu sou a Raposa. '+raposaLine('incentivo'));$('next').onclick=()=>{if(idx<activeQuestions().length-1){idx++;render()}else $('status').textContent='Você concluiu todas as questões desta seleção.'};$('previous').onclick=()=>{if(idx>0){idx--;render()}else $('status').textContent='Você está na primeira questão desta seleção.'};
 function showTab(which){['studyView','errorsView','statsView'].forEach(id=>$(id).classList.add('hidden'));$(which).classList.remove('hidden');['studyTab','errorsTab','statsTab'].forEach(id=>$(id).classList.remove('active'));({studyView:'studyTab',errorsView:'errorsTab',statsView:'statsTab'})[which].classList.add('active')}
