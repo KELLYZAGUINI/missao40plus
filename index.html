@@ -121,10 +121,11 @@ async function speak(text){
   remoteAudio=new Audio(url);
   remoteAudio.onplay=()=>$('status').textContent='🔊 Raposa falando…';
   remoteAudio.onended=()=>{$('status').textContent='Áudio concluído.';URL.revokeObjectURL(url);remoteAudio=null};
-  remoteAudio.onerror=()=>{$('status').textContent='Erro ao reproduzir o áudio. Usando a voz do aparelho.';URL.revokeObjectURL(url);remoteAudio=null;speakLocal(text)};
+  remoteAudio.onerror=()=>{$('status').textContent='Erro ao reproduzir a voz IA. Alternando para a voz do aparelho.';URL.revokeObjectURL(url);remoteAudio=null;$('voice').value='__brava__';speakLocal(text)};
   await remoteAudio.play();
  }catch(e){
-  $('status').textContent=(e.message||'Falha na voz de IA')+' Usando a voz do aparelho.';
+  $('status').textContent=(e.message||'Falha na voz de IA')+' Alternando para a voz do aparelho.';
+  $('voice').value='__brava__';
   speakLocal(text);
  }
 }
