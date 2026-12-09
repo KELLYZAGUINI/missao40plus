@@ -216,30 +216,51 @@ function raposaLine(category,values={}){
  lastRaposaMessage[category]=line;
  return line;
 }
+const RAPOSA_BRONCAS_ERRO=[
+ 'Minha filha, que viagem foi essa? A resposta certa é {correct}.',
+ 'MEU DEUS, criatura! A FGV agradece esse presente. O gabarito é {correct}.',
+ 'Ô minha filha, não entrega ponto de graça! A correta é {correct}.',
+ 'Porra, essa pegadinha te pegou! Mas presta atenção: a resposta é {correct}.',
+ 'Calma, respira e escuta: você marcou {letter}, mas a certa é {correct}.',
+ 'Não inventa moda na prova, mulher! A alternativa correta é {correct}.',
+ 'Ai, ai, ai... essa escapou! Bora entender por que {correct} é a certa.',
+ 'Minha filha, volta duas casas e vem comigo: o gabarito é {correct}.',
+ 'A bonita foi com muita confiança na errada! Vamos consertar isso: é {correct}.',
+ 'Ô criatura, abre esse olho jurídico! A resposta correta é {correct}.',
+ 'Não surta, mas também não repete essa, pelo amor da aprovação! É {correct}.',
+ 'A FGV fez a casinha e você entrou de mala e cuia! A certa é {correct}.',
+ 'Olha o ponto indo embora! Vamos recuperar esse aprendizado: a correta é {correct}.',
+ 'Minha filha, essa alternativa te seduziu e te passou a perna! O gabarito é {correct}.',
+ 'Respira fundo porque agora vem a explicação que você precisava: a resposta é {correct}.',
+ 'Por todos os Vade Mecuns, presta atenção nessa! A alternativa certa é {correct}.',
+ 'Você caiu na conversa da alternativa errada! Bora desmontar essa pegadinha: é {correct}.',
+ 'Não foi dessa vez, minha filha! Mas agora você vai entender por que a certa é {correct}.'
+];
+let ultimasBroncasErro=[];
+function raposaBroncaVariada(letter,correct){
+ const pool=RAPOSA_BRONCAS_ERRO.filter((_,i)=>!ultimasBroncasErro.includes(i));
+ const choices=pool.length?pool:RAPOSA_BRONCAS_ERRO.map((_,i)=>i);
+ const chosen=choices[Math.floor(Math.random()*choices.length)];
+ ultimasBroncasErro.push(chosen);if(ultimasBroncasErro.length>2)ultimasBroncasErro.shift();
+ return RAPOSA_BRONCAS_ERRO[chosen].replaceAll('{letter}',letter).replaceAll('{correct}',correct);
+}
 function answer(letter){
  const entry=currentEntry();if(!entry)return;exam=entry.exam;const q=entry.q,key=entry.edition+'-'+entry.i;
  if(answered[key])return;
- const rec={edition:exam.edition,index:currentIndex(),number:q.number,chosen:letter,correct:q.answer,annulled:q.answer==='ANULADA',date:new Date().toISOString()};
+ const rec={edition:entry.edition,index:entry.i,number:q.number,chosen:letter,correct:q.answer,annulled:q.answer==='ANULADA',date:new Date().toISOString()};
  answered[key]=rec;history.push(rec);localStorage.setItem('missao40_history',JSON.stringify(history));render();
  let msg='';
  if(q.answer==='ANULADA'){
   msg='Questão anulada no gabarito oficial! Essa não entra na conta. '+raposaLine('incentivo');
- }else{
+ }else if(letter===q.answer){
   let streak=0;
-  for(let i=history.length-1;i>=0;i--){
-   const item=history[i];
-   if(item.annulled)break;
-   const itemCorrect=item.chosen===item.correct;
-   if(itemCorrect!==(letter===q.answer))break;
-   streak++;
-  }
-  if(letter===q.answer){
-   msg=streak>=3?raposaLine('sequencia'):raposaLine('acerto');
-  }else{
-   msg=streak>=2
-    ?raposaLine('reincidencia',{letter,correct:q.answer})
-    :raposaLine('bronca',{letter,correct:q.answer});
-  }
+  for(let i=history.length-1;i>=0;i--){const item=history[i];if(item.annulled)break;if(item.chosen!==item.correct)break;streak++}
+  msg=streak>=3?raposaLine('sequencia'):raposaLine('acerto');
+ }else{
+  const e=EXPLANATIONS[entry.edition+'-'+q.number];
+  const reason=e&&e.correctReason?e.correctReason:'A alternativa correta consta no gabarito, mas a explicação específica desta questão ainda está em conferência.';
+  const example=e&&e.example?e.example:'Ainda não há exemplo prático validado para esta questão. Revise a explicação exibida na tela.';
+  msg=raposaBroncaVariada(letter,q.answer)+' '+reason+' Exemplo prático: '+example;
  }
  speak(msg);
 }
