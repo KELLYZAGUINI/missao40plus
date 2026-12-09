@@ -1111,6 +1111,380 @@
         "STJ, Súmula 332"
       ],
       "subject": "Direito Civil"
+    },
+    {
+      "id": "filosofia-justica-e-teorias",
+      "subject": "Filosofia do Direito",
+      "title": "Justiça, direito natural e contratualismo",
+      "central": "Como diferentes tradições justificam o direito, a autoridade e a ideia de justiça.",
+      "branches": [
+        {
+          "name": "Antiguidade",
+          "details": [
+            "Platão: justiça ligada à harmonia da pólis e das partes da alma; governo dos sábios.",
+            "Aristóteles: justiça distributiva (proporção) e corretiva (reparação de desequilíbrios).",
+            "Distinguir igualdade aritmética da proporcionalidade na distribuição."
+          ]
+        },
+        {
+          "name": "Direito natural",
+          "details": [
+            "Sustenta a existência de princípios de justiça que não dependem apenas da vontade estatal.",
+            "Tradição clássica: relação entre natureza, razão e justiça; tradição moderna: direitos racionais/universais.",
+            "Pegadinha: jusnaturalismo não é sinônimo de direito religioso."
+          ]
+        },
+        {
+          "name": "Contratualismo",
+          "details": [
+            "Hobbes: estado de natureza conflitivo; pacto para segurança e soberania forte.",
+            "Locke: direitos naturais à vida, liberdade e propriedade; governo limitado e resistência à tirania.",
+            "Rousseau: soberania popular e vontade geral; não confundir vontade geral com soma de interesses particulares."
+          ]
+        },
+        {
+          "name": "Justiça contemporânea",
+          "details": [
+            "Rawls: posição original, véu da ignorância, liberdades básicas e princípio da diferença.",
+            "Utilitarismo: avaliação das consequências pelo bem-estar agregado; risco de sacrificar direitos individuais.",
+            "Dworkin: igualdade e direitos como trunfos contra decisões utilitaristas majoritárias."
+          ]
+        }
+      ],
+      "refs": [
+        "Platão, A República",
+        "Aristóteles, Ética a Nicômaco, Livro V",
+        "Hobbes, Leviatã",
+        "Locke, Segundo Tratado sobre o Governo",
+        "Rousseau, Do Contrato Social",
+        "John Rawls, Uma Teoria da Justiça",
+        "Ronald Dworkin, Levando os Direitos a Sério"
+      ]
+    },
+    {
+      "id": "filosofia-positivismo-interpretacao",
+      "subject": "Filosofia do Direito",
+      "title": "Positivismo, pós-positivismo e interpretação",
+      "central": "Separar validade, justiça, moralidade e interpretação na teoria do direito.",
+      "branches": [
+        {
+          "name": "Positivismo jurídico",
+          "details": [
+            "Austin: direito como comando do soberano, acompanhado de sanção.",
+            "Kelsen: norma jurídica, validade e estrutura escalonada; teoria pura distingue ciência jurídica de juízos morais.",
+            "Hart: regras primárias e secundárias; regra de reconhecimento como critério social de validade."
+          ]
+        },
+        {
+          "name": "Pós-positivismo",
+          "details": [
+            "Reaproximação entre direito e moral por meio de princípios e argumentação, sem simples abandono da normatividade.",
+            "Princípios possuem força normativa e exigem concretização; regras tendem à aplicação por subsunção.",
+            "Alexy: princípios como mandamentos de otimização; proporcionalidade em adequação, necessidade e proporcionalidade em sentido estrito."
+          ]
+        },
+        {
+          "name": "Hermenêutica e argumentação",
+          "details": [
+            "Interpretação literal, sistemática, histórica e teleológica podem atuar conjuntamente.",
+            "Distinção entre texto e norma: norma é resultado da interpretação juridicamente fundamentada.",
+            "Ponderação não é escolha livre: exige fundamentação, coerência e respeito às regras de competência."
+          ]
+        },
+        {
+          "name": "Realismo e crítica",
+          "details": [
+            "Realismo jurídico destaca a prática decisória e o comportamento efetivo dos tribunais.",
+            "Teorias críticas examinam relações entre direito, poder, economia e desigualdade.",
+            "FGV: cuidado com afirmações absolutas de que o juiz apenas descobre um sentido único ou decide sem limites."
+          ]
+        }
+      ],
+      "refs": [
+        "Hans Kelsen, Teoria Pura do Direito",
+        "H. L. A. Hart, O Conceito de Direito",
+        "Robert Alexy, Teoria dos Direitos Fundamentais",
+        "Constituição Federal, art. 5º, XXXV e art. 93, IX"
+      ]
+    },
+    {
+      "id": "dh-sistema-protecao",
+      "subject": "Direitos Humanos",
+      "title": "Sistemas de proteção dos direitos humanos",
+      "central": "Compreender proteção universal, regional e nacional e a posição dos tratados no Brasil.",
+      "branches": [
+        {
+          "name": "Sistema global — ONU",
+          "details": [
+            "Carta da ONU e Declaração Universal de 1948 como marcos centrais do sistema contemporâneo.",
+            "Pactos de 1966: direitos civis e políticos; direitos econômicos, sociais e culturais.",
+            "Comitês de tratados monitoram cumprimento; recomendações e comunicações dependem das regras de cada instrumento."
+          ]
+        },
+        {
+          "name": "Sistema interamericano",
+          "details": [
+            "OEA: Declaração Americana e Convenção Americana sobre Direitos Humanos (Pacto de San José).",
+            "Comissão Interamericana: recebe petições, examina admissibilidade, busca solução amistosa e pode submeter casos à Corte.",
+            "Corte Interamericana: competência contenciosa em relação aos Estados que a reconheceram e competência consultiva."
+          ]
+        },
+        {
+          "name": "Tratados no Brasil",
+          "details": [
+            "CF, art. 5º, §2º: catálogo constitucional não é fechado.",
+            "Tratado de direitos humanos aprovado em cada Casa, em dois turnos, por 3/5 dos votos: equivalência a emenda constitucional (art. 5º, §3º).",
+            "Tratados de direitos humanos sem rito do §3º: posição supralegal segundo entendimento do STF; não equivalem automaticamente a emenda."
+          ]
+        },
+        {
+          "name": "Responsabilidade internacional",
+          "details": [
+            "A responsabilidade internacional decorre de ato atribuível ao Estado que viole obrigação internacional.",
+            "Esgotamento dos recursos internos é regra de admissibilidade no sistema interamericano, com exceções reconhecidas.",
+            "Decisões internacionais não substituem automaticamente todos os procedimentos internos; exigem cumprimento de boa-fé."
+          ]
+        }
+      ],
+      "refs": [
+        "CF, art. 5º, §§1º a 4º",
+        "Convenção Americana sobre Direitos Humanos, arts. 44 a 69",
+        "Decreto 678/1992",
+        "STF, RE 466.343/SP"
+      ]
+    },
+    {
+      "id": "dh-direitos-e-remedios",
+      "subject": "Direitos Humanos",
+      "title": "Direitos fundamentais, grupos vulneráveis e mecanismos de proteção",
+      "central": "Identificar dimensões dos direitos, deveres estatais e instrumentos de tutela.",
+      "branches": [
+        {
+          "name": "Dimensões dos direitos",
+          "details": [
+            "Direitos civis e políticos: liberdades e participação; exigem também deveres estatais de proteção.",
+            "Direitos econômicos, sociais e culturais: prestações e políticas públicas, com deveres de respeito, proteção e realização.",
+            "Direitos difusos e coletivos: meio ambiente, paz e interesses transindividuais; dimensões são complementares, não substitutivas."
+          ]
+        },
+        {
+          "name": "Igualdade e não discriminação",
+          "details": [
+            "Igualdade formal: proibição de privilégios arbitrários; igualdade material: medidas para reduzir desigualdades concretas.",
+            "Ações afirmativas podem ser compatíveis com igualdade quando justificadas e proporcionais.",
+            "Discriminação pode ser direta ou indireta; examinar impacto e justificativa, não apenas intenção declarada."
+          ]
+        },
+        {
+          "name": "Grupos em situação de vulnerabilidade",
+          "details": [
+            "Proteção reforçada a crianças, mulheres, pessoas idosas, pessoas com deficiência, povos indígenas e população em situação de rua.",
+            "Convenção sobre os Direitos das Pessoas com Deficiência possui equivalência constitucional por aprovação conforme art. 5º, §3º.",
+            "A proteção especial não elimina autonomia, capacidade jurídica e participação da pessoa."
+          ]
+        },
+        {
+          "name": "Garantias e acesso à justiça",
+          "details": [
+            "Devido processo, contraditório, ampla defesa, juiz natural e duração razoável do processo.",
+            "Remédios constitucionais: HC, MS, MI, HD e ação popular; cada um tem objeto e legitimidade próprios.",
+            "Sistema internacional atua de forma complementar, respeitando requisitos de admissibilidade."
+          ]
+        }
+      ],
+      "refs": [
+        "CF, arts. 1º, III; 3º; 5º; 6º e 7º",
+        "Convenção sobre os Direitos das Pessoas com Deficiência — Decreto 6.949/2009",
+        "Lei 13.146/2015",
+        "Convenção Americana sobre Direitos Humanos"
+      ]
+    },
+    {
+      "id": "tributario-competencia-limitacoes",
+      "subject": "Direito Tributário",
+      "title": "Sistema tributário, competência e limitações ao poder de tributar",
+      "central": "Distinguir competência tributária, capacidade ativa e limites constitucionais.",
+      "branches": [
+        {
+          "name": "Competência tributária",
+          "details": [
+            "É atribuída pela Constituição aos entes políticos; indelegável, irrenunciável e não caduca pelo não exercício.",
+            "Capacidade tributária ativa (arrecadar/fiscalizar) pode ser atribuída a outra pessoa jurídica de direito público, nos limites legais.",
+            "Competência residual da União: impostos novos por lei complementar, não cumulativos e sem fato gerador ou base próprios dos discriminados (CF, art. 154, I)."
+          ]
+        },
+        {
+          "name": "Espécies tributárias",
+          "details": [
+            "Impostos: não vinculados a atividade estatal específica relativa ao contribuinte.",
+            "Taxas: exercício regular do poder de polícia ou serviço público específico e divisível, efetivo ou potencial (CF, art. 145, II).",
+            "Contribuição de melhoria: valorização imobiliária decorrente de obra pública.",
+            "Empréstimos compulsórios: União, lei complementar, hipóteses do art. 148.",
+            "Contribuições especiais: finalidades constitucionais específicas; observar competências e exceções."
+          ]
+        },
+        {
+          "name": "Princípios e anterioridade",
+          "details": [
+            "Legalidade: instituição ou majoração exige lei, ressalvadas exceções constitucionais.",
+            "Anterioridade anual e noventena: regras distintas e cumulatividade como padrão, com exceções expressas.",
+            "Irretroatividade: vedada cobrança em relação a fatos geradores anteriores à lei.",
+            "Isonomia, capacidade contributiva, vedação ao confisco e liberdade de tráfego."
+          ]
+        },
+        {
+          "name": "Imunidades",
+          "details": [
+            "Imunidade é limitação constitucional à competência; isenção decorre de lei infraconstitucional.",
+            "Imunidade recíproca entre entes, templos, partidos e entidades indicadas, livros/jornais/periódicos e papel, nos termos constitucionais.",
+            "Interpretar alcance conforme texto constitucional e jurisprudência; não confundir imunidade com dispensa legal."
+          ]
+        }
+      ],
+      "refs": [
+        "CF, arts. 145 a 162",
+        "CTN, arts. 3º a 5º, 6º a 8º e 9º a 14",
+        "EC 132/2023 e legislação complementar de regulamentação da reforma tributária"
+      ]
+    },
+    {
+      "id": "tributario-obrigacao-credito",
+      "subject": "Direito Tributário",
+      "title": "Obrigação tributária, lançamento, crédito e extinção",
+      "central": "Percorrer o ciclo: fato gerador, obrigação, lançamento, crédito, suspensão, extinção e exclusão.",
+      "branches": [
+        {
+          "name": "Obrigação e fato gerador",
+          "details": [
+            "Obrigação principal: pagar tributo ou penalidade pecuniária; acessória: prestações positivas ou negativas no interesse da arrecadação/fiscalização.",
+            "Descumprimento de obrigação acessória converte-se em obrigação principal quanto à penalidade pecuniária.",
+            "Fato gerador define a ocorrência da situação prevista em lei; sujeito ativo e passivo são identificados pelo CTN."
+          ]
+        },
+        {
+          "name": "Responsabilidade tributária",
+          "details": [
+            "Contribuinte tem relação pessoal e direta com o fato gerador; responsável deve pagar por previsão legal.",
+            "Responsabilidade por sucessão, terceiros e infrações tem pressupostos próprios; não presumir responsabilidade automática de sócio.",
+            "CTN, art. 135: exige atos com excesso de poderes ou infração de lei, contrato social ou estatutos, conforme hipóteses legais."
+          ]
+        },
+        {
+          "name": "Lançamento e crédito",
+          "details": [
+            "Lançamento constitui o crédito tributário e verifica fato gerador, matéria tributável, montante, sujeito passivo e penalidade cabível.",
+            "Modalidades: de ofício, por declaração e por homologação; distinguir quem calcula/paga e quando ocorre homologação.",
+            "Revisão do lançamento somente nas hipóteses legais; observar decadência e notificação regular."
+          ]
+        },
+        {
+          "name": "Suspensão, extinção e exclusão",
+          "details": [
+            "Suspensão da exigibilidade: moratória, depósito integral, reclamações/recursos administrativos, liminar/tutela judicial e parcelamento (CTN, art. 151).",
+            "Extinção: pagamento, compensação, transação, remissão, prescrição, decadência, conversão de depósito, entre outras (art. 156).",
+            "Exclusão: isenção e anistia (art. 175); não confundir com suspensão ou extinção.",
+            "Prescrição: prazo para cobrança judicial; decadência: prazo para constituir o crédito, com regras específicas do CTN."
+          ]
+        }
+      ],
+      "refs": [
+        "CTN, arts. 113 a 138",
+        "CTN, arts. 139 a 182",
+        "CF, art. 146, III",
+        "Súmulas e temas do STF/STJ pertinentes à responsabilidade e prazos tributários"
+      ]
+    },
+    {
+      "id": "financeiro-orcamento",
+      "subject": "Direito Financeiro",
+      "title": "Orçamento público, PPA, LDO e LOA",
+      "central": "Entender planejamento, leis orçamentárias, princípios e ciclo de execução.",
+      "branches": [
+        {
+          "name": "Instrumentos de planejamento",
+          "details": [
+            "PPA: diretrizes, objetivos e metas da administração para despesas de capital e programas de duração continuada.",
+            "LDO: metas e prioridades, orienta elaboração da LOA e trata de política fiscal e alterações na legislação tributária nos termos constitucionais.",
+            "LOA: estima receitas e fixa despesas; compreende orçamento fiscal, de investimento das estatais e da seguridade social."
+          ]
+        },
+        {
+          "name": "Princípios orçamentários",
+          "details": [
+            "Unidade/totalidade, universalidade e anualidade; orçamento deve abranger receitas e despesas conforme regras legais.",
+            "Exclusividade: LOA não deve conter matéria estranha à previsão da receita e fixação da despesa, ressalvadas autorizações constitucionais.",
+            "Orçamento bruto, especificação/discriminação, publicidade, transparência e equilíbrio como referências de controle."
+          ]
+        },
+        {
+          "name": "Ciclo orçamentário",
+          "details": [
+            "Iniciativa dos projetos orçamentários é do Poder Executivo, observadas as regras constitucionais.",
+            "Legislativo discute, emenda e aprova dentro dos limites constitucionais; emendas devem observar compatibilidade com PPA e LDO.",
+            "Execução envolve empenho, liquidação e pagamento; créditos adicionais alteram a autorização orçamentária."
+          ]
+        },
+        {
+          "name": "Créditos adicionais",
+          "details": [
+            "Suplementares: reforçam dotação existente; especiais: despesas sem dotação específica; extraordinários: despesas urgentes e imprevisíveis.",
+            "Créditos suplementares e especiais dependem de autorização legislativa e indicação de recursos, conforme Constituição e Lei 4.320/1964.",
+            "Crédito extraordinário segue regime excepcional para despesas imprevisíveis e urgentes, como guerra, comoção interna ou calamidade pública."
+          ]
+        }
+      ],
+      "refs": [
+        "CF, arts. 165 a 169",
+        "Lei 4.320/1964",
+        "Lei Complementar 101/2000 (LRF)",
+        "ADCT, art. 35, §2º"
+      ]
+    },
+    {
+      "id": "financeiro-lrf-despesa",
+      "subject": "Direito Financeiro",
+      "title": "Receita, despesa, responsabilidade fiscal e controle",
+      "central": "Aplicar regras de gestão fiscal, limites, transparência e controle da despesa pública.",
+      "branches": [
+        {
+          "name": "Receita e despesa",
+          "details": [
+            "Receita pública: ingresso que financia atividade estatal; distinguir receitas originárias e derivadas.",
+            "Despesa pública percorre empenho (reserva da dotação), liquidação (verificação do direito do credor) e pagamento.",
+            "É vedada despesa sem prévio empenho, ressalvadas hipóteses legais específicas."
+          ]
+        },
+        {
+          "name": "Lei de Responsabilidade Fiscal",
+          "details": [
+            "Gestão fiscal planejada e transparente, com prevenção de riscos e correção de desvios capazes de afetar equilíbrio das contas.",
+            "Metas fiscais, limites de despesa com pessoal, dívida, operações de crédito, garantias e restos a pagar.",
+            "Despesa obrigatória continuada exige estimativa de impacto e demonstração de origem dos recursos/compensação nos termos legais.",
+            "Renúncia de receita exige estimativa e atendimento das condições do art. 14 da LRF."
+          ]
+        },
+        {
+          "name": "Transparência e relatórios",
+          "details": [
+            "Relatório Resumido da Execução Orçamentária (RREO) e Relatório de Gestão Fiscal (RGF) são instrumentos periódicos de transparência.",
+            "Audiências públicas e divulgação em meios eletrônicos ampliam controle social.",
+            "Não confundir transparência ativa com prestação de contas apenas quando solicitada."
+          ]
+        },
+        {
+          "name": "Controle e responsabilização",
+          "details": [
+            "Controle interno de cada Poder e controle externo pelo Legislativo com auxílio dos Tribunais de Contas.",
+            "Tribunais de Contas emitem parecer prévio sobre contas de governo e julgam contas de administradores nos termos constitucionais.",
+            "Irregularidades podem gerar consequências administrativas, financeiras, civis e penais, conforme o caso."
+          ]
+        }
+      ],
+      "refs": [
+        "LC 101/2000, arts. 1º, 4º, 9º, 14, 15 a 23, 48 e 54",
+        "Lei 4.320/1964, arts. 58 a 65",
+        "CF, arts. 70 a 75 e 163 a 169"
+      ]
     }
   ]
 }
