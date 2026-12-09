@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#6d351d"><title>Missão 40+ — Treinamento OAB</title>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#6d351d"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Missão 40+"><link rel="manifest" href="/manifest.json"><link rel="icon" type="image/svg+xml" href="/icon.svg"><link rel="apple-touch-icon" href="/icon.svg"><title>Missão 40+ — Treinamento OAB</title>
 <style>
 :root{--bg:#10091f;--panel:#1c1230;--panel2:#28153d;--pink:#ff3f9b;--pink2:#d92383;--gold:#ffc857;--violet:#8c4dff;--cyan:#32d4e7;--ink:#fff8ff;--muted:#c7b8d7;--line:#49305f;--ok:#173c35;--bad:#492039}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 12% 0%,#44205e 0%,transparent 38%),radial-gradient(ellipse at 95% 15%,#321344 0%,transparent 34%),var(--bg);color:var(--ink);font:16px Inter,system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
@@ -480,4 +480,5 @@ async function loadMapLibrary(){
 loadMapLibrary();
 renderSavedPlan();renderTools();
 if('speechSynthesis'in window)speechSynthesis.onvoiceschanged=loadVoices;init();
+if('serviceWorker' in navigator && location.protocol==='https:'){window.addEventListener('load',()=>{navigator.serviceWorker.register('/service-worker.js').catch(err=>console.warn('Instalação PWA indisponível:',err));});}
 </script><footer style="margin:28px auto 18px;padding:18px 12px;text-align:center;color:#c7b8d7;font-size:13px;border-top:1px solid rgba(255,255,255,.14);max-width:1100px">Missão 40+ · Desenvolvido por <strong style="color:#ffc857">Kelly Zaguini</strong></footer></body></html>
