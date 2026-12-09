@@ -2593,6 +2593,1073 @@
         "STF, RE 631.240 (Tema 350)",
         "STF, RE 626.489 (Tema 313)"
       ]
+    },
+    {
+      "id": "filosofia-interpretacao-justica",
+      "subject": "Filosofia do Direito",
+      "title": "Interpretação, argumentação e teorias da justiça",
+      "central": "Como diferentes correntes filosóficas compreendem a interpretação jurídica, a legitimidade do direito e a realização da justiça.",
+      "branches": [
+        {
+          "name": "Interpretação e argumentação",
+          "details": [
+            "A interpretação jurídica considera texto, contexto, sistema, finalidade e princípios, sem transformar preferência pessoal em fundamento jurídico.",
+            "Argumentação exige razões públicas, coerência, enfrentamento de objeções e respeito aos limites institucionais.",
+            "Distinguem-se justificação interna, que verifica a estrutura lógica, e externa, que sustenta as premissas utilizadas."
+          ]
+        },
+        {
+          "name": "Teorias da justiça",
+          "details": [
+            "Justiça distributiva trata da repartição de bens, oportunidades e encargos sociais.",
+            "Justiça corretiva busca recompor desequilíbrios decorrentes de relações ou danos.",
+            "Teorias contemporâneas discutem igualdade, liberdade, reconhecimento e capacidades."
+          ]
+        },
+        {
+          "name": "Autores e ideias recorrentes",
+          "details": [
+            "Aristóteles relaciona justiça distributiva à proporcionalidade e justiça corretiva à reparação.",
+            "John Rawls propõe princípios de justiça escolhidos sob um véu de ignorância, com atenção às liberdades básicas e aos menos favorecidos.",
+            "Habermas destaca legitimidade ligada ao discurso público e à participação dos destinatários das normas."
+          ]
+        },
+        {
+          "name": "Pegadinhas de prova",
+          "details": [
+            "Não confundir validade formal da norma com legitimidade moral ou justiça material.",
+            "Princípios não autorizam decisão arbitrária: exigem fundamentação e ponderação racional.",
+            "Identifique o autor pela ideia central apresentada no enunciado."
+          ]
+        }
+      ],
+      "refs": [
+        "Constituição Federal, arts. 1º a 5º",
+        "Teorias clássicas e contemporâneas da Filosofia do Direito"
+      ]
+    },
+    {
+      "id": "humanos-tratados-incorporacao",
+      "subject": "Direitos Humanos",
+      "title": "Tratados internacionais, incorporação e controle de convencionalidade",
+      "central": "Compreender como tratados de direitos humanos ingressam no ordenamento brasileiro e influenciam a interpretação das normas internas.",
+      "branches": [
+        {
+          "name": "Incorporação dos tratados",
+          "details": [
+            "A celebração de tratados envolve atuação do Presidente da República e aprovação do Congresso Nacional, conforme competências constitucionais.",
+            "Tratados de direitos humanos aprovados em cada Casa do Congresso, em dois turnos, por três quintos dos votos, equivalem a emendas constitucionais.",
+            "Os demais tratados de direitos humanos possuem posição supralegal segundo entendimento do STF."
+          ]
+        },
+        {
+          "name": "Controle de convencionalidade",
+          "details": [
+            "Examina a compatibilidade das normas internas com tratados internacionais de direitos humanos vigentes para o Brasil.",
+            "Pode ser realizado pelos órgãos judiciais no exercício de suas competências, observados os parâmetros constitucionais e convencionais.",
+            "Não se confunde com controle de constitucionalidade, embora possa dialogar com ele."
+          ]
+        },
+        {
+          "name": "Sistemas de proteção",
+          "details": [
+            "Sistema global: atuação da ONU, tratados e órgãos de monitoramento.",
+            "Sistema interamericano: Comissão e Corte Interamericanas de Direitos Humanos, nos termos dos instrumentos aplicáveis.",
+            "A jurisdição contenciosa da Corte Interamericana depende do reconhecimento estatal de sua competência."
+          ]
+        },
+        {
+          "name": "Pegadinhas de prova",
+          "details": [
+            "A aprovação qualificada do art. 5º, § 3º, não é exigida para todo tratado internacional.",
+            "Recomendação de órgão internacional não equivale automaticamente a sentença internacional vinculante.",
+            "Diferencie denúncia, reserva, adesão e ratificação de tratado."
+          ]
+        }
+      ],
+      "refs": [
+        "CF, art. 5º, §§ 2º e 3º",
+        "Convenção Americana sobre Direitos Humanos",
+        "Decreto 4.463/2002"
+      ]
+    },
+    {
+      "id": "eleitoral-inelegibilidades-partidos",
+      "subject": "Direito Eleitoral",
+      "title": "Elegibilidade, inelegibilidades e partidos políticos",
+      "central": "Revisar condições para candidatura, causas de inelegibilidade e regras básicas de organização partidária.",
+      "branches": [
+        {
+          "name": "Condições de elegibilidade",
+          "details": [
+            "Nacionalidade brasileira, pleno exercício dos direitos políticos, alistamento eleitoral, domicílio eleitoral na circunscrição e filiação partidária.",
+            "Idades mínimas variam conforme o cargo, conforme art. 14, § 3º, da Constituição.",
+            "A aferição das condições segue o marco temporal previsto na Constituição e na legislação eleitoral."
+          ]
+        },
+        {
+          "name": "Inelegibilidades",
+          "details": [
+            "Inelegibilidades constitucionais incluem hipóteses relacionadas a analfabetismo e parentesco, observados os limites constitucionais.",
+            "A LC 64/1990, alterada pela LC 135/2010, prevê causas legais e prazos próprios.",
+            "Inelegibilidade não se confunde com suspensão ou perda dos direitos políticos."
+          ]
+        },
+        {
+          "name": "Partidos e filiação",
+          "details": [
+            "O mandato e a fidelidade partidária observam a Constituição e a legislação, com hipóteses específicas de justa causa para desfiliação.",
+            "Partidos devem respeitar caráter nacional, prestação de contas e regras de funcionamento democrático.",
+            "Coligações são admitidas para eleições majoritárias, vedadas nas proporcionais."
+          ]
+        },
+        {
+          "name": "Pegadinhas de prova",
+          "details": [
+            "Domicílio eleitoral e residência civil não são necessariamente conceitos idênticos.",
+            "A idade mínima é verificada conforme regra constitucional específica para cada cargo.",
+            "Parentesco gera inelegibilidade reflexa dentro dos limites e exceções constitucionais."
+          ]
+        }
+      ],
+      "refs": [
+        "CF, arts. 14 a 17",
+        "LC 64/1990",
+        "Lei 9.096/1995",
+        "Lei 9.504/1997"
+      ]
+    },
+    {
+      "id": "internacional-organizacoes-cooperacao",
+      "subject": "Direito Internacional",
+      "title": "Organizações internacionais, imunidades e cooperação jurídica",
+      "central": "Identificar personalidade internacional, competências de organizações e limites das imunidades e da cooperação entre Estados.",
+      "branches": [
+        {
+          "name": "Organizações internacionais",
+          "details": [
+            "São criadas por tratado e possuem personalidade jurídica internacional derivada, conforme seu instrumento constitutivo.",
+            "Competências são atribuídas pelos Estados-membros e limitadas pelo princípio da especialidade.",
+            "A ONU tem órgãos principais com funções distintas, incluindo Assembleia Geral, Conselho de Segurança e Corte Internacional de Justiça."
+          ]
+        },
+        {
+          "name": "Imunidades",
+          "details": [
+            "Imunidade de jurisdição de Estados estrangeiros não é absoluta em todas as matérias, especialmente diante de atos de gestão, conforme jurisprudência.",
+            "Agentes diplomáticos possuem inviolabilidades e imunidades previstas na Convenção de Viena, com limites e renúncia pelo Estado acreditante.",
+            "Imunidade de execução possui análise própria e não decorre automaticamente da imunidade de jurisdição."
+          ]
+        },
+        {
+          "name": "Cooperação jurídica internacional",
+          "details": [
+            "Inclui auxílio direto, carta rogatória, homologação de decisão estrangeira e extradição, cada qual com pressupostos próprios.",
+            "No Brasil, o STJ exerce competência para homologação de decisões estrangeiras e concessão de exequatur às cartas rogatórias.",
+            "Extradição observa requisitos constitucionais e legais, além de tratados aplicáveis."
+          ]
+        },
+        {
+          "name": "Pegadinhas de prova",
+          "details": [
+            "Organização internacional não se confunde com organização não governamental.",
+            "Imunidade diplomática pertence à função e ao Estado, não é privilégio pessoal irrestrito.",
+            "Homologação de sentença estrangeira e auxílio direto são instrumentos diferentes."
+          ]
+        }
+      ],
+      "refs": [
+        "Carta das Nações Unidas",
+        "Convenções de Viena de 1961 e 1963",
+        "CF, arts. 102 e 105",
+        "CPC, arts. 26 a 41"
+      ]
+    },
+    {
+      "id": "financeiro-creditos-orcamentarios",
+      "subject": "Direito Financeiro",
+      "title": "Créditos adicionais e execução orçamentária",
+      "central": "Distinguir créditos suplementares, especiais e extraordinários e compreender as etapas da execução da despesa pública.",
+      "branches": [
+        {
+          "name": "Créditos adicionais",
+          "details": [
+            "Suplementares reforçam dotação orçamentária já existente.",
+            "Especiais destinam-se a despesas para as quais não haja dotação específica.",
+            "Extraordinários atendem despesas urgentes e imprevisíveis, como guerra, comoção interna ou calamidade pública."
+          ]
+        },
+        {
+          "name": "Abertura e autorização",
+          "details": [
+            "Créditos suplementares e especiais dependem de autorização legislativa e indicação dos recursos disponíveis, observadas as regras constitucionais e legais.",
+            "Créditos extraordinários seguem regime excepcional previsto na Constituição e na legislação financeira.",
+            "A vigência dos créditos adicionais observa o exercício financeiro e as exceções legais para reabertura."
+          ]
+        },
+        {
+          "name": "Execução da despesa",
+          "details": [
+            "Empenho reserva dotação e cria obrigação de pagamento pendente ou não de condição.",
+            "Liquidação verifica o direito adquirido pelo credor com base em títulos e documentos comprobatórios.",
+            "Pagamento ocorre após regular liquidação, observada a ordem e as regras financeiras."
+          ]
+        },
+        {
+          "name": "Pegadinhas de prova",
+          "details": [
+            "Empenho, liquidação e pagamento são etapas distintas e sucessivas.",
+            "Crédito especial não reforça dotação existente: cria dotação específica.",
+            "Restos a pagar são despesas empenhadas e não pagas até 31 de dezembro, com distinção entre processados e não processados."
+          ]
+        }
+      ],
+      "refs": [
+        "CF, arts. 165 a 169",
+        "Lei 4.320/1964, arts. 40 a 46 e 58 a 65",
+        "LC 101/2000"
+      ]
+    },
+    {
+      "id": "ambiental-espacos-protegidos",
+      "subject": "Direito Ambiental",
+      "title": "Espaços territoriais protegidos, unidades de conservação e APP",
+      "central": "Diferenciar áreas de preservação permanente, reserva legal e unidades de conservação e reconhecer seus regimes jurídicos.",
+      "branches": [
+        {
+          "name": "Espaços especialmente protegidos",
+          "details": [
+            "A Constituição impõe ao Poder Público e à coletividade o dever de proteger o meio ambiente e os espaços territoriais especialmente protegidos.",
+            "A alteração e supressão de espaços protegidos dependem de lei, vedado uso que comprometa os atributos que justificam a proteção.",
+            "O regime de proteção pode impor limitações administrativas ao uso da propriedade."
+          ]
+        },
+        {
+          "name": "APP e reserva legal",
+          "details": [
+            "Área de Preservação Permanente protege recursos hídricos, estabilidade geológica, biodiversidade e bem-estar humano, nas hipóteses legais.",
+            "Reserva legal é área localizada no interior de imóvel rural, com percentuais e regras definidos pelo Código Florestal.",
+            "APP e reserva legal têm finalidades e regimes próprios e podem coexistir no mesmo imóvel."
+          ]
+        },
+        {
+          "name": "Unidades de conservação",
+          "details": [
+            "O SNUC divide unidades em Proteção Integral e Uso Sustentável.",
+            "Proteção Integral admite apenas uso indireto dos recursos naturais, ressalvadas hipóteses legais.",
+            "Uso Sustentável compatibiliza conservação com uso sustentável de parcela dos recursos naturais."
+          ]
+        },
+        {
+          "name": "Pegadinhas de prova",
+          "details": [
+            "Nem toda unidade de conservação permite exploração direta de recursos.",
+            "Reserva legal não é sinônimo de APP.",
+            "A criação de unidade de conservação e sua redução ou desafetação seguem regras legais distintas."
+          ]
+        }
+      ],
+      "refs": [
+        "CF, art. 225",
+        "Lei 9.985/2000",
+        "Lei 12.651/2012"
+      ]
+    },
+    {
+      "id": "tributario-imunidades-reparticao",
+      "subject": "Direito Tributário",
+      "title": "Imunidades tributárias e repartição das receitas",
+      "central": "Distinguir imunidade, isenção e não incidência e revisar as principais limitações constitucionais ao poder de tributar.",
+      "branches": [
+        {
+          "name": "Imunidade tributária",
+          "details": [
+            "Imunidade é limitação constitucional à competência tributária; não se confunde com benefício fiscal concedido por lei.",
+            "A imunidade recíproca protege patrimônio, renda e serviços dos entes federativos, observados os limites constitucionais.",
+            "Templos, partidos, entidades sindicais de trabalhadores, instituições de educação e assistência sem fins lucrativos e livros possuem regimes constitucionais específicos."
+          ]
+        },
+        {
+          "name": "Limites e requisitos",
+          "details": [
+            "Imunidades subjetivas dependem da natureza do sujeito e, em certos casos, do cumprimento dos requisitos legais.",
+            "A imunidade não afasta automaticamente obrigações acessórias.",
+            "A extensão a empresas públicas, sociedades de economia mista e atividades econômicas depende de critérios constitucionais e jurisprudenciais."
+          ]
+        },
+        {
+          "name": "Repartição de receitas",
+          "details": [
+            "A Constituição estabelece transferências de receitas tributárias entre União, Estados, Distrito Federal e Municípios.",
+            "Repartição de receita não altera a competência tributária do ente que institui o tributo.",
+            "Fundos de participação e transferências constitucionais possuem critérios próprios de cálculo e distribuição."
+          ]
+        },
+        {
+          "name": "Pegadinhas de prova",
+          "details": [
+            "Imunidade está na Constituição; isenção decorre de lei e atua no âmbito da competência tributária.",
+            "A imunidade recíproca não é salvo-conduto para exploração econômica em concorrência, conforme limites constitucionais.",
+            "Repartir receita não significa transferir competência para instituir tributo."
+          ]
+        }
+      ],
+      "refs": [
+        "CF, arts. 150 a 162",
+        "CTN, arts. 9º a 14"
+      ]
+    },
+    {
+      "id": "tributario-processo-fiscal",
+      "subject": "Direito Tributário",
+      "title": "Suspensão, exclusão, garantias e processo tributário",
+      "central": "Organizar as hipóteses de suspensão da exigibilidade, exclusão do crédito e garantias do contribuinte.",
+      "branches": [
+        {
+          "name": "Suspensão da exigibilidade — CTN, art. 151",
+          "details": [
+            "Moratória, depósito integral, reclamações e recursos administrativos, liminar em mandado de segurança, liminar ou tutela em outras ações e parcelamento suspendem a exigibilidade.",
+            "Suspensão não extingue o crédito tributário: impede temporariamente sua cobrança coercitiva.",
+            "Depósito deve ser integral e em dinheiro para produzir o efeito previsto na Súmula 112 do STJ."
+          ]
+        },
+        {
+          "name": "Extinção e exclusão",
+          "details": [
+            "Extinção inclui pagamento, compensação, transação, remissão, prescrição, decadência e demais hipóteses do art. 156 do CTN.",
+            "Exclusão ocorre por isenção e anistia, nos termos do art. 175.",
+            "Isenção afasta tributo; anistia alcança penalidades por infrações anteriores, respeitados os requisitos legais."
+          ]
+        },
+        {
+          "name": "Garantias e privilégios",
+          "details": [
+            "Crédito tributário possui garantias e privilégios previstos no CTN, sem afastar preferências legalmente superiores.",
+            "A certidão positiva com efeitos de negativa pode ser emitida nas hipóteses do art. 206 do CTN.",
+            "Fraude à execução fiscal possui disciplina específica no art. 185 do CTN."
+          ]
+        },
+        {
+          "name": "Pegadinhas de prova",
+          "details": [
+            "Parcelamento suspende exigibilidade; não extingue o crédito.",
+            "Anistia não se confunde com remissão: a primeira alcança penalidades; a segunda perdoa crédito tributário nos limites legais.",
+            "Certidão positiva com efeitos de negativa não é certidão negativa simples."
+          ]
+        }
+      ],
+      "refs": [
+        "CTN, arts. 151 a 206",
+        "Lei 6.830/1980",
+        "Súmula 112 do STJ"
+      ]
+    },
+    {
+      "id": "administrativo-responsabilidade-agentes",
+      "subject": "Direito Administrativo",
+      "title": "Agentes públicos, responsabilidade e processo disciplinar",
+      "central": "Revisar categorias de agentes públicos, formas de provimento e responsabilidade civil, penal e administrativa.",
+      "branches": [
+        {
+          "name": "Agentes públicos",
+          "details": [
+            "Agente público é expressão ampla que abrange quem exerce função pública, ainda que transitoriamente ou sem remuneração.",
+            "Agentes políticos, servidores estatutários, empregados públicos e particulares em colaboração possuem regimes distintos.",
+            "Cargo, emprego e função pública não são conceitos equivalentes."
+          ]
+        },
+        {
+          "name": "Regime constitucional",
+          "details": [
+            "A investidura em cargo ou emprego público depende de concurso, ressalvadas nomeações para cargos em comissão declarados em lei.",
+            "Cargos em comissão destinam-se a direção, chefia e assessoramento; funções de confiança são exercidas exclusivamente por servidores efetivos.",
+            "Acumulação remunerada é vedada como regra, com exceções constitucionais e compatibilidade de horários."
+          ]
+        },
+        {
+          "name": "Responsabilidade",
+          "details": [
+            "A responsabilidade civil do Estado por danos causados por seus agentes nessa qualidade é objetiva, assegurado direito de regresso em caso de dolo ou culpa.",
+            "Responsabilidade administrativa, civil e penal pode coexistir, observadas as regras de independência e comunicação entre instâncias.",
+            "A absolvição criminal por inexistência do fato ou negativa de autoria repercute nas demais instâncias, conforme regime jurídico aplicável."
+          ]
+        },
+        {
+          "name": "Pegadinhas de prova",
+          "details": [
+            "Responsabilidade objetiva do Estado não significa responsabilidade pessoal objetiva do agente.",
+            "Ação regressiva exige dolo ou culpa do agente.",
+            "Nem toda absolvição penal vincula automaticamente a esfera administrativa."
+          ]
+        }
+      ],
+      "refs": [
+        "CF, arts. 37 a 41",
+        "Lei 8.112/1990, quando aplicável",
+        "Código Civil, arts. 186 e 927"
+      ]
+    },
+    {
+      "id": "administrativo-controle-improbidade",
+      "subject": "Direito Administrativo",
+      "title": "Controle da Administração e improbidade administrativa",
+      "central": "Identificar controles administrativos, legislativos e judiciais e os requisitos atuais da responsabilização por improbidade.",
+      "branches": [
+        {
+          "name": "Formas de controle",
+          "details": [
+            "Controle administrativo decorre da autotutela, permitindo anulação de atos ilegais e revogação de atos válidos por conveniência e oportunidade, respeitados direitos e limites legais.",
+            "Controle legislativo inclui fiscalização contábil, financeira, orçamentária, operacional e patrimonial, com auxílio dos Tribunais de Contas.",
+            "Controle judicial examina legalidade e juridicidade, sem substituir ordinariamente o mérito administrativo legítimo."
+          ]
+        },
+        {
+          "name": "Improbidade após a Lei 14.230/2021",
+          "details": [
+            "A Lei 8.429/1992 exige dolo para configuração dos atos de improbidade, conforme a redação vigente.",
+            "As categorias legais abrangem enriquecimento ilícito, prejuízo ao erário e violação a princípios, cada qual com requisitos específicos.",
+            "A mera voluntariedade ou irregularidade administrativa não basta, por si só, para caracterizar improbidade."
+          ]
+        },
+        {
+          "name": "Sanções e processo",
+          "details": [
+            "Sanções variam conforme a modalidade e os parâmetros legais, incluindo perda de bens, ressarcimento, perda da função, suspensão de direitos políticos e multa civil, quando cabíveis.",
+            "A aplicação das sanções exige processo com contraditório, ampla defesa e observância da tipicidade legal.",
+            "A ação de improbidade tem natureza e legitimidade disciplinadas pela lei e pela interpretação constitucional."
+          ]
+        },
+        {
+          "name": "Pegadinhas de prova",
+          "details": [
+            "Ilegalidade não equivale automaticamente a improbidade.",
+            "A lei atual exige dolo; não se deve reproduzir entendimento antigo de culpa para improbidade.",
+            "Tribunal de Contas não substitui o Poder Judiciário na aplicação de todas as sanções judiciais de improbidade."
+          ]
+        }
+      ],
+      "refs": [
+        "CF, arts.  nos 70 a 75 e 37",
+        "Lei 8.429/1992, com alterações da Lei 14.230/2021",
+        "Lei 9.784/1999"
+      ]
+    },
+    {
+      "id": "civil-responsabilidade-prescricao",
+      "subject": "Direito Civil",
+      "title": "Responsabilidade civil, dano e nexo causal",
+      "central": "Identificar pressupostos da responsabilidade civil, excludentes, espécies de dano e critérios de reparação.",
+      "branches": [
+        {
+          "name": "Pressupostos",
+          "details": [
+            "Responsabilidade subjetiva exige conduta, dano, nexo causal e culpa ou dolo, salvo hipóteses legais de responsabilidade objetiva.",
+            "Responsabilidade objetiva dispensa prova de culpa, mas exige dano e nexo causal, além do fundamento legal ou risco da atividade.",
+            "Ato ilícito e abuso de direito são disciplinados pelos arts. 186 e 187 do Código Civil."
+          ]
+        },
+        {
+          "name": "Danos indenizáveis",
+          "details": [
+            "Dano material abrange dano emergente e lucro cessante, conforme prova e causalidade.",
+            "Dano moral tutela lesão a direitos da personalidade e não se confunde com mero aborrecimento em qualquer situação.",
+            "Dano estético pode ser reconhecido autonomamente quando houver lesão distinta, conforme orientação jurisprudencial."
+          ]
+        },
+        {
+          "name": "Excludentes e redução",
+          "details": [
+            "Culpa exclusiva da vítima pode romper o nexo causal; culpa concorrente pode influenciar a fixação da indenização.",
+            "Fato exclusivo de terceiro e caso fortuito ou força maior podem afastar responsabilidade quando rompem o nexo, observadas exceções legais.",
+            "A indenização mede-se pela extensão do dano, com hipóteses legais de redução equitativa."
+          ]
+        },
+        {
+          "name": "Prescrição e pegadinhas",
+          "details": [
+            "Pretensão de reparação civil possui prazo prescricional próprio, em regra de três anos pelo art. 206, § 3º, V, sem prejuízo de regimes especiais.",
+            "Não confundir prescrição da pretensão indenizatória com decadência de direito potestativo.",
+            "Responsabilidade objetiva não significa indenização sem dano ou sem nexo causal."
+          ]
+        }
+      ],
+      "refs": [
+        "Código Civil, arts. 186 a 188, 927 a 954 e 206"
+      ]
+    },
+    {
+      "id": "civil-familia-sucessoes",
+      "subject": "Direito Civil",
+      "title": "Direito de família e sucessões: regimes, alimentos e herança",
+      "central": "Revisar institutos familiares e sucessórios de alta incidência, com atenção aos efeitos jurídicos e à ordem de vocação hereditária.",
+      "branches": [
+        {
+          "name": "Casamento e união estável",
+          "details": [
+            "Casamento exige capacidade, habilitação e celebração nos termos legais; impedimentos e causas suspensivas possuem efeitos diferentes.",
+            "União estável configura convivência pública, contínua e duradoura com objetivo de constituição de família, observados os requisitos legais.",
+            "Na ausência de contrato escrito, aplica-se em regra o regime da comunhão parcial à união estável."
+          ]
+        },
+        {
+          "name": "Regimes de bens e alimentos",
+          "details": [
+            "Comunhão parcial comunica bens adquiridos onerosamente durante a relação, ressalvadas exclusões legais.",
+            "Separação convencional e separação obrigatória têm fundamentos e efeitos distintos.",
+            "Alimentos são fixados conforme necessidade de quem pede e possibilidade de quem paga, com proporcionalidade; podem ser revistos diante de alteração fática."
+          ]
+        },
+        {
+          "name": "Sucessão",
+          "details": [
+            "A sucessão abre-se com a morte e a herança transmite-se desde logo aos herdeiros, pelo princípio da saisine.",
+            "A ordem de vocação hereditária considera descendentes, ascendentes, cônjuge e colaterais, conforme regras legais e entendimento constitucional aplicável.",
+            "Herdeiros necessários têm direito à legítima, correspondente à metade da herança, observadas as regras de cálculo."
+          ]
+        },
+        {
+          "name": "Pegadinhas de prova",
+          "details": [
+            "Meação decorre do regime de bens; herança decorre da sucessão, e uma não se confunde com a outra.",
+            "Cônjuge e companheiro possuem proteção sucessória equiparada segundo entendimento do STF, observadas as regras legais.",
+            "Alimentos não são necessariamente vitalícios e podem ser revistos ou exonerados."
+          ]
+        }
+      ],
+      "refs": [
+        "Código Civil, arts. 1.511 a 1.783-A e 1.784 a 2.027",
+        "STF, Tema 809"
+      ]
+    },
+    {
+      "id": "civil-reais-posse-propriedade",
+      "subject": "Direito Civil",
+      "title": "Posse, propriedade, usucapião e direitos reais",
+      "central": "Diferenciar posse e propriedade e revisar aquisição, proteção e perda dos direitos reais.",
+      "branches": [
+        {
+          "name": "Posse",
+          "details": [
+            "Possuidor exerce de fato algum dos poderes inerentes à propriedade, conforme art. 1.196 do Código Civil.",
+            "Posse direta e indireta podem coexistir; detenção não se confunde com posse juridicamente protegida.",
+            "A proteção possessória pode ocorrer por reintegração, manutenção e interdito proibitório, conforme a agressão."
+          ]
+        },
+        {
+          "name": "Propriedade",
+          "details": [
+            "Propriedade confere faculdades de usar, gozar, dispor e reivindicar, observada sua função social.",
+            "A propriedade imóvel entre vivos se transfere com o registro do título no Registro de Imóveis.",
+            "A aquisição de bem móvel ocorre, em regra, pela tradição, ressalvadas hipóteses legais."
+          ]
+        },
+        {
+          "name": "Usucapião",
+          "details": [
+            "Usucapião exige posse qualificada, tempo e demais requisitos da modalidade, como justo título e boa-fé quando exigidos.",
+            "Há modalidades extraordinária, ordinária, especial urbana, rural, familiar e coletiva, com pressupostos próprios.",
+            "Bens públicos não podem ser adquiridos por usucapião."
+          ]
+        },
+        {
+          "name": "Pegadinhas de prova",
+          "details": [
+            "Registro imobiliário é essencial para transferência derivada da propriedade entre vivos.",
+            "Mera detenção não gera automaticamente usucapião; é preciso verificar interversão e requisitos legais.",
+            "Função social limita o exercício da propriedade, mas não elimina a proteção jurídica do titular."
+          ]
+        }
+      ],
+      "refs": [
+        "Código Civil, arts. 1.196 a 1.228 e 1.238 a 1.244",
+        "CF, arts. 5º, XXII e XXIII, 183 e 191"
+      ]
+    },
+    {
+      "id": "processo-civil-recursos",
+      "subject": "Processo Civil",
+      "title": "Recursos cíveis: cabimento, prazos e efeitos",
+      "central": "Organizar os recursos do CPC e identificar cabimento, prazo, preparo e efeitos básicos.",
+      "branches": [
+        {
+          "name": "Apelação e agravo de instrumento",
+          "details": [
+            "Apelação é cabível contra sentença e, em regra, possui efeito suspensivo, ressalvadas hipóteses legais.",
+            "Agravo de instrumento cabe contra decisões interlocutórias previstas no art. 1.015 e em hipóteses reconhecidas pela taxatividade mitigada.",
+            "O agravo deve observar formação, documentos, comunicação e prazo legal."
+          ]
+        },
+        {
+          "name": "Embargos e recursos aos tribunais",
+          "details": [
+            "Embargos de declaração cabem para esclarecer obscuridade, eliminar contradição, suprir omissão ou corrigir erro material.",
+            "Prazo dos embargos de declaração é de cinco dias e sua oposição interrompe o prazo para outros recursos, nos termos legais.",
+            "Recurso especial e extraordinário possuem hipóteses constitucionais próprias e não servem como terceira instância para reexaminar fatos."
+          ]
+        },
+        {
+          "name": "Regras gerais",
+          "details": [
+            "Prazo recursal é, em regra, de quinze dias úteis, exceto embargos de declaração, com disciplina específica.",
+            "Preparo deve ser recolhido quando exigido; gratuidade e hipóteses legais podem dispensá-lo.",
+            "Desistência, renúncia e aquiescência são institutos distintos e produzem efeitos próprios."
+          ]
+        },
+        {
+          "name": "Pegadinhas de prova",
+          "details": [
+            "Sentença desafia apelação; decisão interlocutória pode desafiar agravo quando cabível.",
+            "Embargos de declaração não são, em regra, recurso para simples rediscussão do mérito.",
+            "Recurso especial discute lei federal; extraordinário, questão constitucional."
+          ]
+        }
+      ],
+      "refs": [
+        "CPC, arts. 994 a 1.044",
+        "CF, arts. 102, III, e 105, III"
+      ]
+    },
+    {
+      "id": "processo-civil-execucao-cumprimento",
+      "subject": "Processo Civil",
+      "title": "Cumprimento de sentença e execução de títulos extrajudiciais",
+      "central": "Distinguir cumprimento de sentença e execução autônoma, com foco em defesa do executado e atos de expropriação.",
+      "branches": [
+        {
+          "name": "Cumprimento de sentença",
+          "details": [
+            "Cumprimento de sentença realiza título judicial e pode envolver obrigação de pagar, fazer, não fazer ou entregar coisa.",
+            "Na obrigação de pagar quantia, o executado é intimado para pagamento voluntário no prazo legal de quinze dias.",
+            "Não ocorrendo pagamento voluntário, incidem multa e honorários previstos no art. 523, § 1º, do CPC, observados os requisitos."
+          ]
+        },
+        {
+          "name": "Impugnação e execução",
+          "details": [
+            "A impugnação ao cumprimento de sentença possui matérias delimitadas no art. 525 do CPC.",
+            "Execução de título extrajudicial exige título certo, líquido e exigível.",
+            "Embargos à execução independem de penhora, depósito ou caução para sua oposição, sem prejuízo das regras para efeito suspensivo."
+          ]
+        },
+        {
+          "name": "Penhora e expropriação",
+          "details": [
+            "Penhora recai sobre bens suficientes à satisfação do crédito, observada a ordem legal e as impenhorabilidades.",
+            "Expropriação pode ocorrer por adjudicação, alienação ou apropriação de frutos e rendimentos.",
+            "A impenhorabilidade do bem de família possui exceções legais; salário também tem proteção com ressalvas legais."
+          ]
+        },
+        {
+          "name": "Pegadinhas de prova",
+          "details": [
+            "Impugnação é defesa no cumprimento de sentença; embargos são defesa típica na execução de título extrajudicial.",
+            "Efeito suspensivo não decorre automaticamente de toda defesa do executado.",
+            "A multa do art. 523 não deve ser confundida com honorários sucumbenciais fixados na fase de conhecimento."
+          ]
+        }
+      ],
+      "refs": [
+        "CPC, arts. 513 a 538 e 771 a 925",
+        "Lei 8.009/1990"
+      ]
+    },
+    {
+      "id": "processo-civil-procedimentos-familia",
+      "subject": "Processo Civil",
+      "title": "Procedimentos especiais, ações possessórias e família",
+      "central": "Reconhecer procedimentos especiais do CPC e suas particularidades de tutela e tramitação.",
+      "branches": [
+        {
+          "name": "Ações possessórias",
+          "details": [
+            "Reintegração protege contra esbulho; manutenção, contra turbação; interdito proibitório, contra ameaça iminente.",
+            "A inicial deve demonstrar posse, agressão, data e continuação ou perda da posse, conforme o pedido.",
+            "A liminar possessória observa requisitos e distinção entre força nova e força velha."
+          ]
+        },
+        {
+          "name": "Ação de exigir contas e monitória",
+          "details": [
+            "Ação de exigir contas busca apuração de saldo decorrente de administração de bens ou interesses.",
+            "A ação monitória exige prova escrita sem eficácia de título executivo e permite formação de título judicial se não houver defesa eficaz.",
+            "O mandado monitório e os embargos monitórios seguem rito e prazos próprios."
+          ]
+        },
+        {
+          "name": "Família",
+          "details": [
+            "Ações de família abrangem divórcio, separação, reconhecimento e extinção de união estável, guarda, visitação e filiação.",
+            "O CPC estimula solução consensual, com audiência de mediação e conciliação, ressalvadas hipóteses legais.",
+            "Segredo de justiça é regra nas ações que versem sobre casamento, filiação, alimentos e guarda de crianças e adolescentes."
+          ]
+        },
+        {
+          "name": "Pegadinhas de prova",
+          "details": [
+            "Ação monitória não exige título executivo, mas prova escrita idônea.",
+            "A tutela possessória depende da identificação correta da agressão à posse.",
+            "Nas ações de família, a busca de consenso não elimina proteção contra violência ou urgência."
+          ]
+        }
+      ],
+      "refs": [
+        "CPC, arts. 539 a 770, especialmente 554 a 568, 700 a 702 e 693 a 699"
+      ]
+    },
+    {
+      "id": "penal-penas-concurso",
+      "subject": "Direito Penal",
+      "title": "Penas, dosimetria, concurso de crimes e sursis",
+      "central": "Revisar espécies de pena, critérios de fixação, regimes e regras de concurso de infrações.",
+      "branches": [
+        {
+          "name": "Espécies e aplicação",
+          "details": [
+            "Penas privativas de liberdade, restritivas de direitos e multa possuem pressupostos e consequências próprios.",
+            "A fixação da pena segue o sistema trifásico: pena-base, agravantes/atenuantes e causas de aumento/diminuição.",
+            "A individualização considera circunstâncias judiciais, legais e causas especiais."
+          ]
+        },
+        {
+          "name": "Regimes e substituição",
+          "details": [
+            "Regime inicial considera quantidade de pena, reincidência e circunstâncias judiciais, observadas as regras legais e jurisprudenciais.",
+            "Substituição por restritivas de direitos depende dos requisitos do art. 44 do Código Penal.",
+            "Suspensão condicional da pena possui requisitos e condições próprios e não se confunde com substituição."
+          ]
+        },
+        {
+          "name": "Concurso de crimes",
+          "details": [
+            "Concurso material soma as penas; concurso formal aplica regra própria conforme unidade ou pluralidade de desígnios.",
+            "Crime continuado exige pluralidade de ações ou omissões, crimes da mesma espécie e condições semelhantes, conforme art. 71.",
+            "Concurso de pessoas distingue coautoria e participação, com regras de comunicabilidade e participação de menor importância."
+          ]
+        },
+        {
+          "name": "Pegadinhas de prova",
+          "details": [
+            "Concurso formal próprio e impróprio têm consequências diferentes.",
+            "Reincidência não é sinônimo de maus antecedentes.",
+            "A substituição da pena e o sursis não são benefícios cumulativos automáticos."
+          ]
+        }
+      ],
+      "refs": [
+        "Código Penal, arts. 29 a 31 e 32 a 95"
+      ]
+    },
+    {
+      "id": "penal-crimes-patrimonio-pessoa",
+      "subject": "Direito Penal",
+      "title": "Crimes contra a pessoa e contra o patrimônio",
+      "central": "Diferenciar elementos dos crimes mais recorrentes contra a pessoa e o patrimônio, com atenção às qualificadoras e causas de aumento.",
+      "branches": [
+        {
+          "name": "Crimes contra a pessoa",
+          "details": [
+            "Homicídio tutela a vida; qualificadoras podem relacionar-se ao motivo, meio, modo de execução ou condição da vítima, conforme a lei.",
+            "Lesão corporal classifica-se conforme resultado e circunstâncias, com formas privilegiadas e qualificadas.",
+            "Crimes contra a honra protegem honra objetiva e subjetiva; calúnia, difamação e injúria possuem elementos distintos."
+          ]
+        },
+        {
+          "name": "Crimes patrimoniais",
+          "details": [
+            "Furto é subtração sem violência ou grave ameaça à pessoa; roubo envolve violência, grave ameaça ou meio que reduza a resistência.",
+            "Extorsão exige constrangimento mediante violência ou grave ameaça para obtenção de vantagem econômica indevida.",
+            "Estelionato envolve indução ou manutenção em erro mediante fraude para obtenção de vantagem ilícita."
+          ]
+        },
+        {
+          "name": "Consumação e tentativa",
+          "details": [
+            "A consumação depende da estrutura típica e da orientação jurisprudencial aplicável.",
+            "A tentativa é possível quando iniciada a execução e não consumado o crime por circunstâncias alheias à vontade do agente.",
+            "Desistência voluntária e arrependimento eficaz afastam a punição pelos atos executórios não consumados, respondendo o agente pelos atos já praticados."
+          ]
+        },
+        {
+          "name": "Pegadinhas de prova",
+          "details": [
+            "Furto mediante fraude e estelionato se distinguem pela forma de obtenção da posse e atuação da vítima.",
+            "Roubo impróprio ocorre quando a violência ou grave ameaça é empregada logo após a subtração para assegurar impunidade ou detenção da coisa.",
+            "Atenção às alterações legislativas e às qualificadoras específicas vigentes."
+          ]
+        }
+      ],
+      "refs": [
+        "Código Penal, arts. 121 a 183"
+      ]
+    },
+    {
+      "id": "penal-extincao-punibilidade",
+      "subject": "Direito Penal",
+      "title": "Extinção da punibilidade, prescrição e ação penal",
+      "central": "Identificar causas de extinção da punibilidade e calcular os marcos básicos da prescrição penal.",
+      "branches": [
+        {
+          "name": "Causas extintivas",
+          "details": [
+            "O art. 107 do Código Penal prevê causas como morte do agente, anistia, graça, indulto, abolitio criminis, prescrição, decadência e perempção.",
+            "Perdão judicial extingue punibilidade quando previsto em lei e reconhecido judicialmente.",
+            "A extinção da punibilidade não significa necessariamente inexistência do fato ou inocência."
+          ]
+        },
+        {
+          "name": "Prescrição",
+          "details": [
+            "Prescrição da pretensão punitiva ocorre antes do trânsito em julgado definitivo, observadas modalidades e marcos legais.",
+            "Prescrição da pretensão executória incide após a formação do título condenatório definitivo, conforme regime legal e entendimento dos tribunais.",
+            "Prazos são definidos a partir da pena aplicada ou máxima em abstrato, conforme a modalidade, com causas de redução, suspensão e interrupção."
+          ]
+        },
+        {
+          "name": "Decadência e perempção",
+          "details": [
+            "Decadência extingue o direito de queixa ou representação pelo não exercício no prazo legal, em regra seis meses.",
+            "Perempção é sanção processual aplicável à inércia do querelante em ação penal privada, nas hipóteses legais.",
+            "Renúncia, perdão e perempção são institutos próprios da ação penal privada."
+          ]
+        },
+        {
+          "name": "Pegadinhas de prova",
+          "details": [
+            "Prescrição, decadência e perempção não são sinônimos.",
+            "Abolitio criminis extingue efeitos penais da condenação, preservados efeitos civis nos limites legais.",
+            "A contagem prescricional exige identificar pena, marco inicial, causas interruptivas e suspensivas."
+          ]
+        }
+      ],
+      "refs": [
+        "Código Penal, arts. 100 a 120",
+        "CPP, arts. 24 a 62"
+      ]
+    },
+    {
+      "id": "processo-penal-procedimentos-recursos",
+      "subject": "Processo Penal",
+      "title": "Procedimentos penais, nulidades e recursos",
+      "central": "Compreender os ritos do processo penal, as nulidades e os principais recursos previstos no CPP.",
+      "branches": [
+        {
+          "name": "Procedimentos",
+          "details": [
+            "Procedimento comum pode ser ordinário, sumário ou sumaríssimo, conforme pena máxima e legislação aplicável.",
+            "Procedimentos especiais existem para determinados crimes e leis, com regras próprias.",
+            "Tribunal do Júri julga crimes dolosos contra a vida e infrações conexas, conforme competência constitucional."
+          ]
+        },
+        {
+          "name": "Nulidades",
+          "details": [
+            "A declaração de nulidade exige análise do prejuízo, conforme regra do art. 563 do CPP, ressalvadas hipóteses específicas.",
+            "Nulidades absolutas e relativas possuem regimes distintos de alegação, preclusão e demonstração de prejuízo.",
+            "A parte não pode alegar nulidade a que deu causa ou para a qual concorreu, conforme art. 565."
+          ]
+        },
+        {
+          "name": "Recursos",
+          "details": [
+            "Apelação criminal é cabível nas hipóteses do art. 593 do CPP, incluindo sentença condenatória ou absolutória.",
+            "Recurso em sentido estrito cabe nas hipóteses taxativas do art. 581, com interpretação jurisprudencial.",
+            "Embargos de declaração e embargos infringentes possuem cabimento e prazos próprios."
+          ]
+        },
+        {
+          "name": "Pegadinhas de prova",
+          "details": [
+            "No Tribunal do Júri, a apelação tem fundamentos vinculados às hipóteses legais.",
+            "Não confundir recurso em sentido estrito com apelação: verificar a natureza da decisão e previsão legal.",
+            "Nulidade não deve ser presumida sem análise do prejuízo e do momento de arguição."
+          ]
+        }
+      ],
+      "refs": [
+        "CPP, arts. 394 a 497, 563 a 573, 574 a 667"
+      ]
+    },
+    {
+      "id": "processo-penal-juri-investigacao",
+      "subject": "Processo Penal",
+      "title": "Tribunal do Júri, investigação e acordos penais",
+      "central": "Revisar fases do júri, limites da investigação e mecanismos negociais no processo penal.",
+      "branches": [
+        {
+          "name": "Investigação",
+          "details": [
+            "Inquérito policial é procedimento administrativo, escrito, inquisitivo em sua estrutura tradicional e dispensável para a ação penal quando houver elementos suficientes.",
+            "O investigado tem direitos fundamentais, inclusive assistência de advogado e acesso aos elementos já documentados, nos limites legais.",
+            "Diligências investigatórias não substituem a prova produzida sob contraditório judicial, ressalvadas provas cautelares, antecipadas e não repetíveis."
+          ]
+        },
+        {
+          "name": "Tribunal do Júri",
+          "details": [
+            "Primeira fase verifica admissibilidade da acusação e termina com pronúncia, impronúncia, absolvição sumária ou desclassificação.",
+            "Na segunda fase ocorre julgamento em plenário pelos jurados, com quesitação e decisão conforme sistema legal.",
+            "A pronúncia exige prova da materialidade e indícios suficientes de autoria ou participação."
+          ]
+        },
+        {
+          "name": "Acordos e soluções",
+          "details": [
+            "Acordo de não persecução penal exige requisitos do art. 28-A do CPP, incluindo confissão formal e circunstanciada, infração sem violência ou grave ameaça e pena mínima inferior a quatro anos, além dos demais requisitos.",
+            "Transação penal e suspensão condicional do processo pertencem ao regime da Lei 9.099/1995 e têm pressupostos diferentes.",
+            "Colaboração premiada possui disciplina legal própria e exige voluntariedade, defesa técnica e controle judicial."
+          ]
+        },
+        {
+          "name": "Pegadinhas de prova",
+          "details": [
+            "ANPP não é sentença condenatória nem direito automático em qualquer crime.",
+            "Pronúncia não é juízo definitivo de culpa.",
+            "Inquérito dispensável não significa que a acusação possa prescindir de justa causa."
+          ]
+        }
+      ],
+      "refs": [
+        "CPP, arts. 4º a 23, 28-A e 406 a 497",
+        "Lei 9.099/1995",
+        "Lei 12.850/2013"
+      ]
+    },
+    {
+      "id": "trabalho-estabilidades-remuneracao",
+      "subject": "Direito do Trabalho",
+      "title": "Estabilidades, garantias provisórias e proteção salarial",
+      "central": "Identificar garantias de emprego, proteção salarial e hipóteses de alteração ou desconto na remuneração.",
+      "branches": [
+        {
+          "name": "Garantias provisórias",
+          "details": [
+            "Gestante possui garantia desde a confirmação da gravidez até cinco meses após o parto, conforme ADCT, art. 10, II, b.",
+            "Empregado acidentado pode ter estabilidade por doze meses após cessação do auxílio por incapacidade temporária acidentário, observados requisitos legais.",
+            "Dirigente sindical possui estabilidade nos limites constitucionais e legais, desde o registro da candidatura até um ano após o mandato, se eleito, inclusive suplente."
+          ]
+        },
+        {
+          "name": "Proteção salarial",
+          "details": [
+            "Salário é protegido contra descontos indevidos, observadas hipóteses legais, adiantamentos, instrumentos coletivos e dano causado pelo empregado nos termos do art. 462 da CLT.",
+            "Irredutibilidade salarial admite negociação coletiva nos limites constitucionais.",
+            "Equiparação salarial exige identidade de função e demais requisitos do art. 461, consideradas alterações legais."
+          ]
+        },
+        {
+          "name": "Jornada e descansos",
+          "details": [
+            "Descanso semanal remunerado deve ser concedido preferencialmente aos domingos, conforme legislação.",
+            "Intervalos intra e interjornada possuem duração e consequências próprias.",
+            "Banco de horas, compensação e escalas dependem de requisitos legais e coletivos."
+          ]
+        },
+        {
+          "name": "Pegadinhas de prova",
+          "details": [
+            "Estabilidade provisória não se confunde com garantia de indenização automática em qualquer situação; verificar reintegração e período.",
+            "Acidente de trabalho e doença ocupacional exigem análise do nexo e dos requisitos legais.",
+            "Desconto salarial não pode ser livremente realizado pelo empregador."
+          ]
+        }
+      ],
+      "refs": [
+        "CF, art. 7º",
+        "ADCT, art. 10, II, b",
+        "CLT, arts. 58 a 75, 391-A, 462 e 461",
+        "Lei 8.213/1991, art. 118"
+      ]
+    },
+    {
+      "id": "processo-trabalho-acao-rescisoria-incidentes",
+      "subject": "Processo do Trabalho",
+      "title": "Ação rescisória, mandado de segurança e incidentes",
+      "central": "Diferenciar meios autônomos de impugnação e incidentes processuais no processo do trabalho.",
+      "branches": [
+        {
+          "name": "Ação rescisória",
+          "details": [
+            "Ação rescisória busca desconstituir decisão de mérito transitada em julgado nas hipóteses legais.",
+            "Prazo decadencial é, em regra, de dois anos, observados termo inicial e exceções do CPC.",
+            "Não se confunde com recurso, pois pressupõe trânsito em julgado."
+          ]
+        },
+        {
+          "name": "Mandado de segurança",
+          "details": [
+            "Protege direito líquido e certo contra ilegalidade ou abuso de poder, quando não houver recurso próprio eficaz ou hipótese impeditiva.",
+            "No processo do trabalho, observa competência e cabimento conforme autoridade coatora e ato impugnado.",
+            "Prova pré-constituída é indispensável, pois não há dilação probatória ampla."
+          ]
+        },
+        {
+          "name": "Incidentes",
+          "details": [
+            "Incidente de desconsideração da personalidade jurídica pode ser aplicado no processo do trabalho conforme CLT e CPC.",
+            "Exceções e incidentes devem ser apresentados no momento e forma previstos na legislação.",
+            "Correição parcial e reclamação possuem hipóteses específicas e não substituem recurso cabível."
+          ]
+        },
+        {
+          "name": "Pegadinhas de prova",
+          "details": [
+            "Mandado de segurança não é sucedâneo recursal universal.",
+            "Ação rescisória exige hipótese legal e trânsito em julgado.",
+            "Prazo de recurso trabalhista é geralmente de oito dias, mas ação rescisória possui prazo decadencial próprio."
+          ]
+        }
+      ],
+      "refs": [
+        "CLT, arts. 855-A e 836",
+        "CPC, arts. 133 a 137 e 966 a 975",
+        "Lei 12.016/2009"
+      ]
+    },
+    {
+      "id": "empresarial-propriedade-industrial",
+      "subject": "Direito Empresarial",
+      "title": "Propriedade industrial, estabelecimento e nome empresarial",
+      "central": "Revisar proteção dos sinais distintivos, invenções e elementos do estabelecimento empresarial.",
+      "branches": [
+        {
+          "name": "Estabelecimento empresarial",
+          "details": [
+            "É o complexo de bens organizado para o exercício da empresa, não se confundindo com o local físico.",
+            "O trespasse envolve transferência do estabelecimento e pode exigir averbação, publicação e observância dos direitos dos credores.",
+            "Cláusula de não concorrência e responsabilidade por débitos seguem disciplina legal e contratual."
+          ]
+        },
+        {
+          "name": "Nome empresarial e marca",
+          "details": [
+            "Nome empresarial identifica o empresário ou sociedade no exercício da empresa e recebe proteção conforme registro próprio.",
+            "Marca distingue produtos ou serviços e seu registro é realizado perante o INPI.",
+            "Título de estabelecimento, nome empresarial, domínio e marca são sinais distintos, ainda que possam coincidir na prática."
+          ]
+        },
+        {
+          "name": "Patentes e desenho industrial",
+          "details": [
+            "Patente de invenção exige novidade, atividade inventiva e aplicação industrial.",
+            "Modelo de utilidade protege objeto de uso prático com nova forma ou disposição que resulte em melhoria funcional.",
+            "Desenho industrial protege forma ornamental nova e original de objeto, observados os requisitos legais."
+          ]
+        },
+        {
+          "name": "Pegadinhas de prova",
+          "details": [
+            "Registro de marca no INPI não substitui registro de nome empresarial na Junta Comercial.",
+            "Estabelecimento é universalidade de fato, composta por bens organizados.",
+            "Nem toda criação intelectual é patenteável; verificar exclusões e requisitos da Lei de Propriedade Industrial."
+          ]
+        }
+      ],
+      "refs": [
+        "Código Civil, arts. 1.142 a 1.149",
+        "Lei 9.279/1996",
+        "Lei 8.934/1994"
+      ]
     }
-  ]
+  ],
+  "updateNote": "Biblioteca ampliada por incidência de questões das provas disponíveis; mapas complementares organizados por disciplina. Conteúdo sujeito à conferência jurídica e atualização legislativa."
 }
