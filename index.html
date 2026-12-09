@@ -260,7 +260,8 @@ function answer(letter){
   const e=EXPLANATIONS[entry.edition+'-'+q.number];
   const reason=e&&e.correctReason?e.correctReason:'A alternativa correta consta no gabarito, mas a explicação específica desta questão ainda está em conferência.';
   const example=e&&e.example?e.example:'Ainda não há exemplo prático validado para esta questão. Revise a explicação exibida na tela.';
-  msg=raposaBroncaVariada(letter,q.answer)+' '+reason+' Exemplo prático: '+example;
+  const resumirFala=(value,max=280)=>{const clean=String(value||'').replace(/\\s+/g,' ').trim();if(clean.length<=max)return clean;const cut=clean.slice(0,max);const end=cut.lastIndexOf(' ');return cut.slice(0,end>180?end:max).replace(/[,:;.!?]+$/,'')+'...'};
+  msg=raposaBroncaVariada(letter,q.answer)+' '+resumirFala(reason)+' Exemplo prático: '+resumirFala(example);
  }
  speak(msg);
 }
