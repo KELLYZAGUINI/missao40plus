@@ -506,7 +506,7 @@ $('createCustomQuiz').onclick=createCustomQuiz;
 
 
 let MAP_LIBRARY=null,MAP_OPEN_SUBJECT=null,MAP_OPEN_ID=null;
-async function loadMapLibrary(){
+async async function loadMapLibrary(){
  const status=$('mapLibraryStatus'),host=$('mapCards'),search=$('mapSearch'),crumb=$('mapBreadcrumb');
  try{
   const response=await fetch('mapas-mentais-oab48.json?v=20261209',{cache:'no-store'});
