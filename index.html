@@ -84,9 +84,9 @@ h2,h3{letter-spacing:-.4px}.sub{color:var(--muted);font-size:13px}.brand{display
 </section>
 
 </main><script>
-const DB_URL='database.json';const EXPLANATIONS_URL='explanations.json';let EXPLANATIONS={};let RAPOSA_FALAS={};let DB=[],exam=null,idx=0,answered={},audioOn=true,history=JSON.parse(localStorage.getItem('missao40_history')||'[]'),recognition=null,remoteAudio=null;
+const DB_URL='database.json';const EXPLANATIONS_URL='explanations.json';let EXPLANATIONS={};let RAPOSA_FALAS={};let DB=[],exam=null,idx=0,answered={},audioOn=true,history=[],recognition=null,remoteAudio=null;
 const $=id=>document.getElementById(id);const examNames={};let AI_VOICES=[];
-async function init(){try{const [r,er,fr]=await Promise.all([fetch(DB_URL+'?v=20261207',{cache:'no-store'}),fetch(EXPLANATIONS_URL+'?v=20261207',{cache:'no-store'}),fetch('raposa-falas.json?v=20261208',{cache:'no-store'})]);DB=await r.json();if(er.ok)EXPLANATIONS=await er.json();if(fr.ok)RAPOSA_FALAS=await fr.json();history.forEach(h=>{if(Number.isInteger(h.index))answered[h.edition+'-'+h.index]=h});const sel=$('edition');DB.filter(e=>e.questions&&e.questions.length).forEach(e=>{let o=document.createElement('option');o.value=e.edition;o.textContent='Banco completo';sel.append(o)});exam=DB.find(e=>e.questions&&e.questions.length);render();loadVoices()}catch(e){$('status').textContent='Não foi possível carregar o banco de questões.'}}
+async function init(){try{const [r,er,fr]=await Promise.all([fetch(DB_URL+'?v=20261207',{cache:'no-store'}),fetch(EXPLANATIONS_URL+'?v=20261207',{cache:'no-store'}),fetch('raposa-falas.json?v=20261208',{cache:'no-store'})]);DB=await r.json();if(er.ok)EXPLANATIONS=await er.json();if(fr.ok)RAPOSA_FALAS=await fr.json();history=[];answered={};localStorage.removeItem('missao40_history');const sel=$('edition');DB.filter(e=>e.questions&&e.questions.length).forEach(e=>{let o=document.createElement('option');o.value=e.edition;o.textContent='Banco completo';sel.append(o)});exam=DB.find(e=>e.questions&&e.questions.length);render();loadVoices()}catch(e){$('status').textContent='Não foi possível carregar o banco de questões.'}}
 function speakLocal(text){
  if(!audioOn){$('status').textContent='Áudio desligado.';return}
  if(!('speechSynthesis'in window)){$('status').textContent='Este navegador não oferece leitura em voz alta.';return}
@@ -273,7 +273,7 @@ function answer(letter){
  const entry=currentEntry();if(!entry)return;exam=entry.exam;const q=entry.q,key=entry.edition+'-'+entry.i;
  if(answered[key])return;
  const rec={edition:entry.edition,index:entry.i,number:q.number,chosen:letter,correct:q.answer,annulled:q.answer==='ANULADA',date:new Date().toISOString()};
- answered[key]=rec;history.push(rec);localStorage.setItem('missao40_history',JSON.stringify(history));render();
+ answered[key]=rec;history.push(rec);render();
  let msg='';
  if(q.answer==='ANULADA'){
   msg='Questão anulada no gabarito oficial! Essa não entra na conta. '+raposaLine('incentivo');
