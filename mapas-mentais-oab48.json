@@ -1950,6 +1950,370 @@
         "Lei 7.347/1985",
         "STJ, Súmulas 297, 359 e 381"
       ]
+    },
+    {
+      "id": "eca-protecao-direitos",
+      "subject": "ECA",
+      "title": "Proteção integral, direitos fundamentais e medidas de proteção",
+      "central": "Aplicar prioridade absoluta, proteção integral e regras de garantia de direitos.",
+      "branches": [
+        {
+          "name": "Princípios",
+          "details": [
+            "Criança: pessoa até 12 anos incompletos; adolescente: entre 12 e 18 anos, salvo aplicação excepcional do ECA até 21 anos.",
+            "Proteção integral substitui a lógica da situação irregular; crianças e adolescentes são sujeitos de direitos.",
+            "Prioridade absoluta envolve primazia de proteção e socorro, precedência no atendimento e preferência nas políticas públicas."
+          ]
+        },
+        {
+          "name": "Direitos fundamentais",
+          "details": [
+            "Direitos à vida, saúde, liberdade, respeito, dignidade, convivência familiar e comunitária, educação, cultura, esporte e profissionalização.",
+            "Direito à educação inclui igualdade de condições, respeito pelos educadores e acesso à escola pública e gratuita próxima da residência.",
+            "Prevenção e proteção contra negligência, exploração, violência, crueldade e opressão."
+          ]
+        },
+        {
+          "name": "Medidas de proteção",
+          "details": [
+            "Aplicáveis quando direitos forem ameaçados ou violados por ação/omissão da sociedade ou Estado, falta/abuso dos pais ou em razão da própria conduta.",
+            "Princípios: fortalecimento dos vínculos familiares, intervenção precoce, mínima, proporcional e atual, informação e participação.",
+            "Medidas incluem encaminhamento aos pais, orientação, matrícula/frequência escolar, tratamento, acolhimento e colocação em família substituta; acolhimento é provisório e excepcional."
+          ]
+        },
+        {
+          "name": "Conselho Tutelar",
+          "details": [
+            "Órgão permanente, autônomo e não jurisdicional, encarregado de zelar pelos direitos da criança e do adolescente.",
+            "Atende crianças/adolescentes, aconselha pais/responsáveis, requisita serviços públicos e encaminha notícias ao Ministério Público.",
+            "Não aplica medida socioeducativa nem exerce função jurisdicional."
+          ]
+        }
+      ],
+      "refs": [
+        "Lei 8.069/1990, arts. 1º a 6º, 53 a 59, 70 a 85 e 98 a 136",
+        "CF, art. 227",
+        "Lei 13.257/2016 (Marco Legal da Primeira Infância)"
+      ]
+    },
+    {
+      "id": "eca-ato-infracional-socioeducativo",
+      "subject": "ECA",
+      "title": "Ato infracional, garantias e medidas socioeducativas",
+      "central": "Diferenciar ato infracional, medidas protetivas e medidas socioeducativas.",
+      "branches": [
+        {
+          "name": "Ato infracional",
+          "details": [
+            "Conduta descrita como crime ou contravenção penal praticada por criança ou adolescente.",
+            "Criança que pratica ato infracional recebe medidas de proteção; adolescente pode receber medidas socioeducativas, observadas garantias.",
+            "Idade considerada é a da data do fato; inimputabilidade penal dos menores de 18 anos (CF, art. 228)."
+          ]
+        },
+        {
+          "name": "Garantias processuais",
+          "details": [
+            "Devido processo legal, conhecimento formal da atribuição, igualdade na relação processual, defesa técnica e assistência judiciária gratuita quando necessária.",
+            "Adolescente não pode ser privado de liberdade senão em flagrante de ato infracional ou por ordem escrita e fundamentada da autoridade judiciária competente.",
+            "Internação provisória tem prazo máximo de 45 dias."
+          ]
+        },
+        {
+          "name": "Medidas socioeducativas",
+          "details": [
+            "Advertência, obrigação de reparar o dano, prestação de serviços à comunidade, liberdade assistida, semiliberdade e internação.",
+            "Escolha considera capacidade de cumprimento, circunstâncias e gravidade da infração; priorizar medidas em meio aberto quando adequadas.",
+            "Internação é excepcional, breve e sujeita à reavaliação no máximo a cada seis meses; limite máximo de três anos e liberação compulsória aos 21 anos."
+          ]
+        },
+        {
+          "name": "SINASE e remissão",
+          "details": [
+            "Lei 12.594/2012 organiza execução das medidas socioeducativas e planos individualizados de atendimento.",
+            "Remissão pode ser concedida pelo Ministério Público antes do procedimento ou pela autoridade judiciária durante o processo, conforme o caso.",
+            "Remissão não implica necessariamente reconhecimento de responsabilidade nem prevalece como antecedente, observadas regras legais."
+          ]
+        }
+      ],
+      "refs": [
+        "ECA, arts. 103 a 128",
+        "ECA, arts. 171 a 190",
+        "Lei 12.594/2012 (SINASE)",
+        "CF, art. 228"
+      ]
+    },
+    {
+      "id": "processo-civil-normas-competencia",
+      "subject": "Processo Civil",
+      "title": "Normas fundamentais, jurisdição e competência",
+      "central": "Organizar princípios do CPC, acesso à justiça e definição do juízo competente.",
+      "branches": [
+        {
+          "name": "Normas fundamentais",
+          "details": [
+            "Processo civil é ordenado, disciplinado e interpretado conforme valores e normas fundamentais da Constituição.",
+            "Inércia da jurisdição: processo começa por iniciativa da parte e se desenvolve por impulso oficial, salvo exceções legais.",
+            "Contraditório efetivo, cooperação, boa-fé, isonomia, duração razoável, publicidade e fundamentação das decisões."
+          ]
+        },
+        {
+          "name": "Jurisdição e ação",
+          "details": [
+            "Jurisdição é função estatal de solução de conflitos; arbitragem é permitida nos limites legais.",
+            "Interesse e legitimidade são requisitos para postular em juízo; possibilidade jurídica do pedido não é condição autônoma no CPC/2015.",
+            "Acesso à justiça não afasta dever de observar pressupostos processuais e condições legalmente exigidas."
+          ]
+        },
+        {
+          "name": "Competência",
+          "details": [
+            "Competência absoluta: matéria, pessoa e função; pode ser reconhecida de ofício e não se prorroga.",
+            "Competência relativa: em regra, território e valor; deve ser alegada pelo réu em preliminar de contestação, sob pena de prorrogação.",
+            "Conexão e continência podem modificar competência relativa; prevenção define juízo conforme critérios do CPC."
+          ]
+        },
+        {
+          "name": "Cooperação e atos",
+          "details": [
+            "Cartas precatória, rogatória e de ordem viabilizam atos fora dos limites de atuação do juízo.",
+            "Negócios processuais são admitidos sobre direitos que admitam autocomposição e sujeitos capazes, com controle judicial de validade.",
+            "Calendário processual vincula partes e juiz, dispensando intimação para atos já agendados, conforme art. 191."
+          ]
+        }
+      ],
+      "refs": [
+        "CPC, arts. 1º a 12, 16 a 69 e 190 a 192",
+        "CF, art. 5º, XXXV, LIV, LV e LXXVIII"
+      ]
+    },
+    {
+      "id": "processo-civil-tutela-provas",
+      "subject": "Processo Civil",
+      "title": "Tutela provisória, provas e decisões judiciais",
+      "central": "Distinguir urgência e evidência, distribuição da prova e estrutura das decisões.",
+      "branches": [
+        {
+          "name": "Tutela provisória",
+          "details": [
+            "Tutela de urgência exige probabilidade do direito e perigo de dano ou risco ao resultado útil do processo.",
+            "Tutela antecipada satisfaz provisoriamente; cautelar conserva/assegura utilidade do processo.",
+            "Tutela da evidência independe de perigo de dano nas hipóteses do art. 311.",
+            "Tutela antecipada antecedente pode estabilizar se não houver recurso cabível contra a decisão concessiva; ação revisional no prazo legal."
+          ]
+        },
+        {
+          "name": "Provas",
+          "details": [
+            "Ônus da prova: autor prova fato constitutivo; réu prova fato impeditivo, modificativo ou extintivo.",
+            "Distribuição dinâmica exige decisão fundamentada e oportunidade de desincumbência; não pode criar encargo impossível ou excessivamente difícil.",
+            "Prova ilícita é inadmissível; juiz aprecia prova constante dos autos e fundamenta a valoração."
+          ]
+        },
+        {
+          "name": "Sentença e coisa julgada",
+          "details": [
+            "Sentença pode resolver ou não o mérito; CPC disciplina hipóteses de extinção sem resolução e julgamento de mérito.",
+            "Fundamentação deve enfrentar argumentos capazes de infirmar conclusão; decisão genérica pode ser considerada não fundamentada.",
+            "Coisa julgada material torna imutável decisão de mérito não mais sujeita a recurso; limites objetivos e subjetivos seguem CPC."
+          ]
+        },
+        {
+          "name": "Precedentes",
+          "details": [
+            "CPC prevê observância de decisões vinculantes e precedentes qualificados, com dever de coerência, integridade e estabilidade.",
+            "Distinguishing demonstra diferença relevante entre caso atual e precedente; overruling supera orientação com fundamentação adequada.",
+            "Reclamação protege competência, autoridade de decisões e observância de hipóteses legais de precedentes."
+          ]
+        }
+      ],
+      "refs": [
+        "CPC, arts. 294 a 311, 369 a 380, 373, 489, 502 a 508 e 926 a 988"
+      ]
+    },
+    {
+      "id": "penal-principios-lei-penal",
+      "subject": "Direito Penal",
+      "title": "Princípios penais, lei penal no tempo e no espaço",
+      "central": "Aplicar legalidade, anterioridade, territorialidade e regras de sucessão de leis penais.",
+      "branches": [
+        {
+          "name": "Princípios",
+          "details": [
+            "Legalidade: não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.",
+            "Anterioridade, taxatividade, culpabilidade, intervenção mínima, lesividade, humanidade e individualização da pena.",
+            "Analogia não pode criar crime ou agravar pena; interpretação extensiva não se confunde com analogia."
+          ]
+        },
+        {
+          "name": "Lei penal no tempo",
+          "details": [
+            "Regra: aplica-se a lei vigente ao tempo da ação ou omissão (teoria da atividade).",
+            "Lei posterior mais benéfica retroage; lei mais grave não retroage; abolitio criminis extingue efeitos penais, preservados efeitos civis.",
+            "Lei temporária e excepcional têm ultratividade nos termos do art. 3º do CP.",
+            "Combinação de leis penais no tempo: atenção à orientação dos tribunais superiores; não presumir criação de terceira lei."
+          ]
+        },
+        {
+          "name": "Lei penal no espaço",
+          "details": [
+            "Territorialidade temperada: aplica-se lei brasileira ao crime no território nacional, sem prejuízo de tratados e regras internacionais.",
+            "Lugar do crime: teoria da ubiquidade, considera ação/omissão e resultado, nos termos do art. 6º.",
+            "Extrateritorialidade pode ser incondicionada ou condicionada, conforme art. 7º do CP."
+          ]
+        },
+        {
+          "name": "Tempo e contagem",
+          "details": [
+            "Tempo do crime: teoria da atividade (art. 4º do CP).",
+            "Contagem de prazo penal inclui o dia do começo; prazos processuais penais seguem regra própria do CPP.",
+            "Desprezam-se frações de dia nas penas privativas de liberdade e restritivas de direitos, e frações de cruzeiro na multa, conforme texto legal atualizado."
+          ]
+        }
+      ],
+      "refs": [
+        "CF, art. 5º, XXXIX e XL",
+        "Código Penal, arts. 1º a 12",
+        "STF, Súmula 711"
+      ]
+    },
+    {
+      "id": "penal-fato-tipicidade-culpabilidade",
+      "subject": "Direito Penal",
+      "title": "Teoria do crime: tipicidade, ilicitude e culpabilidade",
+      "central": "Percorrer os elementos do crime e as principais causas de exclusão.",
+      "branches": [
+        {
+          "name": "Fato típico",
+          "details": [
+            "Conduta humana dolosa ou culposa, resultado quando exigido, nexo causal e tipicidade.",
+            "Dolo: consciência e vontade; culpa: violação do dever de cuidado com previsibilidade objetiva, nas modalidades imprudência, negligência e imperícia.",
+            "Crimes materiais exigem resultado naturalístico; formais e mera conduta têm estrutura distinta."
+          ]
+        },
+        {
+          "name": "Iter criminis",
+          "details": [
+            "Consumação ocorre quando se reúnem elementos da definição legal; tentativa quando iniciada execução e não consumado por circunstâncias alheias à vontade.",
+            "Desistência voluntária e arrependimento eficaz afastam punição pelo crime inicialmente pretendido, respondendo o agente pelos atos já praticados.",
+            "Arrependimento posterior exige crime sem violência ou grave ameaça à pessoa, reparação/restituição voluntária até recebimento da denúncia/queixa e demais requisitos legais."
+          ]
+        },
+        {
+          "name": "Ilicitude",
+          "details": [
+            "Legítima defesa: agressão injusta, atual ou iminente, a direito próprio ou alheio, com uso moderado dos meios necessários.",
+            "Estado de necessidade: perigo atual não provocado voluntariamente, inevitabilidade e inexigibilidade do sacrifício do bem, conforme requisitos legais.",
+            "Estrito cumprimento do dever legal e exercício regular de direito também excluem ilicitude.",
+            "Excesso doloso ou culposo pode ser punível."
+          ]
+        },
+        {
+          "name": "Culpabilidade",
+          "details": [
+            "Imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa.",
+            "Erro de tipo essencial exclui dolo e pode permitir punição culposa se prevista; erro de proibição inevitável isenta pena, evitável reduz.",
+            "Coação moral irresistível e obediência hierárquica a ordem não manifestamente ilegal podem excluir culpabilidade nos termos do CP.",
+            "Embriaguez voluntária ou culposa não exclui imputabilidade como regra."
+          ]
+        }
+      ],
+      "refs": [
+        "Código Penal, arts. 13 a 28",
+        "Código Penal, arts. 29 a 31",
+        "CF, art. 5º, XLV e XLVI"
+      ]
+    },
+    {
+      "id": "processo-penal-inquerito-acao",
+      "subject": "Processo Penal",
+      "title": "Inquérito policial, ação penal e competência",
+      "central": "Distinguir investigação, titularidade da ação e critérios de competência penal.",
+      "branches": [
+        {
+          "name": "Inquérito policial",
+          "details": [
+            "Procedimento administrativo, escrito, sigiloso na medida necessária, inquisitivo e dispensável à ação penal.",
+            "Autoridade policial preside investigação; Ministério Público pode requisitar diligências e exercer controle externo da atividade policial.",
+            "Indiciamento é ato fundamentado da autoridade policial; arquivamento segue disciplina legal e controle ministerial/judicial conforme CPP."
+          ]
+        },
+        {
+          "name": "Ação penal",
+          "details": [
+            "Ação pública incondicionada: titularidade do MP; condicionada: depende de representação ou requisição quando a lei exigir.",
+            "Ação privada: iniciativa do ofendido/representante, com queixa-crime; subsidiária da pública cabe diante da inércia do MP no prazo legal.",
+            "Representação é retratável até o oferecimento da denúncia, salvo exceções legais; decadência, em regra, seis meses do conhecimento da autoria."
+          ]
+        },
+        {
+          "name": "Princípios e condições",
+          "details": [
+            "Ação pública: obrigatoriedade mitigada por hipóteses legais de acordo de não persecução penal e institutos despenalizadores.",
+            "Ação privada: oportunidade, disponibilidade e indivisibilidade, com regras próprias de renúncia, perdão e perempção.",
+            "Denúncia/queixa deve expor fato criminoso com circunstâncias, qualificação, classificação e rol de testemunhas quando necessário."
+          ]
+        },
+        {
+          "name": "Competência",
+          "details": [
+            "Justiça Federal nas hipóteses constitucionais; Justiça Estadual tem competência residual.",
+            "Lugar da infração é regra geral; conexão, continência, prevenção e prerrogativa de função podem alterar competência.",
+            "Competência absoluta e relativa possuem regimes distintos de alegação e reconhecimento."
+          ]
+        }
+      ],
+      "refs": [
+        "CPP, arts. 4º a 23, 24 a 62 e 69 a 91",
+        "CF, arts. 109 e 129, I",
+        "Lei 9.099/1995",
+        "CPP, art. 28-A"
+      ]
+    },
+    {
+      "id": "processo-penal-provas-prisoes",
+      "subject": "Processo Penal",
+      "title": "Provas, prisões e medidas cautelares",
+      "central": "Avaliar admissibilidade da prova e requisitos das medidas restritivas de liberdade.",
+      "branches": [
+        {
+          "name": "Provas",
+          "details": [
+            "Prova ilícita é inadmissível; derivadas também, salvo ausência de nexo causal ou fonte independente nos termos legais.",
+            "Cadeia de custódia documenta reconhecimento, coleta, acondicionamento, transporte, recebimento, processamento e armazenamento do vestígio.",
+            "Reconhecimento de pessoas deve observar procedimento legal e garantias; memória humana é falível."
+          ]
+        },
+        {
+          "name": "Prisões",
+          "details": [
+            "Prisão em flagrante: hipóteses do art. 302 do CPP; deve ser comunicada e submetida à audiência de custódia nos termos legais.",
+            "Prisão preventiva exige prova da existência do crime, indício suficiente de autoria e perigo gerado pelo estado de liberdade, além de hipótese legal.",
+            "Prisão temporária depende de requisitos da Lei 7.960/1989 e prazo legal; não é modalidade genérica para qualquer investigação."
+          ]
+        },
+        {
+          "name": "Medidas cautelares",
+          "details": [
+            "Medidas diversas da prisão devem observar necessidade e adequação, podendo ser aplicadas isolada ou cumulativamente.",
+            "Prisão preventiva é excepcional e deve ser fundamentada; gravidade abstrata do delito, isoladamente, não basta.",
+            "Revisão periódica da necessidade da preventiva deve observar art. 316, parágrafo único, do CPP e interpretação dos tribunais."
+          ]
+        },
+        {
+          "name": "Liberdade e audiência",
+          "details": [
+            "Juiz pode relaxar prisão ilegal, converter flagrante em preventiva se presentes requisitos, ou conceder liberdade provisória.",
+            "Fiança é cabível conforme natureza do delito e limites legais; há crimes inafiançáveis previstos na Constituição e legislação.",
+            "Audiência de custódia examina legalidade, necessidade da prisão e eventual violência, não antecipa julgamento de mérito."
+          ]
+        }
+      ],
+      "refs": [
+        "CPP, arts. 155 a 250, 282 a 350",
+        "Lei 7.960/1989",
+        "CF, art. 5º, LXI a LXVIII",
+        "STF, ADPF 347 e jurisprudência sobre audiência de custódia"
+      ]
     }
   ]
 }
