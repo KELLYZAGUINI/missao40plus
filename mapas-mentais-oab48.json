@@ -1485,6 +1485,471 @@
         "Lei 4.320/1964, arts. 58 a 65",
         "CF, arts. 70 a 75 e 163 a 169"
       ]
+    },
+    {
+      "id": "eleitoral-direitos-sistemas",
+      "subject": "Direito Eleitoral",
+      "title": "Direitos políticos, alistamento e sistemas eleitorais",
+      "central": "Identificar quem pode votar, ser votado e como os mandatos são preenchidos.",
+      "branches": [
+        {
+          "name": "Direitos políticos",
+          "details": [
+            "Soberania popular exercida pelo sufrágio universal, voto direto e secreto, plebiscito, referendo e iniciativa popular.",
+            "Alistamento e voto: obrigatórios para maiores de 18 e facultativos para analfabetos, maiores de 70 e maiores de 16 e menores de 18.",
+            "Estrangeiros e conscritos durante o serviço militar obrigatório não podem alistar-se como eleitores."
+          ]
+        },
+        {
+          "name": "Elegibilidade e inelegibilidade",
+          "details": [
+            "Condições: nacionalidade brasileira, pleno exercício dos direitos políticos, alistamento, domicílio eleitoral, filiação partidária e idade mínima conforme cargo.",
+            "Inelegibilidades constitucionais: inalistáveis e analfabetos; reeleição, desincompatibilização e parentesco têm regras próprias.",
+            "Lei Complementar 64/1990 disciplina inelegibilidades; observar alterações da LC 135/2010 (Ficha Limpa)."
+          ]
+        },
+        {
+          "name": "Partidos políticos",
+          "details": [
+            "Liberdade de criação, fusão, incorporação e extinção, respeitados soberania, pluripartidarismo e direitos fundamentais.",
+            "Partidos adquirem personalidade na forma da lei civil e registram estatuto no TSE para atuação eleitoral.",
+            "Fidelidade partidária e perda de mandato dependem do cargo, sistema eleitoral e hipóteses legais/jurisprudenciais."
+          ]
+        },
+        {
+          "name": "Sistemas eleitorais",
+          "details": [
+            "Majoritário: vence quem obtém a maioria exigida; aplicado a presidente, governador, prefeito e senador, com regras distintas para cada cargo.",
+            "Proporcional: distribuição de vagas entre partidos/federações e candidatos segundo quocientes e votação, para Câmara, assembleias e câmaras municipais.",
+            "Pegadinha: senador é eleito pelo sistema majoritário; deputado, pelo proporcional."
+          ]
+        }
+      ],
+      "refs": [
+        "CF, arts. 14 a 17",
+        "Lei 4.737/1965 (Código Eleitoral)",
+        "LC 64/1990, com alterações da LC 135/2010",
+        "Lei 9.096/1995"
+      ]
+    },
+    {
+      "id": "eleitoral-processo-abuso",
+      "subject": "Direito Eleitoral",
+      "title": "Processo eleitoral, propaganda e ações eleitorais",
+      "central": "Organizar calendário eleitoral, propaganda, ilícitos e instrumentos de controle.",
+      "branches": [
+        {
+          "name": "Justiça Eleitoral",
+          "details": [
+            "TSE, TREs, juízes eleitorais e juntas eleitorais compõem a estrutura da Justiça Eleitoral.",
+            "Competências incluem organização do pleito, registro de candidaturas, propaganda, apuração e julgamento de controvérsias.",
+            "Ministério Público Eleitoral atua na defesa da ordem jurídica e da normalidade/legitimidade do processo eleitoral."
+          ]
+        },
+        {
+          "name": "Propaganda eleitoral",
+          "details": [
+            "Propaganda eleitoral é permitida a partir do marco legal do calendário; propaganda antecipada depende de análise do conteúdo e das exceções legais.",
+            "Propaganda partidária, intrapartidária e eleitoral têm finalidades e períodos diferentes.",
+            "Internet: observar regras de impulsionamento, identificação, responsabilidade e vedação de práticas ilícitas."
+          ]
+        },
+        {
+          "name": "Ações eleitorais",
+          "details": [
+            "AIRC: impugna registro de candidatura por ausência de condição ou presença de inelegibilidade.",
+            "AIJE: apura abuso do poder econômico, político ou uso indevido dos meios de comunicação; pode gerar inelegibilidade e cassação conforme lei.",
+            "AIME: impugna mandato por abuso do poder econômico, corrupção ou fraude; prazo constitucional de 15 dias da diplomação, sob segredo de justiça.",
+            "Representações eleitorais: instrumentos próprios para propaganda e condutas vedadas, com prazos específicos."
+          ]
+        },
+        {
+          "name": "Ilícitos e condutas vedadas",
+          "details": [
+            "Captação ilícita de sufrágio (compra de votos): doação, oferta, promessa ou entrega de vantagem com finalidade de obter voto, nos termos legais.",
+            "Condutas vedadas a agentes públicos protegem igualdade de oportunidades entre candidatos.",
+            "Abuso de poder exige gravidade das circunstâncias para configuração segundo legislação e jurisprudência."
+          ]
+        }
+      ],
+      "refs": [
+        "CF, arts. 118 a 121 e 14",
+        "Código Eleitoral (Lei 4.737/1965)",
+        "LC 64/1990, arts. 19 a 24 e 22",
+        "Lei 9.504/1997, arts. 36, 41-A, 73 e seguintes"
+      ]
+    },
+    {
+      "id": "ambiental-principios-competencia",
+      "subject": "Direito Ambiental",
+      "title": "Princípios ambientais, competências e licenciamento",
+      "central": "Aplicar prevenção, precaução, poluidor-pagador e repartição de competências.",
+      "branches": [
+        {
+          "name": "Princípios",
+          "details": [
+            "Prevenção: risco conhecido ou cientificamente identificável exige medidas antecipadas.",
+            "Precaução: incerteza científica relevante diante de risco grave ou irreversível recomenda cautela.",
+            "Poluidor-pagador: quem causa degradação suporta custos de prevenção, reparação e controle; não é autorização para poluir.",
+            "Desenvolvimento sustentável concilia proteção ambiental, justiça social e atividade econômica."
+          ]
+        },
+        {
+          "name": "Constituição e competências",
+          "details": [
+            "CF, art. 225: todos têm direito ao meio ambiente ecologicamente equilibrado e dever de defendê-lo para presentes e futuras gerações.",
+            "Competência administrativa comum para proteção ambiental e combate à poluição; competência legislativa concorrente em matéria ambiental.",
+            "Lei Complementar 140/2011 organiza cooperação administrativa entre União, Estados, DF e Municípios."
+          ]
+        },
+        {
+          "name": "Licenciamento ambiental",
+          "details": [
+            "Procedimento administrativo para licenciar localização, instalação, ampliação e operação de atividades potencialmente poluidoras ou degradadoras.",
+            "Licença prévia: fase de planejamento; licença de instalação: autoriza implantação; licença de operação: autoriza funcionamento, conforme regime aplicável.",
+            "EIA/RIMA é exigido para obra ou atividade potencialmente causadora de significativa degradação, com publicidade e participação nos termos constitucionais."
+          ]
+        },
+        {
+          "name": "Espaços protegidos",
+          "details": [
+            "Unidades de conservação regidas pelo SNUC: proteção integral e uso sustentável, com categorias próprias.",
+            "APP e Reserva Legal têm regimes distintos no Código Florestal; não confundir suas funções e hipóteses de intervenção.",
+            "Responsabilidade ambiental pode ser administrativa, civil e penal, independentes entre si."
+          ]
+        }
+      ],
+      "refs": [
+        "CF, art. 225 e arts. 23 e 24",
+        "LC 140/2011",
+        "Lei 6.938/1981 (Política Nacional do Meio Ambiente)",
+        "Lei 9.985/2000 (SNUC)",
+        "Lei 12.651/2012 (Código Florestal)"
+      ]
+    },
+    {
+      "id": "ambiental-responsabilidade-crimes",
+      "subject": "Direito Ambiental",
+      "title": "Responsabilidade por dano ambiental e tutela coletiva",
+      "central": "Distinguir reparação civil, sanções administrativas e crimes ambientais.",
+      "branches": [
+        {
+          "name": "Responsabilidade civil",
+          "details": [
+            "Responsabilidade civil por dano ambiental é objetiva, conforme art. 14, §1º, da Lei 6.938/1981.",
+            "Reparação deve priorizar recomposição do ambiente; indenização pode ser cumulada quando a restauração não recompõe integralmente o dano.",
+            "Obrigação ambiental propter rem pode alcançar proprietário ou possuidor atual, observados limites e teses jurisprudenciais."
+          ]
+        },
+        {
+          "name": "Responsabilidade administrativa",
+          "details": [
+            "Infrações administrativas ambientais decorrem de ação ou omissão que viole regras de uso, proteção e recuperação ambiental.",
+            "Sanções incluem advertência, multa, apreensão, embargo, suspensão de atividade e restrições, conforme lei e processo administrativo.",
+            "Garantir contraditório, ampla defesa e observância da tipificação e dos critérios legais de dosimetria."
+          ]
+        },
+        {
+          "name": "Crimes ambientais",
+          "details": [
+            "Lei 9.605/1998 prevê crimes contra fauna, flora, poluição, ordenamento urbano e patrimônio cultural e administração ambiental.",
+            "Pessoa jurídica pode ser responsabilizada penalmente nos termos constitucionais e legais; responsabilização da pessoa física segue requisitos próprios.",
+            "Penas e causas de aumento variam por tipo penal; conferir texto específico antes de concluir."
+          ]
+        },
+        {
+          "name": "Tutela coletiva",
+          "details": [
+            "Ação civil pública pode buscar prevenção, cessação e reparação de dano ambiental; legitimidade conforme Lei 7.347/1985.",
+            "Inquérito civil é instrumento de investigação do Ministério Público; termo de ajustamento de conduta pode estabelecer obrigações e cominações.",
+            "Direito ao meio ambiente é difuso: titulares indeterminados ligados por circunstâncias de fato."
+          ]
+        }
+      ],
+      "refs": [
+        "Lei 6.938/1981, art. 14, §1º",
+        "Lei 9.605/1998",
+        "Lei 7.347/1985",
+        "CF, art. 225",
+        "STJ, Súmula 623"
+      ]
+    },
+    {
+      "id": "internacional-fontes-jurisdicao",
+      "subject": "Direito Internacional",
+      "title": "Fontes, sujeitos e jurisdição no Direito Internacional",
+      "central": "Reconhecer sujeitos internacionais, fontes e limites da jurisdição estatal.",
+      "branches": [
+        {
+          "name": "Fontes",
+          "details": [
+            "Estatuto da CIJ, art. 38: tratados, costume internacional e princípios gerais; jurisprudência e doutrina são meios auxiliares.",
+            "Costume exige prática geral acompanhada de convicção de obrigatoriedade (opinio juris).",
+            "Jus cogens: normas imperativas aceitas e reconhecidas pela comunidade internacional, das quais não se admite derrogação."
+          ]
+        },
+        {
+          "name": "Sujeitos",
+          "details": [
+            "Estados são sujeitos originários, com população, território, governo e capacidade de manter relações internacionais.",
+            "Organizações internacionais têm personalidade derivada e competências atribuídas por seus tratados constitutivos.",
+            "Indivíduos possuem posições jurídicas internacionais, inclusive direitos humanos e responsabilidade penal internacional em regimes específicos."
+          ]
+        },
+        {
+          "name": "Tratados",
+          "details": [
+            "Negociação, assinatura, aprovação interna, ratificação e entrada em vigor são etapas distintas; assinatura não equivale sempre à vinculação definitiva.",
+            "No Brasil, Congresso resolve definitivamente sobre tratados nos casos constitucionais; Presidente celebra e promulga conforme competências.",
+            "Interpretação de boa-fé conforme texto, contexto, objeto e finalidade; reservas dependem da admissibilidade no tratado e no direito internacional."
+          ]
+        },
+        {
+          "name": "Jurisdição e imunidades",
+          "details": [
+            "Jurisdição territorial é regra central, mas existem bases extraterritoriais admitidas pelo direito interno e internacional.",
+            "Imunidade de jurisdição estatal e imunidade de execução não são idênticas; atos de gestão e atos de império recebem tratamento distinto.",
+            "Imunidades diplomáticas são funcionais e regidas pela Convenção de Viena; não significam ausência absoluta de deveres."
+          ]
+        }
+      ],
+      "refs": [
+        "Estatuto da Corte Internacional de Justiça, art. 38",
+        "Convenção de Viena sobre Direito dos Tratados de 1969",
+        "CF, arts. 49, I; 84, VIII; 5º, §§2º a 4º",
+        "Convenção de Viena sobre Relações Diplomáticas de 1961"
+      ]
+    },
+    {
+      "id": "internacional-conflitos-cooperacao",
+      "subject": "Direito Internacional",
+      "title": "Conflitos de leis, nacionalidade e cooperação jurídica",
+      "central": "Resolver situações transnacionais com regras de conexão, reconhecimento e cooperação.",
+      "branches": [
+        {
+          "name": "Direito Internacional Privado",
+          "details": [
+            "Normas de conexão indicam qual ordenamento rege relação privada com elemento estrangeiro; não resolvem necessariamente o mérito.",
+            "LINDB: domicílio, lugar de constituição, situação do bem e lugar da obrigação são critérios relevantes conforme a matéria.",
+            "Ordem pública, fraude à lei e soberania podem limitar aplicação de lei estrangeira."
+          ]
+        },
+        {
+          "name": "Nacionalidade e condição do estrangeiro",
+          "details": [
+            "Nacionalidade originária e derivada decorrem dos critérios constitucionais e legais.",
+            "CF diferencia brasileiros natos e naturalizados e estabelece cargos privativos de nato e hipóteses de perda da nacionalidade.",
+            "Estrangeiros têm direitos fundamentais, observadas limitações constitucionais específicas."
+          ]
+        },
+        {
+          "name": "Cooperação jurídica internacional",
+          "details": [
+            "Auxílio direto, carta rogatória e homologação de decisão estrangeira são instrumentos distintos.",
+            "STJ homologa decisões estrangeiras e concede exequatur às cartas rogatórias, conforme competência constitucional.",
+            "Autoridade central coordena pedidos de cooperação; tratados podem simplificar procedimentos e requisitos."
+          ]
+        },
+        {
+          "name": "Sentenças e arbitragem",
+          "details": [
+            "Decisão estrangeira depende de homologação para produzir efeitos executivos no Brasil, ressalvadas hipóteses legais específicas.",
+            "Requisitos incluem autoridade competente, citação regular, eficácia no país de origem, tradução e ausência de ofensa à ordem pública.",
+            "Convenção de Nova York de 1958 rege reconhecimento e execução de sentenças arbitrais estrangeiras."
+          ]
+        }
+      ],
+      "refs": [
+        "LINDB, arts. 7º a 19",
+        "CF, arts. 12 e 5º",
+        "CPC, arts. 21 a 25, 26 a 41 e 960 a 965",
+        "Convenção de Nova York de 1958"
+      ]
+    },
+    {
+      "id": "empresarial-empresario-sociedades",
+      "subject": "Direito Empresarial",
+      "title": "Empresário, estabelecimento e sociedades",
+      "central": "Identificar empresário, registro, estabelecimento e tipos societários.",
+      "branches": [
+        {
+          "name": "Empresário",
+          "details": [
+            "Empresário exerce profissionalmente atividade econômica organizada para produção ou circulação de bens ou serviços.",
+            "Profissional intelectual não é empresário, salvo se o exercício da profissão constituir elemento de empresa.",
+            "Inscrição na Junta Comercial antes do início da atividade é regra; sociedade empresária adquire personalidade com registro."
+          ]
+        },
+        {
+          "name": "Estabelecimento empresarial",
+          "details": [
+            "Complexo de bens organizado para exercício da empresa; não se confunde com o local físico.",
+            "Trespasse: transferência do estabelecimento, com regras de eficácia perante terceiros, débitos contabilizados e proteção de credores.",
+            "Cláusula de não concorrência pode ser presumida por cinco anos no trespasse, salvo autorização expressa, conforme CC, art. 1.147."
+          ]
+        },
+        {
+          "name": "Sociedades",
+          "details": [
+            "Sociedade simples e empresária distinguem-se pela atividade e forma legal; sociedade por ações é sempre empresária.",
+            "Sociedade limitada: responsabilidade de cada sócio restrita ao valor das quotas, mas todos respondem solidariamente pela integralização do capital.",
+            "Sociedade anônima tem capital dividido em ações e responsabilidade limitada ao preço de emissão das ações subscritas ou adquiridas."
+          ]
+        },
+        {
+          "name": "Desconsideração",
+          "details": [
+            "Desconsideração permite estender efeitos de obrigações a bens particulares em hipóteses legais, sem extinguir a pessoa jurídica.",
+            "Teoria maior do CC, art. 50: abuso da personalidade por desvio de finalidade ou confusão patrimonial.",
+            "No CDC, art. 28, há regime próprio, incluindo hipóteses mais amplas; não misturar os pressupostos."
+          ]
+        }
+      ],
+      "refs": [
+        "Código Civil, arts. 966 a 1.195",
+        "Lei 6.404/1976 (Sociedades por Ações)",
+        "Lei 14.195/2021",
+        "CPC, arts. 133 a 137"
+      ]
+    },
+    {
+      "id": "empresarial-titulos-recuperacao",
+      "subject": "Direito Empresarial",
+      "title": "Títulos de crédito, recuperação judicial e falência",
+      "central": "Dominar princípios cambiários e distinguir recuperação, falência e efeitos sobre credores.",
+      "branches": [
+        {
+          "name": "Títulos de crédito",
+          "details": [
+            "Princípios clássicos: cartularidade (com adaptações aos títulos eletrônicos), literalidade e autonomia.",
+            "Endosso transfere direitos e pode gerar responsabilidade do endossante, salvo cláusula sem garantia; aval é garantia cambiária autônoma.",
+            "Cheque é ordem de pagamento à vista; duplicata decorre de compra e venda mercantil ou prestação de serviços, nos termos legais."
+          ]
+        },
+        {
+          "name": "Recuperação judicial",
+          "details": [
+            "Busca superar crise econômico-financeira, preservar empresa, empregos e interesses dos credores, observados os requisitos legais.",
+            "Devedor deve exercer atividade regularmente há mais de dois anos e cumprir requisitos do art. 48 da Lei 11.101/2005.",
+            "Stay period suspende execuções sujeitas ao regime pelo prazo legal, com prorrogação excepcional nos termos da lei.",
+            "Créditos existentes na data do pedido submetem-se, em regra, à recuperação, ainda que não vencidos, ressalvadas exclusões legais."
+          ]
+        },
+        {
+          "name": "Plano e assembleia",
+          "details": [
+            "Plano discrimina meios de recuperação e demonstra viabilidade; prazo legal para apresentação após deferimento do processamento.",
+            "Credores são organizados em classes; assembleia delibera conforme quóruns legais.",
+            "Concessão pode ocorrer por aprovação ou cram down, se preenchidos requisitos do art. 58."
+          ]
+        },
+        {
+          "name": "Falência",
+          "details": [
+            "Falência busca afastar devedor e liquidar patrimônio para pagamento ordenado dos credores.",
+            "Efeitos incluem vencimento antecipado de obrigações e arrecadação de bens, observadas exceções legais.",
+            "Classificação de créditos segue art. 83; restituições e créditos extraconcursais têm disciplina própria."
+          ]
+        }
+      ],
+      "refs": [
+        "Lei 11.101/2005, com alterações da Lei 14.112/2020",
+        "Código Civil, arts. 887 a 926",
+        "Lei 7.357/1985 (Cheque)",
+        "Lei 5.474/1968 (Duplicata)",
+        "STJ, Súmulas 480 e 581"
+      ]
+    },
+    {
+      "id": "consumidor-principios-responsabilidade",
+      "subject": "Direito do Consumidor",
+      "title": "Relação de consumo, direitos básicos e responsabilidade",
+      "central": "Identificar consumidor e fornecedor, vulnerabilidade e regimes de responsabilidade.",
+      "branches": [
+        {
+          "name": "Relação de consumo",
+          "details": [
+            "Consumidor: pessoa física ou jurídica que adquire ou utiliza produto ou serviço como destinatário final, conforme CDC.",
+            "Fornecedor: pessoa física ou jurídica, pública ou privada, nacional ou estrangeira, que desenvolve atividade de produção, montagem, criação, construção, transformação, importação, distribuição ou comercialização.",
+            "Vulnerabilidade é princípio estruturante; hipossuficiência é conceito relevante para medidas processuais, mas não é sinônimo automático."
+          ]
+        },
+        {
+          "name": "Direitos básicos",
+          "details": [
+            "Proteção à vida, saúde e segurança; educação e informação adequada; proteção contra publicidade enganosa e abusiva.",
+            "Reparação integral de danos patrimoniais e morais, individuais, coletivos e difusos.",
+            "Facilitação da defesa, inclusive inversão do ônus da prova quando presentes requisitos legais (art. 6º, VIII)."
+          ]
+        },
+        {
+          "name": "Fato e vício",
+          "details": [
+            "Fato do produto/serviço: defeito de segurança que causa acidente de consumo; responsabilidade objetiva como regra, com excludentes legais.",
+            "Vício: inadequação de qualidade/quantidade; fornecedor tem prazo legal para sanar e consumidor pode exigir alternativas do art. 18.",
+            "Prazos decadenciais do art. 26 para vício; prescrição de cinco anos para reparação por fato do produto/serviço (art. 27)."
+          ]
+        },
+        {
+          "name": "Responsabilidade",
+          "details": [
+            "Fornecedor responde objetivamente por defeito, independentemente de culpa, salvo excludentes legais aplicáveis.",
+            "Profissional liberal responde mediante verificação de culpa (art. 14, §4º).",
+            "Comerciante tem responsabilidade pelo fato do produto nas hipóteses específicas do art. 13; não generalizar solidariedade sem examinar o dispositivo."
+          ]
+        }
+      ],
+      "refs": [
+        "Lei 8.078/1990, arts. 2º a 7º, 12 a 27",
+        "CF, arts. 5º, XXXII, e 170, V",
+        "STJ, Súmulas 297 e 479"
+      ]
+    },
+    {
+      "id": "consumidor-praticas-contratos",
+      "subject": "Direito do Consumidor",
+      "title": "Práticas abusivas, oferta, contratos e proteção coletiva",
+      "central": "Reconhecer abusos no mercado e instrumentos individuais e coletivos de defesa.",
+      "branches": [
+        {
+          "name": "Oferta e publicidade",
+          "details": [
+            "Informação suficientemente precisa vincula fornecedor e integra contrato; oferta recusada pode gerar cumprimento, equivalente ou resolução com perdas e danos.",
+            "Publicidade deve ser identificável; publicidade enganosa induz em erro, inclusive por omissão de dado essencial.",
+            "Publicidade abusiva explora medo, superstição, deficiência de julgamento da criança ou incita comportamento prejudicial, entre outras hipóteses."
+          ]
+        },
+        {
+          "name": "Práticas abusivas",
+          "details": [
+            "Venda casada, recusa injustificada de atendimento, envio de produto não solicitado e vantagem manifestamente excessiva são exemplos do art. 39.",
+            "Cobrança de dívida não pode expor consumidor ao ridículo ou submetê-lo a constrangimento/ameaça.",
+            "Repetição do indébito em dobro exige cobrança indevida e pagamento em excesso, salvo engano justificável, conforme art. 42, parágrafo único."
+          ]
+        },
+        {
+          "name": "Contratos e cláusulas",
+          "details": [
+            "Cláusulas devem ser interpretadas de maneira mais favorável ao consumidor quando houver dúvida.",
+            "Cláusulas abusivas são nulas de pleno direito; contrato pode ser preservado se possível sem a cláusula.",
+            "Direito de arrependimento: sete dias em contratação fora do estabelecimento comercial, conforme art. 49."
+          ]
+        },
+        {
+          "name": "Tutela coletiva e superendividamento",
+          "details": [
+            "Ações coletivas tutelam direitos difusos, coletivos e individuais homogêneos, com legitimados do CDC e legislação correlata.",
+            "Desconsideração da personalidade jurídica tem previsão específica no art. 28 do CDC.",
+            "Lei 14.181/2021 disciplina prevenção e tratamento do superendividamento da pessoa natural de boa-fé, com preservação do mínimo existencial e procedimento de repactuação."
+          ]
+        }
+      ],
+      "refs": [
+        "CDC, arts. 30 a 39, 42, 46 a 54, 81 a 104",
+        "Lei 14.181/2021",
+        "Lei 7.347/1985",
+        "STJ, Súmulas 297, 359 e 381"
+      ]
     }
   ]
 }
