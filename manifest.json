@@ -1,0 +1,23 @@
+{
+  "name": "Missão 40+ — Treinamento OAB",
+  "short_name": "Missão 40+",
+  "description": "Treinamento prático para a primeira fase da OAB, com questões, mapas mentais e acompanhamento dos erros.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "background_color": "#10091f",
+  "theme_color": "#6d351d",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
