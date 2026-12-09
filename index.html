@@ -447,8 +447,22 @@ function renderCustomQuiz(){
 }
 function answerCustomQuiz(letter){
  const item=customQuizItems[customQuizIndex];if(customQuizAnswers[customQuizIndex])return;
- customQuizAnswers[customQuizIndex]={chosen:letter,correct:letter===item.q.answer||item.q.answer==='ANULADA',annulled:item.q.answer==='ANULADA'};
+ const q=item.q,annulled=q.answer==='ANULADA',correct=letter===q.answer||annulled;
+ customQuizAnswers[customQuizIndex]={chosen:letter,correct,annulled};
  renderCustomQuiz();
+ let msg='';
+ if(annulled){
+  msg='Questão anulada no gabarito oficial. Essa questão não conta como erro nem acerto.';
+ }else if(correct){
+  msg='Resposta correta! Muito bem. Você marcou a alternativa '+letter+'. Continue assim!';
+ }else{
+  const e=EXPLANATIONS[item.edition+'-'+q.number];
+  const reason=e&&(e.correctReason||e.summary);
+  const clean=String(reason||'O gabarito oficial indica essa alternativa como correta. Confira a explicação escrita para aprofundar.').replace(/\\s+/g,' ').trim();
+  const shortReason=clean.length>260?clean.slice(0,clean.lastIndexOf(' ',255))+'…':clean;
+  msg='Resposta errada! Você marcou a alternativa '+letter+'. A resposta correta é a letra '+q.answer+'. '+(shortReason.startsWith('Porque')?'': 'Ela está correta porque: ')+shortReason;
+ }
+ speakFeedback(msg);
 }
 function createCustomQuiz(){
  if(!DB.length){$('customQuizOutput').textContent='O banco de questões ainda está carregando. Tente novamente em instantes.';return}
