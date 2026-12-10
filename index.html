@@ -149,7 +149,8 @@ async function loadVoices(){
  const s=$('voice'),previous=s.value;
  const customVoices=[
   {voice_id:'AKYWXdRzmMRES33xCPfP',name:'Raposa · Cartoon (grave e debochada)'},
-  {voice_id:'SVMECY2WOEIGWLh0mtQ0',name:'Raposa · Esquilo (feminina e aguda)'}
+  {voice_id:'SVMECY2WOEIGWLh0mtQ0',name:'Raposa · Esquilo (feminina e aguda)'},
+  {voice_id:'4WzNJcBzCp297Ndv7n1W',name:'Raposa Ratinha · nova voz (aguda e divertida)'}
  ];
  const addCustomVoices=()=>{
   customVoices.forEach(v=>{
@@ -175,13 +176,13 @@ async function loadVoices(){
   });
   addCustomVoices();
   if(previous&&previous.startsWith('eleven:')&&[...s.options].some(o=>o.value===previous))s.value=previous;
-  else if(previous==='__brava__'||!previous)s.value='eleven:AKYWXdRzmMRES33xCPfP';
+  else if(previous==='__brava__'||!previous)s.value='eleven:4WzNJcBzCp297Ndv7n1W';
   else s.value=previous;
   if(!$('status').dataset.speaking)$('status').textContent='Vozes adicionadas ao seletor. Clique em “Testar voz” para confirmar o áudio.';
  }catch(e){
   // Preserva Cartoon e Esquilo no seletor; se a API falhar, speak() usa a voz local como fallback.
   addCustomVoices();
-  if(previous==='__brava__'||!previous)s.value='eleven:AKYWXdRzmMRES33xCPfP';
+  if(previous==='__brava__'||!previous)s.value='eleven:4WzNJcBzCp297Ndv7n1W';
   else s.value=previous;
   if(!$('status').dataset.speaking)$('status').textContent='Vozes Cartoon e Esquilo disponíveis para teste. Se a IA falhar, a Raposa usa a voz do aparelho sem interromper a correção.';
  }
